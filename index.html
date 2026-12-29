@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nos arbres généalogiques</title>
+<meta name="claude:search" content="Arbres généalogiques de deux familles. On choisit une famille puis on lit l'arbre en grand ou sous forme de liste dépliable, avec naissances et décès. Arbre généalogique, généalogie, ascendance.">
+<style>
+:root{--bg:#faf8f4;--fg:#1f2937;--card:#fff;--line:#9ca3af;--mut:#6b7280;--c0:#64748b;--c1:#2563eb;--c2:#16a34a;--c3:#ea580c;--c4:#9333ea}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--fg:#e5e7eb;--card:#22262c;--line:#6b7280;--mut:#9ca3af}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.4 system-ui,sans-serif}
+header,footer{padding:16px}h1{font:600 1.6rem Georgia,serif;margin:0 0 12px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+button{font:inherit;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.card{background:var(--card);border-radius:10px;border:1px solid var(--line);border-left:6px solid var(--b);padding:6px 10px}
+.card b{display:block}.card span{display:block;font-size:.85rem;color:var(--mut)}.card.u{border-style:dashed}
+#scroll{overflow:auto;padding:0 16px 16px;-webkit-overflow-scrolling:touch}
+#tree{position:relative}#tree .card{position:absolute;width:250px;height:84px;display:flex;flex-direction:column;justify-content:center;line-height:1.25;font-size:.95rem}
+svg{position:absolute;left:0;top:0;fill:none;stroke:var(--line);stroke-width:1.5}
+#list{padding:0 16px 16px;max-width:640px}
+details>.kids,.kids{margin-left:10px;padding-left:12px;border-left:2px solid var(--line)}
+summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
+.node{margin:8px 0}summary .card:after{content:"▸ voir les parents";font-size:.8rem;color:var(--c1)}
+details[open]>summary .card:after{content:"▾ masquer les parents"}
+footer{font-size:.85rem;color:var(--mut)}
+</style></head><body>
+<header><h1>Nos arbres généalogiques</h1>
+<nav id="fam"><button data-f="line">Famille de Line C.</button><button data-f="stephane">Famille de Stéphane M.</button></nav>
+<nav id="mode"><button data-m="tree">Grand arbre</button><button data-m="list">Liste dépliable</button><button id="zm">Zoom −</button><button id="zp">Zoom +</button></nav>
+<div id="help"></div></header>
+<main><div id="scroll"><div id="size"><div id="tree"></div></div></div><div id="list"></div></main>
+<footer id="notes"></footer>
+<script>
+const DATA={"line": {"n": "Line C.", "i": [], "u": false, "p": [{"n": "Bernard C.", "i": [], "u": false, "p": [{"n": "Pierre CASTERA", "i": ["Né 31/10/1927, Lectoure", "† 29/12/1953, Espagne"], "u": false, "p": [{"n": "Père de Pierre", "i": ["à trouver"], "u": true, "p": []}, {"n": "Mère de Pierre", "i": ["à trouver"], "u": true, "p": []}]}, {"n": "Christiane RIMONT", "i": ["Née 15/09/1932, Soudan fr. (Mali)", "† 20/12/2025, Arès"], "u": false, "p": [{"n": "Père de Christiane", "i": ["à trouver"], "u": true, "p": []}, {"n": "Mère de Christiane", "i": ["à trouver"], "u": true, "p": []}]}]}, {"n": "Monique Nadine S.", "i": [], "u": false, "p": [{"n": "Romé SOURDAIS", "i": ["Né 24/04/1932, Savigny", "† 08/09/2003, Espagne"], "u": false, "p": [{"n": "Adrien SOURDAIS", "i": ["Né 29/04/1895, Savigny", "† 09/01/1971, Savigny"], "u": false, "p": [{"n": "Auguste SOURDAIS", "i": ["Né 27/02/1860, Cravant", "† 07/05/1915, Savigny"], "u": false, "p": [{"n": "René Léger SOURDAIS", "i": ["Né : lieu ?", "† 19/10/1885, Cravant"], "u": false, "p": []}, {"n": "Marie ANGELLIAUME", "i": ["Née : lieu ?", "à Cravant en 1890"], "u": false, "p": []}]}, {"n": "Rose DEVANT", "i": ["Née 16/11/1865, Braye-sous-Faye"], "u": false, "p": [{"n": "René DEVANT", "i": ["Né : lieu ?", "journalier, à Champigny en 1890"], "u": false, "p": []}, {"n": "Françoise BOIRY", "i": ["Née : lieu ?", "† 24/06/1875, Champigny-sur-Veude"], "u": false, "p": []}]}]}, {"n": "Désirée MARTIN ?", "i": ["1905-1999, lieu ?", "hypothèse non prouvée"], "u": true, "p": []}]}, {"n": "Ghislaine PAGE", "i": ["Née 06/12/1935, Savigny", "† 07/02/2019, Cahors"], "u": false, "p": [{"n": "Louis Emile PAGE", "i": ["Né 24/02/1896, Savigny", "† 1981"], "u": false, "p": [{"n": "François Louis PAGE", "i": ["Né 10/05/1862, lieu ?"], "u": false, "p": []}, {"n": "Marie Louise MEXMAIN", "i": ["Née 14/10/1872, Savigny"], "u": false, "p": []}]}, {"n": "Emilienne PLOUZEAU", "i": ["Née 21/10/1896, Savigny", "† 1976"], "u": false, "p": [{"n": "Louis PLOUZEAU", "i": ["Né 26/07/1868, Beaumont", "† 1918"], "u": false, "p": [{"n": "Louis PLOUZEAU", "i": ["Né vers 1844, lieu ?"], "u": false, "p": [{"n": "Simon PLOUZEAU", "i": ["Né vers 1818, lieu ?"], "u": false, "p": []}]}, {"n": "Marie LÉON", "i": ["Née vers 1845, lieu ?"], "u": false, "p": [{"n": "François LÉON", "i": ["Né vers 1815, lieu ?"], "u": false, "p": []}]}]}, {"n": "Emilie TAVEAU", "i": ["Née 29/03/1878, Savigny", "† 1945"], "u": false, "p": [{"n": "Louis TAVEAU", "i": ["Né 18/10/1855, Savigny", "† 1923"], "u": false, "p": [{"n": "Louis TAVEAU", "i": ["Né 03/09/1833, Savigny", "† 1908"], "u": false, "p": [{"n": "François TAVEAU", "i": ["Né vers 1803, lieu ?"], "u": false, "p": []}]}, {"n": "Anne Emilie MUREAU", "i": ["Née 07/12/1833, Savigny", "† 1914"], "u": false, "p": [{"n": "Jean MUREAU", "i": ["Né vers 1809, lieu ?"], "u": false, "p": []}]}]}, {"n": "Emilie BOUCHER", "i": ["Née 09/09/1859, Savigny", "† 1926"], "u": false, "p": [{"n": "Jean BOUCHER", "i": ["Né 04/07/1825, Avoine", "† 1863"], "u": false, "p": [{"n": "Pierre BOUCHER", "i": ["Né vers 1798, Avoine", "† 1854"], "u": false, "p": []}, {"n": "Magdelaine", "i": ["Née vers 1797, Avoine (ou Savigny ?)", "† 1871"], "u": false, "p": []}]}, {"n": "Jeanne MOREAU", "i": ["Née 18/07/1832, Savigny", "† 1913"], "u": false, "p": [{"n": "Antoine MOREAU", "i": ["Né 1809, Savigny"], "u": false, "p": []}, {"n": "Anne ou Jeanne DUPUY", "i": ["Née 1808, Savigny"], "u": false, "p": []}]}]}]}]}]}]}]}, "stephane": {"n": "Stéphane M.", "i": [], "u": false, "p": [{"n": "Christian M.", "i": [], "u": false, "p": [{"n": "Grand-père paternel", "i": ["à trouver"], "u": true, "p": []}, {"n": "Annoncia MENERVILLE", "i": ["Née 25/03/1919, Les Abymes", "† 30/11/2004, Les Abymes"], "u": false, "p": [{"n": "Père d'Annoncia", "i": ["à trouver"], "u": true, "p": []}, {"n": "Mère d'Annoncia", "i": ["à trouver"], "u": true, "p": []}]}]}, {"n": "Suzette S.", "i": [], "u": false, "p": [{"n": "Ernest SAINT-AURET", "i": ["Né 1921, La Désirade", "† 2011", "marin-pêcheur"], "u": false, "p": [{"n": "Rupert SAINT-AURET", "i": ["Né 27/03/1880, La Désirade", "† vers 1959"], "u": false, "p": [{"n": "Firmin SAINT-AURET", "i": ["Né : lieu ?", "† 1898"], "u": false, "p": []}]}, {"n": "Marie Narcilie ROBIN", "i": ["Née 29/10/1884, La Désirade"], "u": false, "p": []}]}, {"n": "Andoche D.", "i": [], "u": false, "p": [{"n": "René DEVARIEUX", "i": ["Né 1890, La Désirade"], "u": false, "p": []}, {"n": "Hervéline ROBIN", "i": ["Née 1893, La Désirade"], "u": false, "p": [{"n": "Michel Archange ROBIN", "i": ["Né vers 1863, lieu ?"], "u": false, "p": [{"n": "Médard ROBIN", "i": ["Né vers 1836, lieu ?", "† 1865"], "u": false, "p": []}, {"n": "Soulange TUDER", "i": ["Née vers 1835, lieu ?"], "u": false, "p": []}]}, {"n": "Aimée SAINT-AURET", "i": ["Née vers 1870, lieu ?"], "u": false, "p": [{"n": "Willeb SAINT-AURET", "i": ["Né vers 1837, lieu ?", "† 1918"], "u": false, "p": []}, {"n": "Isabelle POULLIN", "i": ["Née : lieu ?", "mariée en 1863"], "u": false, "p": []}]}]}]}]}]}};
+const NOTES={line:"Cases en pointillés : à trouver ou non prouvé. Sources : famille, arbres Geneanet (branche Page : Valerie M.), Archives départementales d'Indre-et-Loire (AD37, 6NUM8/242/011, 6NUM8/004/007, 6NUM8/242/015). Personnes vivantes : prénom et initiale seulement. Version du 29 décembre 2026.",
+stephane:"Enfants de Stéphane et Line : Alaïs et Mina. Stéphane a deux sœurs. Frères et sœurs de Suzette : Prudent Jacques, Marcette Carmée, Claire Jacqueline, Maximin Michel, Sylviane Raymonde, Léandre Jean-Marie, Gérad Martial, Marie-Monique Paulette, Marie-Andrée Josèphe, Alain Joseph, Maddly Simone. Côté maternel d'après les arbres Geneanet de Marie-Andrée S. et Patrice G. (à vérifier avec les actes). Personnes vivantes : prénom et initiale seulement. Version du 29 décembre 2026."};
+const $=s=>document.querySelector(s);
+let fam=location.hash==='#stephane'?'stephane':'line',mode=innerWidth<800?'list':'tree',zoom=1,W=0,H=0;
+function card(n,col){const d=document.createElement('div');d.className='card'+(n.u?' u':'');d.style.setProperty('--b','var(--c'+col+')');
+ const b=document.createElement('b');b.textContent=n.n;d.append(b);for(const t of n.i){const s=document.createElement('span');s.textContent=t;d.append(s)}return d}
+function colors(root){let k=0;(function f(n,d,c){if(d===2)c=1+(k++%4);n.c=c;n.p.forEach(p=>f(p,d+1,c))})(root,0,0)}
+function drawTree(root){const t=$('#tree');t.textContent='';let leaf=0,max=0,path='';
+ (function place(n,d){n.x=d*280;max=Math.max(max,n.x);n.p.forEach(p=>place(p,d+1));n.y=n.p.length?n.p.reduce((a,p)=>a+p.y,0)/n.p.length:leaf++*96})(root,0);
+ W=max+252;H=leaf*96;
+ (function draw(n){const c=card(n,n.c);c.style.left=n.x+'px';c.style.top=n.y+'px';t.append(c);
+  for(const p of n.p){const x=p.x-15;path+=`M${n.x+250} ${n.y+42}H${x}V${p.y+42}H${p.x}`;draw(p)}})(root);
+ t.insertAdjacentHTML('afterbegin',`<svg width="${W}" height="${H}"><path d="${path}"/></svg>`);
+ t.style.width=W+'px';t.style.height=H+'px';scale()}
+function scale(){$('#tree').style.transform=`scale(${zoom})`;$('#tree').style.transformOrigin='0 0';const s=$('#size').style;s.width=W*zoom+'px';s.height=H*zoom+'px';s.overflow='hidden'}
+function node(n,d){if(!n.p.length){const w=document.createElement('div');w.className='node';w.append(card(n,n.c));return w}
+ const e=document.createElement('details');e.className='node';e.open=d<2;const s=document.createElement('summary');s.append(card(n,n.c));
+ const k=document.createElement('div');k.className='kids';n.p.forEach(p=>k.append(node(p,d+1)));e.append(s,k);return e}
+function render(){const r=DATA[fam];colors(r);const tree=mode==='tree';
+ $('#scroll').hidden=!tree;$('#list').hidden=tree;$('#zm').hidden=$('#zp').hidden=!tree;
+ $('#list').textContent='';if(tree)drawTree(r);else $('#list').append(node(r,0));
+ $('#help').textContent=tree?'On part de la personne à gauche ; chaque trait mène à ses parents. Faites glisser pour voir la suite.':'Touchez une personne pour afficher ou masquer ses parents.';
+ $('#notes').textContent=NOTES[fam];
+ document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===fam));
+ document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mode))}
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{fam=b.dataset.f;location.hash=fam;render()});
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{mode=b.dataset.m;render()});
+$('#zm').onclick=()=>{zoom=Math.max(.4,zoom-.15);scale()};$('#zp').onclick=()=>{zoom=Math.min(1.6,zoom+.15);scale()};
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(DATA[h]&&h!==fam){fam=h;render()}});
+render();
+</script></body></html>
