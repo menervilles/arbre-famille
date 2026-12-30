@@ -3,6 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nos arbres généalogiques</title>
 <meta name="claude:search" content="Arbres généalogiques de deux familles en éventail, dans le style Material 3 Expressive d'Android : couleurs tonales, formes arrondies, barre flottante floutée. On touche un ancêtre pour sa fiche, on remonte le temps, on colore par lieu de naissance.">
+<script>try{const t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,100..1000&display=swap">
 <style>
 :root{color-scheme:light dark;--spring:linear(0,.35 9%,.82 19%,1.06 29%,1.1 36%,1.05 48%,.99 62%,1);
@@ -23,6 +24,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 .top h1{font-size:clamp(30px,4.4vw,52px)}.top p{margin:6px 0 0;color:var(--dim)}
 .fams{display:flex;gap:4px}.fams button{padding:0 22px;height:56px;font-weight:600;background:var(--box2);border-radius:12px;transition:border-radius .5s var(--spring),background .25s,padding .5s var(--spring)}
 .fams button:first-child{border-radius:28px 12px 12px 28px}.fams button:last-child{border-radius:12px 28px 28px 12px}.fams button:active{border-radius:8px}.fams [aria-pressed=true]{background:var(--pri);color:var(--onpri);border-radius:28px!important;padding-inline:30px}
+#theme{width:56px;height:56px;flex:none;display:grid;place-items:center;border-radius:28px;background:var(--box2);transition:border-radius .5s var(--spring),background .25s}#theme:hover{background:var(--sec);border-radius:18px}#theme:active{border-radius:10px}
+#theme svg{width:24px;height:24px;fill:currentColor;overflow:visible}#theme .lune,#theme .soleil{transform-origin:50% 50%;transform-box:view-box;transition:transform .6s var(--spring),opacity .2s}#theme:not(.nuit) .soleil,#theme.nuit .lune{opacity:0;transform:rotate(-90deg) scale(.4)}
+.top>div:first-child{margin-right:auto}
 .hero{position:relative;margin-inline:clamp(8px,1.4vw,24px);border-radius:clamp(28px,4vw,48px);overflow:hidden;background:var(--ground);isolation:isolate}
 .scene{position:relative;background:linear-gradient(var(--sky),var(--sky2));overflow:hidden;padding-top:16px}
 #cap{position:relative;z-index:2;text-align:center;font-weight:800;font-stretch:125%;font-size:clamp(17px,2.4vw,30px);line-height:1.2;margin:0 12px;min-height:1.2em;color:light-dark(var(--ground),#fff)}#cap span{display:inline-block;animation:rise .5s var(--spring) backwards}
@@ -48,10 +52,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 #leg{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;padding:4px 12px 8px;font-size:14px;flex:1 0 100%}#leg:empty{display:none}#leg i{display:inline-block;width:14px;height:14px;border-radius:5px;margin-right:6px;vertical-align:-2px}
 .still *,.still,.still::before{animation-play-state:paused!important}
 ::view-transition-old(root){animation:none}::view-transition-new(root){animation:reveal .8s cubic-bezier(.3,0,.1,1)}@keyframes reveal{from{clip-path:circle(0 at var(--vx,80%) var(--vy,60px))}to{clip-path:circle(150vmax at var(--vx,80%) var(--vy,60px))}}
-@media(max-width:720px){.top{padding-top:18px}.fams{width:100%}.fams button{flex:1;text-align:center;padding-inline:6px!important}.fams [aria-pressed=true]{flex:1.25}.dock button{padding-inline:14px;font-size:15px}}
+@media(max-width:720px){.top{padding-top:18px;position:relative}.top>div:first-child{padding-right:60px}#theme{position:absolute;top:14px;right:clamp(16px,4vw,40px);width:48px;height:48px}.fams{width:100%}.fams button{flex:1;text-align:center;padding-inline:6px!important}.fams [aria-pressed=true]{flex:1.25}.dock button{padding-inline:14px;font-size:15px}}
 </style>
 <header class="wrap top"><div><h1>Nos arbres généalogiques</h1><p id="sub"></p></div>
-<div class="fams" id="fams"><button data-f="line">Famille de Line</button><button data-f="stephane">Famille de Stéphane</button></div></header>
+<div class="fams" id="fams"><button data-f="line">Famille de Line</button><button data-f="stephane">Famille de Stéphane</button></div>
+<button id="theme" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="lune" d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.500a.6.6 0 0 0-.8-.7A9.800 9.800 0 1 0 21.200 15.400a.6.6 0 0 0-.7-.8Z"/><g class="soleil"><circle cx="12" cy="12" r="4.600"/><path d="M12 2v2.600M12 19.400V22M2 12h2.600M19.400 12H22M4.900 4.900l1.900 1.900M17.200 17.200l1.900 1.900M4.900 19.100l1.900-1.900M17.200 6.800l1.900-1.900" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></g></svg></button></header>
 <div class="hero"><div class="scene"><div class="rays"></div><div id="sky" aria-hidden="true"></div><p id="cap" aria-live="polite"></p><svg id="wave" viewBox="0 0 308 20" aria-hidden="true"><path pathLength="100" d="M4 10q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0"/></svg>
 <svg id="far" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"></svg><svg id="fan" role="group" aria-label="Éventail des ancêtres"></svg></div>
 <div class="shore"><svg id="boat" class="boat" viewBox="0 0 80 60" aria-hidden="true"></svg><svg id="near" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true"></svg></div>
@@ -124,7 +129,7 @@ function legend(){const c=new Map;for(const n of all[fam])if(!n.u){const p=place
 const parts=n=>{const w=n.n.replace(' ?','').split(' '),l=w.filter(x=>x.length>2&&x===x.toUpperCase()).join(' ');return[w.filter(x=>!l.split(' ').includes(x)).join(' '),l]};
 function draw(mode='lit'){const root=DATA[fam],W=document.documentElement.clientWidth,phone=W<600,compact=W<1000;
  const deep=Math.max(...all[fam].map(n=>n.d));maxD=phone?Math.min(3,deep):compact?Math.min(4,deep):deep;if(!compact)focus=root;
- const R=phone?Math.min(W/2-20,300):Math.max(280,Math.min(W/2-60,innerHeight-300,820)),c0=R/(maxD+1)*1.12,ring=(R-c0)/maxD,cx=R+4,cy=R+4;
+ const R=phone?Math.min(W/2-20,300):Math.max(compact?280:450,Math.min(W/2-60,innerHeight-300,820)),c0=R/(maxD+1)*1.12,ring=(R-c0)/maxD,cx=R+4,cy=R+4;
  const on=new Set;for(let n=sel;n;n=n.k)on.add(n);
  let arcs='';const shape=(r0,r1,t0,t1,rd,g)=>{r1-=g;const w=r=>Math.asin(Math.min(1,g/r))*180/Math.PI;if(!rd)return`M${pt(r1,180)}A${r1} ${r1} 0 0 1 ${pt(r1,0)}Z`;r0+=g;return`M${pt(r1,t0-w(r1))}A${r1} ${r1} 0 0 1 ${pt(r1,t1+w(r1))}L${pt(r0,t1+w(r0))}A${r0} ${r0} 0 0 0 ${pt(r0,t0-w(r0))}Z`};const pt=(r,t)=>{const a=t*Math.PI/180;return(cx+r*Math.cos(a)).toFixed(1)+' '+(cy-r*Math.sin(a)).toFixed(1)};
  const vw=(n,rd)=>rd<maxD&&n.p.length?n.p.reduce((s,p)=>s+vw(p,rd+1),0):1,rc=n=>n.u?0:Math.min(9,ring*.13);
@@ -174,6 +179,14 @@ document.addEventListener('click',e=>{const f=e.target.closest('[data-f]'),b=e.t
  if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.startViewTransition(()=>show(f.dataset.f));else show(f.dataset.f)}}else if(b)pick(+b.dataset.id,b.dataset.up)});
 $('fan').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const i=e.target.dataset.id;if(i){e.preventDefault();pick(+i);$('fan').querySelector(`[data-id="${i}"]`)?.focus()}}});
 $('back').onclick=()=>{halt();sel=focus=DATA[fam];draw('unfold');fiche();pop()};
+// Thème : suit l'appareil, sauf si le visiteur choisit l'autre (choix gardé dans son navigateur)
+const sombre=matchMedia('(prefers-color-scheme:dark)'),html=document.documentElement,nuit=()=>html.dataset.theme?html.dataset.theme==='dark':sombre.matches;
+const majTheme=()=>{$('theme').classList.toggle('nuit',nuit());const t=nuit()?'Passer en mode clair':'Passer en mode sombre';$('theme').setAttribute('aria-label',t);$('theme').title=t};
+$('theme').onclick=()=>{const v=nuit()?'light':'dark',auto=(v==='dark')===sombre.matches,q=$('theme').getBoundingClientRect();
+ const go=()=>{if(auto)delete html.dataset.theme;else html.dataset.theme=v;try{auto?localStorage.removeItem('theme'):localStorage.setItem('theme',v)}catch{}majTheme()};
+ html.style.setProperty('--vx',q.x+q.width/2+'px');html.style.setProperty('--vy',q.y+q.height/2+'px');
+ if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.startViewTransition(go);else go()};
+sombre.addEventListener('change',majTheme);majTheme();
 $('play').onclick=play;$('lieu').onclick=()=>{halt();byPlace=!byPlace;$('lieu').setAttribute('aria-pressed',byPlace);legend();draw('unfold')};
 $('stop').onclick=()=>{const on=!$('stop').classList.contains('x');$('stop').classList.toggle('x',on);$('stop').textContent=on?'Relancer les animations du décor':'Arrêter les animations du décor';for(const e of document.querySelectorAll('.rays,#sky,.shore'))e.classList.toggle('still',on)};
 let lw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lw){lw=innerWidth;draw();fiche()}});
