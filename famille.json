@@ -1,6 +1,6 @@
 {
   "line": {
-    "notes": "Chaque fiche indique ses sources. La branche Page vient d'un arbre Geneanet, à vérifier avec les actes. La branche Sourdais vient des actes des Archives départementales d'Indre-et-Loire (AD37). Personnes vivantes : prénom et initiale seulement. Version du 30 décembre 2026.",
+    "notes": "Chaque fiche indique ses sources. Les branches Page et Sourdais s'appuient sur les actes des Archives départementales d'Indre-et-Loire (AD37). Personnes vivantes : prénom et initiale seulement. Version du 30 décembre 2026.",
     "arbre": {
       "nom": "Line C.",
       "masque": true,
@@ -325,6 +325,11 @@
                   "deces": "1981",
                   "sources": [
                     {
+                      "type": "acte",
+                      "titre": "Acte de mariage n° 3 de Louis Page et Emilienne Plouzeau, 20/06/1916, Savigny-en-Véron (AD37)",
+                      "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/a87ce291-cecb-4a5d-b78b-a840cf54a6a8"
+                    },
+                    {
                       "type": "arbre",
                       "titre": "Fiche Geneanet, arbre de Valerie M.",
                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=page&p=louis+emile+marcel"
@@ -337,9 +342,114 @@
                       "naissance": "10/05/1862",
                       "sources": [
                         {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 8 de François Louis Page et Marie Louise Mexmain, 24/10/1893, Savigny-en-Véron (AD37)",
+                          "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 3 de Louis Page et Emilienne Plouzeau, 20/06/1916, Savigny-en-Véron (AD37)",
+                          "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/a87ce291-cecb-4a5d-b78b-a840cf54a6a8"
+                        },
+                        {
                           "type": "arbre",
                           "titre": "Fiche Geneanet, arbre de Valerie M.",
                           "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=page&p=francois+louis"
+                        }
+                      ],
+                      "lieuNaissance": "Savigny",
+                      "parents": [
+                        {
+                          "nom": "François PAGE",
+                          "sexe": "M",
+                          "naissance": "20/03/1829",
+                          "lieuNaissance": "Savigny",
+                          "note": "cultivateur, marié le 3 octobre 1853",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 9 de François Page et Marie Babouard, 03/10/1853, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 8 de François Louis Page et Marie Louise Mexmain, 24/10/1893, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Jean PAGE",
+                              "sexe": "M",
+                              "deces": "21/06/1851",
+                              "lieuDeces": "Savigny",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 9 de François Page et Marie Babouard, 03/10/1853, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Louise BABOUAN",
+                              "sexe": "F",
+                              "note": "veuve et rentière en 1853",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 9 de François Page et Marie Babouard, 03/10/1853, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nom": "Marie BABOUARD",
+                          "sexe": "F",
+                          "naissance": "03/12/1827",
+                          "lieuNaissance": "Savigny",
+                          "note": "cultivatrice",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 9 de François Page et Marie Babouard, 03/10/1853, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 8 de François Louis Page et Marie Louise Mexmain, 24/10/1893, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Michel BABOUARD",
+                              "sexe": "M",
+                              "note": "cultivateur en 1853",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 9 de François Page et Marie Babouard, 03/10/1853, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Jeanne GALLÉ",
+                              "sexe": "F",
+                              "deces": "21/04/1852",
+                              "lieuDeces": "Savigny",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 9 de François Page et Marie Babouard, 03/10/1853, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     },
@@ -350,9 +460,112 @@
                       "lieuNaissance": "Savigny",
                       "sources": [
                         {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 8 de François Louis Page et Marie Louise Mexmain, 24/10/1893, Savigny-en-Véron (AD37)",
+                          "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 3 de Louis Page et Emilienne Plouzeau, 20/06/1916, Savigny-en-Véron (AD37)",
+                          "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/a87ce291-cecb-4a5d-b78b-a840cf54a6a8"
+                        },
+                        {
                           "type": "arbre",
                           "titre": "Fiche Geneanet, arbre de Valerie M.",
                           "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=mexmain&p=marie+louise&oc=1"
+                        }
+                      ],
+                      "parents": [
+                        {
+                          "nom": "Jean MEXMAIN",
+                          "sexe": "M",
+                          "naissance": "07/11/1844",
+                          "lieuNaissance": "Savigny",
+                          "note": "cultivateur, marié le 31 juillet 1870",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 17 de Jean Mexmain et Marie Louise Dupuy, 31/07/1870, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 8 de François Louis Page et Marie Louise Mexmain, 24/10/1893, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Jean MEXMAIN",
+                              "sexe": "M",
+                              "note": "cultivateur en 1870",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 17 de Jean Mexmain et Marie Louise Dupuy, 31/07/1870, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Marie PLOUZEAU",
+                              "sexe": "F",
+                              "note": "cultivatrice en 1870",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 17 de Jean Mexmain et Marie Louise Dupuy, 31/07/1870, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nom": "Marie Louise DUPUY",
+                          "sexe": "F",
+                          "naissance": "10/09/1851",
+                          "lieuNaissance": "Savigny",
+                          "deces": "11/12/1878",
+                          "lieuDeces": "Savigny",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 17 de Jean Mexmain et Marie Louise Dupuy, 31/07/1870, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 8 de François Louis Page et Marie Louise Mexmain, 24/10/1893, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "François DUPUY",
+                              "sexe": "M",
+                              "note": "cultivateur en 1870",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 17 de Jean Mexmain et Marie Louise Dupuy, 31/07/1870, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Marie FOUQUET",
+                              "sexe": "F",
+                              "note": "cultivatrice en 1870",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 17 de Jean Mexmain et Marie Louise Dupuy, 31/07/1870, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     }
@@ -365,6 +578,11 @@
                   "lieuNaissance": "Savigny",
                   "deces": "1976",
                   "sources": [
+                    {
+                      "type": "acte",
+                      "titre": "Acte de mariage n° 3 de Louis Page et Emilienne Plouzeau, 20/06/1916, Savigny-en-Véron (AD37)",
+                      "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/a87ce291-cecb-4a5d-b78b-a840cf54a6a8"
+                    },
                     {
                       "type": "arbre",
                       "titre": "Fiche Geneanet, arbre de Valerie M.",
@@ -380,6 +598,16 @@
                       "deces": "1918",
                       "sources": [
                         {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 1 de Louis Plouzeau et Emilie Taveau, 02/04/1894, Savigny-en-Véron (AD37)",
+                          "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/3a288b46-b568-43f9-9483-b327a90765c3"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 3 de Louis Page et Emilienne Plouzeau, 20/06/1916, Savigny-en-Véron (AD37)",
+                          "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/a87ce291-cecb-4a5d-b78b-a840cf54a6a8"
+                        },
+                        {
                           "type": "arbre",
                           "titre": "Fiche Geneanet, arbre de Valerie M.",
                           "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=plouzeau&p=louis&oc=2"
@@ -389,8 +617,18 @@
                         {
                           "nom": "Louis PLOUZEAU",
                           "sexe": "M",
-                          "naissance": "vers 1844",
+                          "naissance": "04/01/1844",
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 7 de Simon Plouzeau et Marie Léon, 19/08/1867, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 1 de Louis Plouzeau et Emilie Taveau, 02/04/1894, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/3a288b46-b568-43f9-9483-b327a90765c3"
+                            },
                             {
                               "type": "arbre",
                               "titre": "Fiche Geneanet, arbre de Valerie M.",
@@ -404,19 +642,49 @@
                               "naissance": "vers 1818",
                               "sources": [
                                 {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 7 de Simon Plouzeau et Marie Léon, 19/08/1867, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
+                                },
+                                {
                                   "type": "arbre",
                                   "titre": "Fiche Geneanet, arbre de Valerie M.",
                                   "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=plouzeau&p=simon"
                                 }
+                              ],
+                              "note": "cultivateur à Beaumont en 1867"
+                            },
+                            {
+                              "nom": "Jeanne ROUZIER",
+                              "sexe": "F",
+                              "note": "cultivatrice en 1867",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 7 de Simon Plouzeau et Marie Léon, 19/08/1867, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
+                                }
                               ]
                             }
-                          ]
+                          ],
+                          "lieuNaissance": "Beaumont",
+                          "note": "prénommé Simon dans son acte de mariage"
                         },
                         {
                           "nom": "Marie LÉON",
                           "sexe": "F",
-                          "naissance": "vers 1845",
+                          "naissance": "26/07/1845",
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 7 de Simon Plouzeau et Marie Léon, 19/08/1867, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 1 de Louis Plouzeau et Emilie Taveau, 02/04/1894, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/3a288b46-b568-43f9-9483-b327a90765c3"
+                            },
                             {
                               "type": "arbre",
                               "titre": "Fiche Geneanet, arbre de Valerie M.",
@@ -430,13 +698,32 @@
                               "naissance": "vers 1815",
                               "sources": [
                                 {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 7 de Simon Plouzeau et Marie Léon, 19/08/1867, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
+                                },
+                                {
                                   "type": "arbre",
                                   "titre": "Fiche Geneanet, arbre de Valerie M.",
                                   "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=leon&p=francois&oc=4"
                                 }
+                              ],
+                              "note": "marchand de vaches en 1867"
+                            },
+                            {
+                              "nom": "Marie ROUZIER",
+                              "sexe": "F",
+                              "note": "cultivatrice en 1867",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 7 de Simon Plouzeau et Marie Léon, 19/08/1867, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
+                                }
                               ]
                             }
-                          ]
+                          ],
+                          "lieuNaissance": "Huismes"
                         }
                       ]
                     },
@@ -447,6 +734,16 @@
                       "lieuNaissance": "Savigny",
                       "deces": "1945",
                       "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 1 de Louis Plouzeau et Emilie Taveau, 02/04/1894, Savigny-en-Véron (AD37)",
+                          "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/3a288b46-b568-43f9-9483-b327a90765c3"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 3 de Louis Page et Emilienne Plouzeau, 20/06/1916, Savigny-en-Véron (AD37)",
+                          "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/a87ce291-cecb-4a5d-b78b-a840cf54a6a8"
+                        },
                         {
                           "type": "arbre",
                           "titre": "Fiche Geneanet, arbre de Valerie M.",
@@ -462,6 +759,16 @@
                           "deces": "1923",
                           "sources": [
                             {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 6 de Louis Taveau et Emilie Boucher, 06/11/1876, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 1 de Louis Plouzeau et Emilie Taveau, 02/04/1894, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/3a288b46-b568-43f9-9483-b327a90765c3"
+                            },
+                            {
                               "type": "arbre",
                               "titre": "Fiche Geneanet, arbre de Valerie M.",
                               "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=taveau&p=louis&oc=2"
@@ -476,6 +783,16 @@
                               "deces": "1908",
                               "sources": [
                                 {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 13 de Louis Taveau et Anne Emilie Mureau, 14/11/1854, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 6 de Louis Taveau et Emilie Boucher, 06/11/1876, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                },
+                                {
                                   "type": "arbre",
                                   "titre": "Fiche Geneanet, arbre de Valerie M.",
                                   "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=taveau&p=louis&oc=1"
@@ -488,9 +805,27 @@
                                   "naissance": "vers 1803",
                                   "sources": [
                                     {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 13 de Louis Taveau et Anne Emilie Mureau, 14/11/1854, Savigny-en-Véron (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
+                                    },
+                                    {
                                       "type": "arbre",
                                       "titre": "Fiche Geneanet, arbre de Valerie M.",
                                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=taveau&p=francois&oc=1"
+                                    }
+                                  ],
+                                  "note": "cultivateur en 1854"
+                                },
+                                {
+                                  "nom": "Marie MORAIS",
+                                  "sexe": "F",
+                                  "note": "cultivatrice en 1854",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 13 de Louis Taveau et Anne Emilie Mureau, 14/11/1854, Savigny-en-Véron (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
                                     }
                                   ]
                                 }
@@ -504,6 +839,16 @@
                               "deces": "1914",
                               "sources": [
                                 {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 13 de Louis Taveau et Anne Emilie Mureau, 14/11/1854, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 6 de Louis Taveau et Emilie Boucher, 06/11/1876, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                },
+                                {
                                   "type": "arbre",
                                   "titre": "Fiche Geneanet, arbre de Valerie M.",
                                   "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=mureau&p=anne+emilie"
@@ -516,9 +861,27 @@
                                   "naissance": "vers 1809",
                                   "sources": [
                                     {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 13 de Louis Taveau et Anne Emilie Mureau, 14/11/1854, Savigny-en-Véron (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
+                                    },
+                                    {
                                       "type": "arbre",
                                       "titre": "Fiche Geneanet, arbre de Valerie M.",
                                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=mureau&p=jean&oc=18"
+                                    }
+                                  ],
+                                  "note": "cultivateur en 1854"
+                                },
+                                {
+                                  "nom": "Anne Emilie BLANDIN",
+                                  "sexe": "F",
+                                  "note": "cultivatrice en 1854",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 13 de Louis Taveau et Anne Emilie Mureau, 14/11/1854, Savigny-en-Véron (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
                                     }
                                   ]
                                 }
@@ -534,6 +897,21 @@
                           "deces": "1926",
                           "sources": [
                             {
+                              "type": "acte",
+                              "titre": "Acte de naissance d’Emilie Boucher, 10/09/1859, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/8gwnl56j49cf/97849256-1bc2-429b-adc1-ed616c463314"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 6 de Louis Taveau et Emilie Boucher, 06/11/1876, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 1 de Louis Plouzeau et Emilie Taveau, 02/04/1894, Savigny-en-Véron (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/3a288b46-b568-43f9-9483-b327a90765c3"
+                            },
+                            {
                               "type": "arbre",
                               "titre": "Fiche Geneanet, arbre de Valerie M.",
                               "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=boucher&p=emilie"
@@ -545,8 +923,18 @@
                               "sexe": "M",
                               "naissance": "04/07/1825",
                               "lieuNaissance": "Avoine",
-                              "deces": "1863",
+                              "deces": "27/10/1863",
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 10 de Jean Boucher et Jeanne Moreau, 1854, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 6 de Louis Taveau et Emilie Boucher, 06/11/1876, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                },
                                 {
                                   "type": "arbre",
                                   "titre": "Fiche Geneanet, arbre de Valerie M.",
@@ -559,22 +947,33 @@
                                   "sexe": "M",
                                   "naissance": "vers 1798",
                                   "lieuNaissance": "Avoine",
-                                  "deces": "1854",
+                                  "deces": "14/02/1854",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 10 de Jean Boucher et Jeanne Moreau, 1854, Savigny-en-Véron (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Fiche Geneanet, arbre de Valerie M.",
                                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=boucher+bouche&p=pierre"
                                     }
-                                  ]
+                                  ],
+                                  "lieuDeces": "Savigny"
                                 },
                                 {
-                                  "nom": "Magdelaine",
+                                  "nom": "Madeleine MUREAU",
                                   "sexe": "F",
                                   "naissance": "vers 1797",
                                   "lieuNaissance": "Avoine (ou Savigny ?)",
                                   "deces": "1871",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 10 de Jean Boucher et Jeanne Moreau, 1854, Savigny-en-Véron (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Fiche Geneanet, arbre de Valerie M.",
@@ -582,7 +981,8 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "lieuDeces": "Savigny"
                             },
                             {
                               "nom": "Jeanne MOREAU",
@@ -591,6 +991,16 @@
                               "lieuNaissance": "Savigny",
                               "deces": "1913",
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 10 de Jean Boucher et Jeanne Moreau, 1854, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 6 de Louis Taveau et Emilie Boucher, 06/11/1876, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                },
                                 {
                                   "type": "arbre",
                                   "titre": "Fiche Geneanet, arbre de Valerie M.",
@@ -605,18 +1015,29 @@
                                   "lieuNaissance": "Savigny",
                                   "sources": [
                                     {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 10 de Jean Boucher et Jeanne Moreau, 1854, Savigny-en-Véron (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
+                                    },
+                                    {
                                       "type": "arbre",
                                       "titre": "Fiche Geneanet, arbre de Valerie M.",
                                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=moreau&p=antoine+jacques"
                                     }
-                                  ]
+                                  ],
+                                  "note": "maçon en 1854"
                                 },
                                 {
-                                  "nom": "Anne ou Jeanne DUPUY",
+                                  "nom": "Jeanne DUPUY",
                                   "sexe": "F",
                                   "naissance": "1808",
                                   "lieuNaissance": "Savigny",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 10 de Jean Boucher et Jeanne Moreau, 1854, Savigny-en-Véron (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Fiche Geneanet, arbre de Valerie M.",
@@ -763,6 +1184,11 @@
                       "sources": [
                         {
                           "type": "acte",
+                          "titre": "Table annuelle des mariages de 1877, La Désirade : Firmin et la veuve Sablon, née Saint-Auret, 25 octobre (Archives nationales d’outre-mer)",
+                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0115.jpg/full/1500,/0/default.jpg"
+                        },
+                        {
+                          "type": "acte",
                           "titre": "Table annuelle des décès de 1898, La Désirade : acte n° 7 du 2 avril (Archives nationales d’outre-mer)",
                           "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0992/FRANOM21_1DPPC0992_154.jpg/full/1500,/0/default.jpg"
                         },
@@ -772,8 +1198,26 @@
                           "url": "https://gw.geneanet.org/arghiv?lang=fr&n=saint+auret&p=firmin"
                         }
                       ],
-                      "note": "acte de décès du 2 avril 1898",
+                      "note": "marié le 25 octobre 1877, acte de décès du 2 avril 1898",
                       "lieuDeces": "La Désirade"
+                    },
+                    {
+                      "nom": "Louise SAINT-AURET",
+                      "sexe": "F",
+                      "hypothese": "mère de Rupert : probable, à confirmer",
+                      "note": "veuve Sablon, mariée à Firmin le 25 octobre 1877",
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Table annuelle des mariages de 1877, La Désirade : Firmin et la veuve Sablon, née Saint-Auret, 25 octobre (Archives nationales d’outre-mer)",
+                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0115.jpg/full/1500,/0/default.jpg"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Table annuelle des mariages de 1870, La Désirade : Sylvestre Sablon et Louise Saint-Auret, 23 mai (Archives nationales d’outre-mer)",
+                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0987/FRANOM53_1DPPC0987_0057.jpg/full/1500,/0/default.jpg"
+                        }
+                      ]
                     }
                   ]
                 },
@@ -893,12 +1337,137 @@
                         {
                           "nom": "Marie-Joseph Soulange TUDER",
                           "sexe": "F",
-                          "naissance": "vers 1835",
+                          "naissance": "14/03/1835",
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 5 de Marie Joseph Soulange, 16/03/1835, La Désirade (Archives nationales d’outre-mer)",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0072.jpg/full/1500,/0/default.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 3 de Michel Archange et Aimée, 31 août 1889, La Désirade (fin de l’acte) (Archives nationales d’outre-mer)",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_021.jpg/full/1500,/0/default.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 29 de Joseph Tuder, son frère, 12/10/1838, La Désirade (Archives nationales d’outre-mer)",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0151.jpg/full/1500,/0/default.jpg"
+                            },
                             {
                               "type": "arbre",
                               "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
                               "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=tuder&p=marie+joseph+soulange"
+                            }
+                          ],
+                          "lieuNaissance": "La Désirade",
+                          "parents": [
+                            {
+                              "nom": "Michel Archange TUDER",
+                              "sexe": "M",
+                              "naissance": "vers 1811",
+                              "lieuNaissance": "La Désirade",
+                              "note": "économe d’habitation, marié le 14 mai 1834",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 16 de Michel Archange Tuder et Osone Poullin, 14/05/1834, La Désirade (Archives nationales d’outre-mer)",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 5 de Marie Joseph Soulange, 16/03/1835, La Désirade (Archives nationales d’outre-mer)",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0072.jpg/full/1500,/0/default.jpg"
+                                }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Thonouen TUDER",
+                                  "sexe": "M",
+                                  "lieuDeces": "Petit-Bourg",
+                                  "note": "cordonnier, mort avant 1834 ; prénom difficile à lire",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 16 de Michel Archange Tuder et Osone Poullin, 14/05/1834, La Désirade (Archives nationales d’outre-mer)",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Marie Catherine POULLIN",
+                                  "sexe": "F",
+                                  "note": "vivante en 1834",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 16 de Michel Archange Tuder et Osone Poullin, 14/05/1834, La Désirade (Archives nationales d’outre-mer)",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Osone POULLIN",
+                              "sexe": "F",
+                              "naissance": "22/05/1813",
+                              "lieuNaissance": "La Désirade",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance d’Osone Poullin, 27/06/1813, La Désirade (Archives nationales d’outre-mer)",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0976/FRANOM49_1DPPC0976_118.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 16 de Michel Archange Tuder et Osone Poullin, 14/05/1834, La Désirade (Archives nationales d’outre-mer)",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 5 de Marie Joseph Soulange, 16/03/1835, La Désirade (Archives nationales d’outre-mer)",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0072.jpg/full/1500,/0/default.jpg"
+                                }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Jean Joseph POULLIN",
+                                  "sexe": "M",
+                                  "lieuDeces": "La Désirade",
+                                  "note": "habitant du Souffleur en 1813, mort avant 1834",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance d’Osone Poullin, 27/06/1813, La Désirade (Archives nationales d’outre-mer)",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0976/FRANOM49_1DPPC0976_118.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 16 de Michel Archange Tuder et Osone Poullin, 14/05/1834, La Désirade (Archives nationales d’outre-mer)",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Marie Joseph Solange SAINT-AURET",
+                                  "sexe": "F",
+                                  "lieuDeces": "La Désirade",
+                                  "note": "morte avant 1834",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance d’Osone Poullin, 27/06/1813, La Désirade (Archives nationales d’outre-mer)",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0976/FRANOM49_1DPPC0976_118.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 16 de Michel Archange Tuder et Osone Poullin, 14/05/1834, La Désirade (Archives nationales d’outre-mer)",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         }
@@ -935,9 +1504,14 @@
                         {
                           "nom": "Willeb SAINT-AURET",
                           "sexe": "M",
-                          "naissance": "vers 1837",
+                          "naissance": "1837",
                           "deces": "1918",
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Table annuelle de 1837, La Désirade : acte n° 41 du 15 décembre (Archives nationales d’outre-mer)",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0140.jpg/full/1500,/0/default.jpg"
+                            },
                             {
                               "type": "acte",
                               "titre": "Acte de naissance n° 1 d’Aimée, 12 janvier 1870, La Désirade (Archives nationales d’outre-mer)",
@@ -959,13 +1533,19 @@
                               "url": "https://gw.geneanet.org/m658?lang=fr&n=saint+auret&p=willeb"
                             }
                           ],
-                          "note": "marin"
+                          "note": "marin, acte de naissance du 15 décembre 1837",
+                          "lieuNaissance": "La Désirade"
                         },
                         {
                           "nom": "Isabelle Lorvélie POULLIN",
                           "sexe": "F",
-                          "note": "mariée en 1863",
+                          "note": "acte de naissance du 14 mars 1831, mariée en 1863",
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Table annuelle de 1831, La Désirade : acte n° 5 du 14 mars (Archives nationales d’outre-mer)",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0013.jpg/full/1500,/0/default.jpg"
+                            },
                             {
                               "type": "acte",
                               "titre": "Acte de naissance n° 1 d’Aimée, 12 janvier 1870, La Désirade (Archives nationales d’outre-mer)",
@@ -987,7 +1567,8 @@
                               "url": "https://gw.geneanet.org/m658?lang=fr&n=poullin&p=isabelle+lorvelie"
                             }
                           ],
-                          "naissance": "vers 1831"
+                          "naissance": "1831",
+                          "lieuNaissance": "La Désirade"
                         }
                       ],
                       "lieuNaissance": "La Désirade",

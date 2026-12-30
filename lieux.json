@@ -1,4 +1,6 @@
 {
+  "Huismes": {"nom": "Huismes", "carte": "france", "lon": 0.2548, "lat": 47.2269, "commune": "37118"},
+  "Petit-Bourg": {"nom": "Petit-Bourg", "carte": "guadeloupe", "lon": -61.6574, "lat": 16.1717, "commune": "97118"},
   "Savigny": {"nom": "Savigny-en-Véron", "carte": "france", "lon": 0.1307, "lat": 47.2109, "commune": "37242"},
   "Avoine": {"nom": "Avoine", "carte": "france", "lon": 0.1872, "lat": 47.224, "commune": "37011"},
   "Avoine (ou Savigny ?)": {"nom": "Avoine", "carte": "france", "lon": 0.1872, "lat": 47.224, "commune": "37011"},
