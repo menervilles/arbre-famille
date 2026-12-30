@@ -51,6 +51,11 @@
                   "type": "etude",
                   "titre": "Fiche de l’accident du 29 décembre 1953 (Bureau of Aircraft Accidents Archives)",
                   "url": "https://www.baaa-acro.com/crash/crash-nord-2501-noratlas-near-setcases-11-killed"
+                },
+                {
+                  "type": "etude",
+                  "titre": "Le mur du souvenir, anciens du CEAM (p. 15-16)",
+                  "url": "http://aa-ceam.fr/PDF/Morts%20en%20Service%20A%C3%A9rien/MORTS%20EN%20SERVICE%20AERIEN-dec-2024.pdf"
                 }
               ],
               "parents": [
@@ -150,6 +155,20 @@
                           ]
                         },
                         {
+                          "titre": "Une des premières chaînes de magasins",
+                          "texte": "La Ruche méridionale est née à Agen en 1905. Elle a 34 boutiques en 1908 et 157 en 1914, dans huit départements du Sud-Ouest. François est donc gérant à Lectoure pendant les années où l’enseigne grandit très vite. Elle a disparu en 1997.",
+                          "liens": [
+                            {
+                              "titre": "Ville d’Agen, histoire de la Ruche méridionale",
+                              "url": "https://www.agen.fr/annuaires/annuaire-generique/annuaire/07-baladexpo-ecoquartier-labor-omnia-vincit-improbus"
+                            },
+                            {
+                              "titre": "Recensement de 1911",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_490_0005/FRAD032_6M_490_0005_0031.jpg"
+                            }
+                          ]
+                        },
+                        {
                           "titre": "Né au bord des rails",
                           "texte": "Les recensements le disent né à Souilhanels, dans l’Aude, mais les registres du village ne le citent pas en 1868. Son acte est à Castelnaudary : ses parents vivaient dans la « maisonnette » du chemin de fer de Souilhanels.",
                           "liens": [
@@ -195,6 +214,24 @@
                                 {
                                   "titre": "Pierre Castera, arbre d’André Donatien",
                                   "url": "https://gw.geneanet.org/boaver?lang=fr&n=castera&p=pierre"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Le train, un métier tout neuf",
+                              "texte": "Pierre a 16 ans quand la ligne de Bordeaux arrive à Toulouse, en 1856. Elle passe par Montbartier et Dieupentale, tout près de Bessens et de Verdun-sur-Garonne. L’année suivante, elle est prolongée jusqu’à Sète, par Castelnaudary. Ce fils de cultivateur a donc choisi un métier qui n’existait pas dans la région quand il était enfant.",
+                              "liens": [
+                                {
+                                  "titre": "Ligne de Bordeaux à Sète (Wikipédia)",
+                                  "url": "https://en.wikipedia.org/wiki/Bordeaux%E2%80%93S%C3%A8te_railway"
+                                },
+                                {
+                                  "titre": "Gare de Montbartier (Wikipédia)",
+                                  "url": "https://en.wikipedia.org/wiki/Montbartier_station"
+                                },
+                                {
+                                  "titre": "Naissance de François",
+                                  "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
                                 }
                               ]
                             }
@@ -570,6 +607,26 @@
                             }
                           ]
                         }
+                      ],
+                      "histoire": [
+                        {
+                          "titre": "De la couture au commerce",
+                          "texte": "En 1911, Gabrielle est tailleuse à son compte, rue Nationale à Lectoure, pendant que François tient le magasin. En 1926, elle est négociante. En 1931, veuve, elle vit seule dans la même rue.",
+                          "liens": [
+                            {
+                              "titre": "Recensement de 1911",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_490_0005/FRAD032_6M_490_0005_0031.jpg"
+                            },
+                            {
+                              "titre": "Recensement de 1926",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_542_0005/FRAD032_6M_542_0005_0004.jpg"
+                            },
+                            {
+                              "titre": "Recensement de 1931",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_571_0005/FRAD032_6M_571_0005_0004.jpg"
+                            }
+                          ]
+                        }
                       ]
                     }
                   ]
@@ -657,6 +714,20 @@
                                   "url": "https://www.geneanet.org/registres/view/1354630/5"
                                 }
                               ]
+                            },
+                            {
+                              "titre": "Le hameau de Pierre-Ségade",
+                              "texte": "Jean David est né dans ce hameau de montagne, au pied de Viane. Un pasteur de Castres, Camille Rabaud, a raconté l’enfance de son père dans le hameau voisin, vers 1800. Les enfants marchaient trois kilomètres jusqu’à la petite école de Pierre-Ségade, l’hiver par de mauvais sentiers. L’été, ils travaillaient aux champs.",
+                              "liens": [
+                                {
+                                  "titre": "Camille Rabaud, « Jean Antoine Rabaud, pasteur » (1918)",
+                                  "url": "https://castres.epudf.org/wp-content/uploads/sites/143/2018/01/les-pasteurs-de-castres-rabaudcamille-souvadd-9322.pdf"
+                                },
+                                {
+                                  "titre": "Mariage de 1855",
+                                  "url": "https://www.geneanet.org/registres/view/1392436/21"
+                                }
+                              ]
                             }
                           ],
                           "parents": [
@@ -736,6 +807,22 @@
                                   "url": "https://www.geneanet.org/registres/view/1392436/21"
                                 }
                               ]
+                            }
+                          ]
+                        }
+                      ],
+                      "histoire": [
+                        {
+                          "titre": "Instituteur l’année de l’école obligatoire",
+                          "texte": "Quand Daniel Emile se marie, le 17 août 1882, il est instituteur. La loi de Jules Ferry qui rend l’école obligatoire de 6 à 13 ans, et laïque, a moins de cinq mois. Son père et son grand-père étaient cordonniers.",
+                          "liens": [
+                            {
+                              "titre": "Mariage de 1882",
+                              "url": "https://www.geneanet.org/registres/view/1354630/5"
+                            },
+                            {
+                              "titre": "Loi du 28 mars 1882",
+                              "url": "https://mjp.univ-perp.fr/france/1882enseignement.htm"
                             }
                           ]
                         }
@@ -854,11 +941,15 @@
                               "histoire": [
                                 {
                                   "titre": "Accordeur de pianos",
-                                  "texte": "L’acte de mariage de sa fille donne son métier : accordeur de pianos, à Castres, sous Louis-Philippe.",
+                                  "texte": "L’acte de mariage de sa fille donne son métier : accordeur de pianos, à Castres. C’est alors un métier rare. Le premier grand traité pour accorder un piano, écrit par Claude Montal, un accordeur aveugle, paraît à Paris le 7 mai 1836. Jean Jacques meurt deux mois plus tard.",
                                   "liens": [
                                     {
                                       "titre": "Mariage de 1850",
                                       "url": "https://www.geneanet.org/registres/view/1354044/40"
+                                    },
+                                    {
+                                      "titre": "Claude Montal (Wikipédia)",
+                                      "url": "https://fr.wikipedia.org/wiki/Claude_Montal"
                                     }
                                   ]
                                 }
@@ -885,8 +976,18 @@
               ],
               "histoire": [
                 {
+                  "titre": "Trois semaines en Afrique",
+                  "texte": "Le 8 décembre 1953, Pierre quitte Mont-de-Marsan pour Dakar. Son unité teste le nouvel avion sous le climat tropical. Le 29, ils sont sur le retour : ils passent par Tessalit, dans le Sahara, puis redécollent d’Alger dans la soirée, direction Toulouse. Un colonel raconte que la mer était si mauvaise que bateaux et avions de ligne ne partaient plus. Pour lui, l’équipage était pressé de retrouver sa famille.",
+                  "liens": [
+                    {
+                      "titre": "Le mur du souvenir, anciens du CEAM (p. 15-16)",
+                      "url": "http://aa-ceam.fr/PDF/Morts%20en%20Service%20A%C3%A9rien/MORTS%20EN%20SERVICE%20AERIEN-dec-2024.pdf"
+                    }
+                  ]
+                },
+                {
                   "titre": "La nuit du 29 décembre 1953",
-                  "texte": "Pierre a 26 ans et il est sergent dans l’armée de l’air. Ce soir-là, il rentre d’Afrique du Nord vers la base de Mont-de-Marsan à bord d’un Noratlas, un avion de transport tout juste entré en service. À 22 h 19, dans une tempête de neige, l’appareil heurte le pic de Costabonne, du côté espagnol des Pyrénées. Les onze hommes à bord sont tués.",
+                  "texte": "Pierre a 26 ans et il est sergent mécanicien dans l’armée de l’air. Ce soir-là, il rentre d’Afrique à bord d’un Noratlas, un avion de transport tout juste entré en service. À 22 h 19, en pleine tempête, l’équipage donne ses dernières nouvelles par radio. L’appareil heurte le pic de Costabonne, du côté espagnol des Pyrénées. Les onze hommes à bord sont tués.",
                   "liens": [
                     {
                       "titre": "Rapport d’accident (BAAA)",
@@ -895,6 +996,20 @@
                     {
                       "titre": "Stèle de Setcases",
                       "url": "https://www.aerosteles.net/stelefr-setcasas-noratlas"
+                    },
+                    {
+                      "titre": "Le mur du souvenir, anciens du CEAM (p. 15-16)",
+                      "url": "http://aa-ceam.fr/PDF/Morts%20en%20Service%20A%C3%A9rien/MORTS%20EN%20SERVICE%20AERIEN-dec-2024.pdf"
+                    }
+                  ]
+                },
+                {
+                  "titre": "Une erreur due au vent",
+                  "texte": "D’après le récit des anciens de la base, l’équipage a mal estimé la force du vent. Il se croyait déjà au-dessus de la plaine de Perpignan et a commencé à descendre, alors qu’il survolait encore les Pyrénées. Des montres arrêtées par le choc ont donné l’heure de l’accident. Beaucoup d’habitants avaient cru entendre un avion cette nuit-là, ce qui a lancé les secours sur de fausses pistes. La garde civile espagnole a trouvé l’épave le 5 janvier 1954.",
+                  "liens": [
+                    {
+                      "titre": "Le mur du souvenir, anciens du CEAM (p. 15-16)",
+                      "url": "http://aa-ceam.fr/PDF/Morts%20en%20Service%20A%C3%A9rien/MORTS%20EN%20SERVICE%20AERIEN-dec-2024.pdf"
                     }
                   ]
                 },
