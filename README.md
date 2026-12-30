@@ -30,9 +30,15 @@ Chaque personne contient ses `parents`, le père puis la mère. Seul `nom` est o
 | `naissance`, `deces` | Texte libre : `"12/03/1850"`, `"1850"`, `"vers 1850"` |
 | `lieuNaissance`, `lieuDeces` | Texte libre. Sans lieu de naissance, la page affiche « lieu ? » |
 | `note` | Une courte précision : métier, mariage |
+| `sources` | Liste de `{ "type", "titre", "url" }`, affichée dans la fiche. Types : `acte`, `arbre`, `fichier`, `releve`, `memoire`, `avis`, `famille` |
 | `masque: true` | N'affiche que le nom. À mettre pour **toute personne vivante** |
 | `inconnu: true` | Case en pointillés « ? », ajoutée à « Ce qu'il reste à trouver » |
-| `hypothese: true` | Case en pointillés, marquée comme non prouvée |
+| `hypothese` | `true`, ou un texte : case en pointillés, marquée comme à confirmer |
+
+## La carte
+
+- `lieux.json` : un lieu de `famille.json` y est relié à sa commune et à ses coordonnées. Pour un nouveau lieu, ajouter une ligne avec `nom`, `carte` (`france` ou `guadeloupe`), `lon` et `lat`. Sans elle, le lieu apparaît « hors carte ».
+- `carte.json` : les contours, générés depuis IGN Admin Express 2018 (Licence ouverte). Ne pas modifier.
 
 ## Attention
 

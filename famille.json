@@ -1,13 +1,25 @@
 {
   "line": {
-    "notes": "Sources : famille, arbres Geneanet (branche Page : Valerie M.), Archives départementales d'Indre-et-Loire (AD37, 6NUM8/242/011, 6NUM8/004/007, 6NUM8/242/015). Personnes vivantes : prénom et initiale seulement. Version du 29 décembre 2026.",
+    "notes": "Chaque fiche indique ses sources. La branche Page vient d'un arbre Geneanet, à vérifier avec les actes. La branche Sourdais vient des actes des Archives départementales d'Indre-et-Loire (AD37). Personnes vivantes : prénom et initiale seulement. Version du 30 décembre 2026.",
     "arbre": {
       "nom": "Line C.",
       "masque": true,
+      "sources": [
+        {
+          "type": "famille",
+          "titre": "Information donnée par la famille"
+        }
+      ],
       "parents": [
         {
           "nom": "Bernard C.",
           "masque": true,
+          "sources": [
+            {
+              "type": "famille",
+              "titre": "Information donnée par la famille"
+            }
+          ],
           "parents": [
             {
               "nom": "Pierre CASTERA",
@@ -16,6 +28,22 @@
               "lieuNaissance": "Lectoure",
               "deces": "29/12/1953",
               "lieuDeces": "Espagne",
+              "sources": [
+                {
+                  "type": "memoire",
+                  "titre": "Plaque de la base aérienne de Mont-de-Marsan (Aérostèles)",
+                  "url": "https://www.aerosteles.net/stelefr-mdm-noratlas2"
+                },
+                {
+                  "type": "memoire",
+                  "titre": "Stèle de Setcases, lieu de l’accident (Aérostèles)",
+                  "url": "https://www.aerosteles.net/stelefr-setcasas-noratlas"
+                },
+                {
+                  "type": "famille",
+                  "titre": "Information donnée par la famille"
+                }
+              ],
               "parents": [
                 {
                   "nom": "Père de Pierre",
@@ -34,6 +62,17 @@
               "lieuNaissance": "Soudan fr. (Mali)",
               "deces": "20/12/2025",
               "lieuDeces": "Arès",
+              "sources": [
+                {
+                  "type": "fichier",
+                  "titre": "Fichier des décès de l’Insee, famille Rimont (acte-deces.fr)",
+                  "url": "https://www.acte-deces.fr/recherche-deces-famille-rimont"
+                },
+                {
+                  "type": "famille",
+                  "titre": "Information donnée par la famille"
+                }
+              ],
               "parents": [
                 {
                   "nom": "Père de Christiane",
@@ -50,6 +89,12 @@
         {
           "nom": "Monique Nadine S.",
           "masque": true,
+          "sources": [
+            {
+              "type": "famille",
+              "titre": "Information donnée par la famille"
+            }
+          ],
           "parents": [
             {
               "nom": "Rome Auguste Léon SOURDAIS",
@@ -59,6 +104,27 @@
               "deces": "08/09/2003",
               "lieuDeces": "Espagne",
               "usage": "Romé",
+              "sources": [
+                {
+                  "type": "acte",
+                  "titre": "Table des naissances 1923-1932, Savigny (AD37, 6NUM2/242/014)",
+                  "url": "https://archives.touraine.fr/ark:/37621/tbl3qgkn42c5"
+                },
+                {
+                  "type": "fichier",
+                  "titre": "Fichier des décès de l’Insee, famille Sourdais (acte-deces.fr)",
+                  "url": "https://www.acte-deces.fr/recherche-deces-famille-sourdais"
+                },
+                {
+                  "type": "arbre",
+                  "titre": "Fiche Geneanet, arbre de Valerie M.",
+                  "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=sourdais&p=rome+auguste+leon"
+                },
+                {
+                  "type": "famille",
+                  "titre": "Information donnée par la famille"
+                }
+              ],
               "parents": [
                 {
                   "nom": "Adrien Auguste SOURDAIS",
@@ -67,6 +133,23 @@
                   "lieuNaissance": "Savigny",
                   "deces": "09/01/1971",
                   "lieuDeces": "Savigny",
+                  "sources": [
+                    {
+                      "type": "acte",
+                      "titre": "Acte de naissance, Savigny-en-Véron, 1895, acte 10 (AD37, 6NUM8/242/011, vue 252)",
+                      "url": "https://archives.touraine.fr/ark:/37621/qb8sw7c6rlht"
+                    },
+                    {
+                      "type": "acte",
+                      "titre": "Acte de mariage d’Adrien et Désirée, Savigny, 17/04/1926 (AD37, 6NUM8/242/030, vue 36)",
+                      "url": "https://archives.touraine.fr/ark:/37621/r51s38wdnzlx/16915c6e-73b4-4eed-94c9-d8e609c7c79d"
+                    },
+                    {
+                      "type": "releve",
+                      "titre": "Tombe au cimetière de Savigny-en-Véron (relevé Geneanet)",
+                      "url": "https://www.geneanet.org/cimetieres/view/9427021/persons/"
+                    }
+                  ],
                   "parents": [
                     {
                       "nom": "Auguste SOURDAIS",
@@ -75,17 +158,43 @@
                       "lieuNaissance": "Cravant",
                       "deces": "07/05/1915",
                       "lieuDeces": "Savigny",
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage, Anché, 12/05/1890 (AD37, 6NUM8/004/007, vue 56)",
+                          "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage d’Adrien, Savigny, 06/10/1919 (AD37, 6NUM8/242/015, vue 132)",
+                          "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l"
+                        }
+                      ],
                       "parents": [
                         {
                           "nom": "René Léger SOURDAIS",
                           "sexe": "M",
                           "deces": "19/10/1885",
-                          "lieuDeces": "Cravant"
+                          "lieuDeces": "Cravant",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage, Anché, 12/05/1890 (AD37, 6NUM8/004/007, vue 56)",
+                              "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59"
+                            }
+                          ]
                         },
                         {
                           "nom": "Marie ANGELLIAUME",
                           "sexe": "F",
-                          "note": "à Cravant en 1890"
+                          "note": "à Cravant en 1890",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage, Anché, 12/05/1890 (AD37, 6NUM8/004/007, vue 56)",
+                              "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59"
+                            }
+                          ]
                         }
                       ]
                     },
@@ -94,17 +203,38 @@
                       "sexe": "F",
                       "naissance": "16/11/1865",
                       "lieuNaissance": "Braye-sous-Faye",
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage, Anché, 12/05/1890 (AD37, 6NUM8/004/007, vue 56)",
+                          "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59"
+                        }
+                      ],
                       "parents": [
                         {
                           "nom": "René DEVANT",
                           "sexe": "M",
-                          "note": "journalier, à Champigny en 1890"
+                          "note": "journalier, à Champigny en 1890",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage, Anché, 12/05/1890 (AD37, 6NUM8/004/007, vue 56)",
+                              "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59"
+                            }
+                          ]
                         },
                         {
                           "nom": "Françoise BOIRY",
                           "sexe": "F",
                           "deces": "24/06/1875",
-                          "lieuDeces": "Champigny-sur-Veude"
+                          "lieuDeces": "Champigny-sur-Veude",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage, Anché, 12/05/1890 (AD37, 6NUM8/004/007, vue 56)",
+                              "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59"
+                            }
+                          ]
                         }
                       ]
                     }
@@ -113,9 +243,53 @@
                 {
                   "nom": "Désirée MARTIN",
                   "sexe": "F",
-                  "naissance": "1905",
+                  "naissance": "17/04/1905",
                   "deces": "1999",
-                  "hypothese": true
+                  "hypothese": "mère de Romé : très probable, à confirmer",
+                  "lieuNaissance": "Vallères",
+                  "note": "mariée à Adrien le 17/04/1926",
+                  "sources": [
+                    {
+                      "type": "acte",
+                      "titre": "Acte de mariage d’Adrien et Désirée, Savigny, 17/04/1926 (AD37, 6NUM8/242/030, vue 36)",
+                      "url": "https://archives.touraine.fr/ark:/37621/r51s38wdnzlx/16915c6e-73b4-4eed-94c9-d8e609c7c79d"
+                    },
+                    {
+                      "type": "releve",
+                      "titre": "Tombe au cimetière de Savigny-en-Véron (relevé Geneanet)",
+                      "url": "https://www.geneanet.org/cimetieres/view/9427021/persons/"
+                    },
+                    {
+                      "type": "famille",
+                      "titre": "Information donnée par la famille"
+                    }
+                  ],
+                  "parents": [
+                    {
+                      "nom": "Désiré MARTIN",
+                      "sexe": "M",
+                      "note": "cultivateur à Vallères en 1926",
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage d’Adrien et Désirée, Savigny, 17/04/1926 (AD37, 6NUM8/242/030, vue 36)",
+                          "url": "https://archives.touraine.fr/ark:/37621/r51s38wdnzlx/16915c6e-73b4-4eed-94c9-d8e609c7c79d"
+                        }
+                      ]
+                    },
+                    {
+                      "nom": "Henriette BOUGARS",
+                      "sexe": "F",
+                      "note": "cultivatrice à Vallères en 1926",
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage d’Adrien et Désirée, Savigny, 17/04/1926 (AD37, 6NUM8/242/030, vue 36)",
+                          "url": "https://archives.touraine.fr/ark:/37621/r51s38wdnzlx/16915c6e-73b4-4eed-94c9-d8e609c7c79d"
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -126,6 +300,22 @@
               "lieuNaissance": "Savigny",
               "deces": "07/02/2019",
               "lieuDeces": "Cahors",
+              "sources": [
+                {
+                  "type": "arbre",
+                  "titre": "Fiche Geneanet, arbre de Valerie M.",
+                  "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=page&p=ghislaine+madeleine"
+                },
+                {
+                  "type": "avis",
+                  "titre": "Avis de décès, Ouest-France, février 2019",
+                  "url": "https://avis-de-deces.ouest-france.fr/20190211/ghislaine-sourdais-741089/"
+                },
+                {
+                  "type": "famille",
+                  "titre": "Information donnée par la famille"
+                }
+              ],
               "parents": [
                 {
                   "nom": "Louis Emile Marcel PAGE",
@@ -133,17 +323,38 @@
                   "naissance": "24/02/1896",
                   "lieuNaissance": "Savigny",
                   "deces": "1981",
+                  "sources": [
+                    {
+                      "type": "arbre",
+                      "titre": "Fiche Geneanet, arbre de Valerie M.",
+                      "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=page&p=louis+emile+marcel"
+                    }
+                  ],
                   "parents": [
                     {
                       "nom": "François Louis PAGE",
                       "sexe": "M",
-                      "naissance": "10/05/1862"
+                      "naissance": "10/05/1862",
+                      "sources": [
+                        {
+                          "type": "arbre",
+                          "titre": "Fiche Geneanet, arbre de Valerie M.",
+                          "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=page&p=francois+louis"
+                        }
+                      ]
                     },
                     {
                       "nom": "Marie Louise MEXMAIN",
                       "sexe": "F",
                       "naissance": "14/10/1872",
-                      "lieuNaissance": "Savigny"
+                      "lieuNaissance": "Savigny",
+                      "sources": [
+                        {
+                          "type": "arbre",
+                          "titre": "Fiche Geneanet, arbre de Valerie M.",
+                          "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=mexmain&p=marie+louise&oc=1"
+                        }
+                      ]
                     }
                   ]
                 },
@@ -153,6 +364,13 @@
                   "naissance": "21/10/1896",
                   "lieuNaissance": "Savigny",
                   "deces": "1976",
+                  "sources": [
+                    {
+                      "type": "arbre",
+                      "titre": "Fiche Geneanet, arbre de Valerie M.",
+                      "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=plouzeau&p=emilienne+marie+louise"
+                    }
+                  ],
                   "parents": [
                     {
                       "nom": "Louis PLOUZEAU",
@@ -160,16 +378,37 @@
                       "naissance": "26/07/1868",
                       "lieuNaissance": "Beaumont",
                       "deces": "1918",
+                      "sources": [
+                        {
+                          "type": "arbre",
+                          "titre": "Fiche Geneanet, arbre de Valerie M.",
+                          "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=plouzeau&p=louis&oc=2"
+                        }
+                      ],
                       "parents": [
                         {
                           "nom": "Louis PLOUZEAU",
                           "sexe": "M",
                           "naissance": "vers 1844",
+                          "sources": [
+                            {
+                              "type": "arbre",
+                              "titre": "Fiche Geneanet, arbre de Valerie M.",
+                              "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=plouzeau&p=louis&oc=3"
+                            }
+                          ],
                           "parents": [
                             {
                               "nom": "Simon PLOUZEAU",
                               "sexe": "M",
-                              "naissance": "vers 1818"
+                              "naissance": "vers 1818",
+                              "sources": [
+                                {
+                                  "type": "arbre",
+                                  "titre": "Fiche Geneanet, arbre de Valerie M.",
+                                  "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=plouzeau&p=simon"
+                                }
+                              ]
                             }
                           ]
                         },
@@ -177,11 +416,25 @@
                           "nom": "Marie LÉON",
                           "sexe": "F",
                           "naissance": "vers 1845",
+                          "sources": [
+                            {
+                              "type": "arbre",
+                              "titre": "Fiche Geneanet, arbre de Valerie M.",
+                              "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=leon&p=marie"
+                            }
+                          ],
                           "parents": [
                             {
                               "nom": "François LÉON",
                               "sexe": "M",
-                              "naissance": "vers 1815"
+                              "naissance": "vers 1815",
+                              "sources": [
+                                {
+                                  "type": "arbre",
+                                  "titre": "Fiche Geneanet, arbre de Valerie M.",
+                                  "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=leon&p=francois&oc=4"
+                                }
+                              ]
                             }
                           ]
                         }
@@ -193,6 +446,13 @@
                       "naissance": "29/03/1878",
                       "lieuNaissance": "Savigny",
                       "deces": "1945",
+                      "sources": [
+                        {
+                          "type": "arbre",
+                          "titre": "Fiche Geneanet, arbre de Valerie M.",
+                          "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=taveau&p=emilie+louise+ernestine+eugenie"
+                        }
+                      ],
                       "parents": [
                         {
                           "nom": "Louis TAVEAU",
@@ -200,6 +460,13 @@
                           "naissance": "18/10/1855",
                           "lieuNaissance": "Savigny",
                           "deces": "1923",
+                          "sources": [
+                            {
+                              "type": "arbre",
+                              "titre": "Fiche Geneanet, arbre de Valerie M.",
+                              "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=taveau&p=louis&oc=2"
+                            }
+                          ],
                           "parents": [
                             {
                               "nom": "Louis TAVEAU",
@@ -207,11 +474,25 @@
                               "naissance": "03/09/1833",
                               "lieuNaissance": "Savigny",
                               "deces": "1908",
+                              "sources": [
+                                {
+                                  "type": "arbre",
+                                  "titre": "Fiche Geneanet, arbre de Valerie M.",
+                                  "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=taveau&p=louis&oc=1"
+                                }
+                              ],
                               "parents": [
                                 {
                                   "nom": "François TAVEAU",
                                   "sexe": "M",
-                                  "naissance": "vers 1803"
+                                  "naissance": "vers 1803",
+                                  "sources": [
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Fiche Geneanet, arbre de Valerie M.",
+                                      "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=taveau&p=francois&oc=1"
+                                    }
+                                  ]
                                 }
                               ]
                             },
@@ -221,11 +502,25 @@
                               "naissance": "07/12/1833",
                               "lieuNaissance": "Savigny",
                               "deces": "1914",
+                              "sources": [
+                                {
+                                  "type": "arbre",
+                                  "titre": "Fiche Geneanet, arbre de Valerie M.",
+                                  "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=mureau&p=anne+emilie"
+                                }
+                              ],
                               "parents": [
                                 {
                                   "nom": "Jean MUREAU",
                                   "sexe": "M",
-                                  "naissance": "vers 1809"
+                                  "naissance": "vers 1809",
+                                  "sources": [
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Fiche Geneanet, arbre de Valerie M.",
+                                      "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=mureau&p=jean&oc=18"
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -237,6 +532,13 @@
                           "naissance": "09/09/1859",
                           "lieuNaissance": "Savigny",
                           "deces": "1926",
+                          "sources": [
+                            {
+                              "type": "arbre",
+                              "titre": "Fiche Geneanet, arbre de Valerie M.",
+                              "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=boucher&p=emilie"
+                            }
+                          ],
                           "parents": [
                             {
                               "nom": "Jean BOUCHER",
@@ -244,20 +546,41 @@
                               "naissance": "04/07/1825",
                               "lieuNaissance": "Avoine",
                               "deces": "1863",
+                              "sources": [
+                                {
+                                  "type": "arbre",
+                                  "titre": "Fiche Geneanet, arbre de Valerie M.",
+                                  "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=boucher&p=jean"
+                                }
+                              ],
                               "parents": [
                                 {
                                   "nom": "Pierre BOUCHER",
                                   "sexe": "M",
                                   "naissance": "vers 1798",
                                   "lieuNaissance": "Avoine",
-                                  "deces": "1854"
+                                  "deces": "1854",
+                                  "sources": [
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Fiche Geneanet, arbre de Valerie M.",
+                                      "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=boucher+bouche&p=pierre"
+                                    }
+                                  ]
                                 },
                                 {
                                   "nom": "Magdelaine",
                                   "sexe": "F",
                                   "naissance": "vers 1797",
                                   "lieuNaissance": "Avoine (ou Savigny ?)",
-                                  "deces": "1871"
+                                  "deces": "1871",
+                                  "sources": [
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Fiche Geneanet, arbre de Valerie M.",
+                                      "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=madeleine&p=magdelaine+madelaine"
+                                    }
+                                  ]
                                 }
                               ]
                             },
@@ -267,18 +590,39 @@
                               "naissance": "18/07/1832",
                               "lieuNaissance": "Savigny",
                               "deces": "1913",
+                              "sources": [
+                                {
+                                  "type": "arbre",
+                                  "titre": "Fiche Geneanet, arbre de Valerie M.",
+                                  "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=moreau&p=jeanne"
+                                }
+                              ],
                               "parents": [
                                 {
                                   "nom": "Antoine Jacques MOREAU",
                                   "sexe": "M",
                                   "naissance": "1809",
-                                  "lieuNaissance": "Savigny"
+                                  "lieuNaissance": "Savigny",
+                                  "sources": [
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Fiche Geneanet, arbre de Valerie M.",
+                                      "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=moreau&p=antoine+jacques"
+                                    }
+                                  ]
                                 },
                                 {
                                   "nom": "Anne ou Jeanne DUPUY",
                                   "sexe": "F",
                                   "naissance": "1808",
-                                  "lieuNaissance": "Savigny"
+                                  "lieuNaissance": "Savigny",
+                                  "sources": [
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Fiche Geneanet, arbre de Valerie M.",
+                                      "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=dupuy&p=anne+ou+jeanne"
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -296,14 +640,26 @@
     }
   },
   "stephane": {
-    "notes": "Enfants de Stéphane et Line : Alaïs et Mina. Stéphane a deux sœurs. Frères et sœurs de Suzette : Prudent Jacques, Marcette Carmée, Claire Jacqueline, Maximin Michel, Sylviane Raymonde, Léandre Jean-Marie, Gérad Martial, Marie-Monique Paulette, Marie-Andrée Josèphe, Alain Joseph, Maddly Simone. Côté maternel d'après les arbres Geneanet de Marie-Andrée S. et Patrice G. (à vérifier avec les actes). Personnes vivantes : prénom et initiale seulement. Version du 29 décembre 2026.",
+    "notes": "Enfants de Stéphane et Line : Alaïs et Mina. Stéphane a deux sœurs. Frères et sœurs de Suzette : Prudent Jacques, Marcette Carmée, Claire Jacqueline, Maximin Michel, Sylviane Raymonde, Léandre Jean-Marie, Gérad Martial, Marie-Monique Paulette, Marie-Andrée Josèphe, Alain Joseph, Maddly Simone. Côté maternel d'après les arbres Geneanet de Marie-Andrée S. et Patrice G. (à vérifier avec les actes). Personnes vivantes : prénom et initiale seulement. Version du 30 décembre 2026.",
     "arbre": {
       "nom": "Stéphane M.",
       "masque": true,
+      "sources": [
+        {
+          "type": "famille",
+          "titre": "Information donnée par la famille"
+        }
+      ],
       "parents": [
         {
           "nom": "Christian Delphine Jacques M.",
           "masque": true,
+          "sources": [
+            {
+              "type": "famille",
+              "titre": "Information donnée par la famille"
+            }
+          ],
           "parents": [
             {
               "nom": "Grand-père paternel",
@@ -316,6 +672,17 @@
               "lieuNaissance": "Les Abymes",
               "deces": "30/11/2004",
               "lieuDeces": "Les Abymes",
+              "sources": [
+                {
+                  "type": "fichier",
+                  "titre": "Fichier des décès de l’Insee, famille Menerville (acte-deces.fr)",
+                  "url": "https://www.acte-deces.fr/recherche-deces-famille-menerville"
+                },
+                {
+                  "type": "famille",
+                  "titre": "Information donnée par la famille"
+                }
+              ],
               "parents": [
                 {
                   "nom": "Père d'Annoncia",
@@ -332,14 +699,38 @@
         {
           "nom": "Suzette Cyriaque S.",
           "masque": true,
+          "sources": [
+            {
+              "type": "famille",
+              "titre": "Information donnée par la famille"
+            }
+          ],
           "parents": [
             {
               "nom": "Ernest Sully Jeannot SAINT-AURET",
               "sexe": "M",
-              "naissance": "1921",
+              "naissance": "07/11/1921",
               "lieuNaissance": "La Désirade",
-              "deces": "2011",
+              "deces": "10/2011",
               "note": "marin-pêcheur",
+              "usage": "Jeannot",
+              "lieuDeces": "La Désirade",
+              "sources": [
+                {
+                  "type": "arbre",
+                  "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
+                  "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=saint+auret&p=ernest+sully+jeannot"
+                },
+                {
+                  "type": "arbre",
+                  "titre": "Fiche Geneanet, arbre de Patrice G.",
+                  "url": "https://gw.geneanet.org/arghiv?lang=fr&n=saint+auret&p=ernest+sully+jeannot"
+                },
+                {
+                  "type": "famille",
+                  "titre": "Information donnée par la famille"
+                }
+              ],
               "parents": [
                 {
                   "nom": "Rupert Adolphe SAINT-AURET",
@@ -347,11 +738,25 @@
                   "naissance": "27/03/1880",
                   "lieuNaissance": "La Désirade",
                   "deces": "vers 1959",
+                  "sources": [
+                    {
+                      "type": "arbre",
+                      "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
+                      "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=saint+auret&p=rupert+adolphe"
+                    }
+                  ],
                   "parents": [
                     {
                       "nom": "Firmin SAINT-AURET",
                       "sexe": "M",
-                      "deces": "1898"
+                      "deces": "1898",
+                      "sources": [
+                        {
+                          "type": "arbre",
+                          "titre": "Fiche Geneanet, arbre de Patrice G.",
+                          "url": "https://gw.geneanet.org/arghiv?lang=fr&n=saint+auret&p=firmin"
+                        }
+                      ]
                     }
                   ]
                 },
@@ -359,41 +764,100 @@
                   "nom": "Marie Narcilie ROBIN",
                   "sexe": "F",
                   "naissance": "29/10/1884",
-                  "lieuNaissance": "La Désirade"
+                  "lieuNaissance": "La Désirade",
+                  "sources": [
+                    {
+                      "type": "arbre",
+                      "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
+                      "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=robin&p=marie+narcilie"
+                    },
+                    {
+                      "type": "arbre",
+                      "titre": "Fiche Geneanet, arbre de Patrice G.",
+                      "url": "https://gw.geneanet.org/arghiv?lang=fr&n=robin&p=narcili+marie"
+                    }
+                  ]
                 }
               ]
             },
             {
               "nom": "Andoche Renée Mina D.",
               "masque": true,
+              "usage": "Mina",
+              "sources": [
+                {
+                  "type": "famille",
+                  "titre": "Information donnée par la famille"
+                }
+              ],
               "parents": [
                 {
                   "nom": "René DEVARIEUX",
                   "sexe": "M",
                   "naissance": "1890",
-                  "lieuNaissance": "La Désirade"
+                  "lieuNaissance": "La Désirade",
+                  "sources": [
+                    {
+                      "type": "arbre",
+                      "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
+                      "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=devarieux&p=rene"
+                    }
+                  ]
                 },
                 {
                   "nom": "Hervéline ROBIN",
                   "sexe": "F",
                   "naissance": "1893",
                   "lieuNaissance": "La Désirade",
+                  "sources": [
+                    {
+                      "type": "arbre",
+                      "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
+                      "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=robin&p=herveline"
+                    }
+                  ],
                   "parents": [
                     {
                       "nom": "Michel Archange ROBIN",
                       "sexe": "M",
                       "naissance": "vers 1863",
+                      "sources": [
+                        {
+                          "type": "arbre",
+                          "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
+                          "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=robin&p=michel+archange"
+                        }
+                      ],
                       "parents": [
                         {
                           "nom": "Médard ROBIN",
                           "sexe": "M",
                           "naissance": "vers 1836",
-                          "deces": "1865"
+                          "deces": "1865",
+                          "sources": [
+                            {
+                              "type": "arbre",
+                              "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
+                              "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=robin&p=medard"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Fiche Geneanet, arbre de m658",
+                              "url": "https://gw.geneanet.org/m658?lang=fr&n=robin&p=medard"
+                            }
+                          ]
                         },
                         {
                           "nom": "Marie-Joseph Soulange TUDER",
                           "sexe": "F",
-                          "naissance": "vers 1835"
+                          "naissance": "vers 1835",
+                          "sources": [
+                            {
+                              "type": "arbre",
+                              "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
+                              "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=tuder&p=marie+joseph+soulange"
+                            }
+                          ]
                         }
                       ]
                     },
@@ -401,17 +865,48 @@
                       "nom": "Aimée SAINT-AURET",
                       "sexe": "F",
                       "naissance": "vers 1870",
+                      "sources": [
+                        {
+                          "type": "arbre",
+                          "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
+                          "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=saint+auret&p=aimme"
+                        }
+                      ],
                       "parents": [
                         {
                           "nom": "Willeb SAINT-AURET",
                           "sexe": "M",
                           "naissance": "vers 1837",
-                          "deces": "1918"
+                          "deces": "1918",
+                          "sources": [
+                            {
+                              "type": "arbre",
+                              "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
+                              "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=saint+auret&p=willeb"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Fiche Geneanet, arbre de m658",
+                              "url": "https://gw.geneanet.org/m658?lang=fr&n=saint+auret&p=willeb"
+                            }
+                          ]
                         },
                         {
                           "nom": "Isabelle Lorvélie POULLIN",
                           "sexe": "F",
-                          "note": "mariée en 1863"
+                          "note": "mariée en 1863",
+                          "sources": [
+                            {
+                              "type": "arbre",
+                              "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
+                              "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=poullin&p=isabelle+lorvelie"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Fiche Geneanet, arbre de m658",
+                              "url": "https://gw.geneanet.org/m658?lang=fr&n=poullin&p=isabelle+lorvelie"
+                            }
+                          ]
                         }
                       ]
                     }

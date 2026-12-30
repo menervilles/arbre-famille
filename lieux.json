@@ -1,0 +1,17 @@
+{
+  "Savigny": {"nom": "Savigny-en-Véron", "carte": "france", "lon": 0.1307, "lat": 47.2109, "commune": "37242"},
+  "Avoine": {"nom": "Avoine", "carte": "france", "lon": 0.1872, "lat": 47.224, "commune": "37011"},
+  "Avoine (ou Savigny ?)": {"nom": "Avoine", "carte": "france", "lon": 0.1872, "lat": 47.224, "commune": "37011"},
+  "Beaumont": {"nom": "Beaumont-en-Véron", "carte": "france", "lon": 0.1865, "lat": 47.1942, "commune": "37022"},
+  "Cravant": {"nom": "Cravant-les-Côteaux", "carte": "france", "lon": 0.342, "lat": 47.1686, "commune": "37089"},
+  "Braye-sous-Faye": {"nom": "Braye-sous-Faye", "carte": "france", "lon": 0.329, "lat": 46.9823, "commune": "37035"},
+  "Champigny-sur-Veude": {"nom": "Champigny-sur-Veude", "carte": "france", "lon": 0.3283, "lat": 47.0568, "commune": "37051"},
+  "Vallères": {"nom": "Vallères", "carte": "france", "lon": 0.4742, "lat": 47.3068, "commune": "37264"},
+  "Lectoure": {"nom": "Lectoure", "carte": "france", "lon": 0.6506, "lat": 43.9402, "commune": "32208"},
+  "Arès": {"nom": "Arès", "carte": "france", "lon": -1.0787, "lat": 44.7953, "commune": "33011"},
+  "Cahors": {"nom": "Cahors", "carte": "france", "lon": 1.4406, "lat": 44.4507, "commune": "46042"},
+  "La Désirade": {"nom": "La Désirade", "carte": "guadeloupe", "lon": -61.0486, "lat": 16.3208, "commune": "97110"},
+  "Les Abymes": {"nom": "Les Abymes", "carte": "guadeloupe", "lon": -61.5017, "lat": 16.2727, "commune": "97101"},
+  "Espagne": {"nom": "Espagne"},
+  "Soudan fr. (Mali)": {"nom": "Soudan français, aujourd’hui le Mali"}
+}
