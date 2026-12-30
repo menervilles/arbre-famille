@@ -640,7 +640,7 @@
     }
   },
   "stephane": {
-    "notes": "Enfants de Stéphane et Line : Alaïs et Mina. Stéphane a deux sœurs. Frères et sœurs de Suzette : Prudent Jacques, Marcette Carmée, Claire Jacqueline, Maximin Michel, Sylviane Raymonde, Léandre Jean-Marie, Gérad Martial, Marie-Monique Paulette, Marie-Andrée Josèphe, Alain Joseph, Maddly Simone. Côté maternel d'après les arbres Geneanet de Marie-Andrée S. et Patrice G. (à vérifier avec les actes). Personnes vivantes : prénom et initiale seulement. Version du 30 décembre 2026.",
+    "notes": "Enfants de Stéphane et Line : Alaïs et Mina. Stéphane a deux sœurs. Frères et sœurs de Suzette : Prudent Jacques, Marcette Carmée, Claire Jacqueline, Maximin Michel, Sylviane Raymonde, Léandre Jean-Marie, Gérad Martial, Marie-Monique Paulette, Marie-Andrée Josèphe, Alain Joseph, Maddly Simone. Côté maternel d'après les arbres Geneanet de Marie-Andrée S. et Patrice G. et, pour la plupart, l’état civil de La Désirade. Personnes vivantes : prénom et initiale seulement. Version du 30 décembre 2026.",
     "arbre": {
       "nom": "Stéphane M.",
       "masque": true,
@@ -711,11 +711,16 @@
               "sexe": "M",
               "naissance": "07/11/1921",
               "lieuNaissance": "La Désirade",
-              "deces": "10/2011",
+              "deces": "29/10/2011",
               "note": "marin-pêcheur",
               "usage": "Jeannot",
               "lieuDeces": "La Désirade",
               "sources": [
+                {
+                  "type": "fichier",
+                  "titre": "Fichier des décès de l’Insee, famille Saint-Auret (acte-deces.fr)",
+                  "url": "https://www.acte-deces.fr/recherche-deces-famille-saint-auret"
+                },
                 {
                   "type": "arbre",
                   "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
@@ -740,6 +745,11 @@
                   "deces": "vers 1959",
                   "sources": [
                     {
+                      "type": "acte",
+                      "titre": "Table annuelle des naissances de 1880, La Désirade : acte du 3 avril (Archives nationales d’outre-mer)",
+                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0191.jpg/full/1500,/0/default.jpg"
+                    },
+                    {
                       "type": "arbre",
                       "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
                       "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=saint+auret&p=rupert+adolphe"
@@ -752,11 +762,18 @@
                       "deces": "1898",
                       "sources": [
                         {
+                          "type": "acte",
+                          "titre": "Table annuelle des décès de 1898, La Désirade : acte n° 7 du 2 avril (Archives nationales d’outre-mer)",
+                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0992/FRANOM21_1DPPC0992_154.jpg/full/1500,/0/default.jpg"
+                        },
+                        {
                           "type": "arbre",
                           "titre": "Fiche Geneanet, arbre de Patrice G.",
                           "url": "https://gw.geneanet.org/arghiv?lang=fr&n=saint+auret&p=firmin"
                         }
-                      ]
+                      ],
+                      "note": "acte de décès du 2 avril 1898",
+                      "lieuDeces": "La Désirade"
                     }
                   ]
                 },
@@ -766,6 +783,11 @@
                   "naissance": "29/10/1884",
                   "lieuNaissance": "La Désirade",
                   "sources": [
+                    {
+                      "type": "acte",
+                      "titre": "Table annuelle des naissances de 1884, La Désirade : acte n° 30 du 6 novembre (Archives nationales d’outre-mer)",
+                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0297.jpg/full/1500,/0/default.jpg"
+                    },
                     {
                       "type": "arbre",
                       "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
@@ -798,18 +820,29 @@
                   "lieuNaissance": "La Désirade",
                   "sources": [
                     {
+                      "type": "acte",
+                      "titre": "Table annuelle des naissances de 1890, La Désirade : acte n° 39 du 19 novembre (Archives nationales d’outre-mer)",
+                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_051.jpg/full/1500,/0/default.jpg"
+                    },
+                    {
                       "type": "arbre",
                       "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
                       "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=devarieux&p=rene"
                     }
-                  ]
+                  ],
+                  "note": "acte de naissance du 19 novembre 1890"
                 },
                 {
                   "nom": "Hervéline ROBIN",
                   "sexe": "F",
-                  "naissance": "1893",
+                  "naissance": "13/05/1893",
                   "lieuNaissance": "La Désirade",
                   "sources": [
+                    {
+                      "type": "acte",
+                      "titre": "Acte de naissance n° 10 d’Hervéline, 20 mai 1893, La Désirade (Archives nationales d’outre-mer)",
+                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_132.jpg/full/1500,/0/default.jpg"
+                    },
                     {
                       "type": "arbre",
                       "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
@@ -822,6 +855,16 @@
                       "sexe": "M",
                       "naissance": "vers 1863",
                       "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 3 de Michel Archange et Aimée, 31 août 1889, La Désirade (fin de l’acte) (Archives nationales d’outre-mer)",
+                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_021.jpg/full/1500,/0/default.jpg"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 10 d’Hervéline, 20 mai 1893, La Désirade (Archives nationales d’outre-mer)",
+                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_132.jpg/full/1500,/0/default.jpg"
+                        },
                         {
                           "type": "arbre",
                           "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
@@ -859,13 +902,29 @@
                             }
                           ]
                         }
-                      ]
+                      ],
+                      "note": "marin, marié le 31 août 1889"
                     },
                     {
                       "nom": "Aimée SAINT-AURET",
                       "sexe": "F",
-                      "naissance": "vers 1870",
+                      "naissance": "05/01/1870",
                       "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 1 d’Aimée, 12 janvier 1870, La Désirade (Archives nationales d’outre-mer)",
+                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0987/FRANOM53_1DPPC0987_0034.jpg/full/1500,/0/default.jpg"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 3 de Michel Archange et Aimée, 31 août 1889, La Désirade (fin de l’acte) (Archives nationales d’outre-mer)",
+                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_021.jpg/full/1500,/0/default.jpg"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 10 d’Hervéline, 20 mai 1893, La Désirade (Archives nationales d’outre-mer)",
+                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_132.jpg/full/1500,/0/default.jpg"
+                        },
                         {
                           "type": "arbre",
                           "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
@@ -880,6 +939,16 @@
                           "deces": "1918",
                           "sources": [
                             {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 1 d’Aimée, 12 janvier 1870, La Désirade (Archives nationales d’outre-mer)",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0987/FRANOM53_1DPPC0987_0034.jpg/full/1500,/0/default.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 3 de Michel Archange et Aimée, 31 août 1889, La Désirade (fin de l’acte) (Archives nationales d’outre-mer)",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_021.jpg/full/1500,/0/default.jpg"
+                            },
+                            {
                               "type": "arbre",
                               "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
                               "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=saint+auret&p=willeb"
@@ -889,13 +958,24 @@
                               "titre": "Fiche Geneanet, arbre de m658",
                               "url": "https://gw.geneanet.org/m658?lang=fr&n=saint+auret&p=willeb"
                             }
-                          ]
+                          ],
+                          "note": "marin"
                         },
                         {
                           "nom": "Isabelle Lorvélie POULLIN",
                           "sexe": "F",
                           "note": "mariée en 1863",
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 1 d’Aimée, 12 janvier 1870, La Désirade (Archives nationales d’outre-mer)",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0987/FRANOM53_1DPPC0987_0034.jpg/full/1500,/0/default.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 3 de Michel Archange et Aimée, 31 août 1889, La Désirade (fin de l’acte) (Archives nationales d’outre-mer)",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_021.jpg/full/1500,/0/default.jpg"
+                            },
                             {
                               "type": "arbre",
                               "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
@@ -906,9 +986,12 @@
                               "titre": "Fiche Geneanet, arbre de m658",
                               "url": "https://gw.geneanet.org/m658?lang=fr&n=poullin&p=isabelle+lorvelie"
                             }
-                          ]
+                          ],
+                          "naissance": "vers 1831"
                         }
-                      ]
+                      ],
+                      "lieuNaissance": "La Désirade",
+                      "note": "mariée le 31 août 1889, remariée le 29 juin 1912"
                     }
                   ]
                 }
