@@ -28,7 +28,7 @@
               ]
             },
             {
-              "nom": "Christiane RIMONT",
+              "nom": "Christiane Marthe RIMONT",
               "sexe": "F",
               "naissance": "15/09/1932",
               "lieuNaissance": "Soudan fr. (Mali)",
@@ -52,15 +52,16 @@
           "masque": true,
           "parents": [
             {
-              "nom": "Romé SOURDAIS",
+              "nom": "Rome Auguste Léon SOURDAIS",
               "sexe": "M",
               "naissance": "24/04/1932",
               "lieuNaissance": "Savigny",
               "deces": "08/09/2003",
               "lieuDeces": "Espagne",
+              "usage": "Romé",
               "parents": [
                 {
-                  "nom": "Adrien SOURDAIS",
+                  "nom": "Adrien Auguste SOURDAIS",
                   "sexe": "M",
                   "naissance": "29/04/1895",
                   "lieuNaissance": "Savigny",
@@ -119,7 +120,7 @@
               ]
             },
             {
-              "nom": "Ghislaine PAGE",
+              "nom": "Ghislaine Madeleine PAGE",
               "sexe": "F",
               "naissance": "06/12/1935",
               "lieuNaissance": "Savigny",
@@ -127,7 +128,7 @@
               "lieuDeces": "Cahors",
               "parents": [
                 {
-                  "nom": "Louis Emile PAGE",
+                  "nom": "Louis Emile Marcel PAGE",
                   "sexe": "M",
                   "naissance": "24/02/1896",
                   "lieuNaissance": "Savigny",
@@ -147,7 +148,7 @@
                   ]
                 },
                 {
-                  "nom": "Emilienne PLOUZEAU",
+                  "nom": "Emilienne Marie Louise PLOUZEAU",
                   "sexe": "F",
                   "naissance": "21/10/1896",
                   "lieuNaissance": "Savigny",
@@ -268,7 +269,7 @@
                               "deces": "1913",
                               "parents": [
                                 {
-                                  "nom": "Antoine MOREAU",
+                                  "nom": "Antoine Jacques MOREAU",
                                   "sexe": "M",
                                   "naissance": "1809",
                                   "lieuNaissance": "Savigny"
@@ -301,7 +302,7 @@
       "masque": true,
       "parents": [
         {
-          "nom": "Christian M.",
+          "nom": "Christian Delphine Jacques M.",
           "masque": true,
           "parents": [
             {
@@ -329,11 +330,11 @@
           ]
         },
         {
-          "nom": "Suzette S.",
+          "nom": "Suzette Cyriaque S.",
           "masque": true,
           "parents": [
             {
-              "nom": "Ernest SAINT-AURET",
+              "nom": "Ernest Sully Jeannot SAINT-AURET",
               "sexe": "M",
               "naissance": "1921",
               "lieuNaissance": "La Désirade",
@@ -341,7 +342,7 @@
               "note": "marin-pêcheur",
               "parents": [
                 {
-                  "nom": "Rupert SAINT-AURET",
+                  "nom": "Rupert Adolphe SAINT-AURET",
                   "sexe": "M",
                   "naissance": "27/03/1880",
                   "lieuNaissance": "La Désirade",
@@ -363,7 +364,7 @@
               ]
             },
             {
-              "nom": "Andoche D.",
+              "nom": "Andoche Renée Mina D.",
               "masque": true,
               "parents": [
                 {
@@ -390,7 +391,7 @@
                           "deces": "1865"
                         },
                         {
-                          "nom": "Soulange TUDER",
+                          "nom": "Marie-Joseph Soulange TUDER",
                           "sexe": "F",
                           "naissance": "vers 1835"
                         }
@@ -408,7 +409,7 @@
                           "deces": "1918"
                         },
                         {
-                          "nom": "Isabelle POULLIN",
+                          "nom": "Isabelle Lorvélie POULLIN",
                           "sexe": "F",
                           "note": "mariée en 1863"
                         }

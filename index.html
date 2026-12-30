@@ -101,7 +101,7 @@ const noeud=o=>{const i=[],ne=o.sexe==='F'?'Née':'Né';
  else if(!o.masque){i.push(o.naissance?`${ne} ${o.naissance}, ${o.lieuNaissance||'lieu ?'}`:o.lieuNaissance?`${ne}, ${o.lieuNaissance}`:`${ne} : lieu ?`);
   if(o.deces)i.push('† '+o.deces+(o.lieuDeces?', '+o.lieuDeces:''));else if(o.lieuDeces)i.push('† '+o.lieuDeces);
   if(o.hypothese)i.push('hypothèse non prouvée');if(o.note)i.push(o.note)}
- return{n:o.nom+(o.hypothese?' ?':''),i,u:!!(o.inconnu||o.hypothese),p:(o.parents||[]).map(noeud)}};
+ return{g:o.usage||'',n:o.nom+(o.hypothese?' ?':''),i,u:!!(o.inconnu||o.hypothese),p:(o.parents||[]).map(noeud)}};
 const DATA={},NOTES={};for(const f in F){DATA[f]=noeud(F[f].arbre);NOTES[f]=F[f].notes||''}
 const FAR={line:'<path fill="var(--far)" d="M0 150C150 70 300 90 460 150S800 210 930 130 1120 80 1200 120V300H0Z"/><path fill="var(--mid)" opacity=".55" d="M0 230C200 150 380 200 560 235S960 250 1200 180V300H0Z"/>',
 stephane:'<path fill="var(--far)" d="M0 205H1200V300H0Z"/><path transform="translate(-670 0)" fill="var(--mid)" d="M690 215C720 190 740 128 790 116L1090 100C1130 100 1150 150 1200 172V215Z"/><path transform="translate(-670 0)" fill="var(--ground)" opacity=".35" d="M690 215C760 196 900 178 1200 196V215Z"/>'};
@@ -118,6 +118,7 @@ const all={};for(const f in DATA){all[f]=[];const cnt=n=>n.w=n.p.length?n.p.redu
  (function go(n,d,k,b){n.d=d;n.k=k;n.b=b;n.id=all[f].length;all[f].push(n);n.p.forEach((p,i)=>go(p,d+1,n,d===1?b*2+i:d===0?i:b))})(DATA[f],0,null,0)}
 const blob=d=>{const k=[12,4,6,8,5,9,7,10][d]||8,a=[.05,.16,.1,.07,.12,.06,.09,.05][d]||.08;let s='';for(let i=0;i<120;i++){const t=i*Math.PI/60,q=46*(1-a+a*Math.cos(k*t));s+=(i?'L':'M')+(50+q*Math.sin(t)).toFixed(2)+' '+(50-q*Math.cos(t)).toFixed(2)}return s+'Z'};
 const ini=n=>miss(n)?'?':parts(n).map(s=>s[0]||'').join('')||'?';
+const us=n=>n.g?`Prénom d’usage : ${esc(n.g)}<br>`:'';
 const miss=n=>n.i[0]==='à trouver';
 let fam,sel,focus,maxD,byPlace=false,timers=[];
 const place=n=>{if(!n.i.length)return null;const m=/^Née?(?: |(?=,))(.*)$/.exec(n.i[0]),x=m?m[1].split(', ').slice(1).join(', '):'';return!x||x.includes('lieu ?')?'?':x};
@@ -126,7 +127,7 @@ stephane:[['var(--c)','La Désirade',p=>p==='La Désirade'],['var(--b)','Ailleur
 const colP=n=>{const p=place(n);return p===null?'var(--ground)':PL[fam].find(x=>x[2](p))[0]};
 function legend(){const c=new Map;for(const n of all[fam])if(!n.u){const p=place(n);if(p!==null){const k=PL[fam].find(x=>x[2](p));c.set(k,(c.get(k)||0)+1)}}
  $('leg').innerHTML=byPlace?PL[fam].filter(k=>c.has(k)).map(k=>`<span><i style="background:${k[0]}"></i>${k[1]} (${c.get(k)})</span>`).join(''):''}
-const parts=n=>{const w=n.n.replace(' ?','').split(' '),l=w.filter(x=>x.length>2&&x===x.toUpperCase()).join(' ');return[w.filter(x=>!l.split(' ').includes(x)).join(' '),l]};
+const parts=n=>{const w=n.n.replace(' ?','').split(' '),l=w.filter(x=>x.length>2&&x===x.toUpperCase()).join(' ');return[n.g||w.filter(x=>!l.split(' ').includes(x)).join(' '),l]};
 function draw(mode='lit'){const root=DATA[fam],W=document.documentElement.clientWidth,phone=W<600,compact=W<1000;
  const deep=Math.max(...all[fam].map(n=>n.d));maxD=phone?Math.min(3,deep):compact?Math.min(4,deep):deep;if(!compact)focus=root;
  const R=phone?Math.min(W/2-20,300):Math.max(compact?280:450,Math.min(W/2-60,innerHeight-300,820)),c0=R/(maxD+1)*1.12,ring=(R-c0)/maxD,cx=R+4,cy=R+4;
@@ -148,9 +149,9 @@ function draw(mode='lit'){const root=DATA[fam],W=document.documentElement.client
   arcs+=`<text class="${dk}" font-size="${fs.toFixed(1)}" transform="translate(${x} ${y}) rotate(${rot.toFixed(1)})">${lines.map((s,i)=>`<tspan x="0" y="${((i-(lines.length-1)/2)*fs*1.1+fs*.35).toFixed(1)}">${esc(s)}</tspan>`).join('')}</text></g>`;
   let t=t0;for(const p of n.p){const s=(t0-t1)*vw(p,rd+1)/vw(n,rd);go(p,t,t-s);t-=s}})(focus,180,0);
  const s=$('fan');s.setAttribute('width',2*R+8);s.setAttribute('height',R+4);s.setAttribute('viewBox',`0 0 ${2*R+8} ${R+4}`);s.setAttribute('class','');s.innerHTML=`<g class="${mode==='lit'?'lit':''}">${arcs}</g>`;void s.getBoundingClientRect();if(mode!=='lit')s.setAttribute('class',mode)}
-const card=(n,c='p')=>`<button class="${c}${n.u?' u':''}" data-id="${n.id}"><i>${ini(n)}</i><span><b>${esc(n.n)}</b>${n.i.map(esc).join('<br>')}</span></button>`;
+const card=(n,c='p')=>`<button class="${c}${n.u?' u':''}" data-id="${n.id}"><i>${ini(n)}</i><span><b>${esc(n.n)}</b>${us(n)}${n.i.map(esc).join('<br>')}</span></button>`;
 function fiche(){const n=sel;$('gen').textContent=n.d?(['','Parent','Grand-parent','Arrière-grand-parent'][n.d]||'Ancêtre de '+gen(n.d))+' de '+parts(DATA[fam])[0].split(' ')[0]:'Point de départ';$('nom').textContent=n.n;$('ini').textContent=ini(n);$('blob').setAttribute('d',blob(n.d));
- $('info').innerHTML=n.i.map(esc).join('<br>')||(n.d?'Dates non affichées.':'Touchez un ancêtre dans l’éventail pour ouvrir sa fiche.');
+ $('info').innerHTML=us(n)+(n.i.map(esc).join('<br>')||(n.d?'Dates non affichées.':'Touchez un ancêtre dans l’éventail pour ouvrir sa fiche.'));
  const ch=[];for(let k=n.k;k;k=k.k)ch.unshift(k);
  $('path').innerHTML=ch.map(k=>`<button data-id="${k.id}">${esc(parts(k)[0])}</button><span>›</span>`).join('')+(n.d?`<span style="opacity:1">${esc(parts(n)[0]||n.n)}</span>`:'');
  $('back').hidden=focus===DATA[fam];$('back').textContent='Revenir à '+DATA[fam].n;
@@ -171,9 +172,9 @@ function show(f){halt();fam=f;document.documentElement.dataset.fam=f;const A=all
  $('sub').textContent=`${deep} générations d'ancêtres, dont ${nb} personnes nées à ${f==='line'?'Savigny-en-Véron, en Touraine':'La Désirade, en Guadeloupe'}.`;
  $('far').innerHTML=FAR[f];$('boat').innerHTML=BOAT[f];$('boat').setAttribute('viewBox',f==='line'?'0 0 146 88':'0 0 80 60');$('sky').innerHTML=cloud('24%',190,95,-30)+cloud('40%',130,120,-85)+(f==='line'?bird('30%',-6,26)+bird('33%',-7.2,20)+bird('28%',-8,18):bird('36%',-12,24)+bird('39%',-13.4,18));$('near').innerHTML=NEAR[f]();
  document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));
- let h='';for(let d=1;d<=deep;d++)h+=`<div class="g"><h3>${gen(d)}</h3><div>${A.filter(n=>n.d===d&&!miss(n)).map(n=>`<button class="${n.u?'u':''}" data-id="${n.id}" data-up="1"><i>${ini(n)}</i><span><b>${esc(n.n)}</b>${n.i.map(esc).join('<br>')}</span></button>`).join('')}</div></div>`;
+ let h='';for(let d=1;d<=deep;d++)h+=`<div class="g"><h3>${gen(d)}</h3><div>${A.filter(n=>n.d===d&&!miss(n)).map(n=>`<button class="${n.u?'u':''}" data-id="${n.id}" data-up="1"><i>${ini(n)}</i><span><b>${esc(n.n)}</b>${us(n)}${n.i.map(esc).join('<br>')}</span></button>`).join('')}</div></div>`;
  $('gens').innerHTML=h;
- $('todo').innerHTML=A.filter(n=>n.u).map(n=>`<li><button class="p u" data-id="${n.id}" data-up="1"><i>${ini(n)}</i><span><b>${esc(n.n)}</b>${miss(n)?'Nom inconnu':'À confirmer par un acte'}</span></button></li>`).join('');
+ $('todo').innerHTML=A.filter(n=>n.u).map(n=>`<li><button class="p u" data-id="${n.id}" data-up="1"><i>${ini(n)}</i><span><b>${esc(n.n)}</b>${us(n)}${miss(n)?'Nom inconnu':'À confirmer par un acte'}</span></button></li>`).join('');
  $('notes').textContent=NOTES[f].replace('Cases en pointillés : à trouver ou non prouvé. ','');legend();draw('unfold');fiche()}
 document.addEventListener('click',e=>{const f=e.target.closest('[data-f]'),b=e.target.closest('[data-id]');if(f){history.replaceState(null,'','#'+f.dataset.f);if(f.dataset.f!==fam){const q=f.getBoundingClientRect(),st=document.documentElement.style;st.setProperty('--vx',q.x+q.width/2+'px');st.setProperty('--vy',q.y+q.height/2+'px');
  if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.startViewTransition(()=>show(f.dataset.f));else show(f.dataset.f)}}else if(b)pick(+b.dataset.id,b.dataset.up)});

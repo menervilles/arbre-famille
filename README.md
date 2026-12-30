@@ -25,6 +25,7 @@ Chaque personne contient ses `parents`, le père puis la mère. Seul `nom` est o
 | Champ | Rôle |
 |---|---|
 | `nom` | Prénoms puis NOM EN MAJUSCULES : la casse sert à séparer les deux |
+| `usage` | Prénom utilisé au quotidien, s'il n'est pas le premier : c'est lui qui s'affiche dans l'éventail |
 | `sexe` | `"M"` ou `"F"`, pour écrire « Né » ou « Née » |
 | `naissance`, `deces` | Texte libre : `"12/03/1850"`, `"1850"`, `"vers 1850"` |
 | `lieuNaissance`, `lieuDeces` | Texte libre. Sans lieu de naissance, la page affiche « lieu ? » |
