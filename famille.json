@@ -2703,9 +2703,13 @@
                                         },
                                         {
                                           "titre": "Qui était sa mère ?",
-                                          "texte": "À son mariage, le curé écrit que Bernard est fils de Jean Saint-Auret et de « Jeanne Daman », un nom difficile à lire. Or l’arbre propose Marguerite Videau, d’après un baptême de Beautiran. Le père est donc sûr, mais pas la mère.",
+                                          "texte": "À son mariage, en 1757, le curé lui donne pour mère « Jeanne Daman ». Mais un seul Bernard de ce nom a été trouvé à Beautiran vers cette date : baptisé en juillet 1725, fils de Jean, vigneron, et de Marguerite Videau. Sa marraine s’appelle Jeanne Camé. Orphelin de mère à 5 ans, Bernard a peut-être donné le nom de sa marraine, ou le curé a confondu.",
                                           "piste": true,
                                           "liens": [
+                                            {
+                                              "titre": "Baptême de 1725",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/120"
+                                            },
                                             {
                                               "titre": "Acte de 1757",
                                               "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_023.jpg/full/1500,/0/default.jpg"
@@ -2718,6 +2722,11 @@
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême probable de Bernard « Cinturau », 27 juillet 1725, Beautiran",
+                                          "url": "https://www.geneanet.org/registres/view/2287925/120"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Mariage Saint-Auret et Foy, 8 février 1757",
@@ -2744,11 +2753,11 @@
                                           "deces": "11/06/1763",
                                           "lieuDeces": "Beautiran",
                                           "note": "vigneron",
-                                          "hypothese": "filiation supposée par D. Quénéhervé",
+                                          "hypothese": "filiation probable, non prouvée",
                                           "histoire": [
                                             {
                                               "titre": "Vigneron en Guyenne",
-                                              "texte": "Jean Sentourens est vigneron à Beautiran et fils d’un tailleur de Portets. Le généalogiste David Quénéhervé pense qu’il est le père de Bernard Saint-Auret.",
+                                              "texte": "Jean Sentourens est vigneron à Beautiran. Le généalogiste David Quénéhervé pense qu’il est le père de Bernard Saint-Auret.",
                                               "piste": true,
                                               "liens": [
                                                 {
@@ -2756,9 +2765,39 @@
                                                   "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
                                                 }
                                               ]
+                                            },
+                                            {
+                                              "titre": "Veuf et vite remarié",
+                                              "texte": "Marguerite Videau meurt en janvier 1731, vers 35 ans. En septembre, Jean épouse Blanche Rabot, veuve elle aussi. Bernard a 6 ans.",
+                                              "piste": true,
+                                              "liens": [
+                                                {
+                                                  "titre": "Décès de 1731",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/169"
+                                                },
+                                                {
+                                                  "titre": "Remariage de 1731",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/175"
+                                                }
+                                              ]
                                             }
                                           ],
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Remariage de Jean Sentourens, 22 septembre 1731, Beautiran",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/175"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Décès de Marguerite Videau, 26 janvier 1731, Beautiran",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/169"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Bernard « Cinturau », 27 juillet 1725, Beautiran",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/120"
+                                            },
                                             {
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -2778,8 +2817,18 @@
                                           "naissance": "vers 1696",
                                           "deces": "26/01/1731",
                                           "lieuDeces": "Beautiran",
-                                          "hypothese": "l’acte de mariage de Bernard nomme une autre mère, Jeanne Daman",
+                                          "hypothese": "filiation probable : l’acte de mariage de Bernard nomme une autre mère, Jeanne Daman",
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Décès de Marguerite Videau, 26 janvier 1731, Beautiran",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/169"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Bernard « Cinturau », 27 juillet 1725, Beautiran",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/120"
+                                            },
                                             {
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -5824,7 +5873,7 @@
                                       "id": "bernP",
                                       "nom": "Pierre BERNARD",
                                       "sexe": "M",
-                                      "naissance": "1728",
+                                      "naissance": "août 1728",
                                       "lieuNaissance": "Beautiran",
                                       "deces": "29/01/1803",
                                       "lieuDeces": "La Désirade",
@@ -5851,21 +5900,29 @@
                                         },
                                         {
                                           "titre": "Fils de tailleur",
-                                          "texte": "Son père François était tailleur d’habits à Beautiran. Pierre a 5 ou 6 ans quand il le perd, en 1734. Son acte de mariage nomme pourtant ce père Pierre, et non François. Le nom de la mère correspond presque : « Savoigne » au lieu de Savicq.",
+                                          "texte": "Son père François était tailleur d’habits à Beautiran. Pierre a 5 ans quand il le perd, en 1734. À son mariage, 23 ans plus tard et de l’autre côté de l’océan, le curé écrit par erreur que ce père s’appelait Pierre. Son baptême donne bien François.",
                                           "liens": [
+                                            {
+                                              "titre": "Baptême de 1728",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/146"
+                                            },
+                                            {
+                                              "titre": "Décès de 1734",
+                                              "url": "https://www.geneanet.org/registres/view/2287926/25"
+                                            },
                                             {
                                               "titre": "Acte de 1757",
                                               "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_025.jpg/full/1500,/0/default.jpg"
-                                            },
-                                            {
-                                              "titre": "Ancêtres de Michel Archange (D. Quénéhervé)",
-                                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
-                                          ],
-                                          "piste": true
+                                          ]
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Pierre Bernard, 1er août 1728, Beautiran",
+                                          "url": "https://www.geneanet.org/registres/view/2287925/146"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Mariage Bernard et Desamis, 6 juin 1757",
@@ -5895,8 +5952,16 @@
                                           "histoire": [
                                             {
                                               "titre": "Tailleur d’habits",
-                                              "texte": "François coud à Beautiran, sous Louis XIV puis Louis XV. Il meurt en avril 1734, à 42 ans. Son fils Pierre partira pour La Désirade.",
+                                              "texte": "François coud à Beautiran, sous Louis XIV puis Louis XV. À son mariage, en 1716, il a 24 ans et il est encore mineur : un vigneron, Philippe Grégoire, l’assiste comme tuteur. Il meurt maître tailleur en avril 1734. Son fils Pierre partira pour La Désirade.",
                                               "liens": [
+                                                {
+                                                  "titre": "Mariage de 1716",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/9"
+                                                },
+                                                {
+                                                  "titre": "Décès de 1734",
+                                                  "url": "https://www.geneanet.org/registres/view/2287926/25"
+                                                },
                                                 {
                                                   "titre": "Ancêtres de Michel Archange (D. Quénéhervé)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -5906,19 +5971,25 @@
                                           ],
                                           "sources": [
                                             {
-                                              "type": "arbre",
-                                              "titre": "Ancêtres de Michel Archange Robin, arbre de David Quénéhervé d’après les registres (Geneanet)",
-                                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
-                                            }
-                                          ],
-                                          "suite": true,
-                                          "hypothese": "prénom différent dans l’acte de mariage de son fils"
-                                        },
-                                        {
-                                          "id": "savicq",
-                                          "nom": "Marie SAVICQ",
-                                          "sexe": "F",
-                                          "sources": [
+                                              "type": "acte",
+                                              "titre": "Décès de François Bernard, 12 avril 1734, Beautiran",
+                                              "url": "https://www.geneanet.org/registres/view/2287926/25"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage Bernard et Savic, 8 février 1716, Beautiran",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/9"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de leur fille Marie, 10 mars 1725, Beautiran",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/117"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de leur fils Pierre, 1er août 1728, Beautiran",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/146"
+                                            },
                                             {
                                               "type": "arbre",
                                               "titre": "Ancêtres de Michel Archange Robin, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -5926,6 +5997,35 @@
                                             }
                                           ],
                                           "suite": true
+                                        },
+                                        {
+                                          "id": "savicq",
+                                          "nom": "Marie SAVICQ",
+                                          "sexe": "F",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage Bernard et Savic, 8 février 1716, Beautiran",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/9"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de leur fille Marie, 10 mars 1725, Beautiran",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/117"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de leur fils Pierre, 1er août 1728, Beautiran",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/146"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Ancêtres de Michel Archange Robin, arbre de David Quénéhervé d’après les registres (Geneanet)",
+                                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ],
+                                          "suite": true,
+                                          "note": "mariée le 8 février 1716, prénommée Jeanne dans cet acte"
                                         }
                                       ]
                                     },
