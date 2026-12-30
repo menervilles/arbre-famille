@@ -2,89 +2,89 @@
 <html lang="fr" data-fam="line"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nos arbres généalogiques</title>
-<meta name="claude:search" content="Arbres généalogiques de deux familles, dessinés en éventail comme un soleil levant sur un paysage. On touche un ancêtre pour voir sa fiche et sa lignée, on remonte le temps en animation, on colore par lieu de naissance. Généalogie, ascendance, éventail, sunburst.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Young+Serif&display=swap">
+<meta name="claude:search" content="Arbres généalogiques de deux familles en éventail, dans le style Material 3 Expressive d'Android : couleurs tonales, formes arrondies, barre flottante floutée. On touche un ancêtre pour sa fiche, on remonte le temps, on colore par lieu de naissance.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,100..1000&display=swap">
 <style>
-:root{color-scheme:light;--sky:#f8cfae;--sky2:#fde9d3;--ink:#3d0d22;--far:#e0a283;--mid:#a9563f;--ground:#4a1029;--ground2:#5f1a37;--on:#fff3e6;--a:#a8432c;--b:#8c4a12;--c:#7c1d3f;--d:#5b2a5c;--sun:#ffd257}
-[data-fam=stephane]{--sky:#a9e3e4;--sky2:#e2f7ee;--ink:#06303f;--far:#6cbcc4;--mid:#1b8393;--ground:#073f54;--ground2:#0d5169;--on:#effcfa;--a:#8f3f1f;--b:#b83a2a;--c:#0c6473;--d:#145a4a;--sun:#ffd257}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--ground);color:var(--on);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px;text-align:left}
-:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,5vw,48px)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:root{color-scheme:light dark;--spring:linear(0,.35 9%,.82 19%,1.06 29%,1.1 36%,1.05 48%,.99 62%,1);
+--bg:light-dark(#fff8f8,#191113);--ink:light-dark(#22191b,#f0dee1);--dim:light-dark(#524346,#d6c2c5);--box:light-dark(#fceaed,#2a1f22);--box2:light-dark(#f7dfe4,#372a2d);--pri:light-dark(#8f2148,#ffb1c5);--onpri:light-dark(#fff,#59082b);--sec:light-dark(#ffd9e1,#6e2342);--onsec:light-dark(#3f0019,#ffd9e1);--ter:light-dark(#ffdcb8,#653e00);--onter:light-dark(#2b1700,#ffdcb8);
+--sky:light-dark(#ffcfae,#3b1c2c);--sky2:light-dark(#ffeddb,#7a3b3d);--far:light-dark(#eba98b,#5b2a37);--mid:light-dark(#b45c48,#42202c);--ground:light-dark(#651a3a,#2b0d1a);--water:light-dark(#8ec6cf,#2b5566);--a:#c2452d;--b:#8f5a00;--c:#a32a56;--d:#6b4a9e;--sun:#ffd257}
+[data-fam=stephane]{--bg:light-dark(#f4fbfd,#0d1517);--ink:light-dark(#161d1f,#dde4e6);--dim:light-dark(#3f484b,#bfc8cb);--box:light-dark(#e2f1f5,#1a2528);--box2:light-dark(#d3e8ee,#253236);--pri:light-dark(#00687a,#5cd5ee);--onpri:light-dark(#fff,#003640);--sec:light-dark(#aeecfb,#004e5c);--onsec:light-dark(#001f26,#aeecfb);--ter:light-dark(#ffdad2,#7a2d1c);--onter:light-dark(#3d0700,#ffdad2);
+--sky:light-dark(#a4e6ea,#0a2f3c);--sky2:light-dark(#e3faf3,#1c6370);--far:light-dark(#6bc3cc,#17505e);--mid:light-dark(#1d8898,#0f4150);--ground:light-dark(#07485c,#052531);--a:#a8431c;--b:#c53a2c;--c:#00738a;--d:#2a7a4b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Roboto Flex",Roboto,system-ui,sans-serif;overflow-x:clip}
+h1,h2{margin:0;font-weight:800;font-stretch:125%;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}h3{margin:0;font-size:16px;font-weight:700}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:48px;text-align:left}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
 </style></head><body>
 <style>
-.scene{position:relative;background:linear-gradient(var(--sky),var(--sky2));color:var(--ink);overflow:hidden}
-.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;padding-top:24px;position:relative;z-index:2}
-.top h1{font-size:clamp(30px,4vw,46px)}.top p{margin:6px 0 0;max-width:46ch}
-.fams{display:flex;background:#ffffff80;border-radius:14px;padding:4px}
-.fams button{padding:6px 18px;border-radius:11px;font-weight:600}
-.fams [aria-pressed=true]{background:var(--ground);color:var(--on)}
-#far{position:absolute;inset:auto 0 0;width:100%;height:34%}
-#fan{display:block;margin:clamp(8px,2vw,20px) auto 0;overflow:visible;position:relative;z-index:1;max-width:100%}
-#fan path{stroke:var(--sky2);stroke-width:2;cursor:pointer;transition:fill .25s}
-#fan path.u{fill:#ffffff59;stroke:var(--ink);stroke-width:1.2;stroke-dasharray:4 4}
-#fan g{transition:transform .25s cubic-bezier(.2,.8,.3,1.4)}
-@media(hover:hover){#fan g[data-g]:hover{transform:translate(var(--dx),var(--dy))}#fan g:hover path:not(.on):not(.u){filter:brightness(1.18)}}
-#fan .on{fill:var(--sun)!important}#fan .lit .on{animation:lit .5s calc(var(--n)*90ms) backwards}
-@keyframes lit{from{fill:var(--was)}60%{fill:#fff}}
-#fan.unfold g[data-g]{animation:open .7s calc(var(--n)*95ms + var(--k)*130ms) cubic-bezier(.2,.9,.3,1.12) backwards}
-#fan.play g[data-g]{animation:open .9s calc(var(--n)*1300ms + var(--k)*350ms) cubic-bezier(.2,.9,.3,1.12) backwards}
-@keyframes open{from{opacity:0;transform:scale(.72) rotate(-9deg)}}
-.rays{position:absolute;left:50%;bottom:0;width:1800px;height:1800px;margin:0 0 -900px -900px;border-radius:50%;background:repeating-conic-gradient(#ffffff38 0 6deg,transparent 6deg 18deg);animation:turn 160s linear infinite;will-change:transform}
-@keyframes turn{to{transform:rotate(360deg)}}
-.cloud{position:absolute;left:0;fill:#fff;opacity:.6;animation:drift linear infinite}@keyframes drift{from{transform:translateX(-260px)}to{transform:translateX(calc(100vw + 60px))}}
-.bird{position:absolute;left:0;fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round;animation:drift 34s linear infinite}.bird path{animation:flap 1.1s ease-in-out infinite alternate;transform-origin:50% 100%;transform-box:fill-box}@keyframes flap{to{transform:scaleY(.35)}}
-.shore{position:relative;overflow:hidden}.boat{position:absolute;left:0;z-index:2;width:clamp(44px,6vw,78px);top:clamp(-34px,-2.4vw,-14px);animation:drift 75s linear -22s infinite}.boat g{animation:bob 3s ease-in-out infinite alternate;transform-origin:50% 90%;transform-box:fill-box}@keyframes bob{from{transform:rotate(-3deg)}to{transform:rotate(3deg) translateY(2px)}}
+.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;padding-block:24px 18px}
+.top h1{font-size:clamp(30px,4.4vw,52px)}.top p{margin:6px 0 0;color:var(--dim)}
+.fams{display:flex;gap:4px}.fams button{padding:0 22px;height:56px;font-weight:600;background:var(--box2);border-radius:12px;transition:border-radius .5s var(--spring),background .25s,padding .5s var(--spring)}
+.fams button:first-child{border-radius:28px 12px 12px 28px}.fams button:last-child{border-radius:12px 28px 28px 12px}.fams button:active{border-radius:8px}.fams [aria-pressed=true]{background:var(--pri);color:var(--onpri);border-radius:28px!important;padding-inline:30px}
+.hero{position:relative;margin-inline:clamp(8px,1.4vw,24px);border-radius:clamp(28px,4vw,48px);overflow:hidden;background:var(--ground);isolation:isolate}
+.scene{position:relative;background:linear-gradient(var(--sky),var(--sky2));overflow:hidden;padding-top:16px}
+#cap{position:relative;z-index:2;text-align:center;font-weight:800;font-stretch:125%;font-size:clamp(17px,2.4vw,30px);line-height:1.2;margin:0 12px;min-height:1.2em;color:light-dark(var(--ground),#fff)}#cap span{display:inline-block;animation:rise .5s var(--spring) backwards}
+#wave{display:block;position:relative;z-index:2;width:min(308px,80%);height:20px;margin:6px auto 0;fill:none;stroke:light-dark(var(--pri),#fff);stroke-width:5;stroke-linecap:round;opacity:0;transition:opacity .3s}#wave path{stroke-dasharray:100;stroke-dashoffset:100}#wave.go{opacity:1}#wave.go path{animation:wave var(--t) linear forwards}@keyframes wave{to{stroke-dashoffset:0}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+#far{position:absolute;inset:auto 0 0;width:100%;height:34%}#near{display:block;width:100%;height:clamp(50px,7vw,96px);background:var(--sky2);position:relative}
+.rays{position:absolute;left:50%;bottom:0;width:max(1800px,130vw);aspect-ratio:1;transform:translate(-50%,50%);pointer-events:none}.rays::before{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(#ffffff2e 0 6deg,transparent 6deg 18deg);animation:turn 160s linear infinite;will-change:transform}@keyframes turn{to{transform:rotate(360deg)}}
+.cloud{position:absolute;left:0;fill:#fff;opacity:light-dark(.6,.2);opacity:.45;animation:drift linear infinite}@keyframes drift{from{transform:translateX(-260px)}to{transform:translateX(calc(100vw + 60px))}}
+.bird{position:absolute;left:0;fill:none;stroke:light-dark(var(--ground),#fff);stroke-width:2.4;stroke-linecap:round;animation:drift 34s linear infinite}.bird path{animation:flap 1.1s ease-in-out infinite alternate;transform-origin:50% 100%;transform-box:fill-box}@keyframes flap{to{transform:scaleY(.35)}}
+.shore{position:relative}.boat{--ink:#3a1220;position:absolute;left:0;z-index:2;width:clamp(44px,6vw,78px);top:clamp(-34px,-2.4vw,-14px);animation:drift 75s linear -22s infinite}.boat g{animation:bob 3s ease-in-out infinite alternate;transform-origin:50% 90%;transform-box:fill-box}@keyframes bob{from{transform:rotate(-3deg)}to{transform:rotate(3deg) translateY(2px)}}
+[data-fam=line] .boat{width:clamp(74px,8.5vw,128px);top:auto;bottom:66%}
 .swell{animation:swell 7s ease-in-out infinite alternate}@keyframes swell{from{transform:translateX(-60px)}to{transform:translateX(60px)}}
-#cap{position:absolute;z-index:2;left:0;right:0;text-align:center;font:400 clamp(20px,2.6vw,32px)/1.2 "Young Serif",Georgia,serif;margin:6px 16px 0;pointer-events:none}#cap span{display:inline-block;animation:rise .5s backwards}
-@media(max-width:720px){#cap{position:relative;min-height:1.2em}.tools{gap:8px}.tools button{flex:1 1 0;padding-inline:4px;text-align:center;font-size:15px;white-space:nowrap}#leg{flex:1 0 100%}}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}}
-.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px;position:relative;z-index:3}.tools button{padding:8px 16px;border-radius:12px;font-weight:600;background:#ffffff80}.tools #play{background:var(--ground);color:var(--on)}.tools [aria-pressed=true]{background:var(--sun)}
-#leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}#leg i{display:inline-block;width:13px;height:13px;border-radius:4px;margin-right:6px;vertical-align:-2px}
-.still,.still *{animation-play-state:paused!important}
-::view-transition-old(root){animation:none}::view-transition-new(root){animation:reveal .8s cubic-bezier(.6,0,.2,1)}
-@keyframes reveal{from{clip-path:circle(0 at var(--vx,80%) var(--vy,60px))}to{clip-path:circle(150vmax at var(--vx,80%) var(--vy,60px))}}
-#fan path:focus-visible{outline:0;stroke:var(--ink);stroke-width:4}
-#fan text{pointer-events:none;fill:#fff;font-weight:600;text-anchor:middle}#fan text.dk{fill:var(--ink)}
-#near{display:block;width:100%;height:clamp(50px,8vw,110px);background:var(--sky2);position:relative}
+#fan{display:block;margin:0 auto;overflow:visible;position:relative;z-index:1;max-width:100%}
+#fan path{fill:var(--f);stroke:var(--f);stroke-linejoin:round;cursor:pointer}#fan path.u{fill:light-dark(#ffffff80,#ffffff1f);stroke:light-dark(var(--ground),#fff);stroke-width:1.5;stroke-dasharray:5 5}
+#fan g[data-g]{transition:transform .5s var(--spring)}
+@media(hover:hover){#fan g[data-g]:hover{transform:translate(var(--dx),var(--dy))}#fan g:hover path:not(.on):not(.u){filter:brightness(1.15)}}#fan g[data-g]:active{transform:scale(.985)}
+#fan path.on{fill:var(--sun);stroke:var(--sun)}#fan .lit .on{animation:lit .5s calc(var(--n)*90ms) backwards}@keyframes lit{from{fill:var(--was);stroke:var(--was)}60%{fill:#fff;stroke:#fff}}
+#fan.unfold g[data-g]{animation:open .9s calc(var(--n)*85ms + var(--k)*130ms) var(--spring) backwards}#fan.play g[data-g]{animation:open 1s calc(var(--n)*1300ms + var(--k)*350ms) var(--spring) backwards}@keyframes open{from{opacity:0;transform:scale(.7) rotate(-9deg)}}
+#fan path:focus-visible{outline:0;filter:brightness(1.25)}#fan text{pointer-events:none;fill:#fff;font-weight:650;text-anchor:middle}#fan text.dk{fill:#2b0d1a}#fan path.u+text.dk{fill:light-dark(var(--ground),#fff)}
+.dock{position:relative;z-index:3;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;width:fit-content;max-width:min(660px,calc(100% - 24px));margin:-14px auto 20px;padding:8px;border-radius:36px;background:color-mix(in srgb,var(--box2) 62%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 6px 20px #0004;color:var(--ink)}
+.dock button{display:flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 20px;border-radius:26px;font-weight:650;white-space:nowrap;transition:border-radius .5s var(--spring),background .2s}.dock button:active{border-radius:12px}.dock svg{width:22px;height:22px;fill:currentColor;flex:none}
+#play{background:var(--pri);color:var(--onpri)}#lieu[aria-pressed=true]{background:var(--ter);color:var(--onter);border-radius:16px}
+#leg{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;padding:4px 12px 8px;font-size:14px;flex:1 0 100%}#leg:empty{display:none}#leg i{display:inline-block;width:14px;height:14px;border-radius:5px;margin-right:6px;vertical-align:-2px}
+.still *,.still,.still::before{animation-play-state:paused!important}
+::view-transition-old(root){animation:none}::view-transition-new(root){animation:reveal .8s cubic-bezier(.3,0,.1,1)}@keyframes reveal{from{clip-path:circle(0 at var(--vx,80%) var(--vy,60px))}to{clip-path:circle(150vmax at var(--vx,80%) var(--vy,60px))}}
+@media(max-width:720px){.top{padding-top:18px}.fams{width:100%}.fams button{flex:1;text-align:center;padding-inline:6px!important}.fams [aria-pressed=true]{flex:1.25}.dock button{padding-inline:14px;font-size:15px}}
 </style>
-<div class="scene"><header class="wrap top"><div><h1>Nos arbres généalogiques</h1><p id="sub"></p></div>
+<header class="wrap top"><div><h1>Nos arbres généalogiques</h1><p id="sub"></p></div>
 <div class="fams" id="fams"><button data-f="line">Famille de Line</button><button data-f="stephane">Famille de Stéphane</button></div></header>
-<div class="wrap tools"><button id="play">Remonter le temps</button><button id="lieu" aria-pressed="false">Lieux de naissance</button><div id="leg"></div></div><p id="cap" aria-live="polite"></p>
-<div class="rays"></div><div id="sky" aria-hidden="true"></div>
-<svg id="far" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"></svg>
-<svg id="fan" role="group" aria-label="Éventail des ancêtres"></svg></div>
-<div class="shore" style="overflow:visible"><svg id="boat" class="boat" viewBox="0 0 80 60" aria-hidden="true"></svg><svg id="near" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+<div class="hero"><div class="scene"><div class="rays"></div><div id="sky" aria-hidden="true"></div><p id="cap" aria-live="polite"></p><svg id="wave" viewBox="0 0 308 20" aria-hidden="true"><path pathLength="100" d="M4 10q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0q5 -9 10 0q5 9 10 0"/></svg>
+<svg id="far" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"></svg><svg id="fan" role="group" aria-label="Éventail des ancêtres"></svg></div>
+<div class="shore"><svg id="boat" class="boat" viewBox="0 0 80 60" aria-hidden="true"></svg><svg id="near" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+<div class="dock"><button id="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.9l10-6.5a1 1 0 0 0 0-1.8l-10-6.5A1 1 0 0 0 8 5.5Z"/></svg><span>Remonter le temps</span></button><button id="lieu" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"/></svg><span>Lieux</span></button><div id="leg"></div></div></div>
 <style>
-#nom.in,#info.in,#lien.in .p{animation:rise .45s backwards}#lien.in .p:nth-child(2){animation-delay:.08s}
-@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.g button,#todo li{animation:slide linear both;animation-timeline:view();animation-range:entry 0% entry 90%}}}@keyframes slide{from{transform:translateY(34px)}}
-.fiche{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px 56px;padding-block:12px 56px}
-.fiche h2{font-size:clamp(30px,4.4vw,50px)}.fiche p{margin:8px 0 0;font-size:18px}
-#gen{color:var(--sun);font-weight:600;font-size:16px;margin:0 0 4px}
-#path{display:flex;flex-wrap:wrap;gap:0 6px;margin-top:14px}#path button{padding:0 2px;text-decoration:underline;text-underline-offset:4px}#path span{align-self:center;opacity:.6}
-.lien h3{font-size:16px;margin:0 0 8px;font-weight:600}.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:18px}
-.p{background:var(--ground2);border-radius:12px;padding:12px 16px;width:100%;transition:background .2s}
-.p:hover,.g button:hover{background:var(--sun);color:var(--ink)}.p b,.p span{display:block}.p span{font-size:14px;opacity:.85}
-.p.u,.g .u{background:none;outline:1.5px dashed #ffffff80;outline-offset:-2px}
-#back{padding:8px 16px;border-radius:12px;background:var(--sun);color:var(--ink);font-weight:600;margin-top:14px}
-@media(max-width:720px){.fiche{grid-template-columns:minmax(0,1fr)}.top{padding-top:18px}.fams{width:100%}.fams button{flex:1;text-align:center;padding-inline:6px}.duo{grid-template-columns:1fr 1fr}}
+.fiche{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;padding-block:16px 48px}
+.id{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 24px;align-items:center;align-content:center;background:var(--sec);color:var(--onsec);border-radius:36px;padding:clamp(20px,3vw,36px)}
+.av{position:relative;width:clamp(92px,11vw,148px);aspect-ratio:1;display:grid;place-items:center}.av svg{position:absolute;inset:0;overflow:visible}#blob{fill:var(--pri);transition:d .8s var(--spring);transform-origin:50% 50%;animation:turn 60s linear infinite}#ini{position:relative;color:var(--onpri);font-weight:900;font-stretch:125%;font-size:clamp(28px,3.4vw,44px)}
+#gen{margin:0 0 2px;font-weight:650}#nom{font-size:clamp(26px,3.5vw,44px)}#info{margin:8px 0 0;font-size:17px}#nom.in,#info.in,#lien.in .p{animation:rise .5s var(--spring) backwards}
+#path{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center}#path:empty{display:none}#path button,#path span[style]{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:12px;border:1.5px solid color-mix(in srgb,var(--onsec) 45%,transparent);font-size:15px;font-weight:550}#path span[style]{background:var(--sun);color:#2b0d1a;border-color:var(--sun)}
+#back{grid-column:1/-1;justify-self:start;padding:0 22px;border-radius:24px;background:var(--pri);color:var(--onpri);font-weight:650}
+.lien{background:var(--box);border-radius:36px;padding:clamp(18px,2.4vw,28px)}.lien h3{margin:0 0 8px 6px}.duo{margin-bottom:18px}.duo:last-child{margin:0}.lien p{margin:0 0 18px 6px!important}
+.grp{display:grid;gap:3px;border-radius:24px;overflow:hidden}
+.p,.g button{display:flex;align-items:center;gap:14px;width:100%;padding:12px 16px;border-radius:6px;background:var(--bg);line-height:1.35;font-size:14px;color:var(--dim);transition:border-radius .5s var(--spring),background .2s}.p b,.g b{display:block;font-size:16px;font-weight:650;color:var(--ink)}
+.p:hover,.g button:hover{background:var(--sec);border-radius:24px}.p:active,.g button:active{border-radius:32px}
+.p i,.g i{flex:none;width:44px;height:44px;display:grid;place-items:center;font-style:normal;font-weight:750;border-radius:16px;background:var(--sec);color:var(--onsec);transition:border-radius .5s var(--spring)}.p:hover i,.g button:hover i{border-radius:22px;background:var(--pri);color:var(--onpri)}
+.p.u i,.g .u i{background:var(--ter);color:var(--onter);border-radius:22px}
+@media(max-width:860px){.fiche{grid-template-columns:minmax(0,1fr)}.id{gap:8px 16px}}
 </style>
-<main><section class="wrap fiche"><div aria-live="polite"><p id="gen"></p><h2 id="nom"></h2><p id="info"></p><div id="path"></div><button id="back" hidden></button></div>
+<main><section class="wrap fiche"><div class="id" aria-live="polite"><div class="av" aria-hidden="true"><svg viewBox="0 0 100 100"><path id="blob"/></svg><span id="ini"></span></div><div><p id="gen"></p><h2 id="nom"></h2><p id="info"></p></div><div id="path"></div><button id="back" hidden></button></div>
 <div class="lien" id="lien"></div></section>
 <style>
-.gens{background:var(--sky2);color:var(--ink);padding-block:clamp(36px,5vw,64px)}.gens h2,.quete h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:20px}
-.g{display:grid;grid-template-columns:190px minmax(0,1fr);gap:10px 24px;padding-block:16px;border-top:1.5px solid var(--far)}
-.g h3{margin:8px 0 0;font-size:18px}.g div{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
-.g button{padding:10px 14px;border-radius:12px;background:#fff;line-height:1.35}.g b,.g small{display:block}.g small{font-size:14px}.g .u{outline-color:var(--ink)}
-@media(max-width:720px){.g{grid-template-columns:minmax(0,1fr)}.g div{grid-template-columns:1fr 1fr}.g button{padding:10px}.g h3{margin:0}}
-.quete{padding-block:clamp(36px,5vw,64px) 48px}.quete ul{padding:0;margin:0 0 32px;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
-.notes{font-size:14px;max-width:90ch;opacity:.9}
+.gens,.quete{padding-bottom:48px}.gens h2,.quete h2{font-size:clamp(26px,3.4vw,40px);margin-bottom:18px}
+#gens{display:grid;gap:14px}.g{background:var(--box);border-radius:32px;padding:16px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:10px 16px}.g h3{padding:14px 8px;font-size:18px}
+.g div{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:3px;border-radius:24px;overflow:hidden}
+@media(min-width:861px){.g div:has(>:nth-child(4):last-child){grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.g{grid-template-columns:minmax(0,1fr);padding:12px}.g h3{padding:4px 8px}}
+.quete p{color:var(--dim);max-width:80ch}#todo{list-style:none;padding:0;margin:0 0 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:3px;border-radius:28px;overflow:hidden}#todo .p{background:var(--box);height:100%}
+.notes{font-size:14px}#stop{padding:0 18px;border-radius:24px;border:1.5px solid var(--dim);text-decoration:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<section class="gens"><div class="wrap"><h2>Génération par génération</h2><div id="gens"></div></div></section>
-<section class="wrap quete"><h2>Ce qu'il reste à trouver</h2><p>Un prénom, une date, une vieille photo légendée : si vous savez quelque chose, dites-le à Stéphane.</p><ul id="todo"></ul><p class="notes" id="notes"></p><button id="stop" aria-pressed="false" style="text-decoration:underline">Arrêter les animations du décor</button></section></main>
+<section class="wrap gens"><h2>Génération par génération</h2><div id="gens"></div></section>
+<section class="wrap quete"><h2>Ce qu'il reste à trouver</h2><p>Un prénom, une date, une vieille photo légendée : si vous savez quelque chose, dites-le à Stéphane.</p><ul id="todo"></ul><p class="notes" id="notes"></p><button id="stop">Arrêter les animations du décor</button></section></main>
 <script>{
 const DATA={"line": {"n": "Line C.", "i": [], "u": false, "p": [{"n": "Bernard C.", "i": [], "u": false, "p": [{"n": "Pierre CASTERA", "i": ["Né 31/10/1927, Lectoure", "† 29/12/1953, Espagne"], "u": false, "p": [{"n": "Père de Pierre", "i": ["à trouver"], "u": true, "p": []}, {"n": "Mère de Pierre", "i": ["à trouver"], "u": true, "p": []}]}, {"n": "Christiane RIMONT", "i": ["Née 15/09/1932, Soudan fr. (Mali)", "† 20/12/2025, Arès"], "u": false, "p": [{"n": "Père de Christiane", "i": ["à trouver"], "u": true, "p": []}, {"n": "Mère de Christiane", "i": ["à trouver"], "u": true, "p": []}]}]}, {"n": "Monique Nadine S.", "i": [], "u": false, "p": [{"n": "Romé SOURDAIS", "i": ["Né 24/04/1932, Savigny", "† 08/09/2003, Espagne"], "u": false, "p": [{"n": "Adrien SOURDAIS", "i": ["Né 29/04/1895, Savigny", "† 09/01/1971, Savigny"], "u": false, "p": [{"n": "Auguste SOURDAIS", "i": ["Né 27/02/1860, Cravant", "† 07/05/1915, Savigny"], "u": false, "p": [{"n": "René Léger SOURDAIS", "i": ["Né : lieu ?", "† 19/10/1885, Cravant"], "u": false, "p": []}, {"n": "Marie ANGELLIAUME", "i": ["Née : lieu ?", "à Cravant en 1890"], "u": false, "p": []}]}, {"n": "Rose DEVANT", "i": ["Née 16/11/1865, Braye-sous-Faye"], "u": false, "p": [{"n": "René DEVANT", "i": ["Né : lieu ?", "journalier, à Champigny en 1890"], "u": false, "p": []}, {"n": "Françoise BOIRY", "i": ["Née : lieu ?", "† 24/06/1875, Champigny-sur-Veude"], "u": false, "p": []}]}]}, {"n": "Désirée MARTIN ?", "i": ["1905-1999, lieu ?", "hypothèse non prouvée"], "u": true, "p": []}]}, {"n": "Ghislaine PAGE", "i": ["Née 06/12/1935, Savigny", "† 07/02/2019, Cahors"], "u": false, "p": [{"n": "Louis Emile PAGE", "i": ["Né 24/02/1896, Savigny", "† 1981"], "u": false, "p": [{"n": "François Louis PAGE", "i": ["Né 10/05/1862, lieu ?"], "u": false, "p": []}, {"n": "Marie Louise MEXMAIN", "i": ["Née 14/10/1872, Savigny"], "u": false, "p": []}]}, {"n": "Emilienne PLOUZEAU", "i": ["Née 21/10/1896, Savigny", "† 1976"], "u": false, "p": [{"n": "Louis PLOUZEAU", "i": ["Né 26/07/1868, Beaumont", "† 1918"], "u": false, "p": [{"n": "Louis PLOUZEAU", "i": ["Né vers 1844, lieu ?"], "u": false, "p": [{"n": "Simon PLOUZEAU", "i": ["Né vers 1818, lieu ?"], "u": false, "p": []}]}, {"n": "Marie LÉON", "i": ["Née vers 1845, lieu ?"], "u": false, "p": [{"n": "François LÉON", "i": ["Né vers 1815, lieu ?"], "u": false, "p": []}]}]}, {"n": "Emilie TAVEAU", "i": ["Née 29/03/1878, Savigny", "† 1945"], "u": false, "p": [{"n": "Louis TAVEAU", "i": ["Né 18/10/1855, Savigny", "† 1923"], "u": false, "p": [{"n": "Louis TAVEAU", "i": ["Né 03/09/1833, Savigny", "† 1908"], "u": false, "p": [{"n": "François TAVEAU", "i": ["Né vers 1803, lieu ?"], "u": false, "p": []}]}, {"n": "Anne Emilie MUREAU", "i": ["Née 07/12/1833, Savigny", "† 1914"], "u": false, "p": [{"n": "Jean MUREAU", "i": ["Né vers 1809, lieu ?"], "u": false, "p": []}]}]}, {"n": "Emilie BOUCHER", "i": ["Née 09/09/1859, Savigny", "† 1926"], "u": false, "p": [{"n": "Jean BOUCHER", "i": ["Né 04/07/1825, Avoine", "† 1863"], "u": false, "p": [{"n": "Pierre BOUCHER", "i": ["Né vers 1798, Avoine", "† 1854"], "u": false, "p": []}, {"n": "Magdelaine", "i": ["Née vers 1797, Avoine (ou Savigny ?)", "† 1871"], "u": false, "p": []}]}, {"n": "Jeanne MOREAU", "i": ["Née 18/07/1832, Savigny", "† 1913"], "u": false, "p": [{"n": "Antoine MOREAU", "i": ["Né 1809, Savigny"], "u": false, "p": []}, {"n": "Anne ou Jeanne DUPUY", "i": ["Née 1808, Savigny"], "u": false, "p": []}]}]}]}]}]}]}]}, "stephane": {"n": "Stéphane M.", "i": [], "u": false, "p": [{"n": "Christian M.", "i": [], "u": false, "p": [{"n": "Grand-père paternel", "i": ["à trouver"], "u": true, "p": []}, {"n": "Annoncia MENERVILLE", "i": ["Née 25/03/1919, Les Abymes", "† 30/11/2004, Les Abymes"], "u": false, "p": [{"n": "Père d'Annoncia", "i": ["à trouver"], "u": true, "p": []}, {"n": "Mère d'Annoncia", "i": ["à trouver"], "u": true, "p": []}]}]}, {"n": "Suzette S.", "i": [], "u": false, "p": [{"n": "Ernest SAINT-AURET", "i": ["Né 1921, La Désirade", "† 2011", "marin-pêcheur"], "u": false, "p": [{"n": "Rupert SAINT-AURET", "i": ["Né 27/03/1880, La Désirade", "† vers 1959"], "u": false, "p": [{"n": "Firmin SAINT-AURET", "i": ["Né : lieu ?", "† 1898"], "u": false, "p": []}]}, {"n": "Marie Narcilie ROBIN", "i": ["Née 29/10/1884, La Désirade"], "u": false, "p": []}]}, {"n": "Andoche D.", "i": [], "u": false, "p": [{"n": "René DEVARIEUX", "i": ["Né 1890, La Désirade"], "u": false, "p": []}, {"n": "Hervéline ROBIN", "i": ["Née 1893, La Désirade"], "u": false, "p": [{"n": "Michel Archange ROBIN", "i": ["Né vers 1863, lieu ?"], "u": false, "p": [{"n": "Médard ROBIN", "i": ["Né vers 1836, lieu ?", "† 1865"], "u": false, "p": []}, {"n": "Soulange TUDER", "i": ["Née vers 1835, lieu ?"], "u": false, "p": []}]}, {"n": "Aimée SAINT-AURET", "i": ["Née vers 1870, lieu ?"], "u": false, "p": [{"n": "Willeb SAINT-AURET", "i": ["Né vers 1837, lieu ?", "† 1918"], "u": false, "p": []}, {"n": "Isabelle POULLIN", "i": ["Née : lieu ?", "mariée en 1863"], "u": false, "p": []}]}]}]}]}]}};
 const NOTES={line:"Cases en pointillés : à trouver ou non prouvé. Sources : famille, arbres Geneanet (branche Page : Valerie M.), Archives départementales d'Indre-et-Loire (AD37, 6NUM8/242/011, 6NUM8/004/007, 6NUM8/242/015). Personnes vivantes : prénom et initiale seulement. Version du 29 décembre 2026.",
@@ -92,9 +92,9 @@ stephane:"Enfants de Stéphane et Line : Alaïs et Mina. Stéphane a deux sœurs
 const FAR={line:'<path fill="var(--far)" d="M0 150C150 70 300 90 460 150S800 210 930 130 1120 80 1200 120V300H0Z"/><path fill="var(--mid)" opacity=".55" d="M0 230C200 150 380 200 560 235S960 250 1200 180V300H0Z"/>',
 stephane:'<path fill="var(--far)" d="M0 205H1200V300H0Z"/><path transform="translate(-670 0)" fill="var(--mid)" d="M690 215C720 190 740 128 790 116L1090 100C1130 100 1150 150 1200 172V215Z"/><path transform="translate(-670 0)" fill="var(--ground)" opacity=".35" d="M690 215C760 196 900 178 1200 196V215Z"/>'};
 const vines=()=>{let s='';for(let i=0;i<34;i++){const x=600+(i-16.5)*20;s+=`<path d="M${x} 42L${600+(i-16.5)*88} 110" stroke="var(--mid)" stroke-width="4" opacity=".55"/>`}return s};
-const NEAR={line:()=>'<path fill="var(--mid)" d="M0 0H1200V110H0Z"/><path fill="var(--sky)" d="M0 14C260 0 420 34 640 22S1000 6 1200 20V34C1000 22 860 40 640 38S240 20 0 30Z"/><path fill="var(--ground)" d="M0 48C300 30 700 58 1200 40V110H0Z"/>'+vines(),
+const NEAR={line:()=>'<path fill="var(--mid)" d="M0 0H1200V110H0Z"/><path fill="var(--water,#8ec6cf)" d="M0 10C260 2 420 14 640 9S1000 2 1200 9V60H0Z"/><path class="swell" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round" d="M90 22H190M250 34H330M470 20H540M620 36H740M820 22H890M960 34H1080M1110 20H1160"/><path fill="var(--ground)" d="M0 48C300 30 700 58 1200 40V110H0Z"/>'+vines(),
 stephane:()=>'<path fill="var(--mid)" d="M0 0H1200V110H0Z"/><path fill="var(--far)" opacity=".7" d="M470 8H730L715 14H490ZM500 24H700L680 31H525ZM540 42H665L650 48H555Z"/><path class="swell" fill="var(--ground)" d="M-120 62C-80 46 -40 46 0 62V110H-120ZM1200 62C1240 46 1290 46 1320 62V110H1200ZM0 62C100 46 200 46 300 62S500 78 600 62 800 46 900 62 1100 78 1200 62V110H0Z"/>'};
-const BOAT={line:'<g><path d="M38 6V46" stroke="var(--ink)" stroke-width="2.5"/><path d="M16 11H60L56 38H20Z" fill="#fff6e6"/><path d="M38 11H60L56 38H38Z" fill="#f0d9b8"/><path d="M4 45H76L68 55H12Z" fill="var(--ink)"/></g>',
+const BOAT={line:'<g><path d="M74 5V72" stroke="#4a2a1c" stroke-width="3" stroke-linecap="round"/><path d="M74 7L20 71M74 7L132 66" stroke="#4a2a1c" stroke-width="1" fill="none"/><path d="M46 15H102C107 30 107 44 101 58Q74 65 47 58C53 44 52 30 46 15Z" fill="#fff4df"/><path d="M84 15H102C107 30 107 44 101 58Q93 61 84 61.500C89 45 89 30 84 15Z" fill="#ecd3ab"/><path d="M49 29.500Q77 33 105 29.500M50.500 44Q77 48 105 44" stroke="#d9b98a" stroke-width="1.300" fill="none"/><path d="M43 14H105" stroke="#4a2a1c" stroke-width="3" stroke-linecap="round"/><path d="M74 5L88 1.500V7.500Z" fill="#a32a56"/><path d="M22 60H43V72H22Z" fill="#e9c79a"/><path d="M19 61Q32 52 46 61Z" fill="#8a4a2c"/><path d="M29 64H35V69H29Z" fill="#4a2a1c"/><path d="M4 68L14 70H112C124 69 134 65 144 57C141 70 132 82 118 84H20C12 82 6 76 4 68Z" fill="#6b3a24"/><path d="M14 70H112C124 69 134 65 144 57L143 61C134 69 124 73.500 112 74.500H11L4 68Z" fill="#a9683f"/><path d="M8 72L0 86" stroke="#4a2a1c" stroke-width="3" stroke-linecap="round"/></g>',
 stephane:'<g><path d="M34 4V46" stroke="var(--ink)" stroke-width="2.5"/><path d="M36 5L72 41H36Z" fill="#fff"/><path d="M32 12L12 41H32Z" fill="#ffd9c9"/><path d="M6 45H76C72 53 66 56 58 56H16C11 54 8 50 6 45Z" fill="var(--b)"/></g>'};
 const cloud=(t,w,s,d)=>`<svg class="cloud" style="top:${t};width:${w}px;animation-duration:${s}s;animation-delay:${d}s" viewBox="0 0 200 60"><path d="M20 58C2 58 2 34 24 34 26 14 56 8 68 24 82 2 122 4 126 28 146 18 166 30 162 42 186 38 192 58 176 58Z"/></svg>`;
 const bird=(t,d,w)=>`<svg class="bird" style="top:${t};width:${w}px;animation-delay:${d}s" viewBox="0 0 40 16"><path d="M2 4C10 2 16 6 20 14 24 6 30 2 38 4"/></svg>`;
@@ -102,6 +102,8 @@ const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;
 const GEN=['','Parents','Grands-parents','Arrière-grands-parents'],gen=d=>GEN[d]||d+'e génération';
 const all={};for(const f in DATA){all[f]=[];const cnt=n=>n.w=n.p.length?n.p.reduce((s,p)=>s+cnt(p),0):1;cnt(DATA[f]);
  (function go(n,d,k,b){n.d=d;n.k=k;n.b=b;n.id=all[f].length;all[f].push(n);n.p.forEach((p,i)=>go(p,d+1,n,d===1?b*2+i:d===0?i:b))})(DATA[f],0,null,0)}
+const blob=d=>{const k=[12,4,6,8,5,9,7,10][d]||8,a=[.05,.16,.1,.07,.12,.06,.09,.05][d]||.08;let s='';for(let i=0;i<120;i++){const t=i*Math.PI/60,q=46*(1-a+a*Math.cos(k*t));s+=(i?'L':'M')+(50+q*Math.sin(t)).toFixed(2)+' '+(50-q*Math.cos(t)).toFixed(2)}return s+'Z'};
+const ini=n=>miss(n)?'?':parts(n).map(s=>s[0]||'').join('')||'?';
 const miss=n=>n.i[0]==='à trouver';
 let fam,sel,focus,maxD,byPlace=false,timers=[];
 const place=n=>{if(!n.i.length)return null;const m=/^Née? (.*)$/.exec(n.i[0]),x=m?m[1].split(', ').slice(1).join(', '):'';return!x||x.includes('lieu ?')?'?':x};
@@ -112,36 +114,37 @@ function legend(){const c=new Map;for(const n of all[fam])if(!n.u){const p=place
  $('leg').innerHTML=byPlace?PL[fam].filter(k=>c.has(k)).map(k=>`<span><i style="background:${k[0]}"></i>${k[1]} (${c.get(k)})</span>`).join(''):''}
 const parts=n=>{const w=n.n.replace(' ?','').split(' '),l=w.filter(x=>x.length>2&&x===x.toUpperCase()).join(' ');return[w.filter(x=>!l.split(' ').includes(x)).join(' '),l]};
 function draw(mode='lit'){const root=DATA[fam],W=document.documentElement.clientWidth,phone=W<600,compact=W<1000;
- const deep=Math.max(...all[fam].map(n=>n.d));maxD=compact?Math.min(4,deep):deep;if(!compact)focus=root;
- const R=phone?Math.min(W/2-10,300):Math.max(280,Math.min(W/2-40,innerHeight-290,820)),c0=R/(maxD+1)*1.12,ring=(R-c0)/maxD,cx=R+4,cy=R+4;
+ const deep=Math.max(...all[fam].map(n=>n.d));maxD=phone?Math.min(3,deep):compact?Math.min(4,deep):deep;if(!compact)focus=root;
+ const R=phone?Math.min(W/2-20,300):Math.max(280,Math.min(W/2-60,innerHeight-300,820)),c0=R/(maxD+1)*1.12,ring=(R-c0)/maxD,cx=R+4,cy=R+4;
  const on=new Set;for(let n=sel;n;n=n.k)on.add(n);
- let arcs='';const pt=(r,t)=>{const a=t*Math.PI/180;return(cx+r*Math.cos(a)).toFixed(1)+' '+(cy-r*Math.sin(a)).toFixed(1)};
+ let arcs='';const shape=(r0,r1,t0,t1,rd,g)=>{r1-=g;const w=r=>Math.asin(Math.min(1,g/r))*180/Math.PI;if(!rd)return`M${pt(r1,180)}A${r1} ${r1} 0 0 1 ${pt(r1,0)}Z`;r0+=g;return`M${pt(r1,t0-w(r1))}A${r1} ${r1} 0 0 1 ${pt(r1,t1+w(r1))}L${pt(r0,t1+w(r0))}A${r0} ${r0} 0 0 0 ${pt(r0,t0-w(r0))}Z`};const pt=(r,t)=>{const a=t*Math.PI/180;return(cx+r*Math.cos(a)).toFixed(1)+' '+(cy-r*Math.sin(a)).toFixed(1)};
+ const vw=(n,rd)=>rd<maxD&&n.p.length?n.p.reduce((s,p)=>s+vw(p,rd+1),0):1,rc=n=>n.u?0:Math.min(9,ring*.13);
  (function go(n,t0,t1){const rd=n.d-focus.d;if(rd>maxD)return;
   const r0=rd?c0+(rd-1)*ring:0,r1=rd?r0+ring:c0,tm=(t0+t1)/2,rm=rd?(r0+r1)/2:c0*.42,arc=(t0-t1)*Math.PI/180*rm;
   const col=n.d&&byPlace?colP(n):n.d<1?'var(--ground)':`color-mix(in oklab,var(--${n.d<2?(n.b?'c':'a'):'abcd'[n.b]}),#000 ${(n.d%2)*13}%)`;
-  const ta=tm*Math.PI/180;arcs+=`<g data-g style="--n:${rd};--k:${((180-tm)/180).toFixed(2)};--dx:${(rd?Math.cos(ta)*7:0).toFixed(1)}px;--dy:${(rd?-Math.sin(ta)*7:0).toFixed(1)}px;--was:${n.u?'#fff':col};transform-origin:${cx}px ${cy}px"><path data-id="${n.id}" tabindex="0" role="button" aria-label="${esc(n.n)}" class="${on.has(n)?'on':n.u?'u':''}" ${n.u?'':`style="fill:${col}"`} d="M${pt(r1,t0)}A${r1} ${r1} 0 0 1 ${pt(r1,t1)}L${pt(r0,t1)}${rd?`A${r0} ${r0} 0 0 0 ${pt(r0,t0)}`:''}Z"><title>${esc(n.n)}</title></path>`;
+  const ta=tm*Math.PI/180;arcs+=`<g data-g style="--n:${rd};--k:${((180-tm)/180).toFixed(2)};--dx:${(rd?Math.cos(ta)*7:0).toFixed(1)}px;--dy:${(rd?-Math.sin(ta)*7:0).toFixed(1)}px;--was:${n.u?'#fff':col};transform-origin:${cx}px ${cy}px"><path data-id="${n.id}" tabindex="0" role="button" aria-label="${esc(n.n)}" class="${on.has(n)?'on':n.u?'u':''}" ${n.u?'':`style="--f:${col};stroke-width:${(rc(n)*2).toFixed(1)}"`} d="${shape(r0,r1,t0,t1,rd,rc(n)+2)}"><title>${esc(n.n)}</title></path>`;
   let[f,l]=parts(n),lines,rot=0,fs=phone?14:15;const dk=on.has(n)||n.u?'dk':'';
   if(miss(n))lines=['?'];
   else if(!rd)lines=[n.n.length*8>c0*1.7?f.split(' ')[0]:n.n];
-  else if(phone)lines=[(f[0]||'')+(l[0]||'')];
+  else if(phone){f=f.split(' ')[0]||l;const tan=rd<3||arc>ring*1.15,av=(tan?arc*.94:ring)-10;fs=Math.max(10,Math.min(14,14*av/(f.length*14*.58)));lines=[f];rot=tan?90-tm:tm<=90?-tm:180-tm}
   else{const tan=arc>ring*1.5,av=(tan?arc*.92:ring)-10,wd=s=>s.length*fs*(s===s.toUpperCase()?.72:.58);
    if(wd(f)>av)f=f.split(' ')[0];lines=(tan||arc>34)&&l?[f,l]:[l||f];
    const m=Math.max(...lines.map(wd));if(m>av)fs=Math.max(9.5,fs*av/m);rot=tan?90-tm:tm<=90?-tm:180-tm}
   const[x,y]=pt(rm,tm).split(' ');
   arcs+=`<text class="${dk}" font-size="${fs.toFixed(1)}" transform="translate(${x} ${y}) rotate(${rot.toFixed(1)})">${lines.map((s,i)=>`<tspan x="0" y="${((i-(lines.length-1)/2)*fs*1.1+fs*.35).toFixed(1)}">${esc(s)}</tspan>`).join('')}</text></g>`;
-  let t=t0;for(const p of n.p){const s=(t0-t1)*p.w/n.w;go(p,t,t-s);t-=s}})(focus,180,0);
+  let t=t0;for(const p of n.p){const s=(t0-t1)*vw(p,rd+1)/vw(n,rd);go(p,t,t-s);t-=s}})(focus,180,0);
  const s=$('fan');s.setAttribute('width',2*R+8);s.setAttribute('height',R+4);s.setAttribute('viewBox',`0 0 ${2*R+8} ${R+4}`);s.setAttribute('class','');s.innerHTML=`<g class="${mode==='lit'?'lit':''}">${arcs}</g>`;void s.getBoundingClientRect();if(mode!=='lit')s.setAttribute('class',mode)}
-const card=(n,c='p')=>`<button class="${c}${n.u?' u':''}" data-id="${n.id}"><b>${esc(n.n)}</b><span>${n.i.map(esc).join('<br>')}</span></button>`;
-function fiche(){const n=sel;$('gen').textContent=n.d?(['','Parent','Grand-parent','Arrière-grand-parent'][n.d]||'Ancêtre de '+gen(n.d))+' de '+parts(DATA[fam])[0].split(' ')[0]:'Point de départ';$('nom').textContent=n.n;
+const card=(n,c='p')=>`<button class="${c}${n.u?' u':''}" data-id="${n.id}"><i>${ini(n)}</i><span><b>${esc(n.n)}</b>${n.i.map(esc).join('<br>')}</span></button>`;
+function fiche(){const n=sel;$('gen').textContent=n.d?(['','Parent','Grand-parent','Arrière-grand-parent'][n.d]||'Ancêtre de '+gen(n.d))+' de '+parts(DATA[fam])[0].split(' ')[0]:'Point de départ';$('nom').textContent=n.n;$('ini').textContent=ini(n);$('blob').setAttribute('d',blob(n.d));
  $('info').innerHTML=n.i.map(esc).join('<br>')||(n.d?'Dates non affichées.':'Touchez un ancêtre dans l’éventail pour ouvrir sa fiche.');
  const ch=[];for(let k=n.k;k;k=k.k)ch.unshift(k);
  $('path').innerHTML=ch.map(k=>`<button data-id="${k.id}">${esc(parts(k)[0])}</button><span>›</span>`).join('')+(n.d?`<span style="opacity:1">${esc(parts(n)[0]||n.n)}</span>`:'');
  $('back').hidden=focus===DATA[fam];$('back').textContent='Revenir à '+DATA[fam].n;
- $('lien').innerHTML=`<h3>${n.p.length>1?'Ses parents':n.p.length?'Son père':'Ses parents'}</h3>`+(n.p.length?`<div class="duo">${n.p.map(p=>card(p)).join('')}</div>`:'<p style="margin:0 0 18px">Pas encore retrouvés.</p>')+(n.k?`<h3>Son enfant dans la lignée</h3><div class="duo">${card(n.k)}</div>`:'')}
-function halt(){timers.forEach(clearTimeout);timers=[];$('cap').innerHTML='';$('play').textContent='Remonter le temps'}
+ $('lien').innerHTML=`<h3>${n.p.length>1?'Ses parents':n.p.length?'Son père':'Ses parents'}</h3>`+(n.p.length?`<div class="duo grp">${n.p.map(p=>card(p)).join('')}</div>`:'<p style="margin:0 0 18px">Pas encore retrouvés.</p>')+(n.k?`<h3>Son enfant dans la lignée</h3><div class="duo grp">${card(n.k)}</div>`:'')}
+function halt(){timers.forEach(clearTimeout);timers=[];$('cap').innerHTML='';$('wave').classList.remove('go');$('play').querySelector('span').textContent='Remonter le temps'}
 function pop(){for(const i of['nom','info','lien']){const e=$(i);e.classList.remove('in');void e.offsetWidth;e.classList.add('in')}}
 function play(){const run=timers.length;halt();sel=focus=DATA[fam];if(run){draw();fiche();return}
- draw('play');fiche();$('play').textContent='Arrêter';
+ draw('play');fiche();$('play').querySelector('span').textContent='Arrêter';$('wave').style.setProperty('--t',maxD*1.3+1+'s');void $('wave').getBoundingClientRect();$('wave').classList.add('go');
  for(let d=0;d<=maxD;d++)timers.push(setTimeout(()=>{const y=all[fam].filter(n=>n.d===d).map(n=>/^(?:Née? .*?|)(1[789]\d\d)/.exec(n.i[0]||'')).filter(Boolean).map(m=>+m[1]),a=Math.min(...y),b=Math.max(...y);
   $('cap').innerHTML=`<span>${d?gen(d)+(y.length?a===b?', vers '+a:`, nés entre ${a} et ${b}`:''):'Aujourd’hui'}</span>`},d*1300));
  timers.push(setTimeout(halt,maxD*1300+3200))}
@@ -152,11 +155,11 @@ function pick(id,scroll){const n=all[fam][id];if(!n)return;halt();sel=n;const wa
 function show(f){halt();fam=f;document.documentElement.dataset.fam=f;const A=all[f];sel=focus=DATA[f];
  const deep=Math.max(...A.map(n=>n.d)),place=f==='line'?'Savigny':'La Désirade',nb=A.filter(n=>n.i[0]&&new RegExp('^Née? .*, '+place+'$').test(n.i[0])).length;
  $('sub').textContent=`${deep} générations d'ancêtres, dont ${nb} personnes nées à ${f==='line'?'Savigny-en-Véron, en Touraine':'La Désirade, en Guadeloupe'}.`;
- $('far').innerHTML=FAR[f];$('boat').innerHTML=BOAT[f];$('sky').innerHTML=cloud('24%',190,95,-30)+cloud('40%',130,120,-85)+(f==='line'?bird('30%',-6,26)+bird('33%',-7.2,20)+bird('28%',-8,18):bird('36%',-12,24)+bird('39%',-13.4,18));$('near').innerHTML=NEAR[f]();
+ $('far').innerHTML=FAR[f];$('boat').innerHTML=BOAT[f];$('boat').setAttribute('viewBox',f==='line'?'0 0 146 88':'0 0 80 60');$('sky').innerHTML=cloud('24%',190,95,-30)+cloud('40%',130,120,-85)+(f==='line'?bird('30%',-6,26)+bird('33%',-7.2,20)+bird('28%',-8,18):bird('36%',-12,24)+bird('39%',-13.4,18));$('near').innerHTML=NEAR[f]();
  document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));
- let h='';for(let d=1;d<=deep;d++)h+=`<div class="g"><h3>${gen(d)}</h3><div>${A.filter(n=>n.d===d&&!miss(n)).map(n=>`<button class="${n.u?'u':''}" data-id="${n.id}" data-up="1"><b>${esc(n.n)}</b><small>${n.i.map(esc).join('<br>')}</small></button>`).join('')}</div></div>`;
+ let h='';for(let d=1;d<=deep;d++)h+=`<div class="g"><h3>${gen(d)}</h3><div>${A.filter(n=>n.d===d&&!miss(n)).map(n=>`<button class="${n.u?'u':''}" data-id="${n.id}" data-up="1"><i>${ini(n)}</i><span><b>${esc(n.n)}</b>${n.i.map(esc).join('<br>')}</span></button>`).join('')}</div></div>`;
  $('gens').innerHTML=h;
- $('todo').innerHTML=A.filter(n=>n.u).map(n=>`<li><button class="p u" data-id="${n.id}" data-up="1"><b>${esc(n.n)}</b><span>${miss(n)?'Nom inconnu':'À confirmer par un acte'}</span></button></li>`).join('');
+ $('todo').innerHTML=A.filter(n=>n.u).map(n=>`<li><button class="p u" data-id="${n.id}" data-up="1"><i>${ini(n)}</i><span><b>${esc(n.n)}</b>${miss(n)?'Nom inconnu':'À confirmer par un acte'}</span></button></li>`).join('');
  $('notes').textContent=NOTES[f].replace('Cases en pointillés : à trouver ou non prouvé. ','');legend();draw('unfold');fiche()}
 document.addEventListener('click',e=>{const f=e.target.closest('[data-f]'),b=e.target.closest('[data-id]');if(f){history.replaceState(null,'','#'+f.dataset.f);if(f.dataset.f!==fam){const q=f.getBoundingClientRect(),st=document.documentElement.style;st.setProperty('--vx',q.x+q.width/2+'px');st.setProperty('--vy',q.y+q.height/2+'px');
  if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.startViewTransition(()=>show(f.dataset.f));else show(f.dataset.f)}}else if(b)pick(+b.dataset.id,b.dataset.up)});
