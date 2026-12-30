@@ -1106,12 +1106,381 @@
               ],
               "parents": [
                 {
-                  "nom": "Père d'Annoncia",
-                  "inconnu": true
+                  "nom": "Père ou mère d’Annoncia",
+                  "inconnu": true,
+                  "sexe": "?",
+                  "histoire": [
+                    {
+                      "titre": "Sept candidats, une seule fratrie",
+                      "piste": true,
+                      "texte": "Presque tous les Ménerville des Abymes retrouvés, en âge d’avoir un enfant en 1919, sont les enfants de François Ménerville et Françoise Ignan : Charles (39 ans en 1919), Valentine (35), Christonne (32), Justin (30), Octavien Jules (28), Joseph (25) et Irénée (19). L’un d’eux est probablement le père ou la mère d’Annoncia. Seule exception connue : Bernardin (1889), demi-frère de François.",
+                      "liens": [
+                        {
+                          "titre": "Valentine, 1884",
+                          "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_149/FRAD971_1E1_149_101_014_C.jpg"
+                        },
+                        {
+                          "titre": "Christonne, 1886",
+                          "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_153/FRAD971_1E1_153_101_027_C.jpg"
+                        },
+                        {
+                          "titre": "Les fils au registre militaire",
+                          "url": "https://earchives.archivesguadeloupe.fr/matricules/search/menerville"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "Ce qui trancherait",
+                      "piste": true,
+                      "texte": "L’acte de naissance d’Annoncia, du 25 mars 1919, donnera ces noms. Il se demande à la mairie des Abymes. Et si un de ces prénoms vous dit quelque chose, dites-le à Stéphane."
+                    }
+                  ],
+                  "parents": [
+                    {
+                      "nom": "François MENERVILLE",
+                      "sexe": "M",
+                      "naissance": "12/04/1858",
+                      "lieuNaissance": "Les Abymes",
+                      "note": "cultivateur",
+                      "hypothese": "lignée probable, à confirmer par l’acte de naissance d’Annoncia",
+                      "histoire": [
+                        {
+                          "titre": "Né libre, dix ans après l’abolition",
+                          "texte": "François naît le 12 avril 1858. Son père Ambroise, né esclave, vient le déclarer et le reconnaître à la mairie.",
+                          "liens": [
+                            {
+                              "titre": "Voir l’acte de naissance",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_075/FRAD971_1E1_075_101_015_C.jpg"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Une famille des Hauteurs",
+                          "texte": "François et sa femme Françoise Ignan cultivent la terre dans la section des Hauteurs, aux Abymes : hameau Lepavillon en 1884, hameau Belvédair en 1886. On leur connaît sept enfants : Charles (1879), Valentine (1884), Christonne (1886), Justin (1888), Octavien Jules (1891), Joseph (1894) et Irénée (1899).",
+                          "liens": [
+                            {
+                              "titre": "Valentine, 1884",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_149/FRAD971_1E1_149_101_014_C.jpg"
+                            },
+                            {
+                              "titre": "Christonne, 1886",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_153/FRAD971_1E1_153_101_027_C.jpg"
+                            },
+                            {
+                              "titre": "Les fils au registre militaire",
+                              "url": "https://earchives.archivesguadeloupe.fr/matricules/search/menerville"
+                            }
+                          ]
+                        }
+                      ],
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 52 de François, 17 avril 1858, Les Abymes (Archives de la Guadeloupe)",
+                          "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_075/FRAD971_1E1_075_101_015_C.jpg"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 40 de Valentine, 3 mars 1884, Les Abymes (Archives de la Guadeloupe)",
+                          "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_149/FRAD971_1E1_149_101_014_C.jpg"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 90 de Christonne, 17 mai 1886, Les Abymes (Archives de la Guadeloupe)",
+                          "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_153/FRAD971_1E1_153_101_027_C.jpg"
+                        },
+                        {
+                          "type": "fichier",
+                          "titre": "Registres militaires au nom de Ménerville (Archives de la Guadeloupe)",
+                          "url": "https://earchives.archivesguadeloupe.fr/matricules/search/menerville"
+                        },
+                        {
+                          "type": "arbre",
+                          "titre": "Fiche Geneanet, arbre de histoires1680 (mariage de 1881)",
+                          "url": "https://gw.geneanet.org/histoires1680?lang=fr&n=menerville&p=francois"
+                        }
+                      ],
+                      "parents": [
+                        {
+                          "nom": "Ambroise MENERVILLE",
+                          "sexe": "M",
+                          "naissance": "vers 1827",
+                          "deces": "31/08/1892",
+                          "lieuDeces": "Les Abymes",
+                          "note": "cultivateur",
+                          "hypothese": "lignée probable, à confirmer par l’acte de naissance d’Annoncia",
+                          "histoire": [
+                            {
+                              "titre": "Libre à 21 ans",
+                              "texte": "Ambroise naît esclave et porte le numéro 3354. Il a 21 ans quand il devient libre et reçoit le nom Ménerville, avec sa mère Reine, ses frères et ses sœurs.",
+                              "liens": [
+                                {
+                                  "titre": "Voir l’acte de 1848",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_001/FRAD971_1E36_001_101_087_C.jpg"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Le prénom qui revient",
+                              "texte": "En 1858, il reconnaît François, qu’il a eu avec Christonne Bellon Brigit. En mai 1886, il est témoin à la mairie pour la naissance d’une fille de François, prénommée elle aussi Christonne.",
+                              "liens": [
+                                {
+                                  "titre": "François, 1858",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_075/FRAD971_1E1_075_101_015_C.jpg"
+                                },
+                                {
+                                  "titre": "Christonne, 1886",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_153/FRAD971_1E1_153_101_027_C.jpg"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Deux mariages",
+                              "texte": "D’après les relevés de Geneanet, il épouse Eulalie Dorlin en 1870, puis Agnès Chevry Mirval en 1886."
+                            }
+                          ],
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Registre des nouveaux libres, Les Abymes, 20 septembre 1848 : Reine et ses enfants reçoivent le nom Ménerville (Archives de la Guadeloupe)",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_001/FRAD971_1E36_001_101_087_C.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 52 de François, 17 avril 1858, Les Abymes (Archives de la Guadeloupe)",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_075/FRAD971_1E1_075_101_015_C.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 90 de Christonne, 17 mai 1886, Les Abymes (Archives de la Guadeloupe)",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_153/FRAD971_1E1_153_101_027_C.jpg"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Fiche Geneanet, arbre de histoires1680 (décès et mariages)",
+                              "url": "https://gw.geneanet.org/histoires1680?lang=fr&n=menerville&p=ambroise"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Reine MENERVILLE",
+                              "sexe": "F",
+                              "naissance": "vers 1794",
+                              "lieuNaissance": "Morne-à-l’Eau",
+                              "deces": "17/11/1853",
+                              "lieuDeces": "Les Abymes",
+                              "note": "cultivatrice",
+                              "hypothese": "lignée probable, à confirmer par l’acte de naissance d’Annoncia",
+                              "histoire": [
+                                {
+                                  "titre": "Elle reçoit un nom à 54 ans",
+                                  "texte": "L’esclavage est aboli en Guadeloupe le 27 mai 1848. Jusque-là, Reine n’avait qu’un prénom et un numéro, le 3349. Le 20 septembre 1848, la mairie des Abymes l’inscrit avec ses enfants et petits-enfants sous un nom de famille : Ménerville. C’est l’origine des Ménerville des Abymes.",
+                                  "liens": [
+                                    {
+                                      "titre": "Voir l’acte de 1848",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_001/FRAD971_1E36_001_101_087_C.jpg"
+                                    },
+                                    {
+                                      "titre": "Page suivante",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_001/FRAD971_1E36_001_101_088_C.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "L’habitation Doyon",
+                                  "texte": "Une « habitation » était une plantation, avec ses terres et ses cases. En 1848, Reine vit chez Auguste Sainte-Marie Mazoire, propriétaire de l’habitation Doyon, aux Abymes. Au moins trois de ses petits-enfants y sont nés esclaves : Saint Jean dit Augustin en 1841, Bathilde en 1847, puis Françoise le 2 avril 1848, moins de deux mois avant l’abolition.",
+                                  "liens": [
+                                    {
+                                      "titre": "Augustin, 1841",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_001/FRAD971_1E35_001_101_028_C.jpg"
+                                    },
+                                    {
+                                      "titre": "Bathilde, 1847",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_007/FRAD971_1E35_007_101_014_C.jpg"
+                                    },
+                                    {
+                                      "titre": "Françoise, 1848",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_008/FRAD971_1E35_008_101_013_C.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Mai 1847, deux enfants en une semaine",
+                                  "texte": "Héloïse, l’une des filles de Reine, met au monde Bathilde le 1er mai 1847. Le 10 mai, elle perd sa fille Augustine, 3 ans. Le 17 mai, son fils Césaire, 2 ans.",
+                                  "liens": [
+                                    {
+                                      "titre": "Augustine",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_007/FRAD971_1E35_007_101_014_C.jpg"
+                                    },
+                                    {
+                                      "titre": "Césaire",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_007/FRAD971_1E35_007_101_015_C.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Cinq enfants connus",
+                                  "texte": "Sidoine (30 ans en 1848), Héloïse (29), Annézine (23), Ambroise (21) et Marcélie dite Chon (19). Aucun acte ne nomme leur père.",
+                                  "liens": [
+                                    {
+                                      "titre": "Voir l’acte de 1848",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_001/FRAD971_1E36_001_101_087_C.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Ses cinq années de liberté",
+                                  "texte": "Reine meurt le 17 novembre 1853 à six heures et demie du soir, dans la case n° 9 du hameau Monrepos, section de Céligny. Son gendre Sylvain Ladson, planton à la mairie, vient déclarer le décès. L’acte la dit née à Morne-à-l’Eau « de parents inconnus ».",
+                                  "liens": [
+                                    {
+                                      "titre": "Voir l’acte de décès",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_058/FRAD971_1E1_058_101_061_C.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Qui était le n° 3350 ?",
+                                  "piste": true,
+                                  "texte": "Reine porte le numéro 3349, son fils Sidoine le 3351. Le 3350 manque dans l’acte de 1848. C’était peut-être un autre enfant de Reine, mort, vendu ou affranchi avant cette date."
+                                },
+                                {
+                                  "titre": "Venue de Morne-à-l’Eau avec une famille de planteurs ?",
+                                  "piste": true,
+                                  "texte": "Mazoire a épousé en 1842 une fille de la famille Latour Duligny. Une grand-tante de sa femme, Rose, est morte sur l’habitation Doyon en 1836, et la famille possédait une caféière à Morne-à-l’Eau, la commune où Reine est née. Elle a pu y naître, puis suivre la famille aux Abymes.",
+                                  "liens": [
+                                    {
+                                      "titre": "Rose Latour Duligny (GHC n° 53)",
+                                      "url": "https://www.ghcaraibe.org/bul/ghc053/p0881.html"
+                                    },
+                                    {
+                                      "titre": "Mariage de Mazoire (GHC n° 3)",
+                                      "url": "https://www.ghcaraibe.org/bul/ghc003/p0025.html"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Registre des nouveaux libres, Les Abymes, 20 septembre 1848 : Reine et ses enfants reçoivent le nom Ménerville (Archives de la Guadeloupe)",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_001/FRAD971_1E36_001_101_087_C.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Même acte, page suivante (Archives de la Guadeloupe)",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_001/FRAD971_1E36_001_101_088_C.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 170 de Reine, 18 novembre 1853, Les Abymes (Archives de la Guadeloupe)",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_058/FRAD971_1E1_058_101_061_C.jpg"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nom": "Christonne Bellon BRIGIT",
+                          "sexe": "F",
+                          "naissance": "vers 1835",
+                          "deces": "vers 1861",
+                          "note": "cultivatrice",
+                          "hypothese": "lignée probable, à confirmer par l’acte de naissance d’Annoncia",
+                          "histoire": [
+                            {
+                              "titre": "Au hameau Boisripeaux",
+                              "texte": "En avril 1858, Christonne a 23 ans. Elle vit avec Ambroise au hameau Boisripeaux, où elle met au monde François. D’après Geneanet, elle meurt trois ans plus tard, vers 1861.",
+                              "liens": [
+                                {
+                                  "titre": "Voir l’acte de 1858",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_075/FRAD971_1E1_075_101_015_C.jpg"
+                                }
+                              ]
+                            }
+                          ],
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 52 de François, 17 avril 1858, Les Abymes (Archives de la Guadeloupe)",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_075/FRAD971_1E1_075_101_015_C.jpg"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Fiche Geneanet de François, arbre de histoires1680 (décès de Christonne)",
+                              "url": "https://gw.geneanet.org/histoires1680?lang=fr&n=menerville&p=francois"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "nom": "Françoise IGNAN",
+                      "sexe": "F",
+                      "naissance": "vers 1853",
+                      "note": "cultivatrice, mariée le 9 août 1881",
+                      "hypothese": "lignée probable, à confirmer par l’acte de naissance d’Annoncia",
+                      "histoire": [
+                        {
+                          "titre": "Vingt ans de naissances",
+                          "texte": "Entre 1879 et 1899, Françoise met au monde au moins sept enfants. Le premier, Charles, naît avant le mariage et porte d’abord son nom à elle, Ignan.",
+                          "liens": [
+                            {
+                              "titre": "Valentine, 1884",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_149/FRAD971_1E1_149_101_014_C.jpg"
+                            },
+                            {
+                              "titre": "Christonne, 1886",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_153/FRAD971_1E1_153_101_027_C.jpg"
+                            }
+                          ]
+                        }
+                      ],
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 40 de Valentine, 3 mars 1884, Les Abymes (Archives de la Guadeloupe)",
+                          "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_149/FRAD971_1E1_149_101_014_C.jpg"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 90 de Christonne, 17 mai 1886, Les Abymes (Archives de la Guadeloupe)",
+                          "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_153/FRAD971_1E1_153_101_027_C.jpg"
+                        },
+                        {
+                          "type": "fichier",
+                          "titre": "Registres militaires au nom de Ménerville (Archives de la Guadeloupe)",
+                          "url": "https://earchives.archivesguadeloupe.fr/matricules/search/menerville"
+                        },
+                        {
+                          "type": "arbre",
+                          "titre": "Fiche Geneanet de Charles, arbre de histoires1680",
+                          "url": "https://gw.geneanet.org/histoires1680?lang=fr&n=menerville&p=charles"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
-                  "nom": "Mère d'Annoncia",
-                  "inconnu": true
+                  "nom": "Autre parent d’Annoncia",
+                  "inconnu": true,
+                  "sexe": "?"
+                }
+              ],
+              "histoire": [
+                {
+                  "titre": "Un prénom du calendrier",
+                  "texte": "Annoncia naît un 25 mars, le jour de l’Annonciation. Son prénom vient très probablement de cette fête."
+                },
+                {
+                  "titre": "Un nom né en 1848",
+                  "piste": true,
+                  "texte": "Aux Abymes, le nom Ménerville a été donné le 20 septembre 1848 à Reine, une ancienne esclave de 54 ans, et à sa famille. Annoncia descend très probablement d’elle : il manque un seul acte pour le prouver.",
+                  "liens": [
+                    {
+                      "titre": "Voir l’acte de 1848",
+                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_001/FRAD971_1E36_001_101_087_C.jpg"
+                    }
+                  ]
                 }
               ]
             }

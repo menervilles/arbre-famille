@@ -26,11 +26,12 @@ Chaque personne contient ses `parents`, le père puis la mère. Seul `nom` est o
 |---|---|
 | `nom` | Prénoms puis NOM EN MAJUSCULES : la casse sert à séparer les deux |
 | `usage` | Prénom utilisé au quotidien, s'il n'est pas le premier : c'est lui qui s'affiche dans l'éventail |
-| `sexe` | `"M"` ou `"F"`, pour écrire « Né » ou « Née » |
+| `sexe` | `"M"` ou `"F"`, pour écrire « Né » ou « Née ». `"?"` si l'on ignore si c'est le père ou la mère |
 | `naissance`, `deces` | Texte libre : `"12/03/1850"`, `"1850"`, `"vers 1850"` |
 | `lieuNaissance`, `lieuDeces` | Texte libre. Sans lieu de naissance, la page affiche « lieu ? » |
 | `note` | Une courte précision : métier, mariage |
 | `sources` | Liste de `{ "type", "titre", "url" }`, affichée dans la fiche. Types : `acte`, `arbre`, `fichier`, `releve`, `memoire`, `avis`, `famille` |
+| `histoire` | Liste de `{ "titre", "texte", "liens": [{ "titre", "url" }] }`, affichée sous la fiche. Ajouter `"piste": true` si c'est une hypothèse |
 | `masque: true` | N'affiche que le nom. À mettre pour **toute personne vivante** |
 | `inconnu: true` | Case en pointillés « ? », ajoutée à « Ce qu'il reste à trouver » |
 | `hypothese` | `true`, ou un texte : case en pointillés, marquée comme à confirmer |

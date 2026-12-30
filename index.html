@@ -107,9 +107,13 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 .p:hover,.g button:hover{background:var(--sec);border-radius:24px}.p:active,.g button:active{border-radius:32px}
 .p i,.g i{flex:none;width:44px;height:44px;display:grid;place-items:center;font-style:normal;font-weight:750;border-radius:16px;background:var(--sec);color:var(--onsec);transition:border-radius .5s var(--spring)}.p:hover i,.g button:hover i{border-radius:22px;background:var(--pri);color:var(--onpri)}
 .p.u i,.g .u i{background:var(--ter);color:var(--onter);border-radius:22px}
-@media(max-width:860px){.fiche{grid-template-columns:minmax(0,1fr)}.id{gap:8px 16px}}
+#hist{grid-column:1/-1;order:1;background:var(--box);border-radius:36px;padding:clamp(18px,2.4vw,32px)}#hist[hidden]{display:none}#ht{font-size:clamp(24px,3vw,34px);margin:0 0 14px 6px}#hist>div{columns:2 380px;column-gap:12px}
+#hist article{break-inside:avoid;background:var(--bg);border-radius:24px;padding:18px 20px;margin-bottom:12px}#hist h4{margin:0 0 6px;font-size:19px;line-height:1.25;font-weight:700}#hist p{margin:0;font-size:16px;line-height:1.55;max-width:68ch}#hist .piste{background:var(--ter);color:var(--onter)}#hist em{display:inline-block;font-style:normal;font-size:13px;font-weight:700;padding:3px 9px;border-radius:9px;margin-bottom:8px;background:color-mix(in srgb,var(--onter) 16%,transparent)}
+#hist nav{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:6px}#hist a{color:inherit;font-weight:650;font-size:15px;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:40px}
+@media(max-width:860px){#hist{order:0}.fiche{grid-template-columns:minmax(0,1fr)}.id{gap:8px 16px}}
 </style>
 <main><section class="wrap fiche"><div class="id" aria-live="polite"><div class="av" aria-hidden="true"><svg viewBox="0 0 100 100"><path id="blob"/></svg><span id="ini"></span></div><div><p id="gen"></p><h2 id="nom"></h2><p id="info"></p></div><div id="path"></div><button id="back" hidden></button><div id="src"></div></div>
+<section id="hist" hidden aria-labelledby="ht"><h3 id="ht">Son histoire</h3><div></div></section>
 <div class="lien" id="lien"></div></section>
 <style>
 .gens,.quete{padding-bottom:48px}.gens h2,.quete h2{font-size:clamp(26px,3.4vw,40px);margin-bottom:18px}
@@ -213,19 +217,21 @@ function draw(mode='lit'){const root=DATA[fam],W=document.documentElement.client
 const card=(n,c='p')=>`<button class="${c}${n.u?' u':''}" data-id="${n.id}"><i>${ini(n)}</i><span><b>${esc(n.n)}</b>${us(n)}${n.i.map(esc).join('<br>')}</span></button>`;
 // Père ou mère : d'après le sexe, sinon d'après l'ordre des parents
 const femme=n=>n.o.sexe?n.o.sexe==='F':n.k&&n.k.p.indexOf(n)===1,pre=n=>miss(n)?'?':(n.g||parts(n)[0]).split(' ')[0];
-const de=x=>(/^[AEIOUYÉÈÊH]/i.test(x)?'d’':'de ')+x,lien=n=>(femme(n)?'mère ':'père ')+de(n.k.n===n.k.n&&n.k.d?pre(n.k):pre(DATA[fam]));
-const rang=n=>{const g=femme(n)?'mère':'père';return(n.d===2?'grand-'+g:n.d===3?'arrière-grand-'+g:'ancêtre à la '+gen(n.d))+' '+de(pre(DATA[fam]))};
+const de=x=>(/^[AEIOUYÉÈÊH]/i.test(x)?'d’':'de ')+x,quoi=n=>n.o.sexe==='?'?'parent':femme(n)?'mère':'père',lien=n=>quoi(n)+' '+de(n.k.n===n.k.n&&n.k.d?pre(n.k):pre(DATA[fam]));
+const rang=n=>{const g=quoi(n);return(n.d===2?'grand-'+g:n.d===3?'arrière-grand-'+g:'ancêtre à la '+gen(n.d))+' '+de(pre(DATA[fam]))};
 const maj=x=>x[0].toUpperCase()+x.slice(1);
 const teinte=n=>n.d<1?'var(--sun)':`color-mix(in oklab,var(--${n.d<2?(n.b?'c':'a'):'abcd'[n.b]}),#000 ${(n.d%2)*13}%)`;
 const TY={acte:'Acte',arbre:'Arbre',fichier:'Fichier',memoire:'Mémoire',avis:'Avis',releve:'Relevé',famille:'Famille'};
-function fiche(){const n=sel;const q=n.o.sources||[];$('src').innerHTML=q.length?`<h3>D’où vient l’information</h3><ul>${q.map(x=>`<li><em class="${esc(x.type)}">${TY[x.type]||'Source'}</em>${/^https?:/.test(x.url||'')?`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.titre)}</a>`:`<span>${esc(x.titre)}</span>`}</li>`).join('')}</ul>`:'';
+function fiche(){const n=sel,hs=n.o.masque?[]:n.o.histoire||[];$('hist').hidden=!hs.length;$('ht').textContent=miss(n)?'Ce que l’on sait':'Son histoire';
+ $('hist').lastElementChild.innerHTML=hs.map(x=>`<article class="${x.piste?'piste':''}">${x.piste?'<em>Piste, non prouvée</em>':''}<h4>${esc(x.titre)}</h4><p>${esc(x.texte)}</p>${x.liens?`<nav>${x.liens.filter(l=>/^https?:/.test(l.url)).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.titre)}</a>`).join('')}</nav>`:''}</article>`).join('');
+ const q=n.o.sources||[];$('src').innerHTML=q.length?`<h3>D’où vient l’information</h3><ul>${q.map(x=>`<li><em class="${esc(x.type)}">${TY[x.type]||'Source'}</em>${/^https?:/.test(x.url||'')?`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.titre)}</a>`:`<span>${esc(x.titre)}</span>`}</li>`).join('')}</ul>`:'';
  $('gen').textContent=n.d?maj(lien(n))+(n.d>1?', '+rang(n):''):'Point de départ';$('nom').textContent=n.n;$('ini').textContent=ini(n);$('blob').setAttribute('d',blob(n.d));
  $('info').innerHTML=us(n)+(n.i.map(esc).join('<br>')||(n.d?'Dates non affichées.':'Touchez un ancêtre pour voir sa fiche et sa lignée.'));
  const ch=[];for(let k=n.k;k;k=k.k)ch.unshift(k);
  $('path').innerHTML=ch.map(k=>`<button data-id="${k.id}">${esc(parts(k)[0])}</button><span>›</span>`).join('')+(n.d?`<span style="opacity:1">${esc(parts(n)[0]||n.n)}</span>`:'');
  $('back').hidden=!n.d;$('back').textContent='Revenir à '+DATA[fam].n;
  const fl=h=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${h?'M12 4 5 11h4.500v9h5v-9H19Z':'M12 20 5 13h4.500V4h5v9H19Z'}"/></svg>`,nb=(m,t,h)=>`<button class="${m.u?'u':''}" data-id="${m.id}">${fl(h)}<span><small>${t}</small>${miss(m)?'À trouver':esc(pre(m))}</span></button>`;
- $('nav').innerHTML=(n.k?nb(n.k,'Enfant',0):'')+(n.d?`<button class="ici" disabled><span><small>Vous êtes sur</small>${miss(n)?'À trouver':esc(pre(n))}</span></button>`:'')+n.p.map(p=>nb(p,femme(p)?'Mère':'Père',1)).join('');
+ $('nav').innerHTML=(n.k?nb(n.k,'Enfant',0):'')+(n.d?`<button class="ici" disabled><span><small>Vous êtes sur</small>${miss(n)?'À trouver':esc(pre(n))}</span></button>`:'')+n.p.map(p=>nb(p,maj(quoi(p)),1)).join('');
  $('lien').innerHTML=`<h3>${n.p.length>1?'Ses parents':n.p.length?'Son père':'Ses parents'}</h3>`+(n.p.length?`<div class="duo grp">${n.p.map(p=>card(p)).join('')}</div>`:'<p style="margin:0 0 18px">Pas encore retrouvés.</p>')+(n.k?`<h3>Son enfant dans la lignée</h3><div class="duo grp">${card(n.k)}</div>`:'')}
 function halt(){timers.forEach(clearTimeout);timers=[];$('cap').innerHTML='';$('wave').classList.remove('go');$('play').querySelector('span').textContent='Remonter le temps'}
 function pop(){for(const i of['nom','info','lien']){const e=$(i);e.classList.remove('in');void e.offsetWidth;e.classList.add('in')}}
@@ -319,7 +325,7 @@ function show(f){halt();box=null;T.k=0;T.libre=false;plies=new Set(all[f].filter
  document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));
  let h='';for(let d=1;d<=deep;d++)h+=`<div class="g"><h3>${gen(d)}</h3><div>${A.filter(n=>n.d===d&&!miss(n)).map(n=>`<button class="${n.u?'u':''}" data-id="${n.id}" data-up="1"><i>${ini(n)}</i><span><b>${esc(n.n)}</b>${us(n)}${n.i.map(esc).join('<br>')}</span></button>`).join('')}</div></div>`;
  $('gens').innerHTML=h;
- $('todo').innerHTML=A.filter(n=>n.u).map(n=>`<li><button class="p u" data-id="${n.id}" data-up="1"><i>${ini(n)}</i><span><b>${esc(n.n)}</b>${us(n)}${miss(n)?'Nom inconnu':'À confirmer par un acte'}</span></button></li>`).join('');
+ $('todo').innerHTML=A.filter(n=>n.u&&!(n.o.hypothese&&n.k.u)).map(n=>`<li><button class="p u" data-id="${n.id}" data-up="1"><i>${ini(n)}</i><span><b>${esc(n.n)}</b>${us(n)}${miss(n)?'Nom inconnu':'À confirmer par un acte'}</span></button></li>`).join('');
  $('notes').textContent=NOTES[f].replace('Cases en pointillés : à trouver ou non prouvé. ','');legend();draw('unfold');fiche();vue()}
 document.addEventListener('click',e=>{const f=e.target.closest('[data-f]'),b=e.target.closest('[data-id]');if(e.target.closest('[data-fiche]')){$('nom').closest('section').scrollIntoView({behavior:'smooth',block:'start'});return}
  const v=e.target.closest('[data-v]'),t=e.target.closest('[data-p]'),k=e.target.closest('[data-k]');
