@@ -3623,7 +3623,7 @@
     }
   },
   "stephane": {
-    "notes": "Les générations anciennes de La Désirade viennent des travaux du généalogiste David Quénéhervé, qui a dépouillé les registres de l’île. Un ancêtre présent dans plusieurs branches n’est développé qu’une fois. La plupart sont confirmées par les registres de l’époque : « Acte » quand l’image a été lue, « Relevé » quand c’est l’index de Geneanet.",
+    "notes": "Les générations anciennes de La Désirade viennent des travaux du généalogiste David Quénéhervé, qui a dépouillé les registres de l’île. Un ancêtre présent dans plusieurs branches n’est développé qu’une fois. La plupart sont confirmées par les registres de l’époque : « Acte » quand l’image a été lue, « Relevé » quand c’est l’index de Geneanet. Les familles des Saintes, de Trois-Rivières et de Capesterre sont suivies jusqu’aux recensements de 1664 et 1671.",
     "arbre": {
       "nom": "Stéphane M.",
       "masque": true,
@@ -4436,6 +4436,32 @@
                                               "titre": "Étude sur Bernard Saint-Auret",
                                               "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
                                             }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "nom": "Jean SAINT-AURET",
+                                              "sexe": "M",
+                                              "hypothese": "filiation probable, non prouvée",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Jeanne MORA",
+                                              "sexe": "F",
+                                              "hypothese": "filiation probable, non prouvée",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            }
                                           ]
                                         },
                                         {
@@ -4510,9 +4536,176 @@
                                           "sexe": "M",
                                           "sources": [
                                             {
+                                              "type": "acte",
+                                              "titre": "Mariage Foy et L’Eau, 13 novembre 1710, Terre-de-Bas",
+                                              "url": "https://www.geneanet.org/registres/view/360738/2"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Arbre Geneanet de m658",
+                                              "url": "https://gw.geneanet.org/m658?lang=fr&n=foy&p=etienne"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ],
+                                          "naissance": "11/09/1687",
+                                          "lieuNaissance": "Terre-de-Bas",
+                                          "deces": "28/03/1751",
+                                          "lieuDeces": "Terre-de-Haut",
+                                          "note": "habitant de Terre-de-Haut, marié le 13 novembre 1710",
+                                          "histoire": [
+                                            {
+                                              "titre": "Une croix en guise de signature",
+                                              "texte": "Etienne épouse Marguerite L’Eau à Terre-de-Bas le 13 novembre 1710. Le prêtre note que les mariés ne savent pas signer : ils tracent chacun leur marque sur le registre.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Mariage de 1710",
+                                                  "url": "https://www.geneanet.org/registres/view/360738/2"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "nom": "Jean FOY",
+                                              "sexe": "M",
+                                              "naissance": "vers 1650",
+                                              "note": "scieur de long, puis habitant des Saintes. Un arbre le dit né à Caudéran, près de Bordeaux.",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Foy et L’Eau, 13 novembre 1710, Terre-de-Bas",
+                                                  "url": "https://www.geneanet.org/registres/view/360738/2"
+                                                },
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                },
+                                                {
+                                                  "type": "etude",
+                                                  "titre": "La famille Lemire des Saintes (GHC, 2015)",
+                                                  "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+                                                },
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre Geneanet de m658",
+                                                  "url": "https://gw.geneanet.org/m658?lang=fr&n=foy&p=jean"
+                                                }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "Arrivé comme ouvrier",
+                                                  "texte": "En 1671, un « Jean Fouet », scieur de long, est recensé à Trois-Rivières. Il n’a ni terre ni famille : il travaille pour un autre habitant. C’est très probablement lui, car il épouse une fille du même quartier, Cécile Jousseaume. En 1684, le couple vit aux Saintes, où naît leur fille Cécile.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Recensement de 1671",
+                                                      "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                    },
+                                                    {
+                                                      "titre": "La famille Lemire (GHC)",
+                                                      "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Marie Cécile JOUSSEAUME",
+                                              "sexe": "F",
+                                              "naissance": "vers 1660",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Foy et L’Eau, 13 novembre 1710, Terre-de-Bas",
+                                                  "url": "https://www.geneanet.org/registres/view/360738/2"
+                                                },
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Recensement de la Guadeloupe, 1664 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                },
+                                                {
+                                                  "type": "etude",
+                                                  "titre": "La famille Lemire des Saintes (GHC, 2015)",
+                                                  "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+                                                },
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre Geneanet de m658",
+                                                  "url": "https://gw.geneanet.org/m658?lang=fr&n=jousseaume&p=marie+cecile"
+                                                }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "Quatre ans au premier recensement",
+                                                  "texte": "En 1664, on compte pour la première fois les habitants de la Guadeloupe, pour savoir qui doit payer l’impôt. À Trois-Rivières, l’employé inscrit Estienne Jousseaume, sa femme Jeanne, leur fils Jean, 2 ans, et leur fille « Cécille », 4 ans.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Recensement de 1664",
+                                                      "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                    }
+                                                  ]
+                                                }
+                                              ],
+                                              "parents": [
+                                                {
+                                                  "nom": "Etienne JOUSSEAUME",
+                                                  "sexe": "M",
+                                                  "naissance": "vers 1629",
+                                                  "note": "habitant de Trois-Rivières",
+                                                  "sources": [
+                                                    {
+                                                      "type": "releve",
+                                                      "titre": "Recensement de la Guadeloupe, 1664 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                      "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                    },
+                                                    {
+                                                      "type": "releve",
+                                                      "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                      "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                    },
+                                                    {
+                                                      "type": "arbre",
+                                                      "titre": "Arbre Geneanet de m658",
+                                                      "url": "https://gw.geneanet.org/m658?lang=fr&n=jousseaume&p=etienne"
+                                                    }
+                                                  ],
+                                                  "histoire": [
+                                                    {
+                                                      "titre": "Une vache, quatre armes et une esclave",
+                                                      "texte": "En 1671, Etienne vit à Trois-Rivières avec Jeanne et leurs deux enfants. Le recensement compte ses biens : une vache, deux fusils, un mousqueton, une épée. Il compte aussi, dans la même liste, une femme esclave, sans donner son nom.",
+                                                      "liens": [
+                                                        {
+                                                          "titre": "Recensement de 1671",
+                                                          "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "nom": "Jeanne POULLIN",
+                                                  "sexe": "F",
+                                                  "naissance": "vers 1632",
+                                                  "note": "Aucun lien connu avec les Poullin de La Désirade, venus de Bretagne au siècle suivant.",
+                                                  "sources": [
+                                                    {
+                                                      "type": "releve",
+                                                      "titre": "Recensement de la Guadeloupe, 1664 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                      "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                    },
+                                                    {
+                                                      "type": "releve",
+                                                      "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                      "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
                                             }
                                           ]
                                         },
@@ -4522,9 +4715,127 @@
                                           "sexe": "F",
                                           "sources": [
                                             {
+                                              "type": "acte",
+                                              "titre": "Mariage Foy et L’Eau, 13 novembre 1710, Terre-de-Bas",
+                                              "url": "https://www.geneanet.org/registres/view/360738/2"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Arbre Geneanet de m658",
+                                              "url": "https://gw.geneanet.org/m658?lang=fr&n=l%27eau&p=marguerite"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ],
+                                          "naissance": "1694",
+                                          "deces": "02/1756",
+                                          "lieuDeces": "Terre-de-Haut",
+                                          "note": "mariée le 13 novembre 1710",
+                                          "parents": [
+                                            {
+                                              "nom": "Jean L’EAU",
+                                              "sexe": "M",
+                                              "note": "né en Périgord, habitant de Terre-de-Haut",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Foy et L’Eau, 13 novembre 1710, Terre-de-Bas",
+                                                  "url": "https://www.geneanet.org/registres/view/360738/2"
+                                                },
+                                                {
+                                                  "type": "etude",
+                                                  "titre": "La famille Lemire des Saintes (GHC, 2015)",
+                                                  "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+                                                }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "Une pointe à son nom",
+                                                  "texte": "Jean vient du Périgord et s’installe à Terre-de-Haut, aux Saintes, vers 1690. D’après la revue GHC, une pointe de l’île porte encore son nom.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "La famille Lemire (GHC)",
+                                                      "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Jeanne LEMIRE",
+                                              "sexe": "F",
+                                              "naissance": "vers 1676",
+                                              "lieuNaissance": "Les Saintes",
+                                              "note": "morte peut-être le 12 mai 1760 à Terre-de-Haut",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Foy et L’Eau, 13 novembre 1710, Terre-de-Bas",
+                                                  "url": "https://www.geneanet.org/registres/view/360738/2"
+                                                },
+                                                {
+                                                  "type": "etude",
+                                                  "titre": "La famille Lemire des Saintes (GHC, 2015)",
+                                                  "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+                                                }
+                                              ],
+                                              "parents": [
+                                                {
+                                                  "nom": "François LEMIRE",
+                                                  "sexe": "M",
+                                                  "deces": "27/06/1684",
+                                                  "lieuDeces": "Trois-Rivières",
+                                                  "note": "habitant de Terre-de-Haut, marié vers 1671",
+                                                  "sources": [
+                                                    {
+                                                      "type": "etude",
+                                                      "titre": "La famille Lemire des Saintes (GHC, 2015)",
+                                                      "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+                                                    },
+                                                    {
+                                                      "type": "releve",
+                                                      "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                      "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                    }
+                                                  ],
+                                                  "histoire": [
+                                                    {
+                                                      "titre": "Parmi les premiers habitants des Saintes",
+                                                      "texte": "En 1671, le recensement ne trouve que quelques familles aux Saintes. François et sa femme Anne Hébert en font partie, avec un petit garçon. Quand il meurt en 1684, il est enterré à Trois-Rivières, de l’autre côté du canal.",
+                                                      "liens": [
+                                                        {
+                                                          "titre": "Recensement de 1671",
+                                                          "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                        },
+                                                        {
+                                                          "titre": "La famille Lemire (GHC)",
+                                                          "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "nom": "Anne HEBERT",
+                                                  "sexe": "F",
+                                                  "note": "remariée en 1687 avec Jean Baptiste Tessier, dit Le Parisien",
+                                                  "sources": [
+                                                    {
+                                                      "type": "etude",
+                                                      "titre": "La famille Lemire des Saintes (GHC, 2015)",
+                                                      "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+                                                    },
+                                                    {
+                                                      "type": "releve",
+                                                      "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                      "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
                                             }
                                           ]
                                         }
@@ -4691,6 +5002,30 @@
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "nom": "Jean DUFLEAU",
+                                              "sexe": "M",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Renée DAVID",
+                                              "sexe": "F",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            }
                                           ]
                                         },
                                         {
@@ -4819,6 +5154,30 @@
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "nom": "Jean FAUCHON",
+                                              "sexe": "M",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Marie Magdelaine GAULIN",
+                                              "sexe": "F",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
                                             }
                                           ]
                                         }
@@ -5024,7 +5383,7 @@
                                           "id": "ricouP",
                                           "nom": "Pierre RICOU",
                                           "sexe": "M",
-                                          "naissance": "vers 1667",
+                                          "naissance": "01/05/1668",
                                           "lieuNaissance": "Angers",
                                           "deces": "22/12/1713",
                                           "lieuDeces": "Angers",
@@ -5052,6 +5411,46 @@
                                               "titre": "Étude sur les Ricou",
                                               "url": "https://famillesdeladesirade.over-blog.com/2015/10/origine-des-ricou-en-metropole.html"
                                             }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "nom": "Pierre RICOU",
+                                              "sexe": "M",
+                                              "note": "batelier à Angers",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "Batelier sur la Maine",
+                                                  "texte": "Pierre est « compagnon batelier » : il travaille sur les bateaux de rivière, à Angers. Son fils et son petit-fils seront tonneliers, un métier lié au même commerce.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Arbre de D. Quénéhervé",
+                                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Marie GIRARD",
+                                              "sexe": "F",
+                                              "naissance": "vers 1650",
+                                              "deces": "1697",
+                                              "lieuDeces": "Angers",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            }
                                           ]
                                         },
                                         {
@@ -5065,6 +5464,57 @@
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "nom": "Jean CRASNIER",
+                                              "sexe": "M",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Magdelaine CONSTANTIN",
+                                              "sexe": "F",
+                                              "naissance": "1641",
+                                              "lieuNaissance": "Angers",
+                                              "deces": "1687",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "parents": [
+                                                {
+                                                  "nom": "Charles CONSTANTIN",
+                                                  "sexe": "M",
+                                                  "sources": [
+                                                    {
+                                                      "type": "arbre",
+                                                      "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "nom": "Magdelaine HUCHET",
+                                                  "sexe": "F",
+                                                  "sources": [
+                                                    {
+                                                      "type": "arbre",
+                                                      "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
                                             }
                                           ]
                                         }
@@ -5102,6 +5552,31 @@
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "id": "robineauJ1",
+                                              "nom": "Jacques ROBINEAU",
+                                              "sexe": "M",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Marie TOURNERY",
+                                              "sexe": "F",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            }
                                           ]
                                         },
                                         {
@@ -5116,6 +5591,30 @@
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "nom": "Pierre TRIGORY",
+                                              "sexe": "M",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Louise MESQUIN",
+                                              "sexe": "F",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
                                             }
                                           ]
                                         }
@@ -5193,6 +5692,63 @@
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "nom": "Jacques FORTIN",
+                                              "sexe": "M",
+                                              "naissance": "vers 1624",
+                                              "note": "habitant de Capesterre",
+                                              "sources": [
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Recensement de la Guadeloupe, 1664 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                },
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                },
+                                                {
+                                                  "type": "etude",
+                                                  "titre": "Le protestant Jean Melse et sa descendance (GHC, 2022)",
+                                                  "url": "https://www.ghcaraibe.org/articles/2022-art22.pdf"
+                                                }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "Dix enfants à Capesterre",
+                                                  "texte": "En 1664, Jacques a 40 ans et trois fils : Jacques, Hyacinthe et Jean. En 1671, lui et Marie Colin ont dix enfants à la maison, six garçons et quatre filles. Ils ont aussi des chevaux, cinq bœufs et neuf esclaves, dont quatre femmes et deux enfants.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Recensement de 1664",
+                                                      "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                    },
+                                                    {
+                                                      "titre": "Recensement de 1671",
+                                                      "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Marie COLIN",
+                                              "sexe": "F",
+                                              "sources": [
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                },
+                                                {
+                                                  "type": "etude",
+                                                  "titre": "Le protestant Jean Melse et sa descendance (GHC, 2022)",
+                                                  "url": "https://www.ghcaraibe.org/articles/2022-art22.pdf"
+                                                }
+                                              ]
+                                            }
                                           ]
                                         },
                                         {
@@ -5209,6 +5765,63 @@
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "nom": "Jean BOURGEOIS",
+                                              "sexe": "M",
+                                              "note": "habitant de Capesterre",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                },
+                                                {
+                                                  "type": "etude",
+                                                  "titre": "Les Caniquit, du Brésil à la Guadeloupe (GHC, 2019)",
+                                                  "url": "http://www.ghcaraibe.org/articles/2019-art08.pdf"
+                                                },
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Marguerite RODRIGUEZ",
+                                              "sexe": "F",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                },
+                                                {
+                                                  "type": "etude",
+                                                  "titre": "Les Caniquit, du Brésil à la Guadeloupe (GHC, 2019)",
+                                                  "url": "http://www.ghcaraibe.org/articles/2019-art08.pdf"
+                                                }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "Une famille venue du Brésil ?",
+                                                  "texte": "En 1654, les Portugais chassent les Hollandais du Brésil. Plusieurs familles se réfugient à Capesterre, comme les Caniquit. Or une fille de Jean et Marguerite épouse un Caniquit en 1676. Et Rodriguez est un nom espagnol ou portugais. Marguerite venait peut-être du Brésil, elle aussi, mais aucun acte ne le dit.",
+                                                  "piste": true,
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Les Caniquit (GHC)",
+                                                      "url": "http://www.ghcaraibe.org/articles/2019-art08.pdf"
+                                                    },
+                                                    {
+                                                      "titre": "Jean Melse et sa femme Rodrigues (GHC)",
+                                                      "url": "https://www.ghcaraibe.org/articles/2022-art22.pdf"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
                                             }
                                           ]
                                         }
@@ -5975,9 +6588,28 @@
                                               "url": "https://www.geneanet.org/registres/view/363840/12"
                                             }
                                           ]
+                                        },
+                                        {
+                                          "titre": "Premier marguillier de l’île",
+                                          "texte": "À sa mort, en mai 1756, le curé le décrit comme « ancien capitaine de milice et premier marguillier de cette église ». Le marguillier gère les biens de la paroisse. Celle de La Désirade vient d’être créée, deux ans plus tôt.",
+                                          "liens": [
+                                            {
+                                              "titre": "Inhumation de 1756",
+                                              "url": "https://www.geneanet.org/registres/view/362229/4"
+                                            },
+                                            {
+                                              "titre": "La paroisse de La Désirade (GHC)",
+                                              "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+                                            }
+                                          ]
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Inhumation de Louis Robin, 13 mai 1756, La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/362229/4"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Mariage Robin et Seveaux, 4 octobre 1750, Saint-François",
@@ -5992,6 +6624,142 @@
                                           "type": "arbre",
                                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                        }
+                                      ],
+                                      "note": "capitaine de milice, premier marguillier de La Désirade",
+                                      "parents": [
+                                        {
+                                          "nom": "Michel ROBIN",
+                                          "sexe": "M",
+                                          "naissance": "vers 1634",
+                                          "deces": "26/08/1734",
+                                          "lieuDeces": "Trois-Rivières",
+                                          "note": "habitant de Vieux-Fort dès 1671",
+                                          "hypothese": "lien avec Louis donné par un arbre, acte à trouver",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Inhumation de Michel Robin, 26 août 1734, Trois-Rivières",
+                                              "url": "https://www.geneanet.org/registres/view/361545/2"
+                                            },
+                                            {
+                                              "type": "etude",
+                                              "titre": "La famille Léchelle (GHC n° 70, page 1323)",
+                                              "url": "https://www.ghcaraibe.org/bul/ghc070/p1323.html"
+                                            },
+                                            {
+                                              "type": "releve",
+                                              "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                              "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Arbre Geneanet de m658",
+                                              "url": "https://gw.geneanet.org/m658?lang=fr&n=robin&p=michel&oc=3"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Plus de cent ans",
+                                              "texte": "Michel est enterré dans l’église de Trois-Rivières en août 1734. Le curé note qu’il a « plus de cent ans » et qu’il a reçu les sacrements « avec une grande présence d’esprit ». L’âge est peut-être arrondi, mais il vivait déjà à Vieux-Fort en 1671, avec un mousqueton pour tout bien déclaré.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Inhumation de 1734",
+                                                  "url": "https://www.geneanet.org/registres/view/361545/2"
+                                                },
+                                                {
+                                                  "titre": "Recensement de 1671",
+                                                  "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Anne LÉCHELLE",
+                                          "sexe": "F",
+                                          "naissance": "vers 1663",
+                                          "lieuNaissance": "Vieux-Fort",
+                                          "deces": "16/09/1757",
+                                          "lieuDeces": "Trois-Rivières",
+                                          "hypothese": "lien avec Louis donné par un arbre, acte à trouver",
+                                          "sources": [
+                                            {
+                                              "type": "releve",
+                                              "titre": "Recensement de la Guadeloupe, 1664 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                              "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                            },
+                                            {
+                                              "type": "etude",
+                                              "titre": "La famille Léchelle (GHC n° 70, page 1323)",
+                                              "url": "https://www.ghcaraibe.org/bul/ghc070/p1323.html"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Arbre Geneanet de m658",
+                                              "url": "https://gw.geneanet.org/m658?lang=fr&n=lechelle&p=anne"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Une des deux jumelles",
+                                              "texte": "En 1664, l’employé du recensement inscrit deux bébés d’un an à Vieux-Fort : Catherine, « fille besonne », et Anne, « sa sœur aussi besonne ». Besonne veut dire jumelle. Anne épouse Michel Robin vers 1678 et a au moins dix enfants. D’après un arbre, elle meurt à 94 ans.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Recensement de 1664",
+                                                  "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                },
+                                                {
+                                                  "titre": "La famille Léchelle (GHC)",
+                                                  "url": "https://www.ghcaraibe.org/bul/ghc070/p1323.html"
+                                                },
+                                                {
+                                                  "titre": "Arbre de m658",
+                                                  "url": "https://gw.geneanet.org/m658?lang=fr&n=lechelle&p=anne"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "nom": "Pierre LÉCHELLE",
+                                              "sexe": "M",
+                                              "naissance": "vers 1626",
+                                              "note": "habitant de Vieux-Fort, mort avant 1671",
+                                              "hypothese": "lien avec Louis donné par un arbre, acte à trouver",
+                                              "sources": [
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Recensement de la Guadeloupe, 1664 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                },
+                                                {
+                                                  "type": "etude",
+                                                  "titre": "La famille Léchelle (GHC n° 70, page 1323)",
+                                                  "url": "https://www.ghcaraibe.org/bul/ghc070/p1323.html"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Perrine MOUSUT",
+                                              "sexe": "F",
+                                              "naissance": "vers 1634",
+                                              "note": "veuve avant 1671, remariée avec Guillaume Pochon, dit l’Oranger",
+                                              "hypothese": "lien avec Louis donné par un arbre, acte à trouver",
+                                              "sources": [
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Recensement de la Guadeloupe, 1664 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                },
+                                                {
+                                                  "type": "etude",
+                                                  "titre": "La famille Léchelle (GHC n° 70, page 1323)",
+                                                  "url": "https://www.ghcaraibe.org/bul/ghc070/p1323.html"
+                                                }
+                                              ]
+                                            }
+                                          ]
                                         }
                                       ]
                                     },
@@ -6004,6 +6772,11 @@
                                       "sources": [
                                         {
                                           "type": "acte",
+                                          "titre": "Inhumation de Marie Millard, 21 février 1763, La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/361871/4"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Mariage Robin et Seveaux, 4 octobre 1750, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/363840/12"
                                         },
@@ -6016,6 +6789,192 @@
                                           "type": "arbre",
                                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Jean MILLARD",
+                                          "sexe": "M",
+                                          "naissance": "vers 1659",
+                                          "lieuNaissance": "Trois-Rivières",
+                                          "deces": "02/03/1728",
+                                          "lieuDeces": "Trois-Rivières",
+                                          "note": "marié le 8 avril 1687, installé à Terre-de-Haut vers 1702",
+                                          "hypothese": "lien donné par un arbre, acte à trouver",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage Millard et Renou, 8 avril 1687, Trois-Rivières",
+                                              "url": "https://www.geneanet.org/registres/view/360323/1"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage Millard et Renou, suite de l’acte avec les signatures",
+                                              "url": "https://www.geneanet.org/registres/view/360323/2"
+                                            },
+                                            {
+                                              "type": "releve",
+                                              "titre": "Recensement de la Guadeloupe, 1664 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                              "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Arbre Geneanet de m658",
+                                              "url": "https://gw.geneanet.org/m658?lang=fr&n=millard&p=jean"
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "nom": "Léger MILLARD",
+                                              "sexe": "M",
+                                              "naissance": "vers 1606",
+                                              "note": "dit Champagne, habitant sucrier à Trois-Rivières",
+                                              "hypothese": "lien donné par un arbre, acte à trouver",
+                                              "sources": [
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Recensement de la Guadeloupe, 1664 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                },
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                },
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Cadastre de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671terrier.html"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Millard et Renou, 8 avril 1687, Trois-Rivières",
+                                                  "url": "https://www.geneanet.org/registres/view/360323/1"
+                                                }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "Un moulin et une sucrerie",
+                                                  "texte": "On l’appelle « Champagne », du nom de sa région d’origine. En 1671, sa terre de Trois-Rivières a un moulin, une sucrerie, une case pour la famille et « plusieurs petites cases ». Elle donne environ 2 500 livres de sucre par an.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Cadastre de 1671",
+                                                      "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671terrier.html"
+                                                    },
+                                                    {
+                                                      "titre": "Recensement de 1664",
+                                                      "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "titre": "Ceux qui travaillaient pour lui",
+                                                  "texte": "À Trois-Rivières, le recensement de 1664 donne les prénoms des esclaves de Léger : Antoine, Simon, Nicolas, Marie, Victor, Louise, Suzanne, et des enfants de 5 à 11 ans, Nicolas, Antoine, Geoffroy, Thomas et Grasse. Sept ans plus tard, ils sont plus de vingt sur l’habitation, mais la liste ne donne plus aucun nom.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Recensement de 1664",
+                                                      "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                    },
+                                                    {
+                                                      "titre": "Recensement de 1671",
+                                                      "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Marguerite ROMAIN",
+                                              "sexe": "F",
+                                              "naissance": "vers 1630",
+                                              "hypothese": "lien donné par un arbre, acte à trouver",
+                                              "sources": [
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Recensement de la Guadeloupe, 1664 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                },
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Millard et Renou, 8 avril 1687, Trois-Rivières",
+                                                  "url": "https://www.geneanet.org/registres/view/360323/1"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Gertrude RENOU LA TOUR",
+                                          "sexe": "F",
+                                          "note": "native de la Guadeloupe, mariée le 8 avril 1687",
+                                          "hypothese": "lien donné par un arbre, acte à trouver",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage Millard et Renou, 8 avril 1687, Trois-Rivières",
+                                              "url": "https://www.geneanet.org/registres/view/360323/1"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage Millard et Renou, suite de l’acte avec les signatures",
+                                              "url": "https://www.geneanet.org/registres/view/360323/2"
+                                            },
+                                            {
+                                              "type": "etude",
+                                              "titre": "La famille Lemire des Saintes (GHC, 2015)",
+                                              "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Une famille qui sait écrire",
+                                              "texte": "Au mariage de 1687, toute la noce est nommée au bas de l’acte : Gertrude, son mari, leurs mères, les Millard et plusieurs Renou. C’est rare pour l’époque, surtout pour les femmes.",
+                                              "liens": [
+                                                {
+                                                  "titre": "L’acte et ses signataires",
+                                                  "url": "https://www.geneanet.org/registres/view/360323/2"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "nom": "Jacques RENOU",
+                                              "sexe": "M",
+                                              "naissance": "vers 1619",
+                                              "note": "dit La Tour. En 1664, il est recensé à 45 ans avec une première femme, Marie Petit.",
+                                              "hypothese": "lien donné par un arbre, acte à trouver",
+                                              "sources": [
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Recensement de la Guadeloupe, 1664 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Millard et Renou, 8 avril 1687, Trois-Rivières",
+                                                  "url": "https://www.geneanet.org/registres/view/360323/1"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Marie PERRONNET",
+                                              "sexe": "F",
+                                              "hypothese": "lien donné par un arbre, acte à trouver",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Millard et Renou, suite de l’acte avec les signatures",
+                                                  "url": "https://www.geneanet.org/registres/view/360323/2"
+                                                }
+                                              ]
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
@@ -6454,6 +7413,27 @@
                                               "type": "arbre",
                                               "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "nom": "Père de Jacques",
+                                              "sexe": "M",
+                                              "inconnu": true
+                                            },
+                                            {
+                                              "nom": "Elisabeth NORMANDIE",
+                                              "sexe": "F",
+                                              "naissance": "vers 1654",
+                                              "deces": "1740",
+                                              "lieuDeces": "Saint-François",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
                                             }
                                           ]
                                         },
@@ -7624,7 +8604,109 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
-                                          "suite": true
+                                          "parents": [
+                                            {
+                                              "nom": "Bernard BERNARD",
+                                              "sexe": "M",
+                                              "naissance": "vers 1665",
+                                              "note": "marié en 1690",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "parents": [
+                                                {
+                                                  "nom": "Arnaud BERNARD",
+                                                  "sexe": "M",
+                                                  "naissance": "1621",
+                                                  "lieuNaissance": "Beautiran",
+                                                  "deces": "1678",
+                                                  "lieuDeces": "Beautiran",
+                                                  "sources": [
+                                                    {
+                                                      "type": "arbre",
+                                                      "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                    }
+                                                  ],
+                                                  "parents": [
+                                                    {
+                                                      "id": "bernP0",
+                                                      "nom": "Pierre BERNARD",
+                                                      "sexe": "M",
+                                                      "sources": [
+                                                        {
+                                                          "type": "arbre",
+                                                          "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "nom": "Bernique REYNAUD",
+                                                      "sexe": "F",
+                                                      "sources": [
+                                                        {
+                                                          "type": "arbre",
+                                                          "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "nom": "Catherine COUSSEILLAN",
+                                                  "sexe": "F",
+                                                  "sources": [
+                                                    {
+                                                      "type": "arbre",
+                                                      "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Marie GRÉGOIRE",
+                                              "sexe": "F",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "parents": [
+                                                {
+                                                  "nom": "Pierre GRÉGOIRE",
+                                                  "sexe": "M",
+                                                  "sources": [
+                                                    {
+                                                      "type": "arbre",
+                                                      "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "nom": "Catherine TRAMASSET",
+                                                  "sexe": "F",
+                                                  "sources": [
+                                                    {
+                                                      "type": "arbre",
+                                                      "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
                                         },
                                         {
                                           "id": "savicq",
@@ -7652,8 +8734,37 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
-                                          "suite": true,
-                                          "note": "mariée le 8 février 1716, prénommée Jeanne dans cet acte"
+                                          "note": "mariée le 8 février 1716, prénommée Jeanne dans cet acte",
+                                          "parents": [
+                                            {
+                                              "nom": "François SAVICQ",
+                                              "sexe": "M",
+                                              "naissance": "vers 1669",
+                                              "deces": "1729",
+                                              "lieuDeces": "Beautiran",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Françoise GUEIRIN",
+                                              "sexe": "F",
+                                              "naissance": "vers 1663",
+                                              "deces": "1723",
+                                              "lieuDeces": "Beautiran",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            }
+                                          ]
                                         }
                                       ]
                                     },
@@ -7703,7 +8814,30 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
-                                          "suite": true
+                                          "parents": [
+                                            {
+                                              "nom": "François DESAMIS",
+                                              "sexe": "M",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Marie MORNAIT",
+                                              "sexe": "F",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            }
+                                          ]
                                         },
                                         {
                                           "id": "robinMag",
@@ -7721,7 +8855,14 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
-                                          "suite": true
+                                          "parents": [
+                                            {
+                                              "voir": "robinL"
+                                            },
+                                            {
+                                              "voir": "millard"
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
@@ -8115,7 +9256,6 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
-                                          "suite": true,
                                           "histoire": [
                                             {
                                               "titre": "Une enfant reconnue au mariage",
@@ -8124,6 +9264,33 @@
                                                 {
                                                   "titre": "Relevé de 1738",
                                                   "url": "https://www.geneanet.org/registres/view/360792/3"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "nom": "Henry GAUDER",
+                                              "sexe": "M",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Rose TOQUINY",
+                                              "sexe": "F",
+                                              "naissance": "vers 1681",
+                                              "deces": "31/03/1741",
+                                              "lieuDeces": "Trois-Rivières",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
                                               ]
                                             }
@@ -8149,7 +9316,14 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
-                                          "suite": true
+                                          "parents": [
+                                            {
+                                              "voir": "robinL"
+                                            },
+                                            {
+                                              "voir": "millard"
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
@@ -9066,7 +10240,24 @@
                                               "url": "https://famillesdeladesirade.over-blog.com/2015/10/louis-poullin-1702-1789.html"
                                             }
                                           ],
-                                          "suite": true
+                                          "parents": [
+                                            {
+                                              "nom": "Jean POULLIN",
+                                              "sexe": "M",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Mère de François",
+                                              "sexe": "F",
+                                              "inconnu": true
+                                            }
+                                          ]
                                         },
                                         {
                                           "id": "requin",
@@ -9085,7 +10276,32 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
-                                          "suite": true
+                                          "parents": [
+                                            {
+                                              "nom": "Grégoire REQUIN",
+                                              "sexe": "M",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Jeanne TIPHON",
+                                              "sexe": "F",
+                                              "deces": "23/02/1697",
+                                              "lieuDeces": "Assérac",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            }
+                                          ]
                                         }
                                       ]
                                     },
@@ -9238,7 +10454,89 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
-                                          "suite": true
+                                          "parents": [
+                                            {
+                                              "nom": "Charles DEVARIEUX",
+                                              "sexe": "M",
+                                              "naissance": "1667",
+                                              "lieuNaissance": "Capesterre-Belle-Eau",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "parents": [
+                                                {
+                                                  "nom": "Etienne DEVARIEUX",
+                                                  "sexe": "M",
+                                                  "naissance": "vers 1619",
+                                                  "note": "habitant de Capesterre",
+                                                  "sources": [
+                                                    {
+                                                      "type": "releve",
+                                                      "titre": "Recensement de la Guadeloupe, 1664 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                      "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                    },
+                                                    {
+                                                      "type": "releve",
+                                                      "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                      "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                    },
+                                                    {
+                                                      "type": "arbre",
+                                                      "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                    }
+                                                  ],
+                                                  "histoire": [
+                                                    {
+                                                      "titre": "« Estienne des Vaxtieux »",
+                                                      "texte": "Etienne est le plus ancien Devarieux connu de l’arbre. En 1664, il a 45 ans et vit à Capesterre avec Guillaume, 3 ans. L’employé écrit son nom comme il l’entend : « des Vaxtieux ». En 1671, il est là avec sa femme Magdelaine, un garçon et une fille. Il a une jument, deux vaches, deux veaux, et trois esclaves dont les noms ne sont pas donnés.",
+                                                      "liens": [
+                                                        {
+                                                          "titre": "Recensement de 1664",
+                                                          "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                        },
+                                                        {
+                                                          "titre": "Recensement de 1671",
+                                                          "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "nom": "Magdelaine LANGLOIS",
+                                                  "sexe": "F",
+                                                  "sources": [
+                                                    {
+                                                      "type": "releve",
+                                                      "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                      "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
+                                                    },
+                                                    {
+                                                      "type": "arbre",
+                                                      "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Jeanne LEGROS",
+                                              "sexe": "F",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            }
+                                          ]
                                         },
                                         {
                                           "id": "desbonnes",
@@ -9349,7 +10647,30 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
-                                          "suite": true
+                                          "parents": [
+                                            {
+                                              "nom": "Thomas REVESTRE",
+                                              "sexe": "M",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Marguerite HULLIN",
+                                              "sexe": "F",
+                                              "sources": [
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ]
+                                            }
+                                          ]
                                         },
                                         {
                                           "id": "rousselA",
@@ -9375,7 +10696,14 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
-                                          "suite": true
+                                          "parents": [
+                                            {
+                                              "voir": "rousselJ"
+                                            },
+                                            {
+                                              "voir": "copieux"
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
