@@ -31,7 +31,9 @@ Chaque personne contient ses `parents`, le père puis la mère. Seul `nom` est o
 | `lieuNaissance`, `lieuDeces` | Texte libre. Sans lieu de naissance, la page affiche « lieu ? » |
 | `note` | Une courte précision : métier, mariage |
 | `sources` | Liste de `{ "type", "titre", "url" }`, affichée dans la fiche. Types : `acte`, `arbre`, `fichier`, `releve`, `memoire`, `avis`, `famille`, `registre`, `etude` |
-| `histoire` | Liste de `{ "titre", "texte", "liens": [{ "titre", "url" }] }`, affichée sous la fiche. Ajouter `"piste": true` si c'est une hypothèse |
+| `histoire` | Liste de `{ "titre", "texte", "liens": [{ "titre", "url" }] }`, affichée sous la fiche. Ajouter `"piste": true` si c'est une hypothèse. L'étoile s'affiche toute seule : vide pour une histoire, pleine à partir de deux |
+| `id` et `voir` | Un ancêtre présent dans plusieurs branches est écrit une seule fois, avec un `id`. Ailleurs, `{ "voir": "cet-id" }` suffit |
+| `suite: true` | Ses parents sont connus de la source, mais pas affichés (9 générations au maximum) |
 | `masque: true` | N'affiche que le nom. À mettre pour **toute personne vivante** |
 | `inconnu: true` | Case en pointillés « ? », ajoutée à « Ce qu'il reste à trouver » |
 | `hypothese` | `true`, ou un texte : case en pointillés, marquée comme à confirmer |

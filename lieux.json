@@ -1,4 +1,11 @@
 {
+  "Saint-François": {"nom": "Saint-François", "carte": "guadeloupe", "lon": -61.281, "lat": 16.273, "commune": "97125"},
+  "Terre-de-Bas": {"nom": "Terre-de-Bas", "carte": "guadeloupe", "lon": -61.6338, "lat": 15.8545, "commune": "97130"},
+  "Terre-de-Haut": {"nom": "Terre-de-Haut", "carte": "guadeloupe", "lon": -61.5842, "lat": 15.8656, "commune": "97131"},
+  "Les Saintes": {"nom": "Terre-de-Haut", "carte": "guadeloupe", "lon": -61.5842, "lat": 15.8656, "commune": "97131"},
+  "Capesterre-Belle-Eau": {"nom": "Capesterre-Belle-Eau", "carte": "guadeloupe", "lon": -61.6118, "lat": 16.0552, "commune": "97107"},
+  "Trois-Rivières": {"nom": "Trois-Rivières", "carte": "guadeloupe", "lon": -61.6478, "lat": 15.9905, "commune": "97132"},
+  "Anse-Bertrand": {"nom": "Anse-Bertrand", "carte": "guadeloupe", "lon": -61.462, "lat": 16.4654, "commune": "97102"},
   "Morne-à-l’Eau": {"nom": "Morne-à-l’Eau", "carte": "guadeloupe", "lon": -61.4699, "lat": 16.3241, "commune": "97116"},
   "Huismes": {"nom": "Huismes", "carte": "france", "lon": 0.2548, "lat": 47.2269, "commune": "37118"},
   "Petit-Bourg": {"nom": "Petit-Bourg", "carte": "guadeloupe", "lon": -61.6574, "lat": 16.1717, "commune": "97118"},
