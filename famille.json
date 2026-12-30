@@ -1,6 +1,6 @@
 {
   "line": {
-    "notes": "Chaque fiche indique ses sources. Les branches Page et Sourdais s'appuient sur les actes des Archives départementales d'Indre-et-Loire (AD37). Personnes vivantes : prénom et initiale seulement. Version du 30 décembre 2026.",
+    "notes": "Chaque fiche indique ses sources. Les branches Castera et Rimont s’appuient sur le livret de famille et sur les actes de Castres et de Bordeaux. Les branches Page et Sourdais s'appuient sur les actes des Archives départementales d'Indre-et-Loire (AD37). Personnes vivantes : prénom et initiale seulement. Version du 30 décembre 2026.",
     "arbre": {
       "nom": "Line C.",
       "masque": true,
@@ -22,13 +22,17 @@
           ],
           "parents": [
             {
-              "nom": "Pierre CASTERA",
+              "nom": "Pierre Emile François CASTERA",
               "sexe": "M",
               "naissance": "31/10/1927",
               "lieuNaissance": "Lectoure",
               "deces": "29/12/1953",
               "lieuDeces": "Espagne",
               "sources": [
+                {
+                  "type": "acte",
+                  "titre": "Livret de famille de Pierre et Christiane (extraits des actes de naissance), conservé par la famille"
+                },
                 {
                   "type": "memoire",
                   "titre": "Plaque de la base aérienne de Mont-de-Marsan (Aérostèles)",
@@ -51,12 +55,121 @@
               ],
               "parents": [
                 {
-                  "nom": "Père de Pierre",
-                  "inconnu": true
+                  "nom": "Jean Pierre CASTERA",
+                  "sexe": "M",
+                  "naissance": "24/06/1898",
+                  "lieuNaissance": "Toulouse",
+                  "deces": "01/11/1966",
+                  "lieuDeces": "Agen",
+                  "note": "Négociant. La date de décès vient d’un arbre Geneanet.",
+                  "sources": [
+                    {
+                      "type": "acte",
+                      "titre": "Acte de mariage n° 177 de Jean Pierre Castera et Lucie Marc, 25/09/1922, Castres (AD81)",
+                      "url": "https://www.geneanet.org/registres/view/1354675/46"
+                    },
+                    {
+                      "type": "acte",
+                      "titre": "Livret de famille de Pierre et Christiane (extraits des actes de naissance), conservé par la famille"
+                    },
+                    {
+                      "type": "arbre",
+                      "titre": "Arbre Geneanet des cheminots de Toulouse (railtoulouse)",
+                      "url": "https://gw.geneanet.org/railtoulouse?lang=fr&n=castera&p=jean+pierre"
+                    }
+                  ],
+                  "histoire": [
+                    {
+                      "titre": "Négociant rue Nationale",
+                      "texte": "En 1922, Jean Pierre a 24 ans. Il est négociant, comme son père, et habite chez ses parents, rue Nationale à Lectoure. C’est à Castres qu’il épouse Lucie, le 25 septembre, à cinq heures et demie du soir. Pierre naît à Lectoure cinq ans plus tard.",
+                      "liens": [
+                        {
+                          "titre": "Mariage de 1922",
+                          "url": "https://www.geneanet.org/registres/view/1354675/46"
+                        }
+                      ]
+                    }
+                  ],
+                  "parents": [
+                    {
+                      "nom": "François CASTERA",
+                      "sexe": "M",
+                      "naissance": "1868",
+                      "note": "Négociant à Lectoure en 1922. L’année de naissance vient d’un arbre Geneanet.",
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 177 de Jean Pierre Castera et Lucie Marc, 25/09/1922, Castres (AD81)",
+                          "url": "https://www.geneanet.org/registres/view/1354675/46"
+                        },
+                        {
+                          "type": "arbre",
+                          "titre": "Arbre Geneanet des cheminots de Toulouse (railtoulouse)",
+                          "url": "https://gw.geneanet.org/railtoulouse?lang=fr&n=castera&p=jean+pierre"
+                        }
+                      ]
+                    },
+                    {
+                      "nom": "Gabrielle GRATELOUP",
+                      "sexe": "F",
+                      "naissance": "1876",
+                      "note": "Présente au mariage de son fils en 1922, elle signe l’acte. L’année de naissance vient d’un arbre Geneanet.",
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 177 de Jean Pierre Castera et Lucie Marc, 25/09/1922, Castres (AD81)",
+                          "url": "https://www.geneanet.org/registres/view/1354675/46"
+                        },
+                        {
+                          "type": "arbre",
+                          "titre": "Arbre Geneanet des cheminots de Toulouse (railtoulouse)",
+                          "url": "https://gw.geneanet.org/railtoulouse?lang=fr&n=castera&p=jean+pierre"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
-                  "nom": "Mère de Pierre",
-                  "inconnu": true
+                  "nom": "Lucie Gabrielle MARC",
+                  "sexe": "F",
+                  "naissance": "16/12/1901",
+                  "lieuNaissance": "Castres",
+                  "sources": [
+                    {
+                      "type": "acte",
+                      "titre": "Acte de mariage n° 177 de Jean Pierre Castera et Lucie Marc, 25/09/1922, Castres (AD81)",
+                      "url": "https://www.geneanet.org/registres/view/1354675/46"
+                    },
+                    {
+                      "type": "acte",
+                      "titre": "Livret de famille de Pierre et Christiane (extraits des actes de naissance), conservé par la famille"
+                    }
+                  ],
+                  "parents": [
+                    {
+                      "nom": "David Emile MARC",
+                      "sexe": "M",
+                      "note": "Comptable à Castres en 1922, rue Camille-Rabaud.",
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 177 de Jean Pierre Castera et Lucie Marc, 25/09/1922, Castres (AD81)",
+                          "url": "https://www.geneanet.org/registres/view/1354675/46"
+                        }
+                      ]
+                    },
+                    {
+                      "nom": "Marie Valérie ALBY",
+                      "sexe": "F",
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 177 de Jean Pierre Castera et Lucie Marc, 25/09/1922, Castres (AD81)",
+                          "url": "https://www.geneanet.org/registres/view/1354675/46"
+                        }
+                      ]
+                    }
+                  ]
                 }
               ],
               "histoire": [
@@ -94,10 +207,14 @@
               "nom": "Christiane Marthe RIMONT",
               "sexe": "F",
               "naissance": "15/09/1932",
-              "lieuNaissance": "Soudan fr. (Mali)",
+              "lieuNaissance": "Bamako (Mali)",
               "deces": "20/12/2025",
               "lieuDeces": "Arès",
               "sources": [
+                {
+                  "type": "acte",
+                  "titre": "Livret de famille de Pierre et Christiane (extraits des actes de naissance), conservé par la famille"
+                },
                 {
                   "type": "fichier",
                   "titre": "Fichier des décès de l’Insee, famille Rimont (acte-deces.fr)",
@@ -110,19 +227,704 @@
               ],
               "parents": [
                 {
-                  "nom": "Père de Christiane",
-                  "inconnu": true
+                  "nom": "Henri Antoine RIMONT",
+                  "sexe": "M",
+                  "naissance": "21/09/1903",
+                  "lieuNaissance": "Bordeaux",
+                  "deces": "01/01/1945",
+                  "lieuDeces": "Gusen (Autriche)",
+                  "note": "Résistant, mort en déportation.",
+                  "sources": [
+                    {
+                      "type": "acte",
+                      "titre": "Acte de naissance n° 1047 d’Henri Rimont, 23/09/1903, Bordeaux, avec mentions de mariage et de décès",
+                      "url": "https://www.geneanet.org/registres/view/1442852/180"
+                    },
+                    {
+                      "type": "acte",
+                      "titre": "Livret de famille de Pierre et Christiane (extraits des actes de naissance), conservé par la famille"
+                    },
+                    {
+                      "type": "memoire",
+                      "titre": "Fiche d’Henri Rimont, 3e Monument Mauthausen (Amicale de Mauthausen)",
+                      "url": "https://monument3.amicalemauthausen.fr/fiche.php?id=6970"
+                    },
+                    {
+                      "type": "fichier",
+                      "titre": "Fichier des morts en déportation (Mémoire des hommes)",
+                      "url": "https://www.geneanet.org/cercles/view/colgnecmmhdeport/88937"
+                    },
+                    {
+                      "type": "fichier",
+                      "titre": "Titres et services pour faits de résistance, dossier GR 16 P 511770 (Service historique de la Défense)",
+                      "url": "https://www.geneanet.org/cercles/view/colgnecmmhtitresre/501117"
+                    },
+                    {
+                      "type": "etude",
+                      "titre": "Le « Train fantôme », de Toulouse à Dachau (Wikipédia)",
+                      "url": "https://fr.wikipedia.org/wiki/Train_fant%C3%B4me_(d%C3%A9portation_en_France)"
+                    }
+                  ],
+                  "histoire": [
+                    {
+                      "titre": "Déporté par le « Train fantôme »",
+                      "texte": "Henri habite Bergerac. Emprisonné au fort du Hâ, à Bordeaux, il est déporté le 9 août 1944. Ce jour-là, le « Train fantôme » quitte la ville avec des prisonniers du fort. Le convoi, parti de Toulouse début juillet, erre à travers la France en pleine Libération et n’atteint Dachau que le 28 août.",
+                      "liens": [
+                        {
+                          "titre": "Fiche d’Henri, Amicale de Mauthausen",
+                          "url": "https://monument3.amicalemauthausen.fr/fiche.php?id=6970"
+                        },
+                        {
+                          "titre": "Le Train fantôme",
+                          "url": "https://fr.wikipedia.org/wiki/Train_fant%C3%B4me_(d%C3%A9portation_en_France)"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "Mort à Gusen le jour de l’an",
+                      "texte": "Henri est envoyé à Mauthausen le 16 septembre 1944, sous le matricule 98995, puis au camp annexe de Gusen le 29. Il y meurt le 1er janvier 1945, à 41 ans. L’armée conserve un dossier à son nom parmi les titres pour faits de résistance.",
+                      "liens": [
+                        {
+                          "titre": "Fiche d’Henri, Amicale de Mauthausen",
+                          "url": "https://monument3.amicalemauthausen.fr/fiche.php?id=6970"
+                        },
+                        {
+                          "titre": "Morts en déportation",
+                          "url": "https://www.geneanet.org/cercles/view/colgnecmmhdeport/88937"
+                        },
+                        {
+                          "titre": "Dossier de résistant",
+                          "url": "https://www.geneanet.org/cercles/view/colgnecmmhtitresre/501117"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "De Bordeaux à Bamako",
+                      "texte": "Fils d’un maçon et d’une tailleuse, Henri épouse Renée à Bordeaux le 12 novembre 1931. Dix mois plus tard, leur fille Christiane naît à Bamako, en Afrique.",
+                      "liens": [
+                        {
+                          "titre": "Naissance d’Henri et mentions",
+                          "url": "https://www.geneanet.org/registres/view/1442852/180"
+                        },
+                        {
+                          "titre": "Naissance de Renée et mentions",
+                          "url": "https://www.geneanet.org/registres/view/1442866/142"
+                        }
+                      ]
+                    }
+                  ],
+                  "parents": [
+                    {
+                      "nom": "Antoine RIMONT",
+                      "sexe": "M",
+                      "naissance": "11/03/1873",
+                      "lieuNaissance": "Bordeaux",
+                      "note": "Maçon à Bordeaux.",
+                      "sources": [
+                        {
+                          "type": "registre",
+                          "titre": "Registre matricule n° 3151 d’Antoine Rimont, classe 1893, Bordeaux (AD33)",
+                          "url": "https://www.geneanet.org/registres/view/2215150/212"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 1047 d’Henri Rimont, 23/09/1903, Bordeaux, avec mentions de mariage et de décès",
+                          "url": "https://www.geneanet.org/registres/view/1442852/180"
+                        }
+                      ],
+                      "histoire": [
+                        {
+                          "titre": "Maçon, fils d’un Espagnol",
+                          "texte": "Sa fiche militaire note qu’il est « fils d’étranger espagnol ». Antoine est maçon. Il fait son service dans l’artillerie à partir de novembre 1895. En 1903, il vit à Bordeaux avec Pilar, qui est tailleuse.",
+                          "liens": [
+                            {
+                              "titre": "Fiche militaire d’Antoine",
+                              "url": "https://www.geneanet.org/registres/view/2215150/212"
+                            },
+                            {
+                              "titre": "Naissance d’Henri",
+                              "url": "https://www.geneanet.org/registres/view/1442852/180"
+                            }
+                          ]
+                        }
+                      ],
+                      "parents": [
+                        {
+                          "nom": "François Joseph RIMONT",
+                          "sexe": "M",
+                          "note": "Espagnol, installé à Bordeaux.",
+                          "sources": [
+                            {
+                              "type": "registre",
+                              "titre": "Registre matricule n° 3151 d’Antoine Rimont, classe 1893, Bordeaux (AD33)",
+                              "url": "https://www.geneanet.org/registres/view/2215150/212"
+                            },
+                            {
+                              "type": "releve",
+                              "titre": "Registre des étrangers à Bordeaux : Marie Ballarin, épouse de François Rimon (index Geneanet)",
+                              "url": "https://www.geneanet.org/cercles/view/colgnecbordeaux/20713"
+                            }
+                          ]
+                        },
+                        {
+                          "nom": "Marie BALLARIN",
+                          "sexe": "F",
+                          "note": "Le registre des étrangers de Bordeaux cite Venasque (Benasque), un village espagnol des Pyrénées.",
+                          "sources": [
+                            {
+                              "type": "registre",
+                              "titre": "Registre matricule n° 3151 d’Antoine Rimont, classe 1893, Bordeaux (AD33)",
+                              "url": "https://www.geneanet.org/registres/view/2215150/212"
+                            },
+                            {
+                              "type": "releve",
+                              "titre": "Registre des étrangers à Bordeaux : Marie Ballarin, épouse de François Rimon (index Geneanet)",
+                              "url": "https://www.geneanet.org/cercles/view/colgnecbordeaux/20713"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "nom": "Pilar Juana Margarita CASTANETA",
+                      "sexe": "F",
+                      "naissance": "vers 1874",
+                      "note": "Tailleuse à Bordeaux, 29 ans en 1903.",
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 1047 d’Henri Rimont, 23/09/1903, Bordeaux, avec mentions de mariage et de décès",
+                          "url": "https://www.geneanet.org/registres/view/1442852/180"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
-                  "nom": "Mère de Christiane",
-                  "inconnu": true
+                  "nom": "Renée Henriette Jeanne BOCHERON",
+                  "sexe": "F",
+                  "naissance": "24/06/1908",
+                  "lieuNaissance": "Bordeaux",
+                  "deces": "13/05/1947",
+                  "lieuDeces": "Bordeaux",
+                  "sources": [
+                    {
+                      "type": "acte",
+                      "titre": "Acte de naissance n° 775 de Renée Bocheron, 25/06/1908, Bordeaux, avec mentions de mariage et de décès",
+                      "url": "https://www.geneanet.org/registres/view/1442866/142"
+                    },
+                    {
+                      "type": "acte",
+                      "titre": "Livret de famille de Pierre et Christiane (extraits des actes de naissance), conservé par la famille"
+                    },
+                    {
+                      "type": "acte",
+                      "titre": "Acte de mariage n° 209 de Julien Bocheron et Louise Lesouple, 12/05/1917, Bordeaux",
+                      "url": "https://www.geneanet.org/registres/view/1441898/73"
+                    },
+                    {
+                      "type": "registre",
+                      "titre": "Registre des inhumations du cimetière de la Chartreuse, 16/05/1947, Bordeaux",
+                      "url": "https://www.geneanet.org/registres/view/1440570/188"
+                    }
+                  ],
+                  "histoire": [
+                    {
+                      "titre": "Un père le jour du mariage",
+                      "texte": "Renée naît rue Langlois, à Bordeaux, chez sa mère Louise, couturière. L’acte ne nomme pas de père. Le 12 mai 1917, en pleine guerre, le soldat Julien Bocheron la reconnaît et épouse Louise le même jour. Renée a 8 ans.",
+                      "liens": [
+                        {
+                          "titre": "Naissance de Renée et mentions",
+                          "url": "https://www.geneanet.org/registres/view/1442866/142"
+                        },
+                        {
+                          "titre": "Mariage de 1917",
+                          "url": "https://www.geneanet.org/registres/view/1441898/73"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "Morte à 38 ans",
+                      "texte": "Son mari Henri meurt en déportation en janvier 1945. Renée meurt à son tour le 13 mai 1947, trois semaines après sa mère. Elle est enterrée au cimetière de la Chartreuse, à Bordeaux.",
+                      "liens": [
+                        {
+                          "titre": "Naissance de Renée et mentions",
+                          "url": "https://www.geneanet.org/registres/view/1442866/142"
+                        },
+                        {
+                          "titre": "Registre de la Chartreuse",
+                          "url": "https://www.geneanet.org/registres/view/1440570/188"
+                        },
+                        {
+                          "titre": "Sa mère Louise",
+                          "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=lesouple&p=louise+elisabeth"
+                        }
+                      ]
+                    }
+                  ],
+                  "parents": [
+                    {
+                      "nom": "Julien André BOCHERON",
+                      "sexe": "M",
+                      "naissance": "18/04/1892",
+                      "lieuNaissance": "Bordeaux",
+                      "deces": "26/05/1950",
+                      "lieuDeces": "Bordeaux",
+                      "note": "Mécanicien et serrurier. Soldat au 20e régiment d’infanterie en 1917.",
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 209 de Julien Bocheron et Louise Lesouple, 12/05/1917, Bordeaux",
+                          "url": "https://www.geneanet.org/registres/view/1441898/73"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 775 de Renée Bocheron, 25/06/1908, Bordeaux, avec mentions de mariage et de décès",
+                          "url": "https://www.geneanet.org/registres/view/1442866/142"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 560, 1892, Bordeaux (AD33), cité par l’arbre",
+                          "url": "https://archives.gironde.fr/ark:/25651/vta6cbef856eb8d5291/daogrp/0/90"
+                        },
+                        {
+                          "type": "arbre",
+                          "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+                          "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=julien+andre"
+                        }
+                      ],
+                      "parents": [
+                        {
+                          "nom": "Julien Guillaume BOCHERON",
+                          "sexe": "M",
+                          "naissance": "06/01/1852",
+                          "lieuNaissance": "Brest",
+                          "deces": "17/01/1897",
+                          "lieuDeces": "Bordeaux",
+                          "note": "Cordonnier.",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 209 de Julien Bocheron et Louise Lesouple, 12/05/1917, Bordeaux",
+                              "url": "https://www.geneanet.org/registres/view/1441898/73"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 467, 24/08/1895, Bordeaux (AD33), cité par l’arbre",
+                              "url": "https://archives.gironde.fr/ark:/25651/vta21b7331dec2c556c/daogrp/0/169"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 77, 1897, Bordeaux (AD33), cité par l’arbre",
+                              "url": "https://archives.gironde.fr/ark:/25651/vtac89911f6a7749099/daogrp/0/13"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+                              "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=julien+guillaume"
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Une famille dans la chaussure",
+                              "texte": "Julien est cordonnier à Bordeaux, loin de Brest où son père était maître cordonnier. Il épouse Jeanne Marguerite, piqueuse de bottines et fille de cordonnier.",
+                              "liens": [
+                                {
+                                  "titre": "Julien, arbre de jeanphi07",
+                                  "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=julien+guillaume"
+                                },
+                                {
+                                  "titre": "Son père François",
+                                  "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=francois+auguste"
+                                },
+                                {
+                                  "titre": "Jeanne Marguerite",
+                                  "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=esteyries&p=jeanne+marguerite"
+                                }
+                              ]
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "François Auguste BOCHERON",
+                              "sexe": "M",
+                              "naissance": "15/10/1815",
+                              "lieuNaissance": "Pontivy",
+                              "deces": "14/04/1885",
+                              "lieuDeces": "Brest",
+                              "note": "Maître cordonnier à Brest.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 193, 1815, Pontivy (AD56), cité par l’arbre",
+                                  "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta4249adb47ad8f539/daogrp/0/38"
+                                },
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+                                  "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=francois+auguste"
+                                }
+                              ],
+                              "suite": true
+                            },
+                            {
+                              "nom": "Léocadie Laurence HEBERT",
+                              "sexe": "F",
+                              "naissance": "28/10/1829",
+                              "lieuNaissance": "Brest",
+                              "deces": "16/11/1884",
+                              "lieuDeces": "Brest",
+                              "note": "Brodeuse à Brest.",
+                              "sources": [
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+                                  "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=hebert&p=leocadie+laurence"
+                                }
+                              ],
+                              "suite": true
+                            }
+                          ]
+                        },
+                        {
+                          "nom": "Jeanne Marguerite ESTEYRIES",
+                          "sexe": "F",
+                          "naissance": "23/08/1864",
+                          "lieuNaissance": "Bordeaux",
+                          "deces": "23/03/1909",
+                          "lieuDeces": "Bordeaux",
+                          "note": "Piqueuse de bottines.",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 209 de Julien Bocheron et Louise Lesouple, 12/05/1917, Bordeaux",
+                              "url": "https://www.geneanet.org/registres/view/1441898/73"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 896, 1864, Bordeaux (AD33), cité par l’arbre",
+                              "url": "https://archives.gironde.fr/ark:/25651/vta9571ab1acfc62b59/daogrp/0/10"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 885, 1909, Bordeaux (AD33), cité par l’arbre",
+                              "url": "https://archives.gironde.fr/ark:/25651/vtad4a7d445adf72677/daogrp/0/114"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+                              "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=esteyries&p=jeanne+marguerite"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Pierre ESTEYRIES",
+                              "sexe": "M",
+                              "naissance": "13/02/1836",
+                              "lieuNaissance": "Laroquebrou",
+                              "deces": "09/08/1884",
+                              "lieuDeces": "Bordeaux",
+                              "note": "Cordonnier.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 400, 12/09/1863, Bordeaux (AD33), cité par l’arbre",
+                                  "url": "https://archives.gironde.fr/ark:/25651/vtae48568d2f873bff0/daogrp/0/141"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 1664, 1884, Bordeaux (AD33), cité par l’arbre",
+                                  "url": "https://archives.gironde.fr/ark:/25651/vta77edd61703a651e8/daogrp/0/211"
+                                },
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+                                  "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=esteyries&p=pierre"
+                                }
+                              ],
+                              "suite": true
+                            },
+                            {
+                              "nom": "Jeanne THIBAUD",
+                              "sexe": "F",
+                              "naissance": "15/10/1838",
+                              "lieuNaissance": "Libourne",
+                              "note": "Blanchisseuse, puis couturière.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 400, 12/09/1863, Bordeaux (AD33), cité par l’arbre",
+                                  "url": "https://archives.gironde.fr/ark:/25651/vtae48568d2f873bff0/daogrp/0/141"
+                                },
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+                                  "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=thibaud&p=jeanne"
+                                }
+                              ],
+                              "suite": true
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "nom": "Louise Elisabeth LESOUPLE",
+                      "sexe": "F",
+                      "naissance": "18/07/1882",
+                      "lieuNaissance": "Bordeaux",
+                      "deces": "22/04/1947",
+                      "lieuDeces": "Bordeaux",
+                      "note": "Couturière.",
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 209 de Julien Bocheron et Louise Lesouple, 12/05/1917, Bordeaux",
+                          "url": "https://www.geneanet.org/registres/view/1441898/73"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 775 de Renée Bocheron, 25/06/1908, Bordeaux, avec mentions de mariage et de décès",
+                          "url": "https://www.geneanet.org/registres/view/1442866/142"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 852, 1882, Bordeaux (AD33), cité par l’arbre",
+                          "url": "https://archives.gironde.fr/ark:/25651/vta60b9fb18393104b3/daogrp/0/138"
+                        },
+                        {
+                          "type": "arbre",
+                          "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+                          "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=lesouple&p=louise+elisabeth"
+                        }
+                      ],
+                      "parents": [
+                        {
+                          "nom": "Jacques Gustave LESOUPLE",
+                          "sexe": "M",
+                          "naissance": "06/10/1851",
+                          "lieuNaissance": "Bordeaux",
+                          "deces": "06/06/1902",
+                          "lieuDeces": "Bordeaux",
+                          "note": "Colleur de papiers peints.",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 209 de Julien Bocheron et Louise Lesouple, 12/05/1917, Bordeaux",
+                              "url": "https://www.geneanet.org/registres/view/1441898/73"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 1309, 1851, Bordeaux (AD33), cité par l’arbre",
+                              "url": "https://archives.gironde.fr/ark:/25651/vta0e41644a8a59bf4a/daogrp/0/173"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 427, 10/09/1874, Bordeaux (AD33), cité par l’arbre",
+                              "url": "https://archives.gironde.fr/ark:/25651/vta82788627f08e14c3/daogrp/0/149"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 1204, 1902, Bordeaux (AD33), cité par l’arbre",
+                              "url": "https://archives.gironde.fr/ark:/25651/vta0e873bca0ac980a9/daogrp/0/155"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+                              "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=lesouple&p=jacques+gustave"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Jean Baptiste Louis LESOUPLE",
+                              "sexe": "M",
+                              "naissance": "21/04/1816",
+                              "lieuNaissance": "La Rochelle",
+                              "deces": "18/04/1899",
+                              "lieuDeces": "Bordeaux",
+                              "note": "Peintre.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage Lesouple et Dausset, Bordeaux (AD33), cité par l’arbre",
+                                  "url": "https://archives.gironde.fr/ark:/25651/vta266b6949ae57ac92/daogrp/0/15"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 841, 1899, Bordeaux (AD33), cité par l’arbre",
+                                  "url": "https://archives.gironde.fr/ark:/25651/vta293f7a982788b202/daogrp/0/109"
+                                },
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+                                  "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=lesouple&p=jean+baptiste+louis"
+                                }
+                              ],
+                              "suite": true
+                            },
+                            {
+                              "nom": "Marie DAUSSET",
+                              "sexe": "F",
+                              "naissance": "27/02/1831",
+                              "lieuNaissance": "Laroquebrou",
+                              "deces": "09/11/1904",
+                              "lieuDeces": "Bordeaux",
+                              "note": "Lingère.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage Lesouple et Dausset, Bordeaux (AD33), cité par l’arbre",
+                                  "url": "https://archives.gironde.fr/ark:/25651/vta266b6949ae57ac92/daogrp/0/15"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 2177, 1904, Bordeaux (AD33), cité par l’arbre",
+                                  "url": "https://archives.gironde.fr/ark:/25651/vta08c74668ad2975f8/daogrp/0/275"
+                                },
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+                                  "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=dausset&p=marie"
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Deux familles du même village",
+                                  "texte": "Marie est née à Laroquebrou, dans le Cantal. Pierre Esteyries y est né aussi, cinq ans après elle. Tous deux partent pour Bordeaux, et leurs petits-enfants Louise et Julien s’y marient en 1917.",
+                                  "liens": [
+                                    {
+                                      "titre": "Marie Dausset",
+                                      "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=dausset&p=marie"
+                                    },
+                                    {
+                                      "titre": "Pierre Esteyries",
+                                      "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=esteyries&p=pierre"
+                                    },
+                                    {
+                                      "titre": "Mariage de 1917",
+                                      "url": "https://www.geneanet.org/registres/view/1441898/73"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "suite": true
+                            }
+                          ]
+                        },
+                        {
+                          "nom": "Catherine Eucharis AUDUBERT",
+                          "sexe": "F",
+                          "naissance": "08/03/1849",
+                          "lieuNaissance": "Bordeaux",
+                          "deces": "12/01/1941",
+                          "lieuDeces": "Bordeaux",
+                          "note": "Couturière, morte à 91 ans.",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 209 de Julien Bocheron et Louise Lesouple, 12/05/1917, Bordeaux",
+                              "url": "https://www.geneanet.org/registres/view/1441898/73"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 318, 1849, Bordeaux (AD33), cité par l’arbre",
+                              "url": "https://archives.gironde.fr/ark:/25651/vtaeb03761759193418/daogrp/0/47"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 427, 10/09/1874, Bordeaux (AD33), cité par l’arbre",
+                              "url": "https://archives.gironde.fr/ark:/25651/vta82788627f08e14c3/daogrp/0/149"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 88, 1941, Bordeaux (AD33), cité par l’arbre",
+                              "url": "https://archives.gironde.fr/ark:/25651/vta34f8fd6e65828758/daogrp/0/15"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+                              "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=audubert&p=catherine+eucharis"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "François AUDUBERT",
+                              "sexe": "M",
+                              "naissance": "13/05/1812",
+                              "lieuNaissance": "Gagnac-sur-Cère",
+                              "deces": "02/11/1890",
+                              "lieuDeces": "Bordeaux",
+                              "note": "Tailleur de pierres et maçon.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 313, 1840, Bordeaux (AD33), cité par l’arbre",
+                                  "url": "https://archives.gironde.fr/ark:/25651/vtab9017308e7051560/daogrp/0/113"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 2134, 1890, Bordeaux (AD33), cité par l’arbre",
+                                  "url": "https://archives.gironde.fr/ark:/25651/vtacdc1c1c9288a70a1/daogrp/0/271"
+                                },
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+                                  "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=audubert&p=francois"
+                                }
+                              ],
+                              "suite": true
+                            },
+                            {
+                              "nom": "Jeanne Irma TREMOULET",
+                              "sexe": "F",
+                              "naissance": "11/05/1815",
+                              "lieuNaissance": "Bordeaux",
+                              "deces": "06/12/1891",
+                              "lieuDeces": "Bordeaux",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 421, 1815, Bordeaux (AD33), cité par l’arbre",
+                                  "url": "https://archives.gironde.fr/ark:/25651/vtada559e9512ef62f7/daogrp/0/58"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 313, 1840, Bordeaux (AD33), cité par l’arbre",
+                                  "url": "https://archives.gironde.fr/ark:/25651/vtab9017308e7051560/daogrp/0/113"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 2799, 1891, Bordeaux (AD33), cité par l’arbre",
+                                  "url": "https://archives.gironde.fr/ark:/25651/vtab50764afb5affbeb/daogrp/0/354"
+                                },
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+                                  "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=tremoulet&p=jeanne+irma"
+                                }
+                              ],
+                              "suite": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ],
               "histoire": [
                 {
-                  "titre": "Née en Afrique, veuve à 21 ans",
-                  "texte": "Christiane naît en 1932 au Soudan français, une colonie devenue le Mali. Elle a 21 ans quand son mari Pierre meurt en service aérien, quelques jours après Noël 1953. Elle lui survit près de 72 ans.",
+                  "titre": "Née à Bamako, orpheline puis veuve",
+                  "texte": "Christiane naît en 1932 à Bamako, au Soudan français, une colonie devenue le Mali. Elle a 12 ans quand son père meurt en déportation, 14 ans quand elle perd sa mère, et 21 ans quand son mari Pierre meurt en service aérien, quelques jours après Noël 1953. Elle vit jusqu’à 93 ans.",
                   "liens": [
+                    {
+                      "titre": "Naissance de son père et mentions",
+                      "url": "https://www.geneanet.org/registres/view/1442852/180"
+                    },
+                    {
+                      "titre": "Naissance de sa mère et mentions",
+                      "url": "https://www.geneanet.org/registres/view/1442866/142"
+                    },
                     {
                       "titre": "Fichier des décès, famille Rimont",
                       "url": "https://www.acte-deces.fr/recherche-deces-famille-rimont"

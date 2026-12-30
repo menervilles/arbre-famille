@@ -22,6 +22,17 @@
   "Cahors": {"nom": "Cahors", "carte": "france", "lon": 1.4406, "lat": 44.4507, "commune": "46042"},
   "La Désirade": {"nom": "La Désirade", "carte": "guadeloupe", "lon": -61.0486, "lat": 16.3208, "commune": "97110"},
   "Les Abymes": {"nom": "Les Abymes", "carte": "guadeloupe", "lon": -61.5017, "lat": 16.2727, "commune": "97101"},
+  "Bordeaux": {"nom": "Bordeaux", "carte": "france", "lon": -0.5734, "lat": 44.8576, "commune": "33063"},
+  "Libourne": {"nom": "Libourne", "carte": "france", "lon": -0.2348, "lat": 44.9129, "commune": "33243"},
+  "Castres": {"nom": "Castres", "carte": "france", "lon": 2.2382, "lat": 43.6156, "commune": "81065"},
+  "Toulouse": {"nom": "Toulouse", "carte": "france", "lon": 1.4321, "lat": 43.596, "commune": "31555"},
+  "Agen": {"nom": "Agen", "carte": "france", "lon": 0.6258, "lat": 44.2028, "commune": "47001"},
+  "Brest": {"nom": "Brest", "carte": "france", "lon": -4.5026, "lat": 48.4003, "commune": "29019"},
+  "Pontivy": {"nom": "Pontivy", "carte": "france", "lon": -2.9705, "lat": 48.0731, "commune": "56178"},
+  "Laroquebrou": {"nom": "Laroquebrou", "carte": "france", "lon": 2.1932, "lat": 44.9741, "commune": "15094"},
+  "Gagnac-sur-Cère": {"nom": "Gagnac-sur-Cère", "carte": "france", "lon": 1.8844, "lat": 44.939, "commune": "46117"},
+  "La Rochelle": {"nom": "La Rochelle", "carte": "france", "lon": -1.175, "lat": 46.1619, "commune": "17300"},
   "Espagne": {"nom": "Espagne"},
-  "Soudan fr. (Mali)": {"nom": "Soudan français, aujourd’hui le Mali"}
+  "Bamako (Mali)": {"nom": "Bamako, au Soudan français, aujourd’hui le Mali"},
+  "Gusen (Autriche)": {"nom": "Gusen, en Autriche"}
 }
