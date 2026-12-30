@@ -1,0 +1,426 @@
+{
+  "line": {
+    "notes": "Sources : famille, arbres Geneanet (branche Page : Valerie M.), Archives départementales d'Indre-et-Loire (AD37, 6NUM8/242/011, 6NUM8/004/007, 6NUM8/242/015). Personnes vivantes : prénom et initiale seulement. Version du 29 décembre 2026.",
+    "arbre": {
+      "nom": "Line C.",
+      "masque": true,
+      "parents": [
+        {
+          "nom": "Bernard C.",
+          "masque": true,
+          "parents": [
+            {
+              "nom": "Pierre CASTERA",
+              "sexe": "M",
+              "naissance": "31/10/1927",
+              "lieuNaissance": "Lectoure",
+              "deces": "29/12/1953",
+              "lieuDeces": "Espagne",
+              "parents": [
+                {
+                  "nom": "Père de Pierre",
+                  "inconnu": true
+                },
+                {
+                  "nom": "Mère de Pierre",
+                  "inconnu": true
+                }
+              ]
+            },
+            {
+              "nom": "Christiane RIMONT",
+              "sexe": "F",
+              "naissance": "15/09/1932",
+              "lieuNaissance": "Soudan fr. (Mali)",
+              "deces": "20/12/2025",
+              "lieuDeces": "Arès",
+              "parents": [
+                {
+                  "nom": "Père de Christiane",
+                  "inconnu": true
+                },
+                {
+                  "nom": "Mère de Christiane",
+                  "inconnu": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Monique Nadine S.",
+          "masque": true,
+          "parents": [
+            {
+              "nom": "Romé SOURDAIS",
+              "sexe": "M",
+              "naissance": "24/04/1932",
+              "lieuNaissance": "Savigny",
+              "deces": "08/09/2003",
+              "lieuDeces": "Espagne",
+              "parents": [
+                {
+                  "nom": "Adrien SOURDAIS",
+                  "sexe": "M",
+                  "naissance": "29/04/1895",
+                  "lieuNaissance": "Savigny",
+                  "deces": "09/01/1971",
+                  "lieuDeces": "Savigny",
+                  "parents": [
+                    {
+                      "nom": "Auguste SOURDAIS",
+                      "sexe": "M",
+                      "naissance": "27/02/1860",
+                      "lieuNaissance": "Cravant",
+                      "deces": "07/05/1915",
+                      "lieuDeces": "Savigny",
+                      "parents": [
+                        {
+                          "nom": "René Léger SOURDAIS",
+                          "sexe": "M",
+                          "deces": "19/10/1885",
+                          "lieuDeces": "Cravant"
+                        },
+                        {
+                          "nom": "Marie ANGELLIAUME",
+                          "sexe": "F",
+                          "note": "à Cravant en 1890"
+                        }
+                      ]
+                    },
+                    {
+                      "nom": "Rose DEVANT",
+                      "sexe": "F",
+                      "naissance": "16/11/1865",
+                      "lieuNaissance": "Braye-sous-Faye",
+                      "parents": [
+                        {
+                          "nom": "René DEVANT",
+                          "sexe": "M",
+                          "note": "journalier, à Champigny en 1890"
+                        },
+                        {
+                          "nom": "Françoise BOIRY",
+                          "sexe": "F",
+                          "deces": "24/06/1875",
+                          "lieuDeces": "Champigny-sur-Veude"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nom": "Désirée MARTIN",
+                  "sexe": "F",
+                  "naissance": "1905",
+                  "deces": "1999",
+                  "hypothese": true
+                }
+              ]
+            },
+            {
+              "nom": "Ghislaine PAGE",
+              "sexe": "F",
+              "naissance": "06/12/1935",
+              "lieuNaissance": "Savigny",
+              "deces": "07/02/2019",
+              "lieuDeces": "Cahors",
+              "parents": [
+                {
+                  "nom": "Louis Emile PAGE",
+                  "sexe": "M",
+                  "naissance": "24/02/1896",
+                  "lieuNaissance": "Savigny",
+                  "deces": "1981",
+                  "parents": [
+                    {
+                      "nom": "François Louis PAGE",
+                      "sexe": "M",
+                      "naissance": "10/05/1862"
+                    },
+                    {
+                      "nom": "Marie Louise MEXMAIN",
+                      "sexe": "F",
+                      "naissance": "14/10/1872",
+                      "lieuNaissance": "Savigny"
+                    }
+                  ]
+                },
+                {
+                  "nom": "Emilienne PLOUZEAU",
+                  "sexe": "F",
+                  "naissance": "21/10/1896",
+                  "lieuNaissance": "Savigny",
+                  "deces": "1976",
+                  "parents": [
+                    {
+                      "nom": "Louis PLOUZEAU",
+                      "sexe": "M",
+                      "naissance": "26/07/1868",
+                      "lieuNaissance": "Beaumont",
+                      "deces": "1918",
+                      "parents": [
+                        {
+                          "nom": "Louis PLOUZEAU",
+                          "sexe": "M",
+                          "naissance": "vers 1844",
+                          "parents": [
+                            {
+                              "nom": "Simon PLOUZEAU",
+                              "sexe": "M",
+                              "naissance": "vers 1818"
+                            }
+                          ]
+                        },
+                        {
+                          "nom": "Marie LÉON",
+                          "sexe": "F",
+                          "naissance": "vers 1845",
+                          "parents": [
+                            {
+                              "nom": "François LÉON",
+                              "sexe": "M",
+                              "naissance": "vers 1815"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "nom": "Emilie TAVEAU",
+                      "sexe": "F",
+                      "naissance": "29/03/1878",
+                      "lieuNaissance": "Savigny",
+                      "deces": "1945",
+                      "parents": [
+                        {
+                          "nom": "Louis TAVEAU",
+                          "sexe": "M",
+                          "naissance": "18/10/1855",
+                          "lieuNaissance": "Savigny",
+                          "deces": "1923",
+                          "parents": [
+                            {
+                              "nom": "Louis TAVEAU",
+                              "sexe": "M",
+                              "naissance": "03/09/1833",
+                              "lieuNaissance": "Savigny",
+                              "deces": "1908",
+                              "parents": [
+                                {
+                                  "nom": "François TAVEAU",
+                                  "sexe": "M",
+                                  "naissance": "vers 1803"
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Anne Emilie MUREAU",
+                              "sexe": "F",
+                              "naissance": "07/12/1833",
+                              "lieuNaissance": "Savigny",
+                              "deces": "1914",
+                              "parents": [
+                                {
+                                  "nom": "Jean MUREAU",
+                                  "sexe": "M",
+                                  "naissance": "vers 1809"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nom": "Emilie BOUCHER",
+                          "sexe": "F",
+                          "naissance": "09/09/1859",
+                          "lieuNaissance": "Savigny",
+                          "deces": "1926",
+                          "parents": [
+                            {
+                              "nom": "Jean BOUCHER",
+                              "sexe": "M",
+                              "naissance": "04/07/1825",
+                              "lieuNaissance": "Avoine",
+                              "deces": "1863",
+                              "parents": [
+                                {
+                                  "nom": "Pierre BOUCHER",
+                                  "sexe": "M",
+                                  "naissance": "vers 1798",
+                                  "lieuNaissance": "Avoine",
+                                  "deces": "1854"
+                                },
+                                {
+                                  "nom": "Magdelaine",
+                                  "sexe": "F",
+                                  "naissance": "vers 1797",
+                                  "lieuNaissance": "Avoine (ou Savigny ?)",
+                                  "deces": "1871"
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Jeanne MOREAU",
+                              "sexe": "F",
+                              "naissance": "18/07/1832",
+                              "lieuNaissance": "Savigny",
+                              "deces": "1913",
+                              "parents": [
+                                {
+                                  "nom": "Antoine MOREAU",
+                                  "sexe": "M",
+                                  "naissance": "1809",
+                                  "lieuNaissance": "Savigny"
+                                },
+                                {
+                                  "nom": "Anne ou Jeanne DUPUY",
+                                  "sexe": "F",
+                                  "naissance": "1808",
+                                  "lieuNaissance": "Savigny"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "stephane": {
+    "notes": "Enfants de Stéphane et Line : Alaïs et Mina. Stéphane a deux sœurs. Frères et sœurs de Suzette : Prudent Jacques, Marcette Carmée, Claire Jacqueline, Maximin Michel, Sylviane Raymonde, Léandre Jean-Marie, Gérad Martial, Marie-Monique Paulette, Marie-Andrée Josèphe, Alain Joseph, Maddly Simone. Côté maternel d'après les arbres Geneanet de Marie-Andrée S. et Patrice G. (à vérifier avec les actes). Personnes vivantes : prénom et initiale seulement. Version du 29 décembre 2026.",
+    "arbre": {
+      "nom": "Stéphane M.",
+      "masque": true,
+      "parents": [
+        {
+          "nom": "Christian M.",
+          "masque": true,
+          "parents": [
+            {
+              "nom": "Grand-père paternel",
+              "inconnu": true
+            },
+            {
+              "nom": "Annoncia MENERVILLE",
+              "sexe": "F",
+              "naissance": "25/03/1919",
+              "lieuNaissance": "Les Abymes",
+              "deces": "30/11/2004",
+              "lieuDeces": "Les Abymes",
+              "parents": [
+                {
+                  "nom": "Père d'Annoncia",
+                  "inconnu": true
+                },
+                {
+                  "nom": "Mère d'Annoncia",
+                  "inconnu": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nom": "Suzette S.",
+          "masque": true,
+          "parents": [
+            {
+              "nom": "Ernest SAINT-AURET",
+              "sexe": "M",
+              "naissance": "1921",
+              "lieuNaissance": "La Désirade",
+              "deces": "2011",
+              "note": "marin-pêcheur",
+              "parents": [
+                {
+                  "nom": "Rupert SAINT-AURET",
+                  "sexe": "M",
+                  "naissance": "27/03/1880",
+                  "lieuNaissance": "La Désirade",
+                  "deces": "vers 1959",
+                  "parents": [
+                    {
+                      "nom": "Firmin SAINT-AURET",
+                      "sexe": "M",
+                      "deces": "1898"
+                    }
+                  ]
+                },
+                {
+                  "nom": "Marie Narcilie ROBIN",
+                  "sexe": "F",
+                  "naissance": "29/10/1884",
+                  "lieuNaissance": "La Désirade"
+                }
+              ]
+            },
+            {
+              "nom": "Andoche D.",
+              "masque": true,
+              "parents": [
+                {
+                  "nom": "René DEVARIEUX",
+                  "sexe": "M",
+                  "naissance": "1890",
+                  "lieuNaissance": "La Désirade"
+                },
+                {
+                  "nom": "Hervéline ROBIN",
+                  "sexe": "F",
+                  "naissance": "1893",
+                  "lieuNaissance": "La Désirade",
+                  "parents": [
+                    {
+                      "nom": "Michel Archange ROBIN",
+                      "sexe": "M",
+                      "naissance": "vers 1863",
+                      "parents": [
+                        {
+                          "nom": "Médard ROBIN",
+                          "sexe": "M",
+                          "naissance": "vers 1836",
+                          "deces": "1865"
+                        },
+                        {
+                          "nom": "Soulange TUDER",
+                          "sexe": "F",
+                          "naissance": "vers 1835"
+                        }
+                      ]
+                    },
+                    {
+                      "nom": "Aimée SAINT-AURET",
+                      "sexe": "F",
+                      "naissance": "vers 1870",
+                      "parents": [
+                        {
+                          "nom": "Willeb SAINT-AURET",
+                          "sexe": "M",
+                          "naissance": "vers 1837",
+                          "deces": "1918"
+                        },
+                        {
+                          "nom": "Isabelle POULLIN",
+                          "sexe": "F",
+                          "note": "mariée en 1863"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

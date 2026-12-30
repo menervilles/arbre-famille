@@ -1,1 +1,47 @@
-# arbre-famille
+# Arbre de famille
+
+Site statique : https://menervilles.github.io/arbre-famille/
+
+- `index.html` : la page (HTML, CSS, JavaScript, SVG), sans build ni dépendance
+- `famille.json` : les données, **le seul fichier à modifier** pour compléter l'arbre
+
+## Une fiche
+
+Chaque personne contient ses `parents`, le père puis la mère. Seul `nom` est obligatoire.
+
+```json
+{
+  "nom": "Jeanne EXEMPLE",
+  "sexe": "F",
+  "naissance": "12/03/1850",
+  "lieuNaissance": "Avoine",
+  "deces": "1912",
+  "lieuDeces": "Savigny",
+  "note": "couturière",
+  "parents": []
+}
+```
+
+| Champ | Rôle |
+|---|---|
+| `nom` | Prénoms puis NOM EN MAJUSCULES : la casse sert à séparer les deux |
+| `sexe` | `"M"` ou `"F"`, pour écrire « Né » ou « Née » |
+| `naissance`, `deces` | Texte libre : `"12/03/1850"`, `"1850"`, `"vers 1850"` |
+| `lieuNaissance`, `lieuDeces` | Texte libre. Sans lieu de naissance, la page affiche « lieu ? » |
+| `note` | Une courte précision : métier, mariage |
+| `masque: true` | N'affiche que le nom. À mettre pour **toute personne vivante** |
+| `inconnu: true` | Case en pointillés « ? », ajoutée à « Ce qu'il reste à trouver » |
+| `hypothese: true` | Case en pointillés, marquée comme non prouvée |
+
+## Attention
+
+Le dépôt est **public** : `masque` cache les dates à l'écran, mais pas dans le fichier.
+Pour une personne vivante, n'écrire ni date ni lieu, et seulement le prénom et l'initiale.
+
+## Tester en local
+
+La page lit `famille.json` par `fetch`, qui ne marche pas en ouvrant le fichier directement :
+
+```
+npx serve
+```
