@@ -12,7 +12,7 @@ body{margin:0;background:var(--ground);color:var(--on);font:16px/1.5 Figtree,sys
 h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px;text-align:left}
 :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.wrap{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,5vw,48px)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>
@@ -113,7 +113,7 @@ function legend(){const c=new Map;for(const n of all[fam])if(!n.u){const p=place
 const parts=n=>{const w=n.n.replace(' ?','').split(' '),l=w.filter(x=>x.length>2&&x===x.toUpperCase()).join(' ');return[w.filter(x=>!l.split(' ').includes(x)).join(' '),l]};
 function draw(mode='lit'){const root=DATA[fam],W=document.documentElement.clientWidth,phone=W<600,compact=W<1000;
  const deep=Math.max(...all[fam].map(n=>n.d));maxD=compact?Math.min(4,deep):deep;if(!compact)focus=root;
- const R=phone?Math.min(W/2-10,300):Math.max(280,Math.min(W/2-40,innerHeight-290,680)),c0=R/(maxD+1)*1.12,ring=(R-c0)/maxD,cx=R+4,cy=R+4;
+ const R=phone?Math.min(W/2-10,300):Math.max(280,Math.min(W/2-40,innerHeight-290,820)),c0=R/(maxD+1)*1.12,ring=(R-c0)/maxD,cx=R+4,cy=R+4;
  const on=new Set;for(let n=sel;n;n=n.k)on.add(n);
  let arcs='';const pt=(r,t)=>{const a=t*Math.PI/180;return(cx+r*Math.cos(a)).toFixed(1)+' '+(cy-r*Math.sin(a)).toFixed(1)};
  (function go(n,t0,t1){const rd=n.d-focus.d;if(rd>maxD)return;
