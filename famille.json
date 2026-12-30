@@ -1995,7 +1995,7 @@
     }
   },
   "stephane": {
-    "notes": "Les générations anciennes de La Désirade viennent des travaux de l’historien David Quénéhervé, qui a dépouillé les registres de l’île. Un ancêtre présent dans plusieurs branches n’est développé qu’une fois.",
+    "notes": "Les générations anciennes de La Désirade viennent des travaux de l’historien David Quénéhervé, qui a dépouillé les registres de l’île. Un ancêtre présent dans plusieurs branches n’est développé qu’une fois. Une partie a été vérifiée dans les actes originaux, cités alors en source.",
     "arbre": {
       "nom": "Stéphane M.",
       "masque": true,
@@ -2627,6 +2627,11 @@
                               ],
                               "sources": [
                                 {
+                                  "type": "acte",
+                                  "titre": "Naissance de Charles Saint-Auret, acte d’avril 1814",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0976/FRANOM49_1DPPC0976_125.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
                                   "type": "arbre",
                                   "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -2643,6 +2648,11 @@
                                   "lieuDeces": "La Désirade",
                                   "note": "marié le 17 mai 1784",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Mariage Saint-Auret et Poullin, 17 mai 1784",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_022.jpg/full/1500,/0/default.jpg"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -2680,9 +2690,29 @@
                                               "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
                                             }
                                           ]
+                                        },
+                                        {
+                                          "titre": "Qui était sa mère ?",
+                                          "texte": "À son mariage, le curé écrit que Bernard est fils de Jean Saint-Auret et de « Jeanne Daman », un nom difficile à lire. Or l’arbre propose Marguerite Videau, d’après un baptême de Beautiran. Le père est donc sûr, mais pas la mère.",
+                                          "piste": true,
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de 1757",
+                                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_023.jpg/full/1500,/0/default.jpg"
+                                            },
+                                            {
+                                              "titre": "Étude sur Bernard Saint-Auret",
+                                              "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
+                                            }
+                                          ]
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage Saint-Auret et Foy, 8 février 1757",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_023.jpg/full/1500,/0/default.jpg"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -2738,7 +2768,7 @@
                                           "naissance": "vers 1696",
                                           "deces": "26/01/1731",
                                           "lieuDeces": "Beautiran",
-                                          "hypothese": "filiation supposée par D. Quénéhervé",
+                                          "hypothese": "l’acte de mariage de Bernard nomme une autre mère, Jeanne Daman",
                                           "sources": [
                                             {
                                               "type": "arbre",
@@ -2770,6 +2800,11 @@
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage Saint-Auret et Foy, 8 février 1757",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_023.jpg/full/1500,/0/default.jpg"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -2820,6 +2855,11 @@
                                   "lieuDeces": "La Désirade",
                                   "sources": [
                                     {
+                                      "type": "acte",
+                                      "titre": "Mariage Saint-Auret et Poullin, 17 mai 1784",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_022.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
                                       "type": "arbre",
                                       "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -2859,6 +2899,11 @@
                               ],
                               "sources": [
                                 {
+                                  "type": "acte",
+                                  "titre": "Naissance de Charles Saint-Auret, acte d’avril 1814",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0976/FRANOM49_1DPPC0976_125.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
                                   "type": "arbre",
                                   "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -2877,6 +2922,11 @@
                                   "note": "marié le 29 avril 1766 à La Désirade",
                                   "sources": [
                                     {
+                                      "type": "acte",
+                                      "titre": "Mariage Favreau et Robin, 29 avril 1766",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_081.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
                                       "type": "arbre",
                                       "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -2890,6 +2940,11 @@
                                       "note": "marié le 11 février 1732",
                                       "sources": [
                                         {
+                                          "type": "acte",
+                                          "titre": "Mariage Favreau et Robin, 29 avril 1766",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_081.jpg/full/1500,/0/default.jpg"
+                                        },
+                                        {
                                           "type": "arbre",
                                           "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -2901,6 +2956,11 @@
                                       "nom": "Marie Jeanne DUFLEAU",
                                       "sexe": "F",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage Favreau et Robin, 29 avril 1766",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_081.jpg/full/1500,/0/default.jpg"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -2934,6 +2994,18 @@
                                         }
                                       ]
                                     }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Le gouverneur à son mariage",
+                                      "texte": "Parmi les témoins de son mariage, en 1766, figure Gabriel Rousseau de Villejoin, chevalier de Saint-Louis et gouverneur de l’île.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de 1766",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_081.jpg/full/1500,/0/default.jpg"
+                                        }
+                                      ]
+                                    }
                                   ]
                                 },
                                 {
@@ -2945,6 +3017,11 @@
                                   "deces": "16/03/1808",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Mariage Favreau et Robin, 29 avril 1766",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_081.jpg/full/1500,/0/default.jpg"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -3035,6 +3112,11 @@
                             }
                           ],
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Naissance de Stéphanie Ricou, acte de février 1814",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0976/FRANOM49_1DPPC0976_123.jpg/full/1500,/0/default.jpg"
+                            },
                             {
                               "type": "arbre",
                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -3404,6 +3486,11 @@
                               ],
                               "sources": [
                                 {
+                                  "type": "acte",
+                                  "titre": "Mariage Dally et Poullin, septembre 1801",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_142.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
                                   "type": "arbre",
                                   "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -3431,6 +3518,11 @@
                                   "note": "remarié le 13 juin 1784",
                                   "sources": [
                                     {
+                                      "type": "acte",
+                                      "titre": "Baptême de Jean Joseph Poullin, 2 août 1789",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_076.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
                                       "type": "arbre",
                                       "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -3443,6 +3535,18 @@
                                     {
                                       "voir": "gollinMJ"
                                     }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Maître de goélette",
+                                      "texte": "En 1789, au baptême de son fils Jean Joseph, François est « maître de la goélette L’Elizabeth ». Il commandait donc ce petit voilier.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de 1789",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_076.jpg/full/1500,/0/default.jpg"
+                                        }
+                                      ]
+                                    }
                                   ]
                                 },
                                 {
@@ -3454,6 +3558,11 @@
                                   "deces": "28/06/1803",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Jean Joseph Poullin, 2 août 1789",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_076.jpg/full/1500,/0/default.jpg"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -3539,6 +3648,11 @@
                           "lieuDeces": "La Désirade",
                           "note": "marié le 8 août 1838",
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Naissance de Charles Saint-Auret, acte d’avril 1814",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0976/FRANOM49_1DPPC0976_125.jpg/full/1500,/0/default.jpg"
+                            },
                             {
                               "type": "arbre",
                               "titre": "Ancêtres de Louise Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -3739,7 +3853,7 @@
                       "sexe": "M",
                       "naissance": "28/04/1851",
                       "lieuNaissance": "La Désirade",
-                      "note": "marié le 27 juillet 1876",
+                      "note": "marin, marié le 27 juin 1876",
                       "histoire": [
                         {
                           "titre": "D’où vient le nom Devarieux ?",
@@ -3757,6 +3871,11 @@
                         }
                       ],
                       "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Mariage Devarieux et Lezeau, 27 juin 1876",
+                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0089.jpg/full/1500,/0/default.jpg"
+                        },
                         {
                           "type": "arbre",
                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -3801,6 +3920,11 @@
                             }
                           ],
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Mariage Devarieux et Lezeau, 27 juin 1876",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0089.jpg/full/1500,/0/default.jpg"
+                            },
                             {
                               "type": "arbre",
                               "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -3866,6 +3990,11 @@
                                   "lieuDeces": "La Désirade",
                                   "note": "marié le 8 février 1741",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Sépulture de Pierre Devarieux, 11 novembre 1768",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_098.jpg/full/1500,/0/default.jpg"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -3945,6 +4074,11 @@
                                       ],
                                       "sources": [
                                         {
+                                          "type": "acte",
+                                          "titre": "Mariage Robin et Gollin, 17 janvier 1769",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_100.jpg/full/1500,/0/default.jpg"
+                                        },
+                                        {
                                           "type": "arbre",
                                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -3958,6 +4092,11 @@
                                       "deces": "20/02/1763",
                                       "lieuDeces": "La Désirade",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage Robin et Gollin, 17 janvier 1769",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_100.jpg/full/1500,/0/default.jpg"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -3978,6 +4117,11 @@
                               "deces": "21/08/1863",
                               "lieuDeces": "La Désirade",
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Baptême de Marie Julie Favreau, février 1774",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_139.jpg/full/1500,/0/default.jpg"
+                                },
                                 {
                                   "type": "arbre",
                                   "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4004,6 +4148,11 @@
                           "deces": "05/10/1891",
                           "lieuDeces": "La Désirade",
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Mariage Devarieux et Lezeau, 27 juin 1876",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0089.jpg/full/1500,/0/default.jpg"
+                            },
                             {
                               "type": "arbre",
                               "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4039,6 +4188,20 @@
                                   "note": "marié trois fois",
                                   "histoire": [
                                     {
+                                      "titre": "Commandant de La Désirade",
+                                      "texte": "En 1766, Jean Baptiste est capitaine et syndic de la paroisse. À son troisième mariage, en 1769, le curé l’appelle « commandant de cette isle de la Désirade ».",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de 1766",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_081.jpg/full/1500,/0/default.jpg"
+                                        },
+                                        {
+                                          "titre": "Acte de 1769",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_100.jpg/full/1500,/0/default.jpg"
+                                        }
+                                      ]
+                                    },
+                                    {
                                       "titre": "Trois mariages",
                                       "texte": "Jean Baptiste naît à Terre-de-Bas, aux Saintes, en 1718. Il se marie en 1741, en 1750 et en 1769. Stéphane descend de ses deuxième et troisième mariages.",
                                       "liens": [
@@ -4054,6 +4217,11 @@
                                     }
                                   ],
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Mariage Robin et Gollin, 17 janvier 1769",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_100.jpg/full/1500,/0/default.jpg"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4080,6 +4248,11 @@
                                   "note": "mariée le 17 janvier 1769",
                                   "sources": [
                                     {
+                                      "type": "acte",
+                                      "titre": "Mariage Robin et Gollin, 17 janvier 1769",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_100.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
                                       "type": "arbre",
                                       "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -4095,6 +4268,11 @@
                                       "lieuDeces": "La Désirade",
                                       "note": "marié le 13 septembre 1746",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de leur fille Marie Noël, 25 décembre 1757",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_026.jpg/full/1500,/0/default.jpg"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4117,6 +4295,11 @@
                                       "naissance": "vers 1721",
                                       "lieuNaissance": "Saint-François",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de leur fille Marie Noël, 25 décembre 1757",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_026.jpg/full/1500,/0/default.jpg"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4181,6 +4364,11 @@
                                   "note": "marié le 25 mai 1762",
                                   "sources": [
                                     {
+                                      "type": "acte",
+                                      "titre": "Mariage Poullin et Léanville, 25 mai 1762",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_060.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
                                       "type": "arbre",
                                       "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -4202,6 +4390,11 @@
                                   "deces": "16/09/1825",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Mariage Poullin et Léanville, 25 mai 1762",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_060.jpg/full/1500,/0/default.jpg"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4247,6 +4440,11 @@
                                       ],
                                       "sources": [
                                         {
+                                          "type": "acte",
+                                          "titre": "Mariage Poullin et Léanville, 25 mai 1762",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_060.jpg/full/1500,/0/default.jpg"
+                                        },
+                                        {
                                           "type": "arbre",
                                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -4268,6 +4466,11 @@
                                           "nom": "Jacques LÉANVILLE",
                                           "sexe": "M",
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage Martineau et Léanville, 7 février 1764",
+                                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_069.jpg/full/1500,/0/default.jpg"
+                                            },
                                             {
                                               "type": "arbre",
                                               "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4295,6 +4498,11 @@
                                             }
                                           ],
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture d’Anne Leblanc, 1783",
+                                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_012.jpg/full/1500,/0/default.jpg"
+                                            },
                                             {
                                               "type": "arbre",
                                               "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4329,6 +4537,11 @@
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage Poullin et Léanville, 25 mai 1762",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_060.jpg/full/1500,/0/default.jpg"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4375,6 +4588,11 @@
                       "lieuNaissance": "La Désirade",
                       "sources": [
                         {
+                          "type": "acte",
+                          "titre": "Mariage Devarieux et Lezeau, 27 juin 1876",
+                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0089.jpg/full/1500,/0/default.jpg"
+                        },
+                        {
                           "type": "arbre",
                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -4412,6 +4630,11 @@
                             }
                           ],
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Mariage Devarieux et Lezeau, 27 juin 1876",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0089.jpg/full/1500,/0/default.jpg"
+                            },
                             {
                               "type": "arbre",
                               "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4458,6 +4681,11 @@
                                 }
                               ],
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Mariage Lezeau et Martineau, septembre 1801",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_140.jpg/full/1500,/0/default.jpg"
+                                },
                                 {
                                   "type": "arbre",
                                   "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4538,6 +4766,11 @@
                               ],
                               "sources": [
                                 {
+                                  "type": "acte",
+                                  "titre": "Mariage Lezeau et Martineau, septembre 1801",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_140.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
                                   "type": "arbre",
                                   "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -4575,6 +4808,11 @@
                                       "lieuDeces": "La Désirade",
                                       "note": "marié le 29 octobre 1738",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage Martineau et Léanville, 7 février 1764",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_069.jpg/full/1500,/0/default.jpg"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4628,6 +4866,11 @@
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage Martineau et Léanville, 7 février 1764",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_069.jpg/full/1500,/0/default.jpg"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4701,6 +4944,11 @@
                           "deces": "01/02/1862",
                           "lieuDeces": "La Désirade",
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Mariage Devarieux et Lezeau, 27 juin 1876",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0089.jpg/full/1500,/0/default.jpg"
+                            },
                             {
                               "type": "arbre",
                               "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4835,6 +5083,11 @@
                                       "note": "marié le 7 février 1764",
                                       "sources": [
                                         {
+                                          "type": "acte",
+                                          "titre": "Mariage Martineau et Léanville, 7 février 1764",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_069.jpg/full/1500,/0/default.jpg"
+                                        },
+                                        {
                                           "type": "arbre",
                                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -4857,6 +5110,11 @@
                                       "deces": "14/09/1805",
                                       "lieuDeces": "La Désirade",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage Martineau et Léanville, 7 février 1764",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_069.jpg/full/1500,/0/default.jpg"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -4904,6 +5162,11 @@
                                   "deces": "25/12/1804",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Marie Françoise Poullin, 11 novembre 1768",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_098.jpg/full/1500,/0/default.jpg"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -5040,6 +5303,11 @@
                               "note": "marié le 5 août 1835",
                               "sources": [
                                 {
+                                  "type": "acte",
+                                  "titre": "Naissance d’une fille du couple, 1844",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0979/FRANOM49_1DPPC0979_031.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
                                   "type": "arbre",
                                   "titre": "Ancêtres de Michel Archange Robin, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -5095,13 +5363,17 @@
                                       "lieuNaissance": "Beautiran",
                                       "deces": "29/01/1803",
                                       "lieuDeces": "La Désirade",
-                                      "note": "marié le 12 mai 1757",
+                                      "note": "marié le 6 juin 1757",
                                       "histoire": [
                                         {
                                           "titre": "Deux hommes du même village",
-                                          "texte": "Pierre Bernard et Bernard Saint-Auret viennent tous les deux de Beautiran, près de Bordeaux. Ils se marient à La Désirade à trois mois d’écart, en février et en mai 1757. Ils ont peut-être fait le voyage ensemble.",
+                                          "texte": "Pierre Bernard et Bernard Saint-Auret viennent tous les deux de Beautiran, près de Bordeaux. Ils se marient à La Désirade à quatre mois d’écart, en février et en juin 1757. Ils ont peut-être fait le voyage ensemble.",
                                           "piste": true,
                                           "liens": [
+                                            {
+                                              "titre": "Acte de 1757",
+                                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_025.jpg/full/1500,/0/default.jpg"
+                                            },
                                             {
                                               "titre": "Étude sur Bernard Saint-Auret",
                                               "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
@@ -5114,16 +5386,26 @@
                                         },
                                         {
                                           "titre": "Fils de tailleur",
-                                          "texte": "Son père François était tailleur d’habits à Beautiran. Pierre a 5 ou 6 ans quand il le perd, en 1734.",
+                                          "texte": "Son père François était tailleur d’habits à Beautiran. Pierre a 5 ou 6 ans quand il le perd, en 1734. Son acte de mariage nomme pourtant ce père Pierre, et non François. Le nom de la mère correspond presque : « Savoigne » au lieu de Savicq.",
                                           "liens": [
+                                            {
+                                              "titre": "Acte de 1757",
+                                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_025.jpg/full/1500,/0/default.jpg"
+                                            },
                                             {
                                               "titre": "Ancêtres de Michel Archange (D. Quénéhervé)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
-                                          ]
+                                          ],
+                                          "piste": true
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage Bernard et Desamis, 6 juin 1757",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_025.jpg/full/1500,/0/default.jpg"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de Michel Archange Robin, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -5164,7 +5446,8 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
-                                          "suite": true
+                                          "suite": true,
+                                          "hypothese": "prénom différent dans l’acte de mariage de son fils"
                                         },
                                         {
                                           "id": "savicq",
@@ -5190,6 +5473,11 @@
                                       "deces": "15/08/1801",
                                       "lieuDeces": "La Désirade",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage Bernard et Desamis, 6 juin 1757",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_025.jpg/full/1500,/0/default.jpg"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de Michel Archange Robin, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -5272,6 +5560,11 @@
                                 }
                               ],
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Naissance d’une fille du couple, 1844",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0979/FRANOM49_1DPPC0979_031.jpg/full/1500,/0/default.jpg"
+                                },
                                 {
                                   "type": "arbre",
                                   "titre": "Ancêtres de Michel Archange Robin, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -5765,6 +6058,11 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Baptême de Marie Catherine Poullin, 5 juillet 1783",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_015.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Acte de mariage n° 16 de Michel Archange Tuder et Osone Poullin, 14/05/1834, La Désirade (Archives nationales d’outre-mer)",
                                       "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
                                     },
@@ -5866,6 +6164,11 @@
                                   "lieuDeces": "La Désirade",
                                   "note": "habitant du Souffleur",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Jean Joseph Poullin, 2 août 1789",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_076.jpg/full/1500,/0/default.jpg"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Acte de naissance d’Osone Poullin, 27/06/1813, La Désirade (Archives nationales d’outre-mer)",
@@ -6363,6 +6666,11 @@
                                   "note": "marié le 2 juin 1778",
                                   "sources": [
                                     {
+                                      "type": "acte",
+                                      "titre": "Mariage Poullin et Devarieux, 2 juin 1778",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_171.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
                                       "type": "arbre",
                                       "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -6419,6 +6727,11 @@
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Louis Poullin, 11 novembre 1789",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_077.jpg/full/1500,/0/default.jpg"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -6491,6 +6804,11 @@
                                       "lieuDeces": "La Désirade",
                                       "sources": [
                                         {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Louis Poullin, 11 novembre 1789",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_077.jpg/full/1500,/0/default.jpg"
+                                        },
+                                        {
                                           "type": "arbre",
                                           "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -6548,6 +6866,11 @@
                                     }
                                   ],
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Mariage Poullin et Devarieux, 2 juin 1778",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_171.jpg/full/1500,/0/default.jpg"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -6611,6 +6934,11 @@
                                       "deces": "13/07/1815",
                                       "lieuDeces": "La Désirade",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage Poullin et Devarieux, 2 juin 1778",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_171.jpg/full/1500,/0/default.jpg"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -6679,6 +7007,11 @@
                               "lieuDeces": "La Désirade",
                               "sources": [
                                 {
+                                  "type": "acte",
+                                  "titre": "Baptême de Marie Anne Francillette Robert, 29 novembre 1789",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_077.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
                                   "type": "arbre",
                                   "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -6695,6 +7028,11 @@
                                   "lieuDeces": "La Désirade",
                                   "note": "marié le 24 octobre 1774",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Marie Anne Francillette Robert, 29 novembre 1789",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_077.jpg/full/1500,/0/default.jpg"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -6764,6 +7102,11 @@
                                   "deces": "28/12/1802",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Marie Anne Francillette Robert, 29 novembre 1789",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_077.jpg/full/1500,/0/default.jpg"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
