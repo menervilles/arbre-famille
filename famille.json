@@ -42,6 +42,11 @@
                 {
                   "type": "famille",
                   "titre": "Information donnée par la famille"
+                },
+                {
+                  "type": "etude",
+                  "titre": "Fiche de l’accident du 29 décembre 1953 (Bureau of Aircraft Accidents Archives)",
+                  "url": "https://www.baaa-acro.com/crash/crash-nord-2501-noratlas-near-setcases-11-killed"
                 }
               ],
               "parents": [
@@ -52,6 +57,36 @@
                 {
                   "nom": "Mère de Pierre",
                   "inconnu": true
+                }
+              ],
+              "histoire": [
+                {
+                  "titre": "La nuit du 29 décembre 1953",
+                  "texte": "Pierre a 26 ans et il est sergent dans l’armée de l’air. Ce soir-là, il rentre d’Afrique du Nord vers la base de Mont-de-Marsan à bord d’un Noratlas, un avion de transport tout juste entré en service. À 22 h 19, dans une tempête de neige, l’appareil heurte le pic de Costabonne, du côté espagnol des Pyrénées. Les onze hommes à bord sont tués.",
+                  "liens": [
+                    {
+                      "titre": "Rapport d’accident (BAAA)",
+                      "url": "https://www.baaa-acro.com/crash/crash-nord-2501-noratlas-near-setcases-11-killed"
+                    },
+                    {
+                      "titre": "Stèle de Setcases",
+                      "url": "https://www.aerosteles.net/stelefr-setcasas-noratlas"
+                    }
+                  ]
+                },
+                {
+                  "titre": "Une stèle à 1 900 mètres",
+                  "texte": "La neige retarde les secours de plusieurs jours. Le 25 septembre 2015, une stèle a été inaugurée sur le lieu de l’accident. Le nom de Pierre figure aussi sur le Mur du souvenir de la base de Mont-de-Marsan.",
+                  "liens": [
+                    {
+                      "titre": "Stèle de Setcases",
+                      "url": "https://www.aerosteles.net/stelefr-setcasas-noratlas"
+                    },
+                    {
+                      "titre": "Mur du souvenir, Mont-de-Marsan",
+                      "url": "https://www.aerosteles.net/stelefr-mdm-noratlas2"
+                    }
+                  ]
                 }
               ]
             },
@@ -81,6 +116,22 @@
                 {
                   "nom": "Mère de Christiane",
                   "inconnu": true
+                }
+              ],
+              "histoire": [
+                {
+                  "titre": "Née en Afrique, veuve à 21 ans",
+                  "texte": "Christiane naît en 1932 au Soudan français, une colonie devenue le Mali. Elle a 21 ans quand son mari Pierre meurt en service aérien, quelques jours après Noël 1953. Elle lui survit près de 72 ans.",
+                  "liens": [
+                    {
+                      "titre": "Fichier des décès, famille Rimont",
+                      "url": "https://www.acte-deces.fr/recherche-deces-famille-rimont"
+                    },
+                    {
+                      "titre": "Mur du souvenir, Mont-de-Marsan",
+                      "url": "https://www.aerosteles.net/stelefr-mdm-noratlas2"
+                    }
+                  ]
                 }
               ]
             }
@@ -148,6 +199,21 @@
                       "type": "releve",
                       "titre": "Tombe au cimetière de Savigny-en-Véron (relevé Geneanet)",
                       "url": "https://www.geneanet.org/cimetieres/view/9427021/persons/"
+                    },
+                    {
+                      "type": "registre",
+                      "titre": "Registre matricule n° 1317, classe 1915, bureau de Châtellerault (AD37)",
+                      "url": "https://archives.touraine.fr/ark:/37621/zw174836vmgc/c4c848fd-3758-48d6-9c11-d52eb4a26ca2"
+                    },
+                    {
+                      "type": "registre",
+                      "titre": "Même registre : blessure, citation et Croix de guerre (AD37)",
+                      "url": "https://archives.touraine.fr/ark:/37621/zw174836vmgc/2f903c7c-2409-4385-a5ed-227d0e5b5939"
+                    },
+                    {
+                      "type": "etude",
+                      "titre": "Parcours du 408e régiment d’infanterie (chtimiste.com)",
+                      "url": "http://www.chtimiste.com/regiments/ligne401-418.htm"
                     }
                   ],
                   "parents": [
@@ -182,6 +248,18 @@
                               "titre": "Acte de mariage, Anché, 12/05/1890 (AD37, 6NUM8/004/007, vue 56)",
                               "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59"
                             }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Absent au mariage de son fils",
+                              "texte": "René Léger meurt à Cravant le 19 octobre 1885, moins de cinq ans avant le mariage d’Auguste. On connaît un autre de ses fils, Léon, cultivateur à Beaumont-en-Véron et témoin de la noce.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1890",
+                                  "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59/ff8b2d5d-5cb8-41d8-85db-dfe68f0b1f6e"
+                                }
+                              ]
+                            }
                           ]
                         },
                         {
@@ -193,6 +271,44 @@
                               "type": "acte",
                               "titre": "Acte de mariage, Anché, 12/05/1890 (AD37, 6NUM8/004/007, vue 56)",
                               "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59"
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Présente à la noce de 1890",
+                              "texte": "Veuve et cultivatrice à Cravant, Marie vient à Anché donner son accord au mariage de son fils Auguste.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1890",
+                                  "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59/ff8b2d5d-5cb8-41d8-85db-dfe68f0b1f6e"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "histoire": [
+                        {
+                          "titre": "Deux employés de la même commune",
+                          "texte": "En 1890, Auguste et Rose sont tous les deux « gagistes » à Anché, c’est-à-dire employés à gages. Ils se marient là, sans contrat.",
+                          "liens": [
+                            {
+                              "titre": "Mariage de 1890",
+                              "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59/ff8b2d5d-5cb8-41d8-85db-dfe68f0b1f6e"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Mort pendant que son fils est au front",
+                          "texte": "Auguste meurt le 7 mai 1915. Son fils Adrien est parti au front depuis moins de sept semaines.",
+                          "liens": [
+                            {
+                              "titre": "Mariage de 1919",
+                              "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/b8f24ca8-766c-4ce0-b2f4-fff780754782"
+                            },
+                            {
+                              "titre": "Fiche militaire d’Adrien",
+                              "url": "https://archives.touraine.fr/ark:/37621/zw174836vmgc/c4c848fd-3758-48d6-9c11-d52eb4a26ca2"
                             }
                           ]
                         }
@@ -221,6 +337,18 @@
                               "titre": "Acte de mariage, Anché, 12/05/1890 (AD37, 6NUM8/004/007, vue 56)",
                               "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59"
                             }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Journalier à Champigny",
+                              "texte": "René loue ses bras à la journée. Veuf depuis 1875, il vient à Anché en 1890 pour le mariage de sa fille Rose. Son fils, prénommé René comme lui, est témoin.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1890",
+                                  "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59/ff8b2d5d-5cb8-41d8-85db-dfe68f0b1f6e"
+                                }
+                              ]
+                            }
                           ]
                         },
                         {
@@ -234,7 +362,99 @@
                               "titre": "Acte de mariage, Anché, 12/05/1890 (AD37, 6NUM8/004/007, vue 56)",
                               "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59"
                             }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Partie trop tôt",
+                              "texte": "Françoise meurt à Champigny-sur-Veude le 24 juin 1875. Sa fille Rose a 9 ans.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1890",
+                                  "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59/ff8b2d5d-5cb8-41d8-85db-dfe68f0b1f6e"
+                                }
+                              ]
+                            }
                           ]
+                        }
+                      ],
+                      "histoire": [
+                        {
+                          "titre": "Orpheline de mère à 9 ans",
+                          "texte": "Rose perd sa mère en juin 1875. À 24 ans, elle gagne sa vie comme employée à gages à Anché, où elle épouse Auguste.",
+                          "liens": [
+                            {
+                              "titre": "Mariage de 1890",
+                              "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59/ff8b2d5d-5cb8-41d8-85db-dfe68f0b1f6e"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Un printemps 1915 terrible",
+                          "texte": "En mars, son fils Adrien part au front. En mai, son mari meurt. En 1919, elle est présente au mariage d’Adrien, revenu vivant.",
+                          "liens": [
+                            {
+                              "titre": "Fiche militaire d’Adrien",
+                              "url": "https://archives.touraine.fr/ark:/37621/zw174836vmgc/c4c848fd-3758-48d6-9c11-d52eb4a26ca2"
+                            },
+                            {
+                              "titre": "Mariage de 1919",
+                              "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/b8f24ca8-766c-4ce0-b2f4-fff780754782"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "histoire": [
+                    {
+                      "titre": "Blessé à Verdun",
+                      "texte": "Adrien est mobilisé à 19 ans, en décembre 1914, et part au front en mars 1915. Le 27 juillet 1917, à la cote 304, près de Verdun, des éclats d’obus le touchent au bras, à la jambe, à la main et au visage. Il passe plus d’un an à l’arrière.",
+                      "liens": [
+                        {
+                          "titre": "Blessure et citation",
+                          "url": "https://archives.touraine.fr/ark:/37621/zw174836vmgc/2f903c7c-2409-4385-a5ed-227d0e5b5939"
+                        },
+                        {
+                          "titre": "Fiche militaire d’Adrien",
+                          "url": "https://archives.touraine.fr/ark:/37621/zw174836vmgc/c4c848fd-3758-48d6-9c11-d52eb4a26ca2"
+                        },
+                        {
+                          "titre": "Parcours du 408e régiment",
+                          "url": "http://www.chtimiste.com/regiments/ligne401-418.htm"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "« Soldat brave et courageux »",
+                      "texte": "C’est ainsi que le décrit sa citation du 31 août 1917 : « blessé à son poste de combat, a fait preuve de calme et de sang froid ». Il reçoit la Croix de guerre avec étoile de bronze.",
+                      "liens": [
+                        {
+                          "titre": "Blessure et citation",
+                          "url": "https://archives.touraine.fr/ark:/37621/zw174836vmgc/2f903c7c-2409-4385-a5ed-227d0e5b5939"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "À quoi ressemblait-il ?",
+                      "texte": "Sa fiche militaire le décrit : 1 m 72, cheveux noirs, yeux gris, nez rectiligne, visage ovale.",
+                      "liens": [
+                        {
+                          "titre": "Fiche militaire d’Adrien",
+                          "url": "https://archives.touraine.fr/ark:/37621/zw174836vmgc/c4c848fd-3758-48d6-9c11-d52eb4a26ca2"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "Marié vingt jours après l’armée",
+                      "texte": "Démobilisé le 16 septembre 1919, il épouse Henriette Beugnet le 6 octobre. En 1926, il se remarie avec Désirée Martin.",
+                      "liens": [
+                        {
+                          "titre": "Mariage de 1919",
+                          "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/b8f24ca8-766c-4ce0-b2f4-fff780754782"
+                        },
+                        {
+                          "titre": "Mariage de 1926",
+                          "url": "https://archives.touraine.fr/ark:/37621/r51s38wdnzlx/16915c6e-73b4-4eed-94c9-d8e609c7c79d"
                         }
                       ]
                     }
@@ -275,6 +495,18 @@
                           "titre": "Acte de mariage d’Adrien et Désirée, Savigny, 17/04/1926 (AD37, 6NUM8/242/030, vue 36)",
                           "url": "https://archives.touraine.fr/ark:/37621/r51s38wdnzlx/16915c6e-73b4-4eed-94c9-d8e609c7c79d"
                         }
+                      ],
+                      "histoire": [
+                        {
+                          "titre": "Cultivateur à Vallères",
+                          "texte": "En 1926, Désiré et sa femme cultivent la terre à Vallères quand leur fille se marie à Savigny. Désirée porte la version féminine de son prénom.",
+                          "liens": [
+                            {
+                              "titre": "Mariage de 1926",
+                              "url": "https://archives.touraine.fr/ark:/37621/r51s38wdnzlx/16915c6e-73b4-4eed-94c9-d8e609c7c79d"
+                            }
+                          ]
+                        }
                       ]
                     },
                     {
@@ -287,7 +519,57 @@
                           "titre": "Acte de mariage d’Adrien et Désirée, Savigny, 17/04/1926 (AD37, 6NUM8/242/030, vue 36)",
                           "url": "https://archives.touraine.fr/ark:/37621/r51s38wdnzlx/16915c6e-73b4-4eed-94c9-d8e609c7c79d"
                         }
+                      ],
+                      "histoire": [
+                        {
+                          "titre": "Cultivatrice à Vallères",
+                          "texte": "L’acte de mariage de sa fille Désirée la dit cultivatrice, comme son mari. C’est la seule trace d’Henriette retrouvée pour l’instant.",
+                          "liens": [
+                            {
+                              "titre": "Mariage de 1926",
+                              "url": "https://archives.touraine.fr/ark:/37621/r51s38wdnzlx/16915c6e-73b4-4eed-94c9-d8e609c7c79d"
+                            }
+                          ]
+                        }
                       ]
+                    }
+                  ],
+                  "histoire": [
+                    {
+                      "titre": "Le notaire à 9 heures, la mairie à 10 h 30",
+                      "texte": "Le matin du 17 avril 1926, Désirée et Adrien signent leur contrat de mariage chez maître Rézé, notaire à Avoine. Une heure et demie plus tard, ils se marient à Savigny. C’est aussi le jour de ses 21 ans.",
+                      "liens": [
+                        {
+                          "titre": "Mariage de 1926",
+                          "url": "https://archives.touraine.fr/ark:/37621/r51s38wdnzlx/16915c6e-73b4-4eed-94c9-d8e609c7c79d"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "histoire": [
+                {
+                  "titre": "Fils d’un blessé de Verdun",
+                  "texte": "Romé naît à Savigny en 1932. Son père Adrien, décoré de la Croix de guerre, garde des séquelles de sa blessure de 1917.",
+                  "liens": [
+                    {
+                      "titre": "Fiche militaire d’Adrien",
+                      "url": "https://archives.touraine.fr/ark:/37621/zw174836vmgc/c4c848fd-3758-48d6-9c11-d52eb4a26ca2"
+                    }
+                  ]
+                },
+                {
+                  "titre": "Une étrange coïncidence",
+                  "texte": "Les deux grands-pères de Line sont morts en Espagne : Pierre dans les Pyrénées en 1953, Romé cinquante ans plus tard, en 2003.",
+                  "liens": [
+                    {
+                      "titre": "Fichier des décès, famille Sourdais",
+                      "url": "https://www.acte-deces.fr/recherche-deces-famille-sourdais"
+                    },
+                    {
+                      "titre": "Stèle de Setcases",
+                      "url": "https://www.aerosteles.net/stelefr-setcasas-noratlas"
                     }
                   ]
                 }
@@ -333,6 +615,16 @@
                       "type": "arbre",
                       "titre": "Fiche Geneanet, arbre de Valerie M.",
                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=page&p=louis+emile+marcel"
+                    },
+                    {
+                      "type": "registre",
+                      "titre": "Registre matricule n° 951, classe 1916, bureau de Châtellerault (AD37)",
+                      "url": "https://archives.touraine.fr/ark:/37621/k4fbph7g8rz1/f5acb642-f394-4070-b138-7afa6aecc7c1"
+                    },
+                    {
+                      "type": "etude",
+                      "titre": "Historique du 76e régiment d’infanterie, 1914-1918",
+                      "url": "https://argonnaute.parisnanterre.fr/media/a85c5e61-ab3b-4700-b567-b99ebdc1994e.pdf"
                     }
                   ],
                   "parents": [
@@ -389,6 +681,18 @@
                                   "titre": "Acte de mariage n° 9 de François Page et Marie Babouard, 03/10/1853, Savigny-en-Véron (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
                                 }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Mort avant la noce",
+                                  "texte": "Jean meurt à Savigny le 21 juin 1851, deux ans avant le mariage de son fils. Son frère François, 58 ans, est témoin à sa place.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1853",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                                    }
+                                  ]
+                                }
                               ]
                             },
                             {
@@ -400,6 +704,48 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 9 de François Page et Marie Babouard, 03/10/1853, Savigny-en-Véron (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Veuve et rentière",
+                                  "texte": "En 1853, Louise vit à Bertignolles avec son fils François. L’acte la dit rentière : elle a de quoi vivre sans travailler la terre.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1853",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Il lui faut l’accord d’un général",
+                              "texte": "En 1853, François a 24 ans et reste soumis à l’armée, au titre de la classe 1849. Pour épouser Marie, il doit présenter une permission signée par un général de brigade.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1853",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Bertignolles, au bord de la Loire",
+                              "texte": "François vit avec sa mère dans ce hameau de mariniers. Un poteau y porte encore les repères des grandes crues.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1853",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                                },
+                                {
+                                  "titre": "Bertignolles, hameau marinier",
+                                  "url": "https://parc-loire-anjou-touraine.fr/print/2767"
+                                },
+                                {
+                                  "titre": "Repères de crue de Bertignolles",
+                                  "url": "https://www.reperesdecrues.developpement-durable.gouv.fr/site/bertignolles-poteau-avec-echelle-et-reperes-de-crues"
                                 }
                               ]
                             }
@@ -434,6 +780,18 @@
                                   "titre": "Acte de mariage n° 9 de François Page et Marie Babouard, 03/10/1853, Savigny-en-Véron (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
                                 }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Veuf depuis un an",
+                                  "texte": "Michel est cultivateur à Savigny. Quand sa fille Marie se marie, en 1853, sa femme Jeanne est morte depuis dix-huit mois.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1853",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                                    }
+                                  ]
+                                }
                               ]
                             },
                             {
@@ -447,7 +805,47 @@
                                   "titre": "Acte de mariage n° 9 de François Page et Marie Babouard, 03/10/1853, Savigny-en-Véron (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
                                 }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Un nom bien de Savigny",
+                                  "texte": "Jeanne meurt le 21 avril 1852. Le nom Gallé revient souvent dans les registres de la commune : c’est aussi celui du maire en 1870.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1853",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                                    },
+                                    {
+                                      "titre": "Mariage de 1870",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                    }
+                                  ]
+                                }
                               ]
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Un acte signé par le maire seul",
+                              "texte": "Le 3 octobre 1853, Marie, 25 ans, du hameau de Fougères, épouse François. Ni les époux, ni les parents, ni les témoins ne savent signer. Au bas de l’acte, il n’y a que la signature du maire.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1853",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "histoire": [
+                        {
+                          "titre": "Le premier à signer",
+                          "texte": "À son mariage, en 1893, Louis et sa femme signent l’acte. Leurs parents déclarent ne pas savoir. En une génération, l’école est passée par là.",
+                          "liens": [
+                            {
+                              "titre": "Mariage de 1893",
+                              "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
                             }
                           ]
                         }
@@ -505,6 +903,22 @@
                                   "titre": "Acte de mariage n° 17 de Jean Mexmain et Marie Louise Dupuy, 31/07/1870, Savigny-en-Véron (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
                                 }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Cultivateur au temps de Napoléon III",
+                                  "texte": "Jean et sa femme Marie travaillent la terre à Savigny. Leur fils Jean vit au Puy-Rigault, le point le plus haut de la commune, à 43 mètres.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1870",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                    },
+                                    {
+                                      "titre": "Savigny sur Geneawiki",
+                                      "url": "https://fr.geneawiki.com/wiki/37242_-_Savigny-en-Véron"
+                                    }
+                                  ]
+                                }
                               ]
                             },
                             {
@@ -515,6 +929,35 @@
                                 {
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 17 de Jean Mexmain et Marie Louise Dupuy, 31/07/1870, Savigny-en-Véron (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Un nom qui revient deux fois",
+                                  "texte": "Marie est née Plouzeau. Ce nom réapparaît de l’autre côté de l’arbre, chez Emilienne, qui épousera son arrière-petit-fils Louis Page en 1916. Les deux familles ont peut-être un ancêtre commun.",
+                                  "piste": true,
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1870",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                    },
+                                    {
+                                      "titre": "Mariage de 1916",
+                                      "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/a87ce291-cecb-4a5d-b78b-a840cf54a6a8"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Une noce au début de la guerre",
+                              "texte": "Jean se marie le dimanche 31 juillet 1870, à six heures du soir. La France a déclaré la guerre à la Prusse douze jours plus tôt.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1870",
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
                                 }
                               ]
@@ -551,6 +994,18 @@
                                   "titre": "Acte de mariage n° 17 de Jean Mexmain et Marie Louise Dupuy, 31/07/1870, Savigny-en-Véron (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
                                 }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Une famille de métiers",
+                                  "texte": "En 1870, au mariage de sa fille, les témoins Dupuy ne sont pas tous paysans : Charles est tailleur d’habits et Henri est marinier.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1870",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                    }
+                                  ]
+                                }
                               ]
                             },
                             {
@@ -563,9 +1018,117 @@
                                   "titre": "Acte de mariage n° 17 de Jean Mexmain et Marie Louise Dupuy, 31/07/1870, Savigny-en-Véron (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
                                 }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Cultivatrice à Bertignolles",
+                                  "texte": "En 1870, sa fille Marie Louise vit encore à Bertignolles, le hameau des mariniers, avant d’épouser Jean Mexmain.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1870",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                    },
+                                    {
+                                      "titre": "Bertignolles, hameau marinier",
+                                      "url": "https://parc-loire-anjou-touraine.fr/print/2767"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "La seule à savoir signer",
+                              "texte": "Marie Louise a 18 ans à son mariage, en 1870. Parmi les époux, les parents et les témoins, elle est la seule à signer, avec le maire.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1870",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Morte à 27 ans",
+                              "texte": "Elle meurt le 11 décembre 1878. Sa fille, prénommée Marie Louise comme elle, a 6 ans.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1893",
+                                  "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
+                                }
                               ]
                             }
                           ]
+                        }
+                      ],
+                      "histoire": [
+                        {
+                          "titre": "Orpheline de mère à 6 ans",
+                          "texte": "Sa mère meurt en décembre 1878. Marie Louise épouse Louis Page quinze ans plus tard, à 21 ans, et signe elle-même son acte de mariage.",
+                          "liens": [
+                            {
+                              "titre": "Mariage de 1893",
+                              "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "histoire": [
+                    {
+                      "titre": "Marié puis soldat, en onze semaines",
+                      "texte": "Louis a 20 ans et Emilienne 19 quand ils se marient, le 20 juin 1916. Le 6 septembre, il est incorporé. Il rejoint le front en mars 1917.",
+                      "liens": [
+                        {
+                          "titre": "Mariage de 1916",
+                          "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/a87ce291-cecb-4a5d-b78b-a840cf54a6a8"
+                        },
+                        {
+                          "titre": "Fiche militaire de Louis",
+                          "url": "https://archives.touraine.fr/ark:/37621/k4fbph7g8rz1/f5acb642-f394-4070-b138-7afa6aecc7c1"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "Gazé trois semaines avant l’armistice",
+                      "texte": "Le 23 octobre 1918, Louis est intoxiqué par les gaz à Olizy, dans les Ardennes. Son régiment, le 76e d’infanterie, s’y bat depuis le 16 sous des obus à gaz presque incessants. À la relève, il reste 350 combattants.",
+                      "liens": [
+                        {
+                          "titre": "Fiche militaire de Louis",
+                          "url": "https://archives.touraine.fr/ark:/37621/k4fbph7g8rz1/f5acb642-f394-4070-b138-7afa6aecc7c1"
+                        },
+                        {
+                          "titre": "Historique du 76e régiment",
+                          "url": "https://argonnaute.parisnanterre.fr/media/a85c5e61-ab3b-4700-b567-b99ebdc1994e.pdf"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "Appelez-le Marcel",
+                      "texte": "Ses prénoms sont Louis Emile Marcel, mais il signe « Page Marcel » à son mariage. Sa fiche militaire le décrit : 1 m 70, cheveux noirs, yeux gris.",
+                      "liens": [
+                        {
+                          "titre": "Mariage de 1916",
+                          "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/a87ce291-cecb-4a5d-b78b-a840cf54a6a8"
+                        },
+                        {
+                          "titre": "Fiche militaire de Louis",
+                          "url": "https://archives.touraine.fr/ark:/37621/k4fbph7g8rz1/f5acb642-f394-4070-b138-7afa6aecc7c1"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "Le retour à Bertignolles",
+                      "texte": "Démobilisé en septembre 1919, déjà père d’un enfant, il rentre à Savigny, à Bertignolles. C’est le hameau où vivait déjà son grand-père François en 1853.",
+                      "liens": [
+                        {
+                          "titre": "Fiche militaire de Louis",
+                          "url": "https://archives.touraine.fr/ark:/37621/k4fbph7g8rz1/f5acb642-f394-4070-b138-7afa6aecc7c1"
+                        },
+                        {
+                          "titre": "Mariage de 1853",
+                          "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
                         }
                       ]
                     }
@@ -652,7 +1215,19 @@
                                   "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=plouzeau&p=simon"
                                 }
                               ],
-                              "note": "cultivateur à Beaumont en 1867"
+                              "note": "cultivateur à Beaumont en 1867",
+                              "histoire": [
+                                {
+                                  "titre": "Cultivateur à la Meslaie",
+                                  "texte": "Simon vit au hameau de la Meslaie, à Beaumont-en-Véron. Il donne son prénom à son fils, qui se fera plus tard appeler Louis.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1867",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
+                                    }
+                                  ]
+                                }
+                              ]
                             },
                             {
                               "nom": "Jeanne ROUZIER",
@@ -664,11 +1239,40 @@
                                   "titre": "Acte de mariage n° 7 de Simon Plouzeau et Marie Léon, 19/08/1867, Savigny-en-Véron (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
                                 }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Deux mères du même nom",
+                                  "texte": "Au mariage de 1867, la mère du marié et celle de la mariée s’appellent toutes les deux Rouzier. Les époux étaient peut-être cousins.",
+                                  "piste": true,
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1867",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
+                                    }
+                                  ]
+                                }
                               ]
                             }
                           ],
                           "lieuNaissance": "Beaumont",
-                          "note": "prénommé Simon dans son acte de mariage"
+                          "note": "prénommé Simon dans son acte de mariage",
+                          "histoire": [
+                            {
+                              "titre": "Louis ou Simon ?",
+                              "texte": "À son mariage, en 1867, il s’appelle Simon, comme son père. En 1894, au mariage de son fils, il est devenu Louis. C’est bien la même personne.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1867",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
+                                },
+                                {
+                                  "titre": "Mariage de 1894",
+                                  "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/3a288b46-b568-43f9-9483-b327a90765c3"
+                                }
+                              ]
+                            }
+                          ]
                         },
                         {
                           "nom": "Marie LÉON",
@@ -708,7 +1312,19 @@
                                   "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=leon&p=francois&oc=4"
                                 }
                               ],
-                              "note": "marchand de vaches en 1867"
+                              "note": "marchand de vaches en 1867",
+                              "histoire": [
+                                {
+                                  "titre": "Marchand de vaches",
+                                  "texte": "C’est le métier de François en 1867, et aussi celui de son frère Charles. Un de ses fils est tailleur de pierre.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1867",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
+                                    }
+                                  ]
+                                }
+                              ]
                             },
                             {
                               "nom": "Marie ROUZIER",
@@ -720,10 +1336,55 @@
                                   "titre": "Acte de mariage n° 7 de Simon Plouzeau et Marie Léon, 19/08/1867, Savigny-en-Véron (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
                                 }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Deux mères du même nom",
+                                  "texte": "Marie Rouzier marie sa fille au fils de Jeanne Rouzier, en 1867. Les deux femmes étaient peut-être parentes.",
+                                  "piste": true,
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1867",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
+                                    }
+                                  ]
+                                }
                               ]
                             }
                           ],
-                          "lieuNaissance": "Huismes"
+                          "lieuNaissance": "Huismes",
+                          "histoire": [
+                            {
+                              "titre": "Fille de marchand, employée à gages",
+                              "texte": "En 1867, Marie est « gagiste » à 22 ans : elle travaille pour un patron. Le jour du mariage, son mari signe, pas elle. En 1894, au mariage de leur fils, elle est la seule de la noce à ne pas savoir signer.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1867",
+                                  "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
+                                },
+                                {
+                                  "titre": "Mariage de 1894",
+                                  "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/3a288b46-b568-43f9-9483-b327a90765c3"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "histoire": [
+                        {
+                          "titre": "Une année 1918 noire",
+                          "texte": "Louis meurt en 1918, vers 50 ans. La même année, en octobre, son gendre Louis Page est gazé dans les Ardennes.",
+                          "liens": [
+                            {
+                              "titre": "Arbre de Valerie M.",
+                              "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=plouzeau&p=louis&oc=2"
+                            },
+                            {
+                              "titre": "Fiche militaire de Louis",
+                              "url": "https://archives.touraine.fr/ark:/37621/k4fbph7g8rz1/f5acb642-f394-4070-b138-7afa6aecc7c1"
+                            }
+                          ]
                         }
                       ]
                     },
@@ -815,7 +1476,19 @@
                                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=taveau&p=francois&oc=1"
                                     }
                                   ],
-                                  "note": "cultivateur en 1854"
+                                  "note": "cultivateur en 1854",
+                                  "histoire": [
+                                    {
+                                      "titre": "Un fils à la terre, un fils à la forge",
+                                      "texte": "En 1854, François est cultivateur. Son fils Louis reste à Savigny, l’autre, François, est maréchal à Loudun.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de novembre 1854",
+                                          "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 },
                                 {
                                   "nom": "Marie MORAIS",
@@ -826,6 +1499,38 @@
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 13 de Louis Taveau et Anne Emilie Mureau, 14/11/1854, Savigny-en-Véron (AD37)",
                                       "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Présente dans l’acte de 1854",
+                                      "texte": "Marie est cultivatrice à Savigny au mariage de son fils Louis. Un témoin d’un autre mariage de la famille, la même année, porte aussi le nom Morais.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de novembre 1854",
+                                          "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
+                                        },
+                                        {
+                                          "titre": "Mariage de septembre 1854",
+                                          "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Du hameau du Puy-Rigault",
+                                  "texte": "Louis se marie un mardi matin de novembre 1854, à 21 ans, sans contrat. Il vit au Puy-Rigault, le point culminant de Savigny. Son frère François est maréchal à Loudun.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de novembre 1854",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
+                                    },
+                                    {
+                                      "titre": "Savigny sur Geneawiki",
+                                      "url": "https://fr.geneawiki.com/wiki/37242_-_Savigny-en-Véron"
                                     }
                                   ]
                                 }
@@ -871,7 +1576,23 @@
                                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=mureau&p=jean&oc=18"
                                     }
                                   ],
-                                  "note": "cultivateur en 1854"
+                                  "note": "cultivateur en 1854",
+                                  "histoire": [
+                                    {
+                                      "titre": "Témoin à 66 ans",
+                                      "texte": "En 1854, Jean marie sa fille. Vingt-deux ans plus tard, en 1876, il est témoin au mariage de son petit-fils Louis.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de novembre 1854",
+                                          "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
+                                        },
+                                        {
+                                          "titre": "Mariage de 1876",
+                                          "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 },
                                 {
                                   "nom": "Anne Emilie BLANDIN",
@@ -883,7 +1604,47 @@
                                       "titre": "Acte de mariage n° 13 de Louis Taveau et Anne Emilie Mureau, 14/11/1854, Savigny-en-Véron (AD37)",
                                       "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
                                     }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Un prénom transmis",
+                                      "texte": "Anne Emilie est cultivatrice à Savigny en 1854. Sa fille porte les mêmes prénoms, et l’épouse de son petit-fils s’appellera Emilie.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de novembre 1854",
+                                          "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
+                                        },
+                                        {
+                                          "titre": "Mariage de 1876",
+                                          "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                        }
+                                      ]
+                                    }
                                   ]
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Le prénom de sa mère",
+                                  "texte": "Anne Emilie porte exactement les prénoms de sa mère, Anne Emilie Blandin. Elle a 20 ans et vit au bourg quand elle épouse Louis Taveau. Ils ne savent signer ni l’un ni l’autre.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de novembre 1854",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Une noce avec les deux grands-pères",
+                              "texte": "Louis a 21 ans quand il épouse Emilie, 17 ans, le 6 novembre 1876. Les deux grands-pères, Jean Mureau et Antoine Jacques Moreau, sont là comme témoins.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1876",
+                                  "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
                                 }
                               ]
                             }
@@ -960,7 +1721,19 @@
                                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=boucher+bouche&p=pierre"
                                     }
                                   ],
-                                  "lieuDeces": "Savigny"
+                                  "lieuDeces": "Savigny",
+                                  "histoire": [
+                                    {
+                                      "titre": "Né sous la Révolution",
+                                      "texte": "Pierre naît vers 1798, sous le Directoire. Il meurt à Savigny le 14 février 1854, près de sept mois avant le mariage de son fils.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de septembre 1854",
+                                          "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 },
                                 {
                                   "nom": "Madeleine MUREAU",
@@ -979,10 +1752,42 @@
                                       "titre": "Fiche Geneanet, arbre de Valerie M.",
                                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=madeleine&p=magdelaine+madelaine"
                                     }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Veuve à Roguinet",
+                                      "texte": "En 1854, Madeleine vit au hameau de Roguinet avec son fils Jean. À Roguinet, un portail de ferme porte encore des repères de crue de la Vienne.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de septembre 1854",
+                                          "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
+                                        },
+                                        {
+                                          "titre": "Repères de crue de Roguinet",
+                                          "url": "https://www.reperesdecrues.developpement-durable.gouv.fr/export/407281/site"
+                                        }
+                                      ]
+                                    }
                                   ]
                                 }
                               ],
-                              "lieuDeces": "Savigny"
+                              "lieuDeces": "Savigny",
+                              "histoire": [
+                                {
+                                  "titre": "Marié l’année de la mort de son père",
+                                  "texte": "Son père meurt en février 1854. En septembre, Jean épouse Jeanne Moreau. Il a 29 ans et vit au hameau de Roguinet avec sa mère. Il meurt neuf ans plus tard, à 38 ans.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de septembre 1854",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
+                                    },
+                                    {
+                                      "titre": "Mariage de 1876",
+                                      "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                    }
+                                  ]
+                                }
+                              ]
                             },
                             {
                               "nom": "Jeanne MOREAU",
@@ -1025,7 +1830,23 @@
                                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=moreau&p=antoine+jacques"
                                     }
                                   ],
-                                  "note": "maçon en 1854"
+                                  "note": "maçon en 1854",
+                                  "histoire": [
+                                    {
+                                      "titre": "Le maçon de la famille",
+                                      "texte": "Au milieu des cultivateurs, Antoine Jacques est maçon en 1854. En 1876, il est témoin au mariage de sa petite-fille Emilie.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de septembre 1854",
+                                          "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
+                                        },
+                                        {
+                                          "titre": "Mariage de 1876",
+                                          "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 },
                                 {
                                   "nom": "Jeanne DUPUY",
@@ -1043,13 +1864,126 @@
                                       "titre": "Fiche Geneanet, arbre de Valerie M.",
                                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=dupuy&p=anne+ou+jeanne"
                                     }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Du côté des Dupuy",
+                                      "texte": "Jeanne naît à Savigny sous Napoléon, en 1808. Le nom Dupuy revient ailleurs dans l’arbre, chez Marie Louise, mariée en 1870. Le lien entre les deux n’est pas établi.",
+                                      "piste": true,
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de septembre 1854",
+                                          "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
+                                        },
+                                        {
+                                          "titre": "Mariage de 1870",
+                                          "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                        }
+                                      ]
+                                    }
                                   ]
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Veuve à 31 ans",
+                                  "texte": "Jeanne a 22 ans à son mariage, en 1854. Son mari Jean meurt en 1863. Elle élève sa fille Emilie au Puy-Rigault et vit jusqu’en 1913.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de septembre 1854",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
+                                    },
+                                    {
+                                      "titre": "Mariage de 1876",
+                                      "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Le maire s’est trompé de mariée",
+                              "texte": "Le 6 novembre 1876, le maire inscrit « Marie Louise » à la place d’Emilie, avec une autre date de naissance. Il faut rayer seize mots et faire signer la correction dans la marge.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1876",
+                                  "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Née à neuf heures du soir",
+                              "texte": "Emilie naît le 9 septembre 1859 au Puy-Rigault. Son père et les deux témoins viennent la déclarer le lendemain.",
+                              "liens": [
+                                {
+                                  "titre": "Naissance de 1859",
+                                  "url": "https://archives.touraine.fr/ark:/37621/8gwnl56j49cf/97849256-1bc2-429b-adc1-ed616c463314"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Sans père à 4 ans",
+                              "texte": "Son père Jean meurt en octobre 1863. À son mariage, elle vit encore au Puy-Rigault avec sa mère.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1876",
+                                  "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
                                 }
                               ]
                             }
                           ]
                         }
+                      ],
+                      "histoire": [
+                        {
+                          "titre": "Mariée à 16 ans et 4 jours",
+                          "texte": "Emilie naît le 29 mars 1878 et se marie le 2 avril 1894. Son mari Louis a 25 ans.",
+                          "liens": [
+                            {
+                              "titre": "Mariage de 1894",
+                              "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/3a288b46-b568-43f9-9483-b327a90765c3"
+                            }
+                          ]
+                        }
                       ]
+                    }
+                  ],
+                  "histoire": [
+                    {
+                      "titre": "Mariée en pleine guerre",
+                      "texte": "Emilienne a 19 ans quand elle épouse Louis, en juin 1916. Elle signe « Marie Plouzeau ». Son mari part à l’armée onze semaines plus tard et ne rentrera qu’en 1919.",
+                      "liens": [
+                        {
+                          "titre": "Mariage de 1916",
+                          "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/a87ce291-cecb-4a5d-b78b-a840cf54a6a8"
+                        },
+                        {
+                          "titre": "Fiche militaire de Louis",
+                          "url": "https://archives.touraine.fr/ark:/37621/k4fbph7g8rz1/f5acb642-f394-4070-b138-7afa6aecc7c1"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "histoire": [
+                {
+                  "titre": "Un arbre enraciné à Savigny",
+                  "texte": "Ghislaine naît à Savigny en 1935. Ses deux parents et trois de ses quatre grands-parents y sont nés aussi. Le quatrième, Louis Plouzeau, vient de Beaumont, le village voisin.",
+                  "liens": [
+                    {
+                      "titre": "Mariage de 1916",
+                      "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/a87ce291-cecb-4a5d-b78b-a840cf54a6a8"
+                    },
+                    {
+                      "titre": "Mariage de 1893",
+                      "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
+                    },
+                    {
+                      "titre": "Mariage de 1894",
+                      "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/3a288b46-b568-43f9-9483-b327a90765c3"
                     }
                   ]
                 }
@@ -1132,7 +2066,13 @@
                     {
                       "titre": "Ce qui trancherait",
                       "piste": true,
-                      "texte": "L’acte de naissance d’Annoncia, du 25 mars 1919, donnera ces noms. Il se demande à la mairie des Abymes. Et si un de ces prénoms vous dit quelque chose, dites-le à Stéphane."
+                      "texte": "L’acte de naissance d’Annoncia, du 25 mars 1919, donnera ces noms. Il se demande à la mairie des Abymes. Et si un de ces prénoms vous dit quelque chose, dites-le à Stéphane.",
+                      "liens": [
+                        {
+                          "titre": "Fichier des décès, famille Menerville",
+                          "url": "https://www.acte-deces.fr/recherche-deces-famille-menerville"
+                        }
+                      ]
                     }
                   ],
                   "parents": [
@@ -1236,7 +2176,13 @@
                             },
                             {
                               "titre": "Deux mariages",
-                              "texte": "D’après les relevés de Geneanet, il épouse Eulalie Dorlin en 1870, puis Agnès Chevry Mirval en 1886."
+                              "texte": "D’après les relevés de Geneanet, il épouse Eulalie Dorlin en 1870, puis Agnès Chevry Mirval en 1886.",
+                              "liens": [
+                                {
+                                  "titre": "Fiche Geneanet",
+                                  "url": "https://gw.geneanet.org/histoires1680?lang=fr&n=menerville&p=ambroise"
+                                }
+                              ]
                             }
                           ],
                           "sources": [
@@ -1341,7 +2287,13 @@
                                 {
                                   "titre": "Qui était le n° 3350 ?",
                                   "piste": true,
-                                  "texte": "Reine porte le numéro 3349, son fils Sidoine le 3351. Le 3350 manque dans l’acte de 1848. C’était peut-être un autre enfant de Reine, mort, vendu ou affranchi avant cette date."
+                                  "texte": "Reine porte le numéro 3349, son fils Sidoine le 3351. Le 3350 manque dans l’acte de 1848. C’était peut-être un autre enfant de Reine, mort, vendu ou affranchi avant cette date.",
+                                  "liens": [
+                                    {
+                                      "titre": "Voir l’acte de 1848",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_001/FRAD971_1E36_001_101_087_C.jpg"
+                                    }
+                                  ]
                                 },
                                 {
                                   "titre": "Venue de Morne-à-l’Eau avec une famille de planteurs ?",
@@ -1469,7 +2421,13 @@
               "histoire": [
                 {
                   "titre": "Un prénom du calendrier",
-                  "texte": "Annoncia naît un 25 mars, le jour de l’Annonciation. Son prénom vient très probablement de cette fête."
+                  "texte": "Annoncia naît un 25 mars, le jour de l’Annonciation. Son prénom vient très probablement de cette fête.",
+                  "liens": [
+                    {
+                      "titre": "Fichier des décès, famille Menerville",
+                      "url": "https://www.acte-deces.fr/recherche-deces-famille-menerville"
+                    }
+                  ]
                 },
                 {
                   "titre": "Un nom né en 1848",
@@ -1532,7 +2490,7 @@
                   "sexe": "M",
                   "naissance": "27/03/1880",
                   "lieuNaissance": "La Désirade",
-                  "deces": "vers 1959",
+                  "deces": "22/09/1959",
                   "sources": [
                     {
                       "type": "acte",
@@ -1543,13 +2501,18 @@
                       "type": "arbre",
                       "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
                       "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=saint+auret&p=rupert+adolphe"
+                    },
+                    {
+                      "type": "arbre",
+                      "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=rupert+adolphe"
                     }
                   ],
                   "parents": [
                     {
                       "nom": "Firmin SAINT-AURET",
                       "sexe": "M",
-                      "deces": "1898",
+                      "deces": "01/04/1898",
                       "sources": [
                         {
                           "type": "acte",
@@ -1565,15 +2528,52 @@
                           "type": "arbre",
                           "titre": "Fiche Geneanet, arbre de Patrice G.",
                           "url": "https://gw.geneanet.org/arghiv?lang=fr&n=saint+auret&p=firmin"
+                        },
+                        {
+                          "type": "arbre",
+                          "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=firmin"
+                        },
+                        {
+                          "type": "etude",
+                          "titre": "Quelle est la filiation de Bernard Saint-Auret ? David Quénéhervé (Familles de la Désirade)",
+                          "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
                         }
                       ],
-                      "note": "marié le 25 octobre 1877, acte de décès du 2 avril 1898",
-                      "lieuDeces": "La Désirade"
+                      "note": "marié le 25 octobre 1877",
+                      "lieuDeces": "La Désirade",
+                      "histoire": [
+                        {
+                          "titre": "Le frère de Willeb",
+                          "texte": "Firmin est le petit frère de Willeb Saint-Auret, un autre ancêtre de Stéphane. La mère de Stéphane descend donc des deux frères, un de chaque côté.",
+                          "liens": [
+                            {
+                              "titre": "Arbre de D. Quénéhervé",
+                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=firmin"
+                            },
+                            {
+                              "titre": "Arbre de D. Quénéhervé",
+                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=willeb"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "D’où vient le nom Saint-Auret ?",
+                          "texte": "Le premier Saint-Auret de La Désirade s’appelle Bernard. Il vient de Beautiran, près de Bordeaux, et se marie sur l’île en 1757. L’historien David Quénéhervé pense que son vrai nom était Sentourens, déformé par ceux qui l’écrivaient. Bernard ne savait pas écrire son nom.",
+                          "liens": [
+                            {
+                              "titre": "Étude sur Bernard Saint-Auret",
+                              "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
+                            }
+                          ]
+                        }
+                      ],
+                      "naissance": "24/09/1847",
+                      "lieuNaissance": "La Désirade"
                     },
                     {
                       "nom": "Louise SAINT-AURET",
                       "sexe": "F",
-                      "hypothese": "mère de Rupert : probable, à confirmer",
                       "note": "veuve Sablon, mariée à Firmin le 25 octobre 1877",
                       "sources": [
                         {
@@ -1585,10 +2585,74 @@
                           "type": "acte",
                           "titre": "Table annuelle des mariages de 1870, La Désirade : Sylvestre Sablon et Louise Saint-Auret, 23 mai (Archives nationales d’outre-mer)",
                           "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0987/FRANOM53_1DPPC0987_0057.jpg/full/1500,/0/default.jpg"
+                        },
+                        {
+                          "type": "arbre",
+                          "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=louise"
+                        }
+                      ],
+                      "histoire": [
+                        {
+                          "titre": "Deux mariages, le même nom",
+                          "texte": "Louise est née Saint-Auret. Elle épouse Sylvestre Sablon en 1870, le perd en 1875, puis épouse en 1877 son cousin Firmin Saint-Auret. Elle retrouve ainsi son nom de naissance.",
+                          "liens": [
+                            {
+                              "titre": "Mariage de 1877, table",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0115.jpg/full/1500,/0/default.jpg"
+                            },
+                            {
+                              "titre": "Mariage de 1870, table",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0987/FRANOM53_1DPPC0987_0057.jpg/full/1500,/0/default.jpg"
+                            },
+                            {
+                              "titre": "Arbre de D. Quénéhervé",
+                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=louise"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "1896, deux deuils",
+                          "texte": "Deux de ses enfants meurent la même année : Marie Françoise, née en 1882, et Jude, né en 1886. Son mari Firmin meurt deux ans après.",
+                          "liens": [
+                            {
+                              "titre": "Arbre de D. Quénéhervé",
+                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=louise"
+                            }
+                          ]
+                        }
+                      ],
+                      "naissance": "14/01/1844",
+                      "lieuNaissance": "La Désirade"
+                    }
+                  ],
+                  "histoire": [
+                    {
+                      "titre": "Le fils de deux doubles cousins",
+                      "texte": "Les parents de Rupert, Firmin et Louise, ont les quatre mêmes grands-parents. Deux frères Saint-Auret avaient épousé deux sœurs Ricou. Rupert n’a donc que quatre arrière-grands-parents au lieu de huit.",
+                      "liens": [
+                        {
+                          "titre": "Arbre de D. Quénéhervé",
+                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=firmin"
+                        },
+                        {
+                          "titre": "Arbre de D. Quénéhervé",
+                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=louise"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "Un demi-siècle avec Narcilie",
+                      "texte": "Rupert épouse Marie Narcilie le 19 janvier 1907. Il meurt le 22 septembre 1959, à 79 ans.",
+                      "liens": [
+                        {
+                          "titre": "Arbre de D. Quénéhervé",
+                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=rupert+adolphe"
                         }
                       ]
                     }
-                  ]
+                  ],
+                  "lieuDeces": "La Désirade"
                 },
                 {
                   "nom": "Marie Narcilie ROBIN",
@@ -1610,6 +2674,55 @@
                       "type": "arbre",
                       "titre": "Fiche Geneanet, arbre de Patrice G.",
                       "url": "https://gw.geneanet.org/arghiv?lang=fr&n=robin&p=narcili+marie"
+                    },
+                    {
+                      "type": "arbre",
+                      "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=rupert+adolphe"
+                    }
+                  ],
+                  "histoire": [
+                    {
+                      "titre": "Née Robin, mais d’où ?",
+                      "texte": "Marie Narcilie naît à La Désirade le 29 octobre 1884, se marie en 1907 et meurt en 1963. Dans la table des naissances, elle est inscrite sans le nom Robin. Ses parents ne sont pas encore retrouvés.",
+                      "liens": [
+                        {
+                          "titre": "Table des naissances de 1884",
+                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0297.jpg/full/1500,/0/default.jpg"
+                        },
+                        {
+                          "titre": "Arbre de D. Quénéhervé",
+                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=rupert+adolphe"
+                        }
+                      ]
+                    }
+                  ],
+                  "deces": "1963",
+                  "note": "mariée le 19 janvier 1907"
+                }
+              ],
+              "histoire": [
+                {
+                  "titre": "Marin-pêcheur, comme son grand-oncle",
+                  "texte": "Jeannot est pêcheur à La Désirade. Willeb, le frère de son grand-père Firmin, était déjà marin.",
+                  "liens": [
+                    {
+                      "titre": "Naissance d’Aimée, 1870",
+                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0987/FRANOM53_1DPPC0987_0034.jpg/full/1500,/0/default.jpg"
+                    },
+                    {
+                      "titre": "Arbre de D. Quénéhervé",
+                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=willeb"
+                    }
+                  ]
+                },
+                {
+                  "titre": "Six ans au passage du cyclone",
+                  "texte": "Le 12 septembre 1928, l’un des pires cyclones de l’histoire de la Guadeloupe ravage l’archipel. Jeannot n’a pas encore 7 ans.",
+                  "liens": [
+                    {
+                      "titre": "Étude sur le cyclone de 1928",
+                      "url": "https://www.erudit.org/fr/revue/bshg/2022/v/n191-192/1091235ar.pdf"
                     }
                   ]
                 }
@@ -1629,7 +2742,7 @@
                 {
                   "nom": "René DEVARIEUX",
                   "sexe": "M",
-                  "naissance": "1890",
+                  "naissance": "12/11/1890",
                   "lieuNaissance": "La Désirade",
                   "sources": [
                     {
@@ -1641,9 +2754,29 @@
                       "type": "arbre",
                       "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
                       "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=devarieux&p=rene"
+                    },
+                    {
+                      "type": "arbre",
+                      "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene"
                     }
                   ],
-                  "note": "acte de naissance du 19 novembre 1890"
+                  "histoire": [
+                    {
+                      "titre": "Né à La Désirade en 1890",
+                      "texte": "René naît le 12 novembre 1890. Il est le fils de Justin Devarieux et de Stéphanie Lezeau. Un siècle plus tôt, d’autres Devarieux et un Lezeau étaient déjà témoins ou officiers d’état civil dans les actes de la famille.",
+                      "liens": [
+                        {
+                          "titre": "Arbre de D. Quénéhervé",
+                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene"
+                        },
+                        {
+                          "titre": "Mariage de 1834",
+                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
                   "nom": "Hervéline ROBIN",
@@ -1666,7 +2799,7 @@
                     {
                       "nom": "Michel Archange ROBIN",
                       "sexe": "M",
-                      "naissance": "vers 1863",
+                      "naissance": "29/03/1863",
                       "sources": [
                         {
                           "type": "acte",
@@ -1682,14 +2815,19 @@
                           "type": "arbre",
                           "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
                           "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=robin&p=michel+archange"
+                        },
+                        {
+                          "type": "arbre",
+                          "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange"
                         }
                       ],
                       "parents": [
                         {
                           "nom": "Médard ROBIN",
                           "sexe": "M",
-                          "naissance": "vers 1836",
-                          "deces": "1865",
+                          "naissance": "08/06/1836",
+                          "deces": "14/12/1865",
                           "sources": [
                             {
                               "type": "arbre",
@@ -1700,8 +2838,28 @@
                               "type": "arbre",
                               "titre": "Fiche Geneanet, arbre de m658",
                               "url": "https://gw.geneanet.org/m658?lang=fr&n=robin&p=medard"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=medard"
                             }
-                          ]
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Une vie très courte",
+                              "texte": "Médard se marie à 18 ans et meurt à 29 ans, le 14 décembre 1865. Il a six enfants. Le dernier naît l’année de sa mort.",
+                              "liens": [
+                                {
+                                  "titre": "Arbre de D. Quénéhervé",
+                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=medard"
+                                }
+                              ]
+                            }
+                          ],
+                          "lieuNaissance": "La Désirade",
+                          "lieuDeces": "La Désirade",
+                          "note": "marié le 17 janvier 1855"
                         },
                         {
                           "nom": "Marie-Joseph Soulange TUDER",
@@ -1727,6 +2885,11 @@
                               "type": "arbre",
                               "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
                               "url": "https://gw.geneanet.org/dezil97127?lang=fr&n=tuder&p=marie+joseph+soulange"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=tuder&p=marie+joseph+soulange"
                             }
                           ],
                           "lieuNaissance": "La Désirade",
@@ -1734,7 +2897,7 @@
                             {
                               "nom": "Michel Archange TUDER",
                               "sexe": "M",
-                              "naissance": "vers 1811",
+                              "naissance": "1810",
                               "lieuNaissance": "La Désirade",
                               "note": "économe d’habitation, marié le 14 mai 1834",
                               "sources": [
@@ -1747,35 +2910,153 @@
                                   "type": "acte",
                                   "titre": "Acte de naissance n° 5 de Marie Joseph Soulange, 16/03/1835, La Désirade (Archives nationales d’outre-mer)",
                                   "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0072.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=tuder&p=john+ouen"
+                                },
+                                {
+                                  "type": "etude",
+                                  "titre": "Jeanne Mornette, étude de David Quénéhervé (Familles de la Désirade)",
+                                  "url": "https://famillesdeladesirade.over-blog.com/2026/08/jeanne-mornette.html"
                                 }
                               ],
                               "parents": [
                                 {
-                                  "nom": "Thonouen TUDER",
+                                  "nom": "John Ouen TUDER",
                                   "sexe": "M",
                                   "lieuDeces": "Petit-Bourg",
-                                  "note": "cordonnier, mort avant 1834 ; prénom difficile à lire",
+                                  "note": "cordonnier",
                                   "sources": [
                                     {
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 16 de Michel Archange Tuder et Osone Poullin, 14/05/1834, La Désirade (Archives nationales d’outre-mer)",
                                       "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=tuder&p=john+ouen"
+                                    },
+                                    {
+                                      "type": "etude",
+                                      "titre": "Origine des arrivants à La Désirade, David Quénéhervé (GHC, nouvelle série n° 20)",
+                                      "url": "https://www.ghcaraibe.org/bul/NS20comp.pdf"
                                     }
-                                  ]
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Un Américain à La Désirade",
+                                      "texte": "John Ouen vient de New London, un port du Connecticut. Il naît avant l’indépendance des États-Unis. Il est cordonnier et épouse Marie Catherine Poullin à La Désirade le 9 octobre 1805. On ignore pourquoi il a quitté l’Amérique.",
+                                      "liens": [
+                                        {
+                                          "titre": "GHC, nouvelle série n° 20",
+                                          "url": "https://www.ghcaraibe.org/bul/NS20comp.pdf"
+                                        },
+                                        {
+                                          "titre": "Arbre de D. Quénéhervé",
+                                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=tuder&p=john+ouen"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "« Thon ou en » Tuder",
+                                      "texte": "En 1834, l’employé de mairie écrit son prénom comme il l’entend : « Thon ou en ». Il fallait lire « John Ouen », peut-être Owen à l’origine.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de 1834",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                        },
+                                        {
+                                          "titre": "GHC, nouvelle série n° 20",
+                                          "url": "https://www.ghcaraibe.org/bul/NS20comp.pdf"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Des dates à préciser",
+                                      "texte": "Son année de naissance varie selon les travaux de David Quénéhervé : vers 1762 ou vers 1774. Il meurt à Petit-Bourg le 21 mars 1826.",
+                                      "liens": [
+                                        {
+                                          "titre": "Arbre de D. Quénéhervé",
+                                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=tuder&p=john+ouen"
+                                        },
+                                        {
+                                          "titre": "GHC, nouvelle série n° 20",
+                                          "url": "https://www.ghcaraibe.org/bul/NS20comp.pdf"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "naissance": "vers 1762",
+                                  "lieuNaissance": "New London (États-Unis)",
+                                  "deces": "21/03/1826"
                                 },
                                 {
                                   "nom": "Marie Catherine POULLIN",
                                   "sexe": "F",
-                                  "note": "vivante en 1834",
                                   "sources": [
                                     {
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 16 de Michel Archange Tuder et Osone Poullin, 14/05/1834, La Désirade (Archives nationales d’outre-mer)",
                                       "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=marie+catherine"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Mariée à un étranger",
+                                      "texte": "Marie Catherine naît à La Désirade en 1781. À 24 ans, elle épouse John Ouen, le cordonnier venu d’Amérique. Ils ont au moins cinq enfants. En 1834, veuve, elle assiste au mariage de son fils mais ne sait pas signer.",
+                                      "liens": [
+                                        {
+                                          "titre": "Arbre de D. Quénéhervé",
+                                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=marie+catherine"
+                                        },
+                                        {
+                                          "titre": "Mariage de 1834",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "naissance": "16/06/1781",
+                                  "lieuNaissance": "La Désirade",
+                                  "deces": "22/05/1854",
+                                  "lieuDeces": "La Désirade"
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Fils d’un cordonnier américain",
+                                  "texte": "Son père vient du Connecticut. Michel Archange, lui, naît à La Désirade. Économe d’habitation à son mariage, en 1834, il se dit propriétaire l’année suivante.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1834",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
+                                      "titre": "Naissance de 1835",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0072.jpg/full/1500,/0/default.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Il possédait des esclaves",
+                                  "texte": "Michel Archange a possédé quatre ou cinq esclaves, d’après David Quénéhervé. L’une d’elles s’appelait Jeanne. En janvier 1851, à environ 50 ans, elle reçoit le nom de Mornette. À la même époque, dans l’autre branche de la famille, Reine Ménerville, ancêtre probable, venait elle-même de sortir de l’esclavage aux Abymes.",
+                                  "liens": [
+                                    {
+                                      "titre": "Étude sur Jeanne Mornette",
+                                      "url": "https://famillesdeladesirade.over-blog.com/2026/08/jeanne-mornette.html"
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "deces": "1859"
                             },
                             {
                               "nom": "Osone POULLIN",
@@ -1797,6 +3078,11 @@
                                   "type": "acte",
                                   "titre": "Acte de naissance n° 5 de Marie Joseph Soulange, 16/03/1835, La Désirade (Archives nationales d’outre-mer)",
                                   "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0072.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean+joseph"
                                 }
                               ],
                               "parents": [
@@ -1804,7 +3090,7 @@
                                   "nom": "Jean Joseph POULLIN",
                                   "sexe": "M",
                                   "lieuDeces": "La Désirade",
-                                  "note": "habitant du Souffleur en 1813, mort avant 1834",
+                                  "note": "habitant du Souffleur",
                                   "sources": [
                                     {
                                       "type": "acte",
@@ -1815,14 +3101,61 @@
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 16 de Michel Archange Tuder et Osone Poullin, 14/05/1834, La Désirade (Archives nationales d’outre-mer)",
                                       "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean+joseph"
+                                    },
+                                    {
+                                      "type": "etude",
+                                      "titre": "Les nouveaux libres de La Désirade, articles 1 à 50, David Quénéhervé",
+                                      "url": "https://famillesdeladesirade.over-blog.com/2016/09/les-nouveaux-libres-articles-1-a-50.html"
+                                    },
+                                    {
+                                      "type": "etude",
+                                      "titre": "François Peridot, étude de David Quénéhervé",
+                                      "url": "https://famillesdeladesirade.over-blog.com/2018/09/francois-peridot-vers-1827-1906.html"
                                     }
-                                  ]
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Marié à 16 ans",
+                                      "texte": "Jean Joseph naît en juillet 1789, onze jours avant la prise de la Bastille. Il épouse Soulange Saint-Auret en janvier 1806 : il a 16 ans, elle 18.",
+                                      "liens": [
+                                        {
+                                          "titre": "Arbre de D. Quénéhervé",
+                                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean+joseph"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "L’habitation Poullin",
+                                      "texte": "Jean Joseph vit au Souffleur et meurt en 1828. En 1849, d’anciens esclaves vivent encore sur l’habitation de sa seconde épouse, devenue veuve : la famille Tellure et Michau Peridot, 77 ans.",
+                                      "liens": [
+                                        {
+                                          "titre": "Naissance de 1813",
+                                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0976/FRANOM49_1DPPC0976_118.jpg/full/1500,/0/default.jpg"
+                                        },
+                                        {
+                                          "titre": "Nouveaux libres de La Désirade",
+                                          "url": "https://famillesdeladesirade.over-blog.com/2016/09/les-nouveaux-libres-articles-1-a-50.html"
+                                        },
+                                        {
+                                          "titre": "Étude sur François Peridot",
+                                          "url": "https://famillesdeladesirade.over-blog.com/2018/09/francois-peridot-vers-1827-1906.html"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "naissance": "03/07/1789",
+                                  "lieuNaissance": "La Désirade",
+                                  "deces": "20/07/1828"
                                 },
                                 {
                                   "nom": "Marie Joseph Solange SAINT-AURET",
                                   "sexe": "F",
                                   "lieuDeces": "La Désirade",
-                                  "note": "morte avant 1834",
                                   "sources": [
                                     {
                                       "type": "acte",
@@ -1833,15 +3166,164 @@
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 16 de Michel Archange Tuder et Osone Poullin, 14/05/1834, La Désirade (Archives nationales d’outre-mer)",
                                       "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=marie+josephine+soulange"
+                                    },
+                                    {
+                                      "type": "etude",
+                                      "titre": "Quelle est la filiation de Bernard Saint-Auret ? David Quénéhervé (Familles de la Désirade)",
+                                      "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Petite-fille d’un Bordelais",
+                                      "texte": "Son grand-père Bernard, « Européen » venu de Beautiran, près de Bordeaux, est l’ancêtre de la grande famille Saint-Auret de l’île. Il a épousé en 1757 Marie Jeanne Foy, née aux Saintes.",
+                                      "liens": [
+                                        {
+                                          "titre": "Étude sur Bernard Saint-Auret",
+                                          "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
+                                        },
+                                        {
+                                          "titre": "Arbre de D. Quénéhervé",
+                                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=marie+josephine+soulange"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Morte à 29 ans",
+                                      "texte": "Soulange meurt en avril 1817 et laisse quatre enfants mineurs. Osone n’a pas encore 4 ans.",
+                                      "liens": [
+                                        {
+                                          "titre": "Étude sur François Peridot",
+                                          "url": "https://famillesdeladesirade.over-blog.com/2018/09/francois-peridot-vers-1827-1906.html"
+                                        },
+                                        {
+                                          "titre": "Arbre de D. Quénéhervé",
+                                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=marie+josephine+soulange"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "naissance": "22/08/1787",
+                                  "lieuNaissance": "La Désirade",
+                                  "deces": "avril 1817"
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Un prénom rare, écrit de trois façons",
+                                  "texte": "À sa naissance, en 1813, elle est « Ausone ». À son mariage, en 1834, « Osone ». En 1838, « Auzanne ». Ausone est le nom d’un poète latin de Bordeaux.",
+                                  "liens": [
+                                    {
+                                      "titre": "Naissance de 1813",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0976/FRANOM49_1DPPC0976_118.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
+                                      "titre": "Mariage de 1834",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
+                                      "titre": "Naissance de Joseph, 1838",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0151.jpg/full/1500,/0/default.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Un parrain de 6 ou 7 ans",
+                                  "texte": "Ses parents choisissent pour parrain son grand frère Gédéon, né en 1806.",
+                                  "liens": [
+                                    {
+                                      "titre": "Naissance de 1813",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0976/FRANOM49_1DPPC0976_118.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
+                                      "titre": "Arbre de D. Quénéhervé",
+                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean+joseph"
                                     }
                                   ]
                                 }
+                              ],
+                              "deces": "1878"
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Veuve à 30 ans, mère de six enfants",
+                              "texte": "Marie-Joseph Soulange perd son mari Médard en décembre 1865. Son plus jeune fils a moins d’un an. Elle vit jusqu’en 1903.",
+                              "liens": [
+                                {
+                                  "titre": "Arbre de D. Quénéhervé",
+                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=tuder&p=marie+joseph+soulange"
+                                }
                               ]
+                            },
+                            {
+                              "titre": "Un prénom pour une grand-mère disparue",
+                              "texte": "Soulange porte le prénom de la mère de sa mère, morte en 1817, dix-huit ans avant sa naissance.",
+                              "liens": [
+                                {
+                                  "titre": "Naissance de 1835",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0072.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
+                                  "titre": "Mariage de 1834",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "L’île des lépreux",
+                              "texte": "Depuis 1725, La Désirade reçoit les lépreux de la Guadeloupe, isolés à Baie-Mahault, à l’est de l’île. La léproserie existe toujours quand Soulange y vit, et son frère Joseph en est l’entrepreneur en 1893.",
+                              "liens": [
+                                {
+                                  "titre": "Histoire de La Désirade (RCI)",
+                                  "url": "https://rci.fm/guadeloupe/infos/Societe/TRANCHES-DHISTOIRES-lile-de-la-Desirade"
+                                },
+                                {
+                                  "titre": "Naissance d’Hervéline, 1893",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_132.jpg/full/1500,/0/default.jpg"
+                                }
+                              ]
+                            }
+                          ],
+                          "deces": "04/09/1903",
+                          "lieuDeces": "La Désirade"
+                        }
+                      ],
+                      "note": "marin, marié le 31 août 1889",
+                      "histoire": [
+                        {
+                          "titre": "Neveu du maire",
+                          "texte": "Quand Michel Archange se marie, en 1889, son oncle Joseph Tuder est maire de La Désirade et témoin du mariage. En 1893, l’oncle est aussi l’entrepreneur de la léproserie de l’île.",
+                          "liens": [
+                            {
+                              "titre": "Mariage de 1889",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_021.jpg/full/1500,/0/default.jpg"
+                            },
+                            {
+                              "titre": "Naissance d’Hervéline, 1893",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_132.jpg/full/1500,/0/default.jpg"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Mort à 36 ans",
+                          "texte": "Orphelin de père à 2 ans, Michel Archange meurt à son tour le 8 octobre 1899. Il laisse quatre enfants, dont Hervéline, 6 ans.",
+                          "liens": [
+                            {
+                              "titre": "Arbre de D. Quénéhervé",
+                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange"
                             }
                           ]
                         }
                       ],
-                      "note": "marin, marié le 31 août 1889"
+                      "lieuNaissance": "La Désirade",
+                      "deces": "08/10/1899",
+                      "lieuDeces": "La Désirade"
                     },
                     {
                       "nom": "Aimée SAINT-AURET",
@@ -1873,7 +3355,7 @@
                         {
                           "nom": "Willeb SAINT-AURET",
                           "sexe": "M",
-                          "naissance": "1837",
+                          "naissance": "07/11/1837",
                           "deces": "1918",
                           "sources": [
                             {
@@ -1900,15 +3382,52 @@
                               "type": "arbre",
                               "titre": "Fiche Geneanet, arbre de m658",
                               "url": "https://gw.geneanet.org/m658?lang=fr&n=saint+auret&p=willeb"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=willeb"
                             }
                           ],
-                          "note": "marin, acte de naissance du 15 décembre 1837",
-                          "lieuNaissance": "La Désirade"
+                          "note": "marin",
+                          "lieuNaissance": "La Désirade",
+                          "histoire": [
+                            {
+                              "titre": "Marin, et grand-père présent",
+                              "texte": "Willeb est marin. En 1893, c’est chez lui, au bourg, que naît sa petite-fille Hervéline. Il assiste à l’accouchement et va la déclarer à la mairie.",
+                              "liens": [
+                                {
+                                  "titre": "Naissance d’Hervéline, 1893",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_132.jpg/full/1500,/0/default.jpg"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Remarié à 67 ans",
+                              "texte": "Veuf d’Isabelle en 1904, il se remarie l’année suivante avec Marie Philomène Touselle.",
+                              "liens": [
+                                {
+                                  "titre": "Arbre de D. Quénéhervé",
+                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=willeb"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Une famille de douze enfants",
+                              "texte": "Willeb est l’un des douze enfants de Sébastien Saint-Auret et de Stéphanie Ricou. Son frère Firmin est lui aussi un ancêtre de Stéphane.",
+                              "liens": [
+                                {
+                                  "titre": "Arbre de D. Quénéhervé",
+                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=willeb"
+                                }
+                              ]
+                            }
+                          ]
                         },
                         {
                           "nom": "Isabelle Lorvélie POULLIN",
                           "sexe": "F",
-                          "note": "acte de naissance du 14 mars 1831, mariée en 1863",
+                          "note": "propriétaire, mariée en 1863",
                           "sources": [
                             {
                               "type": "acte",
@@ -1934,14 +3453,103 @@
                               "type": "arbre",
                               "titre": "Fiche Geneanet, arbre de m658",
                               "url": "https://gw.geneanet.org/m658?lang=fr&n=poullin&p=isabelle+lorvelie"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Arbre de David Quénéhervé, d’après l’état civil de La Désirade (Geneanet)",
+                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=isabelle+lorvelie"
                             }
                           ],
-                          "naissance": "1831",
-                          "lieuNaissance": "La Désirade"
+                          "naissance": "05/03/1831",
+                          "lieuNaissance": "La Désirade",
+                          "histoire": [
+                            {
+                              "titre": "Propriétaire, et plus âgée que son mari",
+                              "texte": "Isabelle a six ans de plus que Willeb. Lui est marin, elle est dite « propriétaire » dans les actes. Ils se marient en 1863, quand elle a 31 ans.",
+                              "liens": [
+                                {
+                                  "titre": "Naissance d’Aimée, 1870",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0987/FRANOM53_1DPPC0987_0034.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
+                                  "titre": "Mariage de 1889",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_021.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
+                                  "titre": "Arbre de D. Quénéhervé",
+                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=isabelle+lorvelie"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Cousine de l’autre branche",
+                              "texte": "Son père Jean Baptiste est le frère de Marie Catherine, la femme du cordonnier américain John Ouen Tuder. Les deux familles se rejoignent en 1889, au mariage d’Aimée et de Michel Archange.",
+                              "liens": [
+                                {
+                                  "titre": "Arbre de D. Quénéhervé",
+                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=isabelle+lorvelie"
+                                },
+                                {
+                                  "titre": "Arbre de D. Quénéhervé",
+                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=marie+catherine"
+                                }
+                              ]
+                            }
+                          ],
+                          "deces": "04/07/1904",
+                          "lieuDeces": "La Désirade"
                         }
                       ],
                       "lieuNaissance": "La Désirade",
-                      "note": "mariée le 31 août 1889, remariée le 29 juin 1912"
+                      "note": "mariée le 31 août 1889, remariée le 29 juin 1912",
+                      "histoire": [
+                        {
+                          "titre": "Née au Souffleur",
+                          "texte": "Aimée naît le 5 janvier 1870, à neuf heures du matin, dans la maison familiale du Souffleur. Son père Willeb est marin, sa mère propriétaire.",
+                          "liens": [
+                            {
+                              "titre": "Naissance d’Aimée, 1870",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0987/FRANOM53_1DPPC0987_0034.jpg/full/1500,/0/default.jpg"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Elle signe, pas ses parents",
+                          "texte": "À son mariage, à 19 ans, Aimée signe l’acte. Son père et sa mère déclarent ne pas savoir.",
+                          "liens": [
+                            {
+                              "titre": "Mariage de 1889",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_021.jpg/full/1500,/0/default.jpg"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Veuve, puis remariée",
+                          "texte": "Son mari Michel Archange meurt en 1899. En 1912, elle épouse Julien Saint-Auret. Le remariage est noté dans la marge de son acte de naissance.",
+                          "liens": [
+                            {
+                              "titre": "Naissance d’Aimée, 1870",
+                              "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0987/FRANOM53_1DPPC0987_0034.jpg/full/1500,/0/default.jpg"
+                            },
+                            {
+                              "titre": "Arbre de D. Quénéhervé",
+                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "histoire": [
+                    {
+                      "titre": "Née en l’absence de son père",
+                      "texte": "Hervéline naît le 13 mai 1893 dans la maison de son grand-père Willeb, au bourg. Son père, marin, est « momentanément absent de l’île ». C’est le grand-père qui va la déclarer, accompagné du maire, qui est aussi son grand-oncle.",
+                      "liens": [
+                        {
+                          "titre": "Naissance d’Hervéline, 1893",
+                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_132.jpg/full/1500,/0/default.jpg"
+                        }
+                      ]
                     }
                   ]
                 }

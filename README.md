@@ -30,7 +30,7 @@ Chaque personne contient ses `parents`, le père puis la mère. Seul `nom` est o
 | `naissance`, `deces` | Texte libre : `"12/03/1850"`, `"1850"`, `"vers 1850"` |
 | `lieuNaissance`, `lieuDeces` | Texte libre. Sans lieu de naissance, la page affiche « lieu ? » |
 | `note` | Une courte précision : métier, mariage |
-| `sources` | Liste de `{ "type", "titre", "url" }`, affichée dans la fiche. Types : `acte`, `arbre`, `fichier`, `releve`, `memoire`, `avis`, `famille` |
+| `sources` | Liste de `{ "type", "titre", "url" }`, affichée dans la fiche. Types : `acte`, `arbre`, `fichier`, `releve`, `memoire`, `avis`, `famille`, `registre`, `etude` |
 | `histoire` | Liste de `{ "titre", "texte", "liens": [{ "titre", "url" }] }`, affichée sous la fiche. Ajouter `"piste": true` si c'est une hypothèse |
 | `masque: true` | N'affiche que le nom. À mettre pour **toute personne vivante** |
 | `inconnu: true` | Case en pointillés « ? », ajoutée à « Ce qu'il reste à trouver » |

@@ -109,7 +109,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 .p.u i,.g .u i{background:var(--ter);color:var(--onter);border-radius:22px}
 #hist{grid-column:1/-1;order:1;background:var(--box);border-radius:36px;padding:clamp(18px,2.4vw,32px)}#hist[hidden]{display:none}#ht{font-size:clamp(24px,3vw,34px);margin:0 0 14px 6px}#hist>div{columns:2 380px;column-gap:12px}
 #hist article{break-inside:avoid;background:var(--bg);border-radius:24px;padding:18px 20px;margin-bottom:12px}#hist h4{margin:0 0 6px;font-size:19px;line-height:1.25;font-weight:700}#hist p{margin:0;font-size:16px;line-height:1.55;max-width:68ch}#hist .piste{background:var(--ter);color:var(--onter)}#hist em{display:inline-block;font-style:normal;font-size:13px;font-weight:700;padding:3px 9px;border-radius:9px;margin-bottom:8px;background:color-mix(in srgb,var(--onter) 16%,transparent)}
-#hist nav{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:6px}#hist a{color:inherit;font-weight:650;font-size:15px;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:40px}
+#hist nav{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:6px}#hist nav span{font-size:14px;align-self:center;opacity:.8}#hist a{color:inherit;font-weight:650;font-size:15px;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:40px}
 @media(max-width:860px){#hist{order:0}.fiche{grid-template-columns:minmax(0,1fr)}.id{gap:8px 16px}}
 </style>
 <main><section class="wrap fiche"><div class="id" aria-live="polite"><div class="av" aria-hidden="true"><svg viewBox="0 0 100 100"><path id="blob"/></svg><span id="ini"></span></div><div><p id="gen"></p><h2 id="nom"></h2><p id="info"></p></div><div id="path"></div><button id="back" hidden></button><div id="src"></div></div>
@@ -160,7 +160,7 @@ const miss=n=>n.i[0]==='à trouver';
 let fam,sel,focus,maxD,byPlace=false,timers=[];
 const place=n=>{if(!n.i.length)return null;const m=/^Née?(?: |(?=,))(.*)$/.exec(n.i[0]),x=m?m[1].split(', ').slice(1).join(', '):'';return!x||x.includes('lieu ?')?'?':x};
 const PL={line:[['var(--c)','Savigny-en-Véron',p=>p.startsWith('Savigny')],['#a8432c','Ailleurs en Touraine',p=>/^(Cravant|Avoine|Beaumont|Braye|Vallères)/.test(p)],['#2f6b63','Plus loin',p=>p!=='?'],['#8b7480','Lieu inconnu',()=>true]],
-stephane:[['var(--c)','La Désirade',p=>p==='La Désirade'],['var(--b)','Ailleurs en Guadeloupe',p=>p!=='?'],['#667f88','Lieu inconnu',()=>true]]};
+stephane:[['var(--c)','La Désirade',p=>p==='La Désirade'],['#7a4fa3','États-Unis',p=>p.includes('États-Unis')],['var(--b)','Ailleurs en Guadeloupe',p=>p!=='?'],['#667f88','Lieu inconnu',()=>true]]};
 const colP=n=>{const p=place(n);return p===null?'var(--ground)':PL[fam].find(x=>x[2](p))[0]};
 function legend(){const c=new Map;for(const n of all[fam])if(!n.u){const p=place(n);if(p!==null){const k=PL[fam].find(x=>x[2](p));c.set(k,(c.get(k)||0)+1)}}
  $('leg').innerHTML=byPlace?PL[fam].filter(k=>c.has(k)).map(k=>`<span><i style="background:${k[0]}"></i>${k[1]} (${c.get(k)})</span>`).join(''):''}
@@ -221,9 +221,9 @@ const de=x=>(/^[AEIOUYÉÈÊH]/i.test(x)?'d’':'de ')+x,quoi=n=>n.o.sexe==='?'?
 const rang=n=>{const g=quoi(n);return(n.d===2?'grand-'+g:n.d===3?'arrière-grand-'+g:'ancêtre à la '+gen(n.d))+' '+de(pre(DATA[fam]))};
 const maj=x=>x[0].toUpperCase()+x.slice(1);
 const teinte=n=>n.d<1?'var(--sun)':`color-mix(in oklab,var(--${n.d<2?(n.b?'c':'a'):'abcd'[n.b]}),#000 ${(n.d%2)*13}%)`;
-const TY={acte:'Acte',arbre:'Arbre',fichier:'Fichier',memoire:'Mémoire',avis:'Avis',releve:'Relevé',famille:'Famille'};
+const TY={acte:'Acte',arbre:'Arbre',fichier:'Fichier',memoire:'Mémoire',avis:'Avis',releve:'Relevé',famille:'Famille',registre:'Registre',etude:'Étude'};
 function fiche(){const n=sel,hs=n.o.masque?[]:n.o.histoire||[];$('hist').hidden=!hs.length;$('ht').textContent=miss(n)?'Ce que l’on sait':'Son histoire';
- $('hist').lastElementChild.innerHTML=hs.map(x=>`<article class="${x.piste?'piste':''}">${x.piste?'<em>Piste, non prouvée</em>':''}<h4>${esc(x.titre)}</h4><p>${esc(x.texte)}</p>${x.liens?`<nav>${x.liens.filter(l=>/^https?:/.test(l.url)).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.titre)}</a>`).join('')}</nav>`:''}</article>`).join('');
+ $('hist').lastElementChild.innerHTML=hs.map(x=>`<article class="${x.piste?'piste':''}">${x.piste?'<em>Piste, non prouvée</em>':''}<h4>${esc(x.titre)}</h4><p>${esc(x.texte)}</p>${x.liens?`<nav><span>${x.liens.length>1?'Sources':'Source'} :</span>${x.liens.filter(l=>/^https?:/.test(l.url)).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.titre)}</a>`).join('')}</nav>`:''}</article>`).join('');
  const q=n.o.sources||[];$('src').innerHTML=q.length?`<h3>D’où vient l’information</h3><ul>${q.map(x=>`<li><em class="${esc(x.type)}">${TY[x.type]||'Source'}</em>${/^https?:/.test(x.url||'')?`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.titre)}</a>`:`<span>${esc(x.titre)}</span>`}</li>`).join('')}</ul>`:'';
  $('gen').textContent=n.d?maj(lien(n))+(n.d>1?', '+rang(n):''):'Point de départ';$('nom').textContent=n.n;$('ini').textContent=ini(n);$('blob').setAttribute('d',blob(n.d));
  $('info').innerHTML=us(n)+(n.i.map(esc).join('<br>')||(n.d?'Dates non affichées.':'Touchez un ancêtre pour voir sa fiche et sa lignée.'));
