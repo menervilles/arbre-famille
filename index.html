@@ -280,11 +280,14 @@ function arbre(){const root=DATA[fam],W=document.documentElement.clientWidth,on=
  T.innerHTML=`<svg width="${cw*(deep+1)}" height="${H}" aria-hidden="true">${L+Lon}</svg>`+Array.from({length:deep+1},(_,d)=>`<h3 style="left:${d*cw}px;max-width:${w}px;overflow:hidden;text-overflow:ellipsis">${d?gen(d).replace('Arrière-grands','Arr.-grands'):'Départ'}</h3>`).join('')+C}
 // Gestes tactiles, comme une carte Google intégrée : un doigt fait défiler la page, deux doigts déplacent et zooment.
 // h : { bas, bouge, haut } reçoivent chaque doigt ; peut() dit si un déplacement aurait un sens
+// Molette : elle fait défiler la page. Le zoom demande Ctrl (ou Cmd), ou un pincement sur pavé tactile
+let finM;function molette(e,boite){if(e.ctrlKey||e.metaKey){e.preventDefault();boite.querySelector('.astuce').classList.remove('vu');return true}
+ const as=boite.querySelector('.astuce');as.dataset.t??=as.textContent;as.textContent=`Maintenez ${/Mac/.test(navigator.platform)?'⌘':'Ctrl'} et tournez la molette pour zoomer`;as.classList.add('vu');clearTimeout(finM);finM=setTimeout(()=>as.classList.remove('vu'),1100);return false}
 function doigts(el,boite,h,peut){let actif=false,x0,y0,fin;const as=boite.querySelector('.astuce'),cacher=()=>as.classList.remove('vu');
  const ev=(t,i)=>({pointerId:i,clientX:t.clientX,clientY:t.clientY}),stop=()=>{if(actif){h.haut(ev({},0));h.haut(ev({},1));actif=false}};
  el.ontouchstart=e=>{if(e.touches.length===2){e.preventDefault();cacher();stop();actif=true;[...e.touches].forEach((t,i)=>h.bas(ev(t,i)))}else{stop();x0=e.touches[0].clientX;y0=e.touches[0].clientY}};
  el.ontouchmove=e=>{if(actif){if(e.cancelable)e.preventDefault();[...e.touches].slice(0,2).forEach((t,i)=>h.bouge(ev(t,i)));return}
-  const t=e.touches[0],dx=Math.abs(t.clientX-x0),dy=Math.abs(t.clientY-y0);if(peut()&&dx>14&&dx>dy){as.classList.add('vu');clearTimeout(fin);fin=setTimeout(cacher,1600)}};
+  const t=e.touches[0],dx=Math.abs(t.clientX-x0),dy=Math.abs(t.clientY-y0);if(peut()&&dx>14&&dx>dy){if(as.dataset.t)as.textContent=as.dataset.t;as.classList.add('vu');clearTimeout(fin);fin=setTimeout(cacher,1600)}};
  el.ontouchend=el.ontouchcancel=e=>{if(e.touches.length<2)stop()}}
 // ---------- Vue carte : lieux.json donne les coordonnées, carte.json les contours (IGN)
 async function carte(){if(!CX){$('cl').innerHTML='<p>Chargement de la carte…</p>';try{[LX,CX]=await Promise.all(['lieux.json','carte.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw Error(r.status);return r.json()})))}catch(e){$('cl').innerHTML='<p>La carte n’a pas pu se charger. Rechargez la page pour réessayer.</p>';return}}
@@ -318,7 +321,7 @@ async function carte(){if(!CX){$('cl').innerHTML='<p>Chargement de la carte…</
  const poser2=b=>{cancelAnimationFrame(anim);box=b;rendu()},pos=e=>{const q=M.getBoundingClientRect();return[(e.clientX-q.left)/q.width,(e.clientY-q.top)/q.height]};
  const D=new Map;let dep=null,bouge=false;
  const debut=()=>{const p=[...D.values()];dep={b:box.slice(),p:p.map(q=>q.slice())}};
- M.onwheel=e=>{const f=Math.exp(Math.max(-60,Math.min(60,e.deltaMode?e.deltaY*18:e.deltaY))*(e.ctrlKey?.012:.005));if(f>1&&box[2]>=tout[2]*.99)return;e.preventDefault();poser2(vers(f,...pos(e)))};
+ M.onwheel=e=>{if(!molette(e,$('cw')))return;const f=Math.exp(Math.max(-60,Math.min(60,e.deltaMode?e.deltaY*18:e.deltaY))*(Math.abs(e.deltaY)<50&&!e.deltaMode?.012:.005));if(f>1&&box[2]>=tout[2]*.99)return;e.preventDefault();poser2(vers(f,...pos(e)))};
  const bas=e=>{if(e.button)return;if(!D.size)bouge=false;D.set(e.pointerId,pos(e));debut()};
  const bg=e=>{if(!D.has(e.pointerId))return;D.set(e.pointerId,pos(e));const p=[...D.values()],a=dep.p;
   if(p.length===1){const dx=p[0][0]-a[0][0],dy=p[0][1]-a[0][1];if(!bouge&&Math.hypot(dx*R.width,dy*R.height)<6)return;if(box[2]>=tout[2]*.99)return;if(!bouge){bouge=true;M.setPointerCapture(e.pointerId);M.classList.add('tire')}poser2(borne([dep.b[0]-dx*dep.b[2],dep.b[1]-dy*dep.b[3],dep.b[2],dep.b[3]]))}
@@ -361,7 +364,7 @@ $('theme').onclick=()=>{const v=nuit()?'light':'dark',auto=(v==='dark')===sombre
 sombre.addEventListener('change',majTheme);majTheme();
 {const Z=$('fan').parentElement,D=new Map,pos=e=>{const q=$('fan').getBoundingClientRect();return[e.clientX-q.left,e.clientY-q.top]};let dep,bouge=false;
  const debut=()=>{dep={t:{...T},p:[...D.values()]}};
- Z.addEventListener('wheel',e=>{const f=Math.exp(-Math.max(-60,Math.min(60,e.deltaMode?e.deltaY*18:e.deltaY))*(e.ctrlKey?.012:.005));if(f<1&&T.k<1.01)return;e.preventDefault();T.libre=true;mettre(autour(f,...pos(e)))},{passive:false});
+ Z.addEventListener('wheel',e=>{if(!molette(e,Z))return;const f=Math.exp(-Math.max(-60,Math.min(60,e.deltaMode?e.deltaY*18:e.deltaY))*(Math.abs(e.deltaY)<50&&!e.deltaMode?.012:.005));if(f<1&&T.k<1.01)return;e.preventDefault();T.libre=true;mettre(autour(f,...pos(e)))},{passive:false});
  const souris=f=>e=>{if(e.pointerType==='touch'){if(e.type==='pointerdown'&&!D.size)bouge=false;return}f(e)};
  const bas=(e=>{if(e.button||e.target?.closest('.zz'))return;if(!D.size)bouge=false;D.set(e.pointerId,pos(e));debut()});
  const bg=(e=>{if(!D.has(e.pointerId))return;D.set(e.pointerId,pos(e));const p=[...D.values()],a=dep.p;
