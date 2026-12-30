@@ -1,0 +1,21 @@
+{
+  "name": "Nos arbres généalogiques",
+  "short_name": "Nos arbres",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#2b0d1a",
+  "theme_color": "#2b0d1a",
+  "icons": [
+    {
+      "src": "icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
