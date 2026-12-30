@@ -168,16 +168,23 @@ const KM=()=>Math.max(3,150/E.ring);
 const cadre=t=>{const k=Math.min(KM(),Math.max(1,t.k)),w=ecran(),L=2*E.R*k,x0=E.cx-E.R,W=w.d-w.g-24;let x=t.x,y=t.y;
  if(L<=W)x=E.cx-k*E.cx;else x=Math.min(w.g+12-k*x0,Math.max(w.d-12-k*(x0+2*E.R),x));
  const H=E.cy-w.h;if(E.R*k<=H)y=E.cy-k*E.cy;else y=Math.min(w.h-k*(E.cy-E.R),Math.max(E.cy-k*E.cy,y));return{k,x,y}};
-function textes(){const k=T.k,tel=innerWidth<600,base=tel?14:15;for(const n of all[fam]){const e=$('fan').querySelector(`[data-t="${n.id}"]`),g=n.G;if(!e)continue;
-  const tm=(g.t0+g.t1)/2,rm=g.rd?(g.r0+g.r1)/2:g.r1*.42,arc=(g.t0-g.t1)*Math.PI/180*rm*k,ring=(g.r1-g.r0)*k,a=tm*Math.PI/180,X=E.cx+rm*Math.cos(a),Y=E.cy-rm*Math.sin(a);
+// Partie visible d'un secteur, en angles : le nom s'y place quand la case dépasse du cadre
+const visible=(g,rm,w)=>{const N=40;let deb=null,best=null;for(let i=0;i<=N+1;i++){const t=g.t0+(g.t1-g.t0)*i/N,a=t*Math.PI/180,x=T.x+T.k*(E.cx+rm*Math.cos(a)),y=T.y+T.k*(E.cy-rm*Math.sin(a)),v=i<=N&&x>w.g+6&&x<w.d-6&&y>w.h-4&&y<E.cy+1;
+  if(v&&deb===null)deb=t;if(!v&&deb!==null){const f=g.t0+(g.t1-g.t0)*(i-1)/N;if(!best||deb-f>best[0]-best[1])best=[deb,f];deb=null}}return best&&best[0]-best[1]>(g.t0-g.t1)*.12?best:[g.t0,g.t1]};
+function textes(){const k=T.k,w=ecran(),tel=innerWidth<600,base=tel?14:15,arcs=[];for(const n of all[fam]){const e=$('fan').querySelector(`[data-t="${n.id}"]`),g=n.G;if(!e)continue;
+  let tm=(g.t0+g.t1)/2,courbe=false;const rm=g.rd?(g.r0+g.r1)/2:g.r1*.42,arc=(g.t0-g.t1)*Math.PI/180*rm*k,ring=(g.r1-g.r0)*k,a=tm*Math.PI/180,X=E.cx+rm*Math.cos(a),Y=E.cy-rm*Math.sin(a);
   let[f,l]=parts(n),lines,rot=0,fs=base;const wd=s=>s.length*fs*(s===s.toUpperCase()?.72:.58);
   if(miss(n)){lines=['?'];if(Math.min(arc,ring)<15)lines=[]}
   else if(!g.rd){const av=g.r1*k*1.7;lines=[wd(n.n)>av?f.split(' ')[0]:n.n];fs=Math.min(fs,fs*av/wd(lines[0]))}
-  else{const tan=arc>ring*1.3,ep=tan?ring:arc,fl=2*Math.sqrt(2*rm*k*Math.max(3,ring-fs*(ep>34&&l?2.1:1.1))),av=tan?Math.min(arc*.92-8,fl):ring-8;if(wd(f)>av)f=f.split(' ')[0];lines=ep>34&&l?[f,l]:[f||l];
+  else{const tan=arc>ring*1.3,ep=tan?ring:arc,[va,vb]=tan?visible(g,rm,w):[g.t0,g.t1],av=tan?(va-vb)*Math.PI/180*rm*k*.94-10:ring-8;if(tan){courbe=true;tm=(va+vb)/2}if(wd(f)>av)f=f.split(' ')[0];lines=ep>34&&l?[f,l]:[f||l];
    fs=Math.min(fs,(ep-3)/(lines.length*1.12));let m=Math.max(...lines.map(wd));if(m>av)fs*=av/m;if(fs<8.5&&lines.length>1){lines=[f||l];fs=Math.min(base,(ep-3)/1.12);m=wd(lines[0]);if(m>av)fs*=av/m}
    if(fs<8.5)lines=[];rot=tan?90-tm:tm<=90?-tm:180-tm}
-  fs/=k;e.setAttribute('font-size',fs.toFixed(2));e.setAttribute('transform',`translate(${X.toFixed(1)} ${Y.toFixed(1)}) rotate(${rot.toFixed(1)})`);
+  const lg=lines.map(x=>wd(x)/k);fs/=k;e.setAttribute('font-size',fs.toFixed(2));
+  if(courbe){e.removeAttribute('transform');e.innerHTML=lines.map((x,i)=>{const q=rm+((lines.length-1)/2-i)*fs*1.1-fs*.35,h=lg[i]*.8/q,c=tm*Math.PI/180,P=u=>(E.cx+q*Math.cos(u)).toFixed(2)+' '+(E.cy-q*Math.sin(u)).toFixed(2);
+    return`<textPath href="#c${n.id}-${i}" startOffset="50%">${esc(x)}</textPath>`+(arcs.push(`<path id="c${n.id}-${i}" d="M${P(c+h)}A${q.toFixed(2)} ${q.toFixed(2)} 0 0 1 ${P(c-h)}"/>`),'')}).join('')}
+  else{e.setAttribute('transform',`translate(${X.toFixed(1)} ${Y.toFixed(1)}) rotate(${rot.toFixed(1)})`);
   e.innerHTML=lines.map((s,i)=>`<tspan x="0" y="${((i-(lines.length-1)/2)*fs*1.1+fs*.35).toFixed(2)}">${esc(s)}</tspan>`).join('')}}
+ $('arcs').innerHTML=arcs.join('')}
 function appliquer(txt=true){$('ez').setAttribute('transform',`translate(${T.x.toFixed(2)} ${T.y.toFixed(2)}) scale(${T.k.toFixed(4)})`);if(txt)textes();$('em').disabled=T.k<1.01;$('ep').disabled=T.k>KM()*.99;$('fan').parentElement.style.touchAction=T.libre&&T.k>1.02?'none':'pan-y'}
 const mettre=t=>{cancelAnimationFrame(eAnim);Object.assign(T,cadre(t));appliquer()};
 function glisser(t){const b=cadre(t),a={...T},t0=performance.now();cancelAnimationFrame(eAnim);if(matchMedia('(prefers-reduced-motion:reduce)').matches){Object.assign(T,b);appliquer();return}
@@ -202,7 +209,7 @@ function draw(mode='lit'){const root=DATA[fam],W=document.documentElement.client
   const ta=tm*Math.PI/180;arcs+=`<g data-g class="${n.k===sel&&sel.d?'par':''}" style="--n:${rd};--k:${((180-tm)/180).toFixed(2)};--dx:${(rd?Math.cos(ta)*7:0).toFixed(1)}px;--dy:${(rd?-Math.sin(ta)*7:0).toFixed(1)}px;--was:${n.u?'#fff':col};transform-origin:${cx}px ${cy}px">${n.k===sel&&sel.d&&!n.u?`<path class="halo" style="--f:var(--sun);stroke-width:${(rc(n)*2+5).toFixed(1)}" d="${shape(r0,r1,t0,t1,rd,rc(n)+2)}"/>`:''}<path data-id="${n.id}" tabindex="0" role="button" aria-label="${esc(n.n)}" class="${on.has(n)?'on':n.u?'u':''}" ${n.u?'':`style="--f:${col};stroke-width:${(rc(n)*2).toFixed(1)}"`} d="${shape(r0,r1,t0,t1,rd,rc(n)+2)}"><title>${esc(n.n)}</title></path>`;
   n.G={r0,r1,t0,t1,rd};arcs+=`<text data-t="${n.id}" class="${on.has(n)||n.u?'dk':''}"></text></g>`;
   let t=t0;for(const p of n.p){const s=(t0-t1)*vw(p,rd+1)/vw(n,rd);go(p,t,t-s);t-=s}})(focus,180,0);
- const s=$('fan');s.setAttribute('width',2*R+8);s.setAttribute('height',R+4);s.setAttribute('viewBox',`0 0 ${2*R+8} ${R+4}`);s.setAttribute('class','');s.innerHTML=`<g id="ez"><g class="${mode==='lit'?'lit':''}">${arcs}</g></g>`;E.R=R;E.cx=cx;E.cy=cy;E.c0=c0;E.ring=ring;placer();void s.getBoundingClientRect();s.setAttribute('class',(mode!=='lit'?mode:'')+(sel.d&&mode!=='play'?' dim':''))}
+ const s=$('fan');s.setAttribute('width',2*R+8);s.setAttribute('height',R+4);s.setAttribute('viewBox',`0 0 ${2*R+8} ${R+4}`);s.setAttribute('class','');s.innerHTML=`<defs id="arcs"></defs><g id="ez"><g class="${mode==='lit'?'lit':''}">${arcs}</g></g>`;E.R=R;E.cx=cx;E.cy=cy;E.c0=c0;E.ring=ring;placer();void s.getBoundingClientRect();s.setAttribute('class',(mode!=='lit'?mode:'')+(sel.d&&mode!=='play'?' dim':''))}
 const card=(n,c='p')=>`<button class="${c}${n.u?' u':''}" data-id="${n.id}"><i>${ini(n)}</i><span><b>${esc(n.n)}</b>${us(n)}${n.i.map(esc).join('<br>')}</span></button>`;
 // Père ou mère : d'après le sexe, sinon d'après l'ordre des parents
 const femme=n=>n.o.sexe?n.o.sexe==='F':n.k&&n.k.p.indexOf(n)===1,pre=n=>miss(n)?'?':(n.g||parts(n)[0]).split(' ')[0];
