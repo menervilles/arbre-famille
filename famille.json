@@ -1,6 +1,6 @@
 {
   "line": {
-    "notes": "Chaque fiche indique ses sources. Les branches Castera et Rimont s’appuient sur le livret de famille et sur les actes de Castres et de Bordeaux. Les branches Page et Sourdais s'appuient sur les actes des Archives départementales d'Indre-et-Loire (AD37). Personnes vivantes : prénom et initiale seulement. Version du 30 décembre 2026.",
+    "notes": "Chaque fiche indique ses sources. Les branches Castera et Rimont s’appuient sur le livret de famille et sur les actes de Castres, de Bordeaux, du Gers et de l’Aude. Les branches Page et Sourdais s'appuient sur les actes des Archives départementales d'Indre-et-Loire (AD37). Personnes vivantes : prénom et initiale seulement. Version du 30 décembre 2026.",
     "arbre": {
       "nom": "Line C.",
       "masque": true,
@@ -73,6 +73,11 @@
                       "titre": "Livret de famille de Pierre et Christiane (extraits des actes de naissance), conservé par la famille"
                     },
                     {
+                      "type": "releve",
+                      "titre": "Recensement de 1911, Lectoure, rue Nationale (AD32)",
+                      "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_490_0005/FRAD032_6M_490_0005_0031.jpg"
+                    },
+                    {
                       "type": "arbre",
                       "titre": "Arbre Geneanet des cheminots de Toulouse (railtoulouse)",
                       "url": "https://gw.geneanet.org/railtoulouse?lang=fr&n=castera&p=jean+pierre"
@@ -94,36 +99,476 @@
                     {
                       "nom": "François CASTERA",
                       "sexe": "M",
-                      "naissance": "1868",
-                      "note": "Négociant à Lectoure en 1922. L’année de naissance vient d’un arbre Geneanet.",
+                      "naissance": "22/06/1868",
+                      "note": "Mort entre 1926 et 1931, sans doute à Lectoure le 12 avril 1928 : la table des décès y cite un François Castéra.",
                       "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 112 de François Castéra, 23/06/1868, Castelnaudary (AD11, vue 65)",
+                          "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
+                        },
+                        {
+                          "type": "releve",
+                          "titre": "Recensement de 1911, Lectoure, rue Nationale (AD32)",
+                          "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_490_0005/FRAD032_6M_490_0005_0031.jpg"
+                        },
+                        {
+                          "type": "releve",
+                          "titre": "Recensement de 1926, Lectoure, rue Nationale (AD32)",
+                          "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_542_0005/FRAD032_6M_542_0005_0004.jpg"
+                        },
+                        {
+                          "type": "releve",
+                          "titre": "Recensement de 1931, Lectoure, rue Nationale (AD32)",
+                          "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_571_0005/FRAD032_6M_571_0005_0004.jpg"
+                        },
+                        {
+                          "type": "releve",
+                          "titre": "Table des décès de Lectoure, 1923-1932 (AD32)",
+                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/TD/5E_TD/Part2/FRAD032_5E_39885_0001_0025.jpg"
+                        },
                         {
                           "type": "acte",
                           "titre": "Acte de mariage n° 177 de Jean Pierre Castera et Lucie Marc, 25/09/1922, Castres (AD81)",
                           "url": "https://www.geneanet.org/registres/view/1354675/46"
+                        }
+                      ],
+                      "lieuNaissance": "Castelnaudary",
+                      "histoire": [
+                        {
+                          "titre": "Gérant de La Ruche méridionale",
+                          "texte": "François tient une épicerie rue Nationale, à Lectoure. En 1911, il y vit avec Gabrielle, tailleuse, et leurs enfants Jean et Georgette. En 1926, le recensement précise l’enseigne : « La Ruche méridionale ». Gabrielle est alors négociante à ses côtés.",
+                          "liens": [
+                            {
+                              "titre": "Recensement de 1911",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_490_0005/FRAD032_6M_490_0005_0031.jpg"
+                            },
+                            {
+                              "titre": "Recensement de 1926",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_542_0005/FRAD032_6M_542_0005_0004.jpg"
+                            }
+                          ]
                         },
                         {
-                          "type": "arbre",
-                          "titre": "Arbre Geneanet des cheminots de Toulouse (railtoulouse)",
-                          "url": "https://gw.geneanet.org/railtoulouse?lang=fr&n=castera&p=jean+pierre"
+                          "titre": "Né au bord des rails",
+                          "texte": "Les recensements le disent né à Souilhanels, dans l’Aude, mais les registres du village ne le citent pas en 1868. Son acte est à Castelnaudary : ses parents vivaient dans la « maisonnette » du chemin de fer de Souilhanels.",
+                          "liens": [
+                            {
+                              "titre": "Naissance de François",
+                              "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
+                            },
+                            {
+                              "titre": "Recensement de 1926",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_542_0005/FRAD032_6M_542_0005_0004.jpg"
+                            }
+                          ]
+                        }
+                      ],
+                      "parents": [
+                        {
+                          "nom": "Pierre CASTERA",
+                          "sexe": "M",
+                          "naissance": "29/01/1840",
+                          "lieuNaissance": "Verdun-sur-Garonne",
+                          "note": "Employé au chemin de fer en 1868. Marié à Bessens le 1er mai 1864.",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 112 de François Castéra, 23/06/1868, Castelnaudary (AD11, vue 65)",
+                              "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Arbre Geneanet d’André Donatien (boaver)",
+                              "url": "https://gw.geneanet.org/boaver?lang=fr&n=castera&p=pierre"
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "La maisonnette du chemin de fer",
+                              "texte": "Pierre naît dans une famille de cultivateurs de Verdun-sur-Garonne. En 1868, il est employé au chemin de fer et vit avec Madeleine à la « maisonnette de Souilhanels », près de Castelnaudary, sur la ligne de Bordeaux à Sète. C’est là que naît François, le 22 juin.",
+                              "liens": [
+                                {
+                                  "titre": "Naissance de François",
+                                  "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
+                                },
+                                {
+                                  "titre": "Pierre Castera, arbre d’André Donatien",
+                                  "url": "https://gw.geneanet.org/boaver?lang=fr&n=castera&p=pierre"
+                                }
+                              ]
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "François CASTERA",
+                              "sexe": "M",
+                              "naissance": "12/03/1805",
+                              "lieuNaissance": "Verdun-sur-Garonne",
+                              "note": "Cultivateur, marié le 20 novembre 1835.",
+                              "sources": [
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre Geneanet d’André Donatien (boaver)",
+                                  "url": "https://gw.geneanet.org/boaver?lang=fr&n=castera&p=francois"
+                                }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Antoine CASTERA",
+                                  "sexe": "M",
+                                  "deces": "12/12/1806",
+                                  "lieuDeces": "Huningue",
+                                  "sources": [
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
+                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=castera&oc=1&p=antoine"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Mort loin de chez lui",
+                                      "texte": "Son fils François a 21 mois quand Antoine meurt à Huningue, en Alsace, le 12 décembre 1806. C’est une place forte au bord du Rhin, à l’autre bout de la France, et Napoléon est alors en guerre contre la Prusse. Antoine était peut-être soldat, mais aucun document lu ici ne le dit.",
+                                      "piste": true,
+                                      "liens": [
+                                        {
+                                          "titre": "Antoine Castera, arbre d’André Donatien",
+                                          "url": "https://gw.geneanet.org/boaver?lang=fr&n=castera&oc=1&p=antoine"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Jeanne LATEULE",
+                                  "sexe": "F",
+                                  "note": "Encore en vie en novembre 1835.",
+                                  "sources": [
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
+                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=lateule&oc=1&p=jeanne"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Jeanne Anne SALAMON",
+                              "sexe": "F",
+                              "naissance": "05/08/1814",
+                              "lieuNaissance": "Verdun-sur-Garonne",
+                              "sources": [
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre Geneanet d’André Donatien (boaver)",
+                                  "url": "https://gw.geneanet.org/boaver?lang=fr&n=salamon&p=jeanne+anne"
+                                }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Pierre SALAMON",
+                                  "sexe": "M",
+                                  "naissance": "vers 1783",
+                                  "note": "Tailleur d’habits.",
+                                  "sources": [
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
+                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=salamon&oc=3&p=pierre"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Marie LAGRANGE",
+                                  "sexe": "F",
+                                  "sources": [
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
+                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=lagrange&oc=1&p=marie"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nom": "Magdelaine LABELLE",
+                          "sexe": "F",
+                          "naissance": "31/07/1843",
+                          "lieuNaissance": "Bessens",
+                          "note": "Appelée Madeleine dans l’acte de naissance de son fils. Mariée à Bessens le 1er mai 1864.",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 112 de François Castéra, 23/06/1868, Castelnaudary (AD11, vue 65)",
+                              "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Arbre Geneanet d’André Donatien (boaver)",
+                              "url": "https://gw.geneanet.org/boaver?lang=fr&n=labelle&p=magdelaine"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Jean LABELLE",
+                              "sexe": "M",
+                              "naissance": "20/07/1806",
+                              "lieuNaissance": "Bessens",
+                              "sources": [
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre Geneanet d’André Donatien (boaver)",
+                                  "url": "https://gw.geneanet.org/boaver?lang=fr&n=labelle&oc=1&p=jean"
+                                }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Jean LABELLE",
+                                  "sexe": "M",
+                                  "naissance": "30/01/1781",
+                                  "lieuNaissance": "Bessens",
+                                  "deces": "14/02/1850",
+                                  "lieuDeces": "Bessens",
+                                  "note": "Voiturier.",
+                                  "sources": [
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
+                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=labelle&oc=4&p=jean"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Honorée TOULOUSE",
+                                  "sexe": "F",
+                                  "naissance": "23/09/1785",
+                                  "lieuNaissance": "Verdun-sur-Garonne",
+                                  "deces": "03/05/1862",
+                                  "lieuDeces": "Bessens",
+                                  "sources": [
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
+                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=toulouse&p=honoree"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Marie BEDEL",
+                              "sexe": "F",
+                              "naissance": "23/04/1815",
+                              "lieuNaissance": "Montbartier",
+                              "deces": "23/05/1851",
+                              "lieuDeces": "Montbartier",
+                              "sources": [
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre Geneanet d’André Donatien (boaver)",
+                                  "url": "https://gw.geneanet.org/boaver?lang=fr&n=bedel&oc=1&p=marie"
+                                }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Jean BEDEL",
+                                  "sexe": "M",
+                                  "naissance": "01/04/1780",
+                                  "lieuNaissance": "Fronton",
+                                  "note": "Laboureur.",
+                                  "sources": [
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
+                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=bedel&oc=13&p=jean"
+                                    }
+                                  ],
+                                  "suite": true
+                                },
+                                {
+                                  "nom": "Magdeleine GENDRE",
+                                  "sexe": "F",
+                                  "naissance": "12/11/1785",
+                                  "lieuNaissance": "Campsas",
+                                  "deces": "15/03/1820",
+                                  "lieuDeces": "Bessens",
+                                  "sources": [
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
+                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=gendre&p=magdeleine"
+                                    }
+                                  ],
+                                  "suite": true
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     },
                     {
-                      "nom": "Gabrielle GRATELOUP",
+                      "nom": "Marie Gabrielle GRATELOUP",
                       "sexe": "F",
-                      "naissance": "1876",
-                      "note": "Présente au mariage de son fils en 1922, elle signe l’acte. L’année de naissance vient d’un arbre Geneanet.",
+                      "naissance": "08/01/1875",
+                      "note": "Tailleuse, puis négociante. Veuve en 1931, elle vit toujours rue Nationale à Lectoure.",
                       "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 2 de Marie Gabrielle Grateloup, 08/01/1875, Pergain-Taillac (AD32)",
+                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0005.jpg"
+                        },
+                        {
+                          "type": "releve",
+                          "titre": "Recensement de 1911, Lectoure, rue Nationale (AD32)",
+                          "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_490_0005/FRAD032_6M_490_0005_0031.jpg"
+                        },
+                        {
+                          "type": "releve",
+                          "titre": "Recensement de 1926, Lectoure, rue Nationale (AD32)",
+                          "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_542_0005/FRAD032_6M_542_0005_0004.jpg"
+                        },
+                        {
+                          "type": "releve",
+                          "titre": "Recensement de 1931, Lectoure, rue Nationale (AD32)",
+                          "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_571_0005/FRAD032_6M_571_0005_0004.jpg"
+                        },
                         {
                           "type": "acte",
                           "titre": "Acte de mariage n° 177 de Jean Pierre Castera et Lucie Marc, 25/09/1922, Castres (AD81)",
                           "url": "https://www.geneanet.org/registres/view/1354675/46"
+                        }
+                      ],
+                      "usage": "Gabrielle",
+                      "lieuNaissance": "Pergain-Taillac",
+                      "parents": [
+                        {
+                          "nom": "Philippe Thomas GRATELOUP",
+                          "sexe": "M",
+                          "naissance": "21/12/1849",
+                          "lieuNaissance": "Pergain-Taillac",
+                          "note": "Maçon à Pergain-Taillac.",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 2 de Marie Gabrielle Grateloup, 08/01/1875, Pergain-Taillac (AD32)",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0005.jpg"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Guillaume GRATELOUP",
+                              "sexe": "M",
+                              "note": "Cultivateur à Pergain-Taillac.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Marie DUBEZY",
+                              "sexe": "F",
+                              "deces": "24/01/1870",
+                              "lieuDeces": "Pergain-Taillac",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                                }
+                              ]
+                            }
+                          ]
                         },
                         {
-                          "type": "arbre",
-                          "titre": "Arbre Geneanet des cheminots de Toulouse (railtoulouse)",
-                          "url": "https://gw.geneanet.org/railtoulouse?lang=fr&n=castera&p=jean+pierre"
+                          "nom": "Marie CADEILLAN",
+                          "sexe": "F",
+                          "naissance": "26/09/1854",
+                          "lieuNaissance": "Astaffort",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 2 de Marie Gabrielle Grateloup, 08/01/1875, Pergain-Taillac (AD32)",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0005.jpg"
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Orpheline, chez son grand-père Castera",
+                              "texte": "Marie a 18 mois quand sa mère, Marie Castera, meurt à Astaffort. À 13 ans, elle perd son père Arnaud, boulanger, mort à Bordeaux. En 1873, c’est donc son grand-père Bernard Castera, chez qui elle vit à Saint-Mézard, qui donne son accord au mariage. Une génération plus tard, sa fille Gabrielle épouse à son tour un Castera, sans parenté connue.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1873",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                                }
+                              ]
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Arnaud CADEILLAN",
+                              "sexe": "M",
+                              "deces": "03/06/1868",
+                              "lieuDeces": "Bordeaux",
+                              "note": "Boulanger.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Marie CASTERA",
+                              "sexe": "F",
+                              "deces": "23/03/1856",
+                              "lieuDeces": "Astaffort",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                                }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Bernard CASTERA",
+                                  "sexe": "M",
+                                  "note": "Propriétaire à Saint-Mézard en 1873.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Mère de Marie",
+                                  "inconnu": true
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     }
@@ -147,14 +592,152 @@
                   ],
                   "parents": [
                     {
-                      "nom": "David Emile MARC",
+                      "nom": "Daniel Emile MARC",
                       "sexe": "M",
-                      "note": "Comptable à Castres en 1922, rue Camille-Rabaud.",
+                      "note": "Instituteur en 1882, comptable en 1922. Il est appelé David Emile dans l’acte de mariage de sa fille.",
                       "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 407 de Daniel Marc, 19/09/1859, Castres (AD81)",
+                          "url": "https://www.geneanet.org/registres/view/1355300/35"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de mariage n° 119 de Daniel Marc et Marie Valérie Alby, 17/08/1882, Castres (AD81)",
+                          "url": "https://www.geneanet.org/registres/view/1354630/5"
+                        },
                         {
                           "type": "acte",
                           "titre": "Acte de mariage n° 177 de Jean Pierre Castera et Lucie Marc, 25/09/1922, Castres (AD81)",
                           "url": "https://www.geneanet.org/registres/view/1354675/46"
+                        }
+                      ],
+                      "usage": "Emile",
+                      "naissance": "18/09/1859",
+                      "lieuNaissance": "Castres",
+                      "parents": [
+                        {
+                          "nom": "Jean David MARC",
+                          "sexe": "M",
+                          "naissance": "1822",
+                          "lieuNaissance": "Viane",
+                          "note": "Né à Pierre-Ségade, un hameau de Viane. L’acte de mariage oublie le mois de naissance. Cordonnier à Castres.",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 1 de Jean David Marc et Marie Combes, 10/02/1855, Roquecourbe (AD81)",
+                              "url": "https://www.geneanet.org/registres/view/1392436/21"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 407 de Daniel Marc, 19/09/1859, Castres (AD81)",
+                              "url": "https://www.geneanet.org/registres/view/1355300/35"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 119 de Daniel Marc et Marie Valérie Alby, 17/08/1882, Castres (AD81)",
+                              "url": "https://www.geneanet.org/registres/view/1354630/5"
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Cordonniers de père en fils",
+                              "texte": "Jean David est cordonnier à Castres, comme son père Daniel. En septembre 1859, le grand-père, 70 ans, vient signer d’une grande écriture l’acte de naissance du petit Daniel Emile, qui porte son prénom. L’enfant, lui, deviendra instituteur.",
+                              "liens": [
+                                {
+                                  "titre": "Naissance de 1859",
+                                  "url": "https://www.geneanet.org/registres/view/1355300/35"
+                                },
+                                {
+                                  "titre": "Mariage de 1855",
+                                  "url": "https://www.geneanet.org/registres/view/1392436/21"
+                                },
+                                {
+                                  "titre": "Mariage de 1882",
+                                  "url": "https://www.geneanet.org/registres/view/1354630/5"
+                                }
+                              ]
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Daniel MARC",
+                              "sexe": "M",
+                              "naissance": "vers 1789",
+                              "note": "Cordonnier à Castres.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 407 de Daniel Marc, 19/09/1859, Castres (AD81)",
+                                  "url": "https://www.geneanet.org/registres/view/1355300/35"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 1 de Jean David Marc et Marie Combes, 10/02/1855, Roquecourbe (AD81)",
+                                  "url": "https://www.geneanet.org/registres/view/1392436/21"
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Antoinette Marie CAVAILLES",
+                              "sexe": "F",
+                              "deces": "13/11/1837",
+                              "lieuDeces": "Castres",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 1 de Jean David Marc et Marie Combes, 10/02/1855, Roquecourbe (AD81)",
+                                  "url": "https://www.geneanet.org/registres/view/1392436/21"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nom": "Marie COMBES",
+                          "sexe": "F",
+                          "naissance": "14/04/1830",
+                          "lieuNaissance": "Roquecourbe",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 1 de Jean David Marc et Marie Combes, 10/02/1855, Roquecourbe (AD81)",
+                              "url": "https://www.geneanet.org/registres/view/1392436/21"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 407 de Daniel Marc, 19/09/1859, Castres (AD81)",
+                              "url": "https://www.geneanet.org/registres/view/1355300/35"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Jacques COMBES",
+                              "sexe": "M",
+                              "naissance": "vers 1807",
+                              "note": "Tisserand à Roquecourbe.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 1 de Jean David Marc et Marie Combes, 10/02/1855, Roquecourbe (AD81)",
+                                  "url": "https://www.geneanet.org/registres/view/1392436/21"
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Elisabeth VAREILLES",
+                              "sexe": "F",
+                              "deces": "09/01/1842",
+                              "lieuDeces": "Roquecourbe",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 1 de Jean David Marc et Marie Combes, 10/02/1855, Roquecourbe (AD81)",
+                                  "url": "https://www.geneanet.org/registres/view/1392436/21"
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     },
@@ -164,8 +747,136 @@
                       "sources": [
                         {
                           "type": "acte",
+                          "titre": "Acte de mariage n° 119 de Daniel Marc et Marie Valérie Alby, 17/08/1882, Castres (AD81)",
+                          "url": "https://www.geneanet.org/registres/view/1354630/5"
+                        },
+                        {
+                          "type": "acte",
                           "titre": "Acte de mariage n° 177 de Jean Pierre Castera et Lucie Marc, 25/09/1922, Castres (AD81)",
                           "url": "https://www.geneanet.org/registres/view/1354675/46"
+                        }
+                      ],
+                      "naissance": "16/11/1858",
+                      "lieuNaissance": "Castres",
+                      "parents": [
+                        {
+                          "nom": "Jean Louis ALBY",
+                          "sexe": "M",
+                          "naissance": "12/03/1817",
+                          "lieuNaissance": "Montredon-Labessonnié",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 48 de Jean Louis Alby et Suzanne Brenac, 07/03/1850, Castres (AD81)",
+                              "url": "https://www.geneanet.org/registres/view/1354044/40"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 119 de Daniel Marc et Marie Valérie Alby, 17/08/1882, Castres (AD81)",
+                              "url": "https://www.geneanet.org/registres/view/1354630/5"
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "De domestique à loueur de voitures",
+                              "texte": "Fils d’un tisserand mort quand il avait 11 ans, Jean Louis est domestique à Toulouse lorsqu’il épouse Suzanne, en 1850. En 1882, au mariage de sa fille, il est loueur de voitures à Castres. À l’époque, ce sont des voitures à cheval.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1850",
+                                  "url": "https://www.geneanet.org/registres/view/1354044/40"
+                                },
+                                {
+                                  "titre": "Mariage de 1882",
+                                  "url": "https://www.geneanet.org/registres/view/1354630/5"
+                                }
+                              ]
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Louis ALBY",
+                              "sexe": "M",
+                              "deces": "24/11/1828",
+                              "lieuDeces": "Montredon-Labessonnié",
+                              "note": "Tisserand à La Fargue, un hameau de Montredon.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 48 de Jean Louis Alby et Suzanne Brenac, 07/03/1850, Castres (AD81)",
+                                  "url": "https://www.geneanet.org/registres/view/1354044/40"
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Jeanne ALBY",
+                              "sexe": "F",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 48 de Jean Louis Alby et Suzanne Brenac, 07/03/1850, Castres (AD81)",
+                                  "url": "https://www.geneanet.org/registres/view/1354044/40"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nom": "Suzanne Perpétue BRENAC",
+                          "sexe": "F",
+                          "naissance": "21/10/1818",
+                          "lieuNaissance": "Castres",
+                          "note": "Blanchisseuse de dentelles à Castres.",
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 48 de Jean Louis Alby et Suzanne Brenac, 07/03/1850, Castres (AD81)",
+                              "url": "https://www.geneanet.org/registres/view/1354044/40"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 119 de Daniel Marc et Marie Valérie Alby, 17/08/1882, Castres (AD81)",
+                              "url": "https://www.geneanet.org/registres/view/1354630/5"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Jean Jacques BRENAC",
+                              "sexe": "M",
+                              "deces": "17/07/1836",
+                              "lieuDeces": "Castres",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 48 de Jean Louis Alby et Suzanne Brenac, 07/03/1850, Castres (AD81)",
+                                  "url": "https://www.geneanet.org/registres/view/1354044/40"
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Accordeur de pianos",
+                                  "texte": "L’acte de mariage de sa fille donne son métier : accordeur de pianos, à Castres, sous Louis-Philippe.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1850",
+                                      "url": "https://www.geneanet.org/registres/view/1354044/40"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Marie Marthe HUC",
+                              "sexe": "F",
+                              "note": "Présente au mariage de sa fille en 1850, elle signe l’acte.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 48 de Jean Louis Alby et Suzanne Brenac, 07/03/1850, Castres (AD81)",
+                                  "url": "https://www.geneanet.org/registres/view/1354044/40"
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     }
