@@ -2,8 +2,10 @@
 
 Site statique : https://menervilles.github.io/arbre-famille/
 
-- `index.html` : la page (HTML, CSS, JavaScript, SVG), sans build ni dépendance
+- `index.html` : la page (HTML, CSS, JavaScript, SVG), sans dépendance
 - `famille.json` : les données, **le seul fichier à modifier** pour compléter l'arbre
+- `arbre.json` : les mêmes données sans les histoires ni les sources, pour un affichage plus rapide. Fabriqué par `node alleger.mjs`, à relancer après chaque changement de `famille.json`. En cas d'oubli, la page utilise `famille.json`
+- `roboto-flex.woff2` : la police Roboto Flex (licence SIL OFL, voir `LICENCE-police.txt`)
 
 ## Une fiche
 
