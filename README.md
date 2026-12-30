@@ -40,8 +40,8 @@ Chaque personne contient ses `parents`, le père puis la mère. Seul `nom` est o
 
 ## La carte
 
-- `lieux.json` : un lieu de `famille.json` y est relié à sa commune et à ses coordonnées. Pour un nouveau lieu, ajouter une ligne avec `nom`, `carte` (`france` ou `guadeloupe`), `lon` et `lat`. Sans elle, le lieu apparaît « hors carte ».
-- `carte.json` : les contours, générés depuis IGN Admin Express 2018 (Licence ouverte). Ne pas modifier.
+- `lieux.json` : un lieu de `famille.json` y est relié à sa commune et à ses coordonnées. Pour un nouveau lieu, ajouter une ligne avec `nom`, `carte` (`france`, `guadeloupe`, `martinique` ou `monde`), `lon` et `lat`. Sans coordonnées, le lieu est cité dans la liste, sans point sur la carte. `court` : nom abrégé affiché sur la carte (facultatif).
+- `carte.json` : les contours, générés depuis IGN Admin Express 2018 (Licence ouverte) et Natural Earth (domaine public). Ne pas modifier.
 
 ## Attention
 
