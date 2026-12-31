@@ -285,7 +285,7 @@ function fiche(){const n=sel,hs=n.o.masque?[]:n.o.histoire||[];$('hist').hidden=
 const EXP={fan:()=>`<b>${esc(pre(DATA[fam]))} est au centre.</b> Plus on s’éloigne, plus on remonte le temps : chaque anneau est une génération. Touchez un nom pour voir sa fiche.`,arbre:()=>`<b>${esc(pre(DATA[fam]))} est ${innerWidth<760?'en haut':'à gauche'}</b>, ses parents juste après, et ainsi de suite. Touchez un nom pour voir sa fiche, ou « + » pour ouvrir ses parents.`,liste:()=>'<b>Tous les ancêtres, génération par génération.</b> Touchez une génération pour l’ouvrir ou la fermer, et un nom pour voir sa fiche.',carte:()=>'<b>Chaque point est un lieu</b>, avec le nombre d’ancêtres. Touchez un point ou une ligne pour voir de qui il s’agit.'};
 function aide(){const c='fill="none" stroke-width="7"',tel=matchMedia('(pointer:coarse)').matches,
  four=[];DATA[fam].p.forEach((p,i)=>p.p.forEach((g,j)=>{four.push([teinte(g),miss(g)?`${maj(quoi(g))} ${de(pre(p))}`:pre(g)])}));
- const zoom=tel?'Écartez deux doigts pour zoomer, puis déplacez avec deux doigts.':`Utilisez les boutons + et −, ou ${APP.matches?'':'Ctrl et '}la molette. Cliquez et glissez pour vous déplacer.`,ico=x=>`<svg viewBox="0 0 56 44" aria-hidden="true">${x}</svg>`,
+ const zoom=tel?'Écartez deux doigts pour zoomer, puis déplacez avec deux doigts.':`Utilisez les boutons + et −, ou ${APP.matches&&mode!=='carte'?'':'Ctrl et '}la molette. Cliquez et glissez pour vous déplacer.`,ico=x=>`<svg viewBox="0 0 56 44" aria-hidden="true">${x}</svg>`,
  F=ico(`<path d="M8 40a20 20 0 0 1 40 0" ${c} stroke="var(--c)"/><path d="M-2 40a30 30 0 0 1 60 0" ${c} stroke="var(--a)"/><path d="M19 40a9 9 0 0 1 18 0z" fill="var(--sun)"/>`),
  E1=`<svg class="eto pl" viewBox="-13 -13 26 26" aria-hidden="true"><path d="${ETO}"/></svg>`,P=ico('<rect x="4" y="8" width="48" height="28" rx="8" fill="none" stroke="var(--dim)" stroke-width="2" stroke-dasharray="5 5"/>'),
  Z=ico('<circle cx="24" cy="19" r="13" fill="none" stroke="var(--pri)" stroke-width="4"/><path d="M34 29 46 40M18 19h12M24 13v12" stroke="var(--pri)" stroke-width="4" stroke-linecap="round"/>'),
@@ -367,7 +367,8 @@ function arbre(){const root=DATA[fam],W=document.documentElement.clientWidth,on=
 // Gestes tactiles, comme une carte Google intégrée : un doigt fait défiler la page, deux doigts déplacent et zooment.
 // h : { bas, bouge, haut } reçoivent chaque doigt ; peut() dit si un déplacement aurait un sens
 // Molette : elle fait défiler la page. Le zoom demande Ctrl (ou Cmd), ou un pincement sur pavé tactile
-let finM;function molette(e,boite){if(e.ctrlKey||e.metaKey||APP.matches){e.preventDefault();boite.querySelector('.astuce').classList.remove('vu');return true}
+// Seule exception : l'éventail sur grand écran, où rien ne défile dessous
+let finM;function molette(e,boite){if(e.ctrlKey||e.metaKey||APP.matches&&boite.id!=='cw'){e.preventDefault();boite.querySelector('.astuce').classList.remove('vu');return true}
  const as=boite.querySelector('.astuce');as.dataset.t??=as.textContent;as.textContent=`Maintenez ${/Mac/.test(navigator.platform)?'⌘':'Ctrl'} et tournez la molette pour zoomer`;as.classList.add('vu');clearTimeout(finM);finM=setTimeout(()=>as.classList.remove('vu'),1100);return false}
 function doigts(el,boite,h,peut){let actif=false,x0,y0,fin;const as=boite.querySelector('.astuce'),cacher=()=>as.classList.remove('vu');
  const ev=(t,i)=>({pointerId:i,clientX:t.clientX,clientY:t.clientY}),stop=()=>{if(actif){h.haut(ev({},0));h.haut(ev({},1));actif=false}};
