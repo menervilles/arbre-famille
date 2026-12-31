@@ -4917,6 +4917,21 @@
                                               "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
                                             }
                                           ]
+                                        },
+                                        {
+                                          "titre": "De Saint-Orens à Saint-Auret",
+                                          "texte": "À Portets, le village voisin de Beautiran, le même couple fait baptiser deux enfants. Le nom est écrit « Sentourens » en 1715, puis « St Orens » en 1718. Le nom Saint-Auret vient peut-être de là.",
+                                          "liens": [
+                                            {
+                                              "titre": "Baptême de 1715",
+                                              "url": "https://www.geneanet.org/registres/view/2402785/126"
+                                            },
+                                            {
+                                              "titre": "Baptême de 1718",
+                                              "url": "https://www.geneanet.org/registres/view/2402786/42"
+                                            }
+                                          ],
+                                          "piste": true
                                         }
                                       ],
                                       "sources": [
@@ -4978,9 +4993,44 @@
                                                   "url": "https://www.geneanet.org/registres/view/2287925/175"
                                                 }
                                               ]
+                                            },
+                                            {
+                                              "titre": "Le bon Jean ?",
+                                              "texte": "Un Jean « St Orens » est baptisé à Portets le 9 février 1702. Mais Jean et Marguerite Videau ont déjà une fille en décembre 1715 : il aurait eu 13 ans. Le mari de Marguerite est donc sans doute un autre Jean de la même famille. Leur acte de mariage n’a pas été trouvé.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Baptême de 1702",
+                                                  "url": "https://www.geneanet.org/registres/view/2402784/128"
+                                                },
+                                                {
+                                                  "titre": "Baptême de 1715",
+                                                  "url": "https://www.geneanet.org/registres/view/2402785/126"
+                                                }
+                                              ],
+                                              "piste": true
                                             }
                                           ],
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême d’Élisabeth Sentourens, 16 décembre 1715, Portets (1 Mi EC 72-R1, vue 126)",
+                                              "url": "https://www.geneanet.org/registres/view/2402785/126"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême d’Amand « St Orens », 27 mai 1718, Portets (1 Mi EC 72-R1, vue 42)",
+                                              "url": "https://www.geneanet.org/registres/view/2402786/42"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Jean « St Orens », 9 février 1702, Portets (1 Mi EC 72-R1, vue 128)",
+                                              "url": "https://www.geneanet.org/registres/view/2402784/128"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Famille Saint-Orens de Portets, arbre de hbgeneanet (Geneanet)",
+                                              "url": "https://gw.geneanet.org/hbgeneanet?lang=fr&n=saint+orens&oc=2&p=jean"
+                                            },
                                             {
                                               "type": "acte",
                                               "titre": "Remariage de Jean Sentourens, 22 septembre 1731, Beautiran",
@@ -5014,11 +5064,22 @@
                                               "hypothese": "filiation probable, non prouvée",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Jean « St Orens », 9 février 1702, Portets (1 Mi EC 72-R1, vue 128)",
+                                                  "url": "https://www.geneanet.org/registres/view/2402784/128"
+                                                },
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Famille Saint-Orens de Portets, arbre de hbgeneanet (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/hbgeneanet?lang=fr&n=saint+orens&oc=2&p=jean"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
-                                              ]
+                                              ],
+                                              "note": "nommé « St Orens » à Portets en 1702"
                                             },
                                             {
                                               "nom": "Jeanne MORA",
@@ -5026,9 +5087,37 @@
                                               "hypothese": "filiation probable, non prouvée",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Jean « St Orens », 9 février 1702, Portets (1 Mi EC 72-R1, vue 128)",
+                                                  "url": "https://www.geneanet.org/registres/view/2402784/128"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême d’Amand « St Orens », 27 mai 1718, Portets (1 Mi EC 72-R1, vue 42)",
+                                                  "url": "https://www.geneanet.org/registres/view/2402786/42"
+                                                },
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Famille Saint-Orens de Portets, arbre de hbgeneanet (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/hbgeneanet?lang=fr&n=saint+orens&oc=2&p=jean"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "Marraine en 1718",
+                                                  "texte": "Une Jeanne Moras est la marraine d’Amand, fils de Jean St Orens et de Marguerite Videau, en mai 1718. C’est peut-être sa grand-mère. Cela relie les deux couples, sans prouver la filiation.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Baptême de 1718",
+                                                      "url": "https://www.geneanet.org/registres/view/2402786/42"
+                                                    }
+                                                  ],
+                                                  "piste": true
                                                 }
                                               ]
                                             }
@@ -5043,6 +5132,16 @@
                                           "lieuDeces": "Beautiran",
                                           "hypothese": "filiation probable : l’acte de mariage de Bernard nomme une autre mère, Jeanne Daman",
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême d’Élisabeth Sentourens, 16 décembre 1715, Portets (1 Mi EC 72-R1, vue 126)",
+                                              "url": "https://www.geneanet.org/registres/view/2402785/126"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême d’Amand « St Orens », 27 mai 1718, Portets (1 Mi EC 72-R1, vue 42)",
+                                              "url": "https://www.geneanet.org/registres/view/2402786/42"
+                                            },
                                             {
                                               "type": "acte",
                                               "titre": "Décès de Marguerite Videau, 26 janvier 1731, Beautiran",
