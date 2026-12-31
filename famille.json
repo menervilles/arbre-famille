@@ -1,6 +1,6 @@
 {
   "line": {
-    "notes": "Chaque fiche indique ses sources. Les branches Castera et Rimont s’appuient sur le livret de famille et sur les actes de Castres, de Bordeaux, du Gers et de l’Aude. Les branches Page et Sourdais s'appuient sur les actes des Archives départementales d'Indre-et-Loire (AD37). Personnes vivantes : prénom et initiale seulement. Version du 30 décembre 2026.",
+    "notes": "Chaque fiche indique ses sources. Les branches Castera et Rimont s’appuient sur le livret de famille et sur les actes de Castres, de Bordeaux, du Gers, de l’Aude et du Tarn-et-Garonne. Les branches Page et Sourdais s'appuient sur les actes des Archives départementales d'Indre-et-Loire (AD37). Personnes vivantes : prénom et initiale seulement. Version du 31 décembre 2026.",
     "arbre": {
       "nom": "Line C.",
       "masque": true,
@@ -189,17 +189,22 @@
                           "sexe": "M",
                           "naissance": "29/01/1840",
                           "lieuNaissance": "Verdun-sur-Garonne",
-                          "note": "Employé au chemin de fer en 1868. Marié à Bessens le 1er mai 1864.",
+                          "note": "Cultivateur à son mariage, employé au chemin de fer en 1868. Marié à Bessens le 1er mai 1864.",
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 10 de Pierre Castera, 29/01/1840, Verdun-sur-Garonne, vue 5 (AD82)",
+                              "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_037_07_6e190"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 1 de Pierre Castéra et Magdelaine Labelle, 01/05/1864, Bessens, vue 34 (AD82)",
+                              "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_010_02_6e017"
+                            },
                             {
                               "type": "acte",
                               "titre": "Acte de naissance n° 112 de François Castéra, 23/06/1868, Castelnaudary (AD11, vue 65)",
                               "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
-                            },
-                            {
-                              "type": "arbre",
-                              "titre": "Arbre Geneanet d’André Donatien (boaver)",
-                              "url": "https://gw.geneanet.org/boaver?lang=fr&n=castera&p=pierre"
                             }
                           ],
                           "histoire": [
@@ -212,8 +217,8 @@
                                   "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
                                 },
                                 {
-                                  "titre": "Pierre Castera, arbre d’André Donatien",
-                                  "url": "https://gw.geneanet.org/boaver?lang=fr&n=castera&p=pierre"
+                                  "titre": "Naissance de Pierre",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_037_07_6e190"
                                 }
                               ]
                             },
@@ -242,12 +247,27 @@
                               "sexe": "M",
                               "naissance": "12/03/1805",
                               "lieuNaissance": "Verdun-sur-Garonne",
-                              "note": "Cultivateur, marié le 20 novembre 1835.",
+                              "note": "Cultivateur. Marié à Verdun-sur-Garonne le 20 novembre 1835. Encore en vie en mai 1864.",
                               "sources": [
                                 {
-                                  "type": "arbre",
-                                  "titre": "Arbre Geneanet d’André Donatien (boaver)",
-                                  "url": "https://gw.geneanet.org/boaver?lang=fr&n=castera&p=francois"
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 91 de François Castera, 21 ventôse an XIII (12/03/1805), Verdun-sur-Garonne, vue 46 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_017_05_6e190"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 39 de François Castera et Jeanne Anne Salamon, 20/11/1835, Verdun-sur-Garonne, vues 44-45 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 10 de Pierre Castera, 29/01/1840, Verdun-sur-Garonne, vue 5 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_037_07_6e190"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 1 de Pierre Castéra et Magdelaine Labelle, 01/05/1864, Bessens, vue 34 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_010_02_6e017"
                                 }
                               ],
                               "parents": [
@@ -258,20 +278,72 @@
                                   "lieuDeces": "Huningue",
                                   "sources": [
                                     {
-                                      "type": "arbre",
-                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
-                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=castera&oc=1&p=antoine"
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 25 d’Antoine Castera et Jeanne Lateule, 27 messidor an X (16/07/1802), Verdun-sur-Garonne, vue 25 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_019_01_6e190"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 91 de François Castera, 21 ventôse an XIII (12/03/1805), Verdun-sur-Garonne, vue 46 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_017_05_6e190"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 39 de François Castera et Jeanne Anne Salamon, 20/11/1835, Verdun-sur-Garonne, vues 44-45 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
                                     }
                                   ],
                                   "histoire": [
                                     {
-                                      "titre": "Mort loin de chez lui",
-                                      "texte": "Son fils François a 21 mois quand Antoine meurt à Huningue, en Alsace, le 12 décembre 1806. C’est une place forte au bord du Rhin, à l’autre bout de la France, et Napoléon est alors en guerre contre la Prusse. Antoine était peut-être soldat, mais aucun document lu ici ne le dit.",
-                                      "piste": true,
+                                      "titre": "Un tailleur parti au service",
+                                      "texte": "Antoine est tailleur à Verdun-sur-Garonne. Orphelin de père et de mère, il épouse Jeanne en juillet 1802. En mars 1805, il est déjà parti : l’acte de naissance de son fils le dit « absent étant au service ». Le régiment n’est pas indiqué.",
                                       "liens": [
                                         {
-                                          "titre": "Antoine Castera, arbre d’André Donatien",
-                                          "url": "https://gw.geneanet.org/boaver?lang=fr&n=castera&oc=1&p=antoine"
+                                          "titre": "Mariage de 1802",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_019_01_6e190"
+                                        },
+                                        {
+                                          "titre": "Naissance de François",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_017_05_6e190"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Mort à l’hôpital de Huningue",
+                                      "texte": "Antoine meurt le 12 décembre 1806, à 27 ans, à l’hôpital temporaire de Huningue, une place forte d’Alsace au bord du Rhin. L’acte est cité vingt-neuf ans plus tard, quand François se marie. La cause de la mort n’est pas donnée.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de François",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "naissance": "04/11/1779",
+                                  "lieuNaissance": "Verdun-sur-Garonne",
+                                  "note": "Tailleur, puis soldat. Marié à Verdun-sur-Garonne le 16 juillet 1802.",
+                                  "parents": [
+                                    {
+                                      "nom": "Mathieu CASTERA",
+                                      "sexe": "M",
+                                      "note": "Mort avant juillet 1802. Il vivait à Verdun-sur-Garonne.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage n° 25 d’Antoine Castera et Jeanne Lateule, 27 messidor an X (16/07/1802), Verdun-sur-Garonne, vue 25 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_019_01_6e190"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Marie RAMONDIS",
+                                      "sexe": "F",
+                                      "note": "Morte avant juillet 1802.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage n° 25 d’Antoine Castera et Jeanne Lateule, 27 messidor an X (16/07/1802), Verdun-sur-Garonne, vue 25 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_019_01_6e190"
                                         }
                                       ]
                                     }
@@ -283,9 +355,100 @@
                                   "note": "Encore en vie en novembre 1835.",
                                   "sources": [
                                     {
-                                      "type": "arbre",
-                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
-                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=lateule&oc=1&p=jeanne"
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 25 d’Antoine Castera et Jeanne Lateule, 27 messidor an X (16/07/1802), Verdun-sur-Garonne, vue 25 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_019_01_6e190"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 91 de François Castera, 21 ventôse an XIII (12/03/1805), Verdun-sur-Garonne, vue 46 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_017_05_6e190"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 39 de François Castera et Jeanne Anne Salamon, 20/11/1835, Verdun-sur-Garonne, vues 44-45 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
+                                    }
+                                  ],
+                                  "naissance": "23/12/1783",
+                                  "lieuNaissance": "Verdun-sur-Garonne",
+                                  "histoire": [
+                                    {
+                                      "titre": "Mariée à 18 ans, veuve à 22",
+                                      "texte": "Jeanne se marie à 18 ans, avec l’accord de son père. Antoine part au service, puis meurt en Alsace quand elle a 22 ans. En 1835, elle est présente au mariage de leur fils François.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de 1802",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_019_01_6e190"
+                                        },
+                                        {
+                                          "titre": "Mariage de François",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Pierre LATEULE",
+                                      "sexe": "M",
+                                      "naissance": "vers 1760",
+                                      "note": "Laboureur à Verdun-sur-Garonne.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage n° 25 d’Antoine Castera et Jeanne Lateule, 27 messidor an X (16/07/1802), Verdun-sur-Garonne, vue 25 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_019_01_6e190"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de naissance n° 91 de François Castera, 21 ventôse an XIII (12/03/1805), Verdun-sur-Garonne, vue 46 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_017_05_6e190"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Un grand-père à la mairie",
+                                          "texte": "Laboureur à Verdun, Pierre est témoin au mariage de sa fille en 1802. Trois ans plus tard, il déclare la naissance de son petit-fils François, car son gendre est au service. Il ne sait pas signer.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1802",
+                                              "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_019_01_6e190"
+                                            },
+                                            {
+                                              "titre": "Naissance de François",
+                                              "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_017_05_6e190"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Antoinette BOUÉ",
+                                      "sexe": "F",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage n° 25 d’Antoine Castera et Jeanne Lateule, 27 messidor an X (16/07/1802), Verdun-sur-Garonne, vue 25 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_019_01_6e190"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Déclaré par son grand-père",
+                                  "texte": "Le matin du 12 mars 1805, ce n’est pas Antoine qui va déclarer son fils à la mairie : il est « absent étant au service ». Le grand-père, Pierre Lateule, y va à sa place. François n’a pas deux ans quand son père meurt.",
+                                  "liens": [
+                                    {
+                                      "titre": "Naissance de François",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_017_05_6e190"
+                                    },
+                                    {
+                                      "titre": "Mariage de François",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
                                     }
                                   ]
                                 }
@@ -298,9 +461,24 @@
                               "lieuNaissance": "Verdun-sur-Garonne",
                               "sources": [
                                 {
-                                  "type": "arbre",
-                                  "titre": "Arbre Geneanet d’André Donatien (boaver)",
-                                  "url": "https://gw.geneanet.org/boaver?lang=fr&n=salamon&p=jeanne+anne"
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 79 de Jeanne Anne Salamon, 05/08/1814, Verdun-sur-Garonne, vue 37 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_021_10_6e190"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 39 de François Castera et Jeanne Anne Salamon, 20/11/1835, Verdun-sur-Garonne, vues 44-45 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 10 de Pierre Castera, 29/01/1840, Verdun-sur-Garonne, vue 5 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_037_07_6e190"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 1 de Pierre Castéra et Magdelaine Labelle, 01/05/1864, Bessens, vue 34 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_010_02_6e017"
                                 }
                               ],
                               "parents": [
@@ -308,12 +486,17 @@
                                   "nom": "Pierre SALAMON",
                                   "sexe": "M",
                                   "naissance": "vers 1783",
-                                  "note": "Tailleur d’habits.",
+                                  "note": "Tailleur d’habits à Verdun-sur-Garonne. Encore en vie en novembre 1835.",
                                   "sources": [
                                     {
-                                      "type": "arbre",
-                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
-                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=salamon&oc=3&p=pierre"
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 79 de Jeanne Anne Salamon, 05/08/1814, Verdun-sur-Garonne, vue 37 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_021_10_6e190"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 39 de François Castera et Jeanne Anne Salamon, 20/11/1835, Verdun-sur-Garonne, vues 44-45 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
                                     }
                                   ]
                                 },
@@ -322,13 +505,20 @@
                                   "sexe": "F",
                                   "sources": [
                                     {
-                                      "type": "arbre",
-                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
-                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=lagrange&oc=1&p=marie"
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 79 de Jeanne Anne Salamon, 05/08/1814, Verdun-sur-Garonne, vue 37 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_021_10_6e190"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 39 de François Castera et Jeanne Anne Salamon, 20/11/1835, Verdun-sur-Garonne, vues 44-45 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
                                     }
-                                  ]
+                                  ],
+                                  "note": "Encore en vie en novembre 1835."
                                 }
-                              ]
+                              ],
+                              "note": "Ménagère. Encore en vie en mai 1864."
                             }
                           ]
                         },
@@ -341,26 +531,46 @@
                           "sources": [
                             {
                               "type": "acte",
-                              "titre": "Acte de naissance n° 112 de François Castéra, 23/06/1868, Castelnaudary (AD11, vue 65)",
-                              "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
+                              "titre": "Acte de naissance n° 10 de Magdelaine Labelle, 31/07/1843, Bessens, vues 32-33 (AD82)",
+                              "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_004_09_6e017"
                             },
                             {
-                              "type": "arbre",
-                              "titre": "Arbre Geneanet d’André Donatien (boaver)",
-                              "url": "https://gw.geneanet.org/boaver?lang=fr&n=labelle&p=magdelaine"
+                              "type": "acte",
+                              "titre": "Acte de mariage n° 1 de Pierre Castéra et Magdelaine Labelle, 01/05/1864, Bessens, vue 34 (AD82)",
+                              "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_010_02_6e017"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 112 de François Castéra, 23/06/1868, Castelnaudary (AD11, vue 65)",
+                              "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
                             }
                           ],
                           "parents": [
                             {
                               "nom": "Jean LABELLE",
                               "sexe": "M",
-                              "naissance": "20/07/1806",
+                              "naissance": "19/07/1806",
                               "lieuNaissance": "Bessens",
                               "sources": [
                                 {
-                                  "type": "arbre",
-                                  "titre": "Arbre Geneanet d’André Donatien (boaver)",
-                                  "url": "https://gw.geneanet.org/boaver?lang=fr&n=labelle&oc=1&p=jean"
+                                  "type": "acte",
+                                  "titre": "Acte de naissance de Jean Labelle, 20/07/1806, Bessens, vue 9 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_004_02_6e017"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 2 de Jean Labelle et Marie Bedel, 24/06/1839, Bessens, vues 45-46 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_006_05_6e017"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 10 de Magdelaine Labelle, 31/07/1843, Bessens, vues 32-33 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_004_09_6e017"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 1 de Pierre Castéra et Magdelaine Labelle, 01/05/1864, Bessens, vue 34 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_010_02_6e017"
                                 }
                               ],
                               "parents": [
@@ -371,31 +581,155 @@
                                   "lieuNaissance": "Bessens",
                                   "deces": "14/02/1850",
                                   "lieuDeces": "Bessens",
-                                  "note": "Voiturier.",
+                                  "note": "Voiturier en 1806, jardinier à sa mort.",
                                   "sources": [
                                     {
-                                      "type": "arbre",
-                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
-                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=labelle&oc=4&p=jean"
+                                      "type": "acte",
+                                      "titre": "Baptême de Jean Labelle, 30/01/1781, Bessens, vue 3 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_18_6e017"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance de Jean Labelle, 20/07/1806, Bessens, vue 9 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_004_02_6e017"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 2 de Jean Labelle et Marie Bedel, 24/06/1839, Bessens, vues 45-46 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_006_05_6e017"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 2 de Jean Labelle, 14/02/1850, Bessens, vue 1 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_011_01_6e017"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Il signe son nom",
+                                      "texte": "Le père de Jean était déjà voiturier. Lui l’est aussi en 1806, puis on le dit manouvrier en 1839 et jardinier en 1850. Il sait signer, ce qui n’est pas courant dans la famille : son nom se lit au bas de la naissance de son fils et de son mariage.",
+                                      "liens": [
+                                        {
+                                          "titre": "Baptême de 1781",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_18_6e017"
+                                        },
+                                        {
+                                          "titre": "Naissance de son fils",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_004_02_6e017"
+                                        },
+                                        {
+                                          "titre": "Mariage de son fils",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_006_05_6e017"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Jean LABELLE",
+                                      "sexe": "M",
+                                      "note": "Voiturier à Bessens. Mort avant février 1850.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Jean Labelle, 30/01/1781, Bessens, vue 3 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_18_6e017"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 2 de Jean Labelle, 14/02/1850, Bessens, vue 1 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_011_01_6e017"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Marie CAZALS",
+                                      "sexe": "F",
+                                      "note": "Son nom est aussi écrit Casals. Morte avant février 1850.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Jean Labelle, 30/01/1781, Bessens, vue 3 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_18_6e017"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 2 de Jean Labelle, 14/02/1850, Bessens, vue 1 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_011_01_6e017"
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
                                 {
                                   "nom": "Honorée TOULOUSE",
                                   "sexe": "F",
-                                  "naissance": "23/09/1785",
+                                  "naissance": "22/09/1785",
                                   "lieuNaissance": "Verdun-sur-Garonne",
                                   "deces": "03/05/1862",
                                   "lieuDeces": "Bessens",
                                   "sources": [
                                     {
-                                      "type": "arbre",
-                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
-                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=toulouse&p=honoree"
+                                      "type": "acte",
+                                      "titre": "Baptême d’Honorée Toulouse, 23/09/1785, Verdun-sur-Garonne, vue 61 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/190/190_025_01_ac190_gg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance de Jean Labelle, 20/07/1806, Bessens, vue 9 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_004_02_6e017"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 2 de Jean Labelle et Marie Bedel, 24/06/1839, Bessens, vues 45-46 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_006_05_6e017"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 5 de Norée (Honorée) Toulouse, 03/05/1862, Bessens, vues 43-44 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_011_02_6e017"
+                                    }
+                                  ],
+                                  "note": "Appelée Norée dans son acte de décès. Sa marraine s’appelait aussi Honorée Toulouse.",
+                                  "parents": [
+                                    {
+                                      "nom": "Jean Pierre TOULOUSE",
+                                      "sexe": "M",
+                                      "note": "Laboureur à Verdun-sur-Garonne. Mort avant mai 1862.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême d’Honorée Toulouse, 23/09/1785, Verdun-sur-Garonne, vue 61 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/190/190_025_01_ac190_gg"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 5 de Norée (Honorée) Toulouse, 03/05/1862, Bessens, vues 43-44 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_011_02_6e017"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Jeanne Marie MAUBISSON",
+                                      "sexe": "F",
+                                      "note": "Morte avant mai 1862.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême d’Honorée Toulouse, 23/09/1785, Verdun-sur-Garonne, vue 61 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/190/190_025_01_ac190_gg"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 5 de Norée (Honorée) Toulouse, 03/05/1862, Bessens, vues 43-44 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_011_02_6e017"
+                                        }
+                                      ]
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "note": "Tisserand. Marié à Bessens le 24 juin 1839. Encore en vie en mai 1864."
                             },
                             {
                               "nom": "Marie BEDEL",
@@ -403,12 +737,22 @@
                               "naissance": "23/04/1815",
                               "lieuNaissance": "Montbartier",
                               "deces": "23/05/1851",
-                              "lieuDeces": "Montbartier",
+                              "lieuDeces": "Bessens",
                               "sources": [
                                 {
-                                  "type": "arbre",
-                                  "titre": "Arbre Geneanet d’André Donatien (boaver)",
-                                  "url": "https://gw.geneanet.org/boaver?lang=fr&n=bedel&oc=1&p=marie"
+                                  "type": "acte",
+                                  "titre": "Acte de naissance de Marie Bedel, 23/04/1815, Montbartier, vue 5 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/123/123_004_04_6e123"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 2 de Jean Labelle et Marie Bedel, 24/06/1839, Bessens, vues 45-46 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_006_05_6e017"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 5 de Marie Bedel, 23/05/1851, Bessens, vue 8 (AD82)",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_011_01_6e017"
                                 }
                               ],
                               "parents": [
@@ -417,8 +761,18 @@
                                   "sexe": "M",
                                   "naissance": "01/04/1780",
                                   "lieuNaissance": "Fronton",
-                                  "note": "Laboureur.",
+                                  "note": "Maître-valet en 1815, laboureur en 1820, manouvrier en 1839. Sa date et son lieu de naissance viennent d’un arbre Geneanet.",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance de Marie Bedel, 23/04/1815, Montbartier, vue 5 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/123/123_004_04_6e123"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 2 de Jean Labelle et Marie Bedel, 24/06/1839, Bessens, vues 45-46 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_006_05_6e017"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Arbre Geneanet d’André Donatien (boaver)",
@@ -430,18 +784,83 @@
                                 {
                                   "nom": "Magdeleine GENDRE",
                                   "sexe": "F",
-                                  "naissance": "12/11/1785",
+                                  "naissance": "11/11/1785",
                                   "lieuNaissance": "Campsas",
                                   "deces": "15/03/1820",
                                   "lieuDeces": "Bessens",
                                   "sources": [
                                     {
-                                      "type": "arbre",
-                                      "titre": "Arbre Geneanet d’André Donatien (boaver)",
-                                      "url": "https://gw.geneanet.org/boaver?lang=fr&n=gendre&p=magdeleine"
+                                      "type": "acte",
+                                      "titre": "Baptême de Magdeleine Gendre, 12/11/1785, Campsas, vue 10 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_3e/027/027_010_01_3e027"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance de Marie Bedel, 23/04/1815, Montbartier, vue 5 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/123/123_004_04_6e123"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 6 de Magdelaine Gendre, 15/03/1820, Bessens, vue 15 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_007_04_6e017"
                                     }
                                   ],
-                                  "suite": true
+                                  "parents": [
+                                    {
+                                      "nom": "Guillaume GENDRE",
+                                      "sexe": "M",
+                                      "note": "Laboureur à Campsas.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Magdeleine Gendre, 12/11/1785, Campsas, vue 10 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_3e/027/027_010_01_3e027"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 6 de Magdelaine Gendre, 15/03/1820, Bessens, vue 15 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_007_04_6e017"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Guillaumette DEMONS",
+                                      "sexe": "F",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Magdeleine Gendre, 12/11/1785, Campsas, vue 10 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_3e/027/027_010_01_3e027"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 6 de Magdelaine Gendre, 15/03/1820, Bessens, vue 15 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_007_04_6e017"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "note": "Mariée à Bessens le 24 juin 1839. Son acte de décès la dit née à Campsas, mais son acte de naissance est à Montbartier."
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Orpheline à 7 ans",
+                              "texte": "Magdelaine est la fille d’un tisserand de Bessens. Elle perd sa mère, Marie Bedel, en mai 1851, à 7 ans. Elle vit encore avec son père quand elle épouse Pierre, à 20 ans. Le couple avait signé un contrat chez le notaire de Verdun deux mois plus tôt.",
+                              "liens": [
+                                {
+                                  "titre": "Naissance de Magdelaine",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_004_09_6e017"
+                                },
+                                {
+                                  "titre": "Décès de Marie Bedel",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_011_01_6e017"
+                                },
+                                {
+                                  "titre": "Mariage de 1864",
+                                  "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_010_02_6e017"
                                 }
                               ]
                             }
