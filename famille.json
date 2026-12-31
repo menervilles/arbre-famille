@@ -284,6 +284,11 @@
                                     },
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de décès d’Antoine Castera, 12/12/1806, Huningue, vue 255 (Archives d’Alsace, 5Mi234/9)",
+                                      "url": "https://archives68.alsace.eu/ark:/46858/cq1pz0sl93wk/a21050fb-dac1-4322-8e6c-f2db79a8e7e4"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Acte de naissance n° 91 de François Castera, 21 ventôse an XIII (12/03/1805), Verdun-sur-Garonne, vue 46 (AD82)",
                                       "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_017_05_6e190"
                                     },
@@ -291,12 +296,17 @@
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 39 de François Castera et Jeanne Anne Salamon, 20/11/1835, Verdun-sur-Garonne, vues 44-45 (AD82)",
                                       "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
+                                    },
+                                    {
+                                      "type": "etude",
+                                      "titre": "Paul Arvers, Historique du 82e régiment de ligne et du 7e régiment d’infanterie légère, 1876, p. 183 et 190",
+                                      "url": "https://books.google.fr/books?id=f2RGAAAAYAAJ&q=Huningue"
                                     }
                                   ],
                                   "histoire": [
                                     {
                                       "titre": "Un tailleur parti au service",
-                                      "texte": "Antoine est tailleur à Verdun-sur-Garonne. Orphelin de père et de mère, il épouse Jeanne en juillet 1802. En mars 1805, il est déjà parti : l’acte de naissance de son fils le dit « absent étant au service ». Le régiment n’est pas indiqué.",
+                                      "texte": "Antoine est tailleur à Verdun-sur-Garonne. Orphelin de père et de mère, il épouse Jeanne en juillet 1802. En mars 1805, il est déjà parti : l’acte de naissance de son fils le dit « absent étant au service ». L’acte ne donne pas son régiment, mais son acte de décès le révèle.",
                                       "liens": [
                                         {
                                           "titre": "Mariage de 1802",
@@ -305,13 +315,35 @@
                                         {
                                           "titre": "Naissance de François",
                                           "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_017_05_6e190"
+                                        },
+                                        {
+                                          "titre": "Décès d’Antoine",
+                                          "url": "https://archives68.alsace.eu/ark:/46858/cq1pz0sl93wk/a21050fb-dac1-4322-8e6c-f2db79a8e7e4"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Chasseur au 7e léger",
+                                      "texte": "Antoine est chasseur à la 7e compagnie du 4e bataillon du 7e régiment d’infanterie légère. Les trois premiers bataillons partent en campagne en Allemagne avec le maréchal Augereau. Le 4e s’installe à Huningue fin 1805 et y est encore en décembre 1806 : Antoine est donc mort dans sa ville de garnison. On ne sait pas s’il a combattu avant.",
+                                      "liens": [
+                                        {
+                                          "titre": "Décès d’Antoine",
+                                          "url": "https://archives68.alsace.eu/ark:/46858/cq1pz0sl93wk/a21050fb-dac1-4322-8e6c-f2db79a8e7e4"
+                                        },
+                                        {
+                                          "titre": "Historique du régiment (p. 183 et 190)",
+                                          "url": "https://books.google.fr/books?id=f2RGAAAAYAAJ&q=Huningue"
                                         }
                                       ]
                                     },
                                     {
                                       "titre": "Mort à l’hôpital de Huningue",
-                                      "texte": "Antoine meurt le 12 décembre 1806, à 27 ans, à l’hôpital temporaire de Huningue, une place forte d’Alsace au bord du Rhin. L’acte est cité vingt-neuf ans plus tard, quand François se marie. La cause de la mort n’est pas donnée.",
+                                      "texte": "Antoine meurt le 12 décembre 1806, à cinq heures du matin, à l’hôpital militaire de Huningue, une place forte d’Alsace au bord du Rhin. Il a 27 ans. Ce sont deux employés de l’hôpital qui déclarent sa mort. La cause n’est pas donnée.",
                                       "liens": [
+                                        {
+                                          "titre": "Décès d’Antoine",
+                                          "url": "https://archives68.alsace.eu/ark:/46858/cq1pz0sl93wk/a21050fb-dac1-4322-8e6c-f2db79a8e7e4"
+                                        },
                                         {
                                           "titre": "Mariage de François",
                                           "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
@@ -321,7 +353,7 @@
                                   ],
                                   "naissance": "04/11/1779",
                                   "lieuNaissance": "Verdun-sur-Garonne",
-                                  "note": "Tailleur, puis soldat. Marié à Verdun-sur-Garonne le 16 juillet 1802.",
+                                  "note": "Tailleur, puis chasseur au 7e régiment d’infanterie légère. Marié à Verdun-sur-Garonne le 16 juillet 1802.",
                                   "parents": [
                                     {
                                       "nom": "Mathieu CASTERA",
