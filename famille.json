@@ -5885,9 +5885,24 @@
                                           "url": "https://famillesdeladesirade.over-blog.com/2015/10/origine-des-ricou-en-metropole.html"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "titre": "Baptisé le lendemain",
+                                      "texte": "André François naît le 6 juin 1741. Le lendemain, à l’église Saint-Maurice, son parrain André Nordret est encore écolier. Son père signe l’acte.",
+                                      "liens": [
+                                        {
+                                          "titre": "Baptême de 1741",
+                                          "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1116a6e/arko_default_6825fb982f56a/image/66511"
+                                        }
+                                      ]
                                     }
                                   ],
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême d’André François Ricou, 7 juin 1741, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/93, vue 14)",
+                                      "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1116a6e/arko_default_6825fb982f56a/image/66511"
+                                    },
                                     {
                                       "type": "releve",
                                       "titre": "Décès de François Ricou, 17 décembre 1785, Saint-François",
@@ -5918,7 +5933,7 @@
                                       "lieuNaissance": "Angers",
                                       "deces": "27/08/1768",
                                       "lieuDeces": "Angers",
-                                      "note": "tonnelier, marié le 26 juillet 1740",
+                                      "note": "tonnelier, marié le 26 juillet 1740 ; acte de décès non trouvé, mort avant janvier 1770",
                                       "histoire": [
                                         {
                                           "titre": "Tonnelier de père en fils",
@@ -5929,9 +5944,38 @@
                                               "url": "https://famillesdeladesirade.over-blog.com/2015/10/origine-des-ricou-en-metropole.html"
                                             }
                                           ]
+                                        },
+                                        {
+                                          "titre": "Il sait signer",
+                                          "texte": "Au baptême de François, en 1712, son père déclare ne pas savoir signer. Le jour de son mariage, en 1740, François écrit son nom au bas de l’acte. Sa mère est là, avec sa sœur Marie et son beau-frère Louis Guibert.",
+                                          "liens": [
+                                            {
+                                              "titre": "Baptême de 1712",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110df0f/arko_default_6825fb982f56a/image/66506"
+                                            },
+                                            {
+                                              "titre": "Mariage de 1740",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
+                                            }
+                                          ]
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de François Ricou, 22 mai 1712, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/88, vue 161)",
+                                          "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110df0f/arko_default_6825fb982f56a/image/66506"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage Ricou et Robineau, 26 juillet 1740, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/92, vue 135)",
+                                          "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême d’André François Ricou, 7 juin 1741, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/93, vue 14)",
+                                          "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1116a6e/arko_default_6825fb982f56a/image/66511"
+                                        },
                                         {
                                           "type": "releve",
                                           "titre": "Mariage Ricou et Fortin, 15 janvier 1771, Saint-François",
@@ -5972,6 +6016,26 @@
                                           ],
                                           "sources": [
                                             {
+                                              "type": "acte",
+                                              "titre": "Baptême de Pierre Ricou, 1er mai 1668, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/84, vue 3)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1106b75/arko_default_6825fb982f56a/image/66502"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture de Pierre Ricou, 23 décembre 1713, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/89, vue 13)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de François Ricou, 22 mai 1712, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/88, vue 161)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110df0f/arko_default_6825fb982f56a/image/66506"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage Ricou et Robineau, 26 juillet 1740, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/92, vue 135)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -5986,8 +6050,18 @@
                                             {
                                               "nom": "Pierre RICOU",
                                               "sexe": "M",
-                                              "note": "batelier à Angers",
+                                              "note": "compagnon batelier à Angers, mort avant avril 1697",
                                               "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Pierre Ricou, 1er mai 1668, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/84, vue 3)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1106b75/arko_default_6825fb982f56a/image/66502"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture de Marie Girard, 18 avril 1697, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/87, vue 139)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110c52c/arko_default_6825fb982f56a/image/66505"
+                                                },
                                                 {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -6000,6 +6074,10 @@
                                                   "texte": "Pierre est « compagnon batelier » : il travaille sur les bateaux de rivière, à Angers. Son fils et son petit-fils seront tonneliers, un métier lié au même commerce.",
                                                   "liens": [
                                                     {
+                                                      "titre": "Baptême de 1668",
+                                                      "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1106b75/arko_default_6825fb982f56a/image/66502"
+                                                    },
+                                                    {
                                                       "titre": "Arbre de D. Quénéhervé",
                                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                     }
@@ -6011,15 +6089,26 @@
                                               "nom": "Marie GIRARD",
                                               "sexe": "F",
                                               "naissance": "vers 1650",
-                                              "deces": "1697",
+                                              "deces": "avril 1697",
                                               "lieuDeces": "Angers",
                                               "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture de Marie Girard, 18 avril 1697, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/87, vue 139)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110c52c/arko_default_6825fb982f56a/image/66505"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Pierre Ricou, 1er mai 1668, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/84, vue 3)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1106b75/arko_default_6825fb982f56a/image/66502"
+                                                },
                                                 {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
-                                              ]
+                                              ],
+                                              "note": "veuve, enterrée le 18 avril 1697"
                                             }
                                           ]
                                         },
@@ -6027,9 +6116,29 @@
                                           "id": "crasnier",
                                           "nom": "Françoise CRASNIER",
                                           "sexe": "F",
-                                          "naissance": "1676",
+                                          "naissance": "avril 1676",
                                           "lieuNaissance": "Angers",
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Françoise Crasnier, avril 1676, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/84, vue 170)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1106b75/arko_default_6825fb982f56a/image/66502"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture de Pierre Ricou, 23 décembre 1713, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/89, vue 13)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage Ricou et Robineau, 26 juillet 1740, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/92, vue 135)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture de sa petite-fille Marie Guibert, 19 mai 1742, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/93, vue 44)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1116a6e/arko_default_6825fb982f56a/image/66511"
+                                            },
                                             {
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -6042,19 +6151,45 @@
                                               "sexe": "M",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Françoise Crasnier, avril 1676, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/84, vue 170)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1106b75/arko_default_6825fb982f56a/image/66502"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture de Magdelaine Constantin, 25 novembre 1687, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/86, vue 183)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110aa5e/arko_default_6825fb982f56a/image/66504"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
-                                              ]
+                                              ],
+                                              "note": "praticien (homme de loi) à Angers"
                                             },
                                             {
                                               "nom": "Magdelaine CONSTANTIN",
                                               "sexe": "F",
-                                              "naissance": "1641",
+                                              "naissance": "mars 1641",
                                               "lieuNaissance": "Angers",
-                                              "deces": "1687",
+                                              "deces": "novembre 1687",
                                               "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Magdelaine Constantin, 10 mars 1641, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, GG 99-100, vue 544)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea40133c0/arko_default_6825fb982f56a/image/67458"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture de Magdelaine Constantin, 25 novembre 1687, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/86, vue 183)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110aa5e/arko_default_6825fb982f56a/image/66504"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Françoise Crasnier, avril 1676, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/84, vue 170)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1106b75/arko_default_6825fb982f56a/image/66502"
+                                                },
                                                 {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -6067,6 +6202,11 @@
                                                   "sexe": "M",
                                                   "sources": [
                                                     {
+                                                      "type": "acte",
+                                                      "titre": "Baptême de Magdelaine Constantin, 10 mars 1641, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, GG 99-100, vue 544)",
+                                                      "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea40133c0/arko_default_6825fb982f56a/image/67458"
+                                                    },
+                                                    {
                                                       "type": "arbre",
                                                       "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -6074,15 +6214,70 @@
                                                   ]
                                                 },
                                                 {
-                                                  "nom": "Magdelaine HUCHET",
+                                                  "nom": "Françoise HUCHET",
                                                   "sexe": "F",
                                                   "sources": [
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Baptême de Magdelaine Constantin, 10 mars 1641, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, GG 99-100, vue 544)",
+                                                      "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea40133c0/arko_default_6825fb982f56a/image/67458"
+                                                    },
                                                     {
                                                       "type": "arbre",
                                                       "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                     }
+                                                  ],
+                                                  "note": "nommée Françoise au baptême de 1641, Magdelaine dans l’arbre de D. Quénéhervé"
+                                                }
+                                              ],
+                                              "lieuDeces": "Angers",
+                                              "note": "enterrée le 25 novembre 1687",
+                                              "histoire": [
+                                                {
+                                                  "titre": "Une marraine de haut rang",
+                                                  "texte": "Magdelaine est baptisée le 10 mars 1641. Sa marraine est une « haute et puissante dame », Magdelaine Godefroy, dame de Champeaux, qui lui donne son prénom. En 1687, son fils Jean et son frère Charles suivent son enterrement et signent l’acte.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Baptême de 1641",
+                                                      "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea40133c0/arko_default_6825fb982f56a/image/67458"
+                                                    },
+                                                    {
+                                                      "titre": "Sépulture de 1687",
+                                                      "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110aa5e/arko_default_6825fb982f56a/image/66504"
+                                                    }
                                                   ]
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "note": "encore vivante en mai 1742",
+                                          "histoire": [
+                                            {
+                                              "titre": "Fille d’un homme de loi",
+                                              "texte": "Françoise a pour père un praticien, c’est-à-dire un petit homme de loi. Son parrain est praticien lui aussi. Sa marraine est sa sœur Catherine. Elle épouse un tonnelier et perd son mari en 1713 : leur fils François a 1 an.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Baptême de 1676",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1106b75/arko_default_6825fb982f56a/image/66502"
+                                                },
+                                                {
+                                                  "titre": "Sépulture de 1713",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "titre": "Grand-mère présente",
+                                              "texte": "En juillet 1740, Françoise assiste au mariage de François. En mai 1742, elle suit l’enterrement d’une petite-fille de 11 mois. Elle a 66 ans et déclare ne pas savoir signer.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Mariage de 1740",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
+                                                },
+                                                {
+                                                  "titre": "Sépulture de 1742",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1116a6e/arko_default_6825fb982f56a/image/66511"
                                                 }
                                               ]
                                             }
@@ -6092,13 +6287,28 @@
                                     },
                                     {
                                       "id": "robineau",
-                                      "nom": "Marguerite ROBINEAU",
+                                      "nom": "Marguerite Louise ROBINEAU",
                                       "sexe": "F",
-                                      "naissance": "1717",
+                                      "naissance": "29/09/1717",
                                       "lieuNaissance": "Angers",
                                       "deces": "05/01/1770",
                                       "lieuDeces": "Angers",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Marguerite Louise Robineau, 30 septembre 1717, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/89, vue 61)",
+                                          "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage Ricou et Robineau, 26 juillet 1740, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/92, vue 135)",
+                                          "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Marguerite Robineau, 6 janvier 1770, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/97, vue 147)",
+                                          "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea111f402/arko_default_6825fb982f56a/image/66515"
+                                        },
                                         {
                                           "type": "releve",
                                           "titre": "Mariage Ricou et Fortin, 15 janvier 1771, Saint-François",
@@ -6115,8 +6325,23 @@
                                           "id": "robineauJ",
                                           "nom": "Jacques ROBINEAU",
                                           "sexe": "M",
-                                          "note": "marié le 3 février 1713 à Angers",
+                                          "note": "gagne-denier (journalier) en 1717, marié le 3 février 1713 à Angers, mort avant 1740",
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage Robineau et Trigory, 3 février 1713, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/89, vue 2)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Marguerite Louise Robineau, 30 septembre 1717, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/89, vue 61)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage Ricou et Robineau, 26 juillet 1740, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/92, vue 135)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
+                                            },
                                             {
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -6130,20 +6355,55 @@
                                               "sexe": "M",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Robineau et Trigory, 3 février 1713, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/89, vue 2)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Ricou et Robineau, 26 juillet 1740, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/92, vue 135)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
-                                              ]
+                                              ],
+                                              "note": "vivant en 1713, mort avant juillet 1740"
                                             },
                                             {
                                               "nom": "Marie TOURNERY",
                                               "sexe": "F",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Robineau et Trigory, 3 février 1713, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/89, vue 2)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Ricou et Robineau, 26 juillet 1740, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/92, vue 135)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "note": "veuve, présente au mariage de sa petite-fille en 1740"
+                                            }
+                                          ],
+                                          "naissance": "vers 1690",
+                                          "histoire": [
+                                            {
+                                              "titre": "Un marié de 23 ans",
+                                              "texte": "Jacques a 23 ans à son mariage, en 1713. Louise, elle, a plus de 25 ans. Leurs quatre parents sont là, et tous déclarent ne pas savoir signer.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Mariage de 1713",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
                                                 }
                                               ]
                                             }
@@ -6158,6 +6418,26 @@
                                           "lieuDeces": "Angers",
                                           "sources": [
                                             {
+                                              "type": "acte",
+                                              "titre": "Mariage Robineau et Trigory, 3 février 1713, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/89, vue 2)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture de Louise Trigory, 10 mai 1742, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/93, vue 43)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1116a6e/arko_default_6825fb982f56a/image/66511"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Marguerite Louise Robineau, 30 septembre 1717, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/89, vue 61)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage Ricou et Robineau, 26 juillet 1740, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/92, vue 135)",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -6169,22 +6449,64 @@
                                               "sexe": "M",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Robineau et Trigory, 3 février 1713, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/89, vue 2)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
-                                              ]
+                                              ],
+                                              "note": "marchand tailleur à Angers, vivant en 1713"
                                             },
                                             {
                                               "nom": "Louise MESQUIN",
                                               "sexe": "F",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Robineau et Trigory, 3 février 1713, Angers, Saint-Maurice (Archives départementales de Maine-et-Loire, 6 E 7/89, vue 2)",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
+                                              ],
+                                              "note": "vivante en 1713"
+                                            }
+                                          ],
+                                          "note": "mariée le 3 février 1713, puis à Nicolas Girard, maître terrasseur",
+                                          "histoire": [
+                                            {
+                                              "titre": "Deux fois veuve",
+                                              "texte": "Louise épouse Jacques Robineau, puis Nicolas Girard, maître terrasseur. Elle meurt le 9 mai 1742, vers 60 ans. Ses enfants des deux mariages l’accompagnent au cimetière : Denis et Marguerite Robineau, Nicolas et Louise Girard.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Sépulture de 1742",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1116a6e/arko_default_6825fb982f56a/image/66511"
+                                                }
                                               ]
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "note": "mariée le 26 juillet 1740",
+                                      "histoire": [
+                                        {
+                                          "titre": "Trois générations à la noce",
+                                          "texte": "Le 26 juillet 1740, Marguerite se marie. Son père est mort, mais sa mère Louise et sa grand-mère Marie Tournery sont là, toutes deux veuves. Marguerite a 22 ans.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1740",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
+                                            },
+                                            {
+                                              "titre": "Baptême de 1717",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
                                             }
                                           ]
                                         }
@@ -9183,9 +9505,19 @@
                                             {
                                               "nom": "Bernard BERNARD",
                                               "sexe": "M",
-                                              "naissance": "vers 1665",
-                                              "note": "vigneron, marié en 1690",
+                                              "naissance": "25/06/1664",
+                                              "note": "vigneron, marié en 1690, mort avant février 1716",
                                               "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Bernard Bernard, 29 juin 1664, Beautiran (1 Mi EC 211-R2, vue 30)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287920/30"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Bernard et Savic, 8 février 1716, Beautiran",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/9"
+                                                },
                                                 {
                                                   "type": "acte",
                                                   "titre": "Baptême de François Bernard, 28 mai 1691, Beautiran (1 Mi EC 211-R2, vue 84)",
@@ -9201,11 +9533,26 @@
                                                 {
                                                   "nom": "Arnaud BERNARD",
                                                   "sexe": "M",
-                                                  "naissance": "1621",
+                                                  "naissance": "février 1621",
                                                   "lieuNaissance": "Beautiran",
-                                                  "deces": "1678",
+                                                  "deces": "11/05/1678",
                                                   "lieuDeces": "Beautiran",
                                                   "sources": [
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Baptême d’Arnaud Bernard, 28 février 1621, Beautiran (1 Mi EC 211-R1, vue 40)",
+                                                      "url": "https://www.geneanet.org/registres/view/2287916/40"
+                                                    },
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Décès de Catherine Cousseillan et d’Arnaud Bernard, 1er et 11 mai 1678, Beautiran (1 Mi EC 211-R2, vue 94)",
+                                                      "url": "https://www.geneanet.org/registres/view/2287921/94"
+                                                    },
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Baptême de Bernard Bernard, 29 juin 1664, Beautiran (1 Mi EC 211-R2, vue 30)",
+                                                      "url": "https://www.geneanet.org/registres/view/2287920/30"
+                                                    },
                                                     {
                                                       "type": "arbre",
                                                       "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -9219,6 +9566,11 @@
                                                       "sexe": "M",
                                                       "sources": [
                                                         {
+                                                          "type": "acte",
+                                                          "titre": "Baptême d’Arnaud Bernard, 28 février 1621, Beautiran (1 Mi EC 211-R1, vue 40)",
+                                                          "url": "https://www.geneanet.org/registres/view/2287916/40"
+                                                        },
+                                                        {
                                                           "type": "arbre",
                                                           "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -9230,9 +9582,54 @@
                                                       "sexe": "F",
                                                       "sources": [
                                                         {
+                                                          "type": "acte",
+                                                          "titre": "Baptême d’Arnaud Bernard, 28 février 1621, Beautiran (1 Mi EC 211-R1, vue 40)",
+                                                          "url": "https://www.geneanet.org/registres/view/2287916/40"
+                                                        },
+                                                        {
                                                           "type": "arbre",
                                                           "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                        }
+                                                      ],
+                                                      "histoire": [
+                                                        {
+                                                          "titre": "Reynaud ou Mathieu ?",
+                                                          "texte": "L’arbre de David Quénéhervé l’appelle Bernique Reynaud. Au baptême de son fils Arnaud, en 1621, le curé semble écrire « Maties », peut-être Mathieu. Son nom de famille reste à confirmer.",
+                                                          "piste": true,
+                                                          "liens": [
+                                                            {
+                                                              "titre": "Baptême de 1621",
+                                                              "url": "https://www.geneanet.org/registres/view/2287916/40"
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ],
+                                                  "note": "dit « de Bernique »",
+                                                  "histoire": [
+                                                    {
+                                                      "titre": "Le surnom de sa mère",
+                                                      "texte": "À sa mort, le curé l’appelle Arnaud Bernat, dit « de Bernique ». Bernique, c’est le prénom de sa mère, écrit 57 ans plus tôt dans son acte de baptême.",
+                                                      "liens": [
+                                                        {
+                                                          "titre": "Baptême de 1621",
+                                                          "url": "https://www.geneanet.org/registres/view/2287916/40"
+                                                        },
+                                                        {
+                                                          "titre": "Décès de 1678",
+                                                          "url": "https://www.geneanet.org/registres/view/2287921/94"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "titre": "Dix jours après elle",
+                                                      "texte": "Sa femme Catherine meurt chez eux le 1er mai 1678. Arnaud s’éteint dans la même maison le 11 mai, à six heures du matin. Leur fils Bernard a 13 ans.",
+                                                      "liens": [
+                                                        {
+                                                          "titre": "Décès de 1678",
+                                                          "url": "https://www.geneanet.org/registres/view/2287921/94"
                                                         }
                                                       ]
                                                     }
@@ -9243,11 +9640,24 @@
                                                   "sexe": "F",
                                                   "sources": [
                                                     {
+                                                      "type": "acte",
+                                                      "titre": "Décès de Catherine Cousseillan et d’Arnaud Bernard, 1er et 11 mai 1678, Beautiran (1 Mi EC 211-R2, vue 94)",
+                                                      "url": "https://www.geneanet.org/registres/view/2287921/94"
+                                                    },
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Baptême de Bernard Bernard, 29 juin 1664, Beautiran (1 Mi EC 211-R2, vue 30)",
+                                                      "url": "https://www.geneanet.org/registres/view/2287920/30"
+                                                    },
+                                                    {
                                                       "type": "arbre",
                                                       "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                     }
-                                                  ]
+                                                  ],
+                                                  "naissance": "vers 1626",
+                                                  "deces": "01/05/1678",
+                                                  "lieuDeces": "Beautiran"
                                                 }
                                               ],
                                               "histoire": [
@@ -9261,12 +9671,18 @@
                                                     }
                                                   ]
                                                 }
-                                              ]
+                                              ],
+                                              "lieuNaissance": "Beautiran"
                                             },
                                             {
                                               "nom": "Marie GRÉGOIRE",
                                               "sexe": "F",
                                               "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Bernard et Savic, 8 février 1716, Beautiran",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/9"
+                                                },
                                                 {
                                                   "type": "acte",
                                                   "titre": "Baptême de François Bernard, 28 mai 1691, Beautiran (1 Mi EC 211-R2, vue 84)",
@@ -9298,6 +9714,19 @@
                                                       "type": "arbre",
                                                       "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                    }
+                                                  ],
+                                                  "histoire": [
+                                                    {
+                                                      "titre": "Catherine ou Marguerite ?",
+                                                      "texte": "Un Pierre Grégoire fait baptiser un fils à Beautiran en mai 1665. Sa femme s’appelle Marguerite Tramasset, pas Catherine. C’est peut-être le même couple, avec une erreur de prénom.",
+                                                      "piste": true,
+                                                      "liens": [
+                                                        {
+                                                          "titre": "Baptême de 1665",
+                                                          "url": "https://www.geneanet.org/registres/view/2287920/33"
+                                                        }
+                                                      ]
                                                     }
                                                   ]
                                                 }
@@ -9337,29 +9766,51 @@
                                               "nom": "François SAVICQ",
                                               "sexe": "M",
                                               "naissance": "vers 1669",
-                                              "deces": "1729",
+                                              "deces": "10/05/1729",
                                               "lieuDeces": "Beautiran",
                                               "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Décès de François Savic, 10 mai 1729, Beautiran (1 Mi EC 211-R3, vue 153)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/153"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Bernard et Savic, 8 février 1716, Beautiran",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/9"
+                                                },
                                                 {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
-                                              ]
+                                              ],
+                                              "note": "vigneron, enterré dans l’église de Beautiran"
                                             },
                                             {
                                               "nom": "Françoise GUEIRIN",
                                               "sexe": "F",
-                                              "naissance": "vers 1663",
-                                              "deces": "1723",
+                                              "naissance": "vers 1661",
+                                              "deces": "08/08/1723",
                                               "lieuDeces": "Beautiran",
                                               "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Décès de Françoise Guérin, 8 août 1723, Beautiran (1 Mi EC 211-R3, vue 99)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/99"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Bernard et Savic, 8 février 1716, Beautiran",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/9"
+                                                },
                                                 {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
-                                              ]
+                                              ],
+                                              "note": "nommée Guérin dans les actes"
                                             }
                                           ]
                                         }
