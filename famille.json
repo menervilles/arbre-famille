@@ -9150,6 +9150,11 @@
                                           "sources": [
                                             {
                                               "type": "acte",
+                                              "titre": "Baptême de François Bernard, 28 mai 1691, Beautiran (1 Mi EC 211-R2, vue 84)",
+                                              "url": "https://www.geneanet.org/registres/view/2287923/84"
+                                            },
+                                            {
+                                              "type": "acte",
                                               "titre": "Décès de François Bernard, 12 avril 1734, Beautiran",
                                               "url": "https://www.geneanet.org/registres/view/2287926/25"
                                             },
@@ -9179,8 +9184,13 @@
                                               "nom": "Bernard BERNARD",
                                               "sexe": "M",
                                               "naissance": "vers 1665",
-                                              "note": "marié en 1690",
+                                              "note": "vigneron, marié en 1690",
                                               "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de François Bernard, 28 mai 1691, Beautiran (1 Mi EC 211-R2, vue 84)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/84"
+                                                },
                                                 {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -9239,12 +9249,29 @@
                                                     }
                                                   ]
                                                 }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "Une naissance vers midi",
+                                                  "texte": "Bernard est vigneron à Beautiran. Son fils François naît le 28 mai 1691, « environ midi », et il est baptisé le jour même. Le parrain, François Dutros, est vigneron lui aussi. François, lui, deviendra tailleur.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Baptême de 1691",
+                                                      "url": "https://www.geneanet.org/registres/view/2287923/84"
+                                                    }
+                                                  ]
+                                                }
                                               ]
                                             },
                                             {
                                               "nom": "Marie GRÉGOIRE",
                                               "sexe": "F",
                                               "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de François Bernard, 28 mai 1691, Beautiran (1 Mi EC 211-R2, vue 84)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/84"
+                                                },
                                                 {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -10695,7 +10722,7 @@
                                       "id": "pouL02",
                                       "nom": "Louis POULLIN",
                                       "sexe": "M",
-                                      "naissance": "1702",
+                                      "naissance": "mars 1702",
                                       "lieuNaissance": "Mesquer",
                                       "deces": "10/11/1789",
                                       "lieuDeces": "La Désirade",
@@ -10703,8 +10730,16 @@
                                       "histoire": [
                                         {
                                           "titre": "Du village breton aux Antilles",
-                                          "texte": "Louis est baptisé le 15 mars 1702 à Mesquer, un village de la côte sud de la Bretagne. Il a 11 ans à la mort de son père, un journalier. Louis finit sa vie à La Désirade, à 87 ans.",
+                                          "texte": "Louis est baptisé le 15 mars 1702 à Mesquer, un village de la côte sud de la Bretagne. Il a 10 ans à la mort de son père, un journalier. Louis finit sa vie à La Désirade, à 87 ans.",
                                           "liens": [
+                                            {
+                                              "titre": "Baptême de 1702",
+                                              "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6bacb113442/arko_default_6a6b4d70c2bc6/image/219380"
+                                            },
+                                            {
+                                              "titre": "Sépulture de 1713",
+                                              "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6bacb145b47/arko_default_6a6b4d70c2bc6/image/219391"
+                                            },
                                             {
                                               "titre": "Étude sur Louis Poullin",
                                               "url": "https://famillesdeladesirade.over-blog.com/2015/10/louis-poullin-1702-1789.html"
@@ -10753,6 +10788,11 @@
                                       "sources": [
                                         {
                                           "type": "acte",
+                                          "titre": "Baptême de Louis Poulain, 15 mars 1702, Mesquer (Archives de Loire-Atlantique, registre 1702, vue 5)",
+                                          "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6bacb113442/arko_default_6a6b4d70c2bc6/image/219380"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Mariage Poullin et Gollin, 3 novembre 1739, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/363746/12"
                                         },
@@ -10778,22 +10818,56 @@
                                           "nom": "François POULLIN",
                                           "sexe": "M",
                                           "naissance": "vers 1663",
-                                          "deces": "1713",
+                                          "deces": "janvier 1713",
                                           "lieuDeces": "Mesquer",
-                                          "note": "journalier",
+                                          "note": "journalier, veuf puis remarié le 20 mai 1697 à Assérac",
                                           "histoire": [
                                             {
                                               "titre": "Journalier à Bréhéren",
-                                              "texte": "François loue ses bras à la journée dans un hameau de Mesquer, en Bretagne. Il meurt en 1713, à 50 ans. Un de ses fils traversera l’Atlantique.",
+                                              "texte": "François loue ses bras à la journée dans un hameau de Mesquer, en Bretagne. Il vivait avant à Assérac, la paroisse voisine. Il est enterré le 20 janvier 1713, à environ 50 ans. Un de ses fils traversera l’Atlantique.",
                                               "liens": [
+                                                {
+                                                  "titre": "Sépulture de 1713",
+                                                  "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6bacb145b47/arko_default_6a6b4d70c2bc6/image/219391"
+                                                },
                                                 {
                                                   "titre": "Étude sur Louis Poullin",
                                                   "url": "https://famillesdeladesirade.over-blog.com/2015/10/louis-poullin-1702-1789.html"
                                                 }
                                               ]
+                                            },
+                                            {
+                                              "titre": "Un fils né après sa mort",
+                                              "texte": "Sept semaines après l’enterrement de François, sa femme Perrine met au monde un garçon, Pierre. Il est baptisé le 8 mars 1713 et enterré le lendemain.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Actes de 1713",
+                                                  "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6bacb145b47/arko_default_6a6b4d70c2bc6/image/219391"
+                                                }
+                                              ]
                                             }
                                           ],
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture de François Poulain, 20 janvier 1713, Mesquer (Archives de Loire-Atlantique, registre 1713, vue 3)",
+                                              "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6bacb145b47/arko_default_6a6b4d70c2bc6/image/219391"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage Poulain et Requin, 20 mai 1697, Assérac (Archives de Loire-Atlantique, registre 1697, vue 5)",
+                                              "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6ba8ccd9ef9/arko_default_6a6b4d70c2bc6/image/207372"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Louis Poulain, 15 mars 1702, Mesquer (Archives de Loire-Atlantique, registre 1702, vue 5)",
+                                              "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6bacb113442/arko_default_6a6b4d70c2bc6/image/219380"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême et sépulture de leur fils Pierre, 8 et 9 mars 1713, Mesquer (Archives de Loire-Atlantique, registre 1713, vue 5)",
+                                              "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6bacb145b47/arko_default_6a6b4d70c2bc6/image/219391"
+                                            },
                                             {
                                               "type": "acte",
                                               "titre": "Mariage Poullin et Gollin, 3 novembre 1739, Saint-François",
@@ -10816,11 +10890,17 @@
                                               "sexe": "M",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Mariage Poulain et Requin, 20 mai 1697, Assérac (Archives de Loire-Atlantique, registre 1697, vue 5)",
+                                                  "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6ba8ccd9ef9/arko_default_6a6b4d70c2bc6/image/207372"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
-                                              ]
+                                              ],
+                                              "note": "mort avant le mariage de son fils, le 20 mai 1697"
                                             },
                                             {
                                               "nom": "Mère de François",
@@ -10835,6 +10915,26 @@
                                           "sexe": "F",
                                           "note": "mariée le 20 mai 1697 à Assérac",
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage Poulain et Requin, 20 mai 1697, Assérac (Archives de Loire-Atlantique, registre 1697, vue 5)",
+                                              "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6ba8ccd9ef9/arko_default_6a6b4d70c2bc6/image/207372"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Louis Poulain, 15 mars 1702, Mesquer (Archives de Loire-Atlantique, registre 1702, vue 5)",
+                                              "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6bacb113442/arko_default_6a6b4d70c2bc6/image/219380"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture de François Poulain, 20 janvier 1713, Mesquer (Archives de Loire-Atlantique, registre 1713, vue 3)",
+                                              "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6bacb145b47/arko_default_6a6b4d70c2bc6/image/219391"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême et sépulture de leur fils Pierre, 8 et 9 mars 1713, Mesquer (Archives de Loire-Atlantique, registre 1713, vue 5)",
+                                              "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6bacb145b47/arko_default_6a6b4d70c2bc6/image/219391"
+                                            },
                                             {
                                               "type": "acte",
                                               "titre": "Mariage Poullin et Gollin, 3 novembre 1739, Saint-François",
@@ -10852,22 +10952,61 @@
                                               "sexe": "M",
                                               "sources": [
                                                 {
-                                                  "type": "arbre",
-                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
-                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "nom": "Jeanne TIPHON",
-                                              "sexe": "F",
-                                              "deces": "23/02/1697",
-                                              "lieuDeces": "Assérac",
-                                              "sources": [
+                                                  "type": "acte",
+                                                  "titre": "Mariage Poulain et Requin, 20 mai 1697, Assérac (Archives de Loire-Atlantique, registre 1697, vue 5)",
+                                                  "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6ba8ccd9ef9/arko_default_6a6b4d70c2bc6/image/207372"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture de Jeanne Tiffon, 23 février 1697, Assérac (Archives de Loire-Atlantique, registre 1697, vue 4)",
+                                                  "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6ba8ccd9ef9/arko_default_6a6b4d70c2bc6/image/207372"
+                                                },
                                                 {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "note": "présent au mariage de sa fille, le 20 mai 1697 à Assérac"
+                                            },
+                                            {
+                                              "nom": "Jeanne TIPHON",
+                                              "sexe": "F",
+                                              "deces": "février 1697",
+                                              "lieuDeces": "Assérac",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture de Jeanne Tiffon, 23 février 1697, Assérac (Archives de Loire-Atlantique, registre 1697, vue 4)",
+                                                  "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6ba8ccd9ef9/arko_default_6a6b4d70c2bc6/image/207372"
+                                                },
+                                                {
+                                                  "type": "arbre",
+                                                  "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "note": "enterrée le 23 février 1697 dans l’église d’Assérac, nommée Tiffon dans l’acte"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Une année 1697 entre deuil et noces",
+                                              "texte": "Jeanne, la femme de son père, est enterrée le 23 février 1697. Perrine se marie trois mois plus tard, le 20 mai, avec François, qui est veuf. Son père est présent. Les mariés et leurs témoins déclarent ne pas savoir signer.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Actes de 1697",
+                                                  "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6ba8ccd9ef9/arko_default_6a6b4d70c2bc6/image/207372"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "titre": "Veuve et enceinte",
+                                              "texte": "En janvier 1713, Perrine perd François. Le 8 mars, elle fait baptiser leur dernier fils, Pierre, enterré le lendemain. Louis, le futur Désiradien, a 10 ans.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Actes de 1713",
+                                                  "url": "https://archives-numerisees.loire-atlantique.fr/chercher/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6a6b4ac0309a5/arko_fiche_6a6bacb145b47/arko_default_6a6b4d70c2bc6/image/219391"
                                                 }
                                               ]
                                             }
