@@ -660,8 +660,18 @@
                                     {
                                       "nom": "Jean LABELLE",
                                       "sexe": "M",
-                                      "note": "Voiturier à Bessens. Mort avant février 1850.",
+                                      "note": "Brassier (ouvrier agricole) en 1777, voiturier à partir de 1779. Marié à Bessens le 11 février 1777. Mort avant février 1850.",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Jean Labelle et Marie Casals, 11/02/1777, Bessens, vue 5 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_16_6e017"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Marguerite Labelle, 05/04/1779, et sépulture, 22/05/1779, Bessens, vues 7-8 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_17_6e017"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Baptême de Jean Labelle, 30/01/1781, Bessens, vue 3 (AD82)",
@@ -672,13 +682,75 @@
                                           "titre": "Acte de décès n° 2 de Jean Labelle, 14/02/1850, Bessens, vue 1 (AD82)",
                                           "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_011_01_6e017"
                                         }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "De brassier à voiturier",
+                                          "texte": "À son mariage en 1777, Jean est brassier : il loue ses bras à la journée. En 1779, il devient voiturier et transporte des marchandises. Il ne sait pas signer, alors que son fils Jean, né en 1781, signera les actes de la famille.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1777",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_16_6e017"
+                                            },
+                                            {
+                                              "titre": "Baptême de 1781",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_18_6e017"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Pierre LABELLE",
+                                          "sexe": "M",
+                                          "note": "Brassier (ouvrier agricole) à Bessens. Encore en vie en avril 1779, où il est parrain de sa petite-fille Marguerite.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Jean Labelle et Marie Casals, 11/02/1777, Bessens, vue 5 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_16_6e017"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Marguerite Labelle, 05/04/1779, et sépulture, 22/05/1779, Bessens, vues 7-8 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_17_6e017"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Anne PIMBERT",
+                                          "sexe": "F",
+                                          "note": "Elle vit à Bessens. Encore en vie en janvier 1781, où elle est marraine de son petit-fils Jean.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Jean Labelle et Marie Casals, 11/02/1777, Bessens, vue 5 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_16_6e017"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Jean Labelle, 30/01/1781, Bessens, vue 3 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_18_6e017"
+                                            }
+                                          ]
+                                        }
                                       ]
                                     },
                                     {
                                       "nom": "Marie CAZALS",
                                       "sexe": "F",
-                                      "note": "Son nom est aussi écrit Casals. Morte avant février 1850.",
+                                      "note": "Fille d’un tailleur d’habits. Son nom est aussi écrit Casals. Mariée à Bessens le 11 février 1777. Morte avant février 1850.",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Jean Labelle et Marie Casals, 11/02/1777, Bessens, vue 5 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_16_6e017"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Marguerite Labelle, 05/04/1779, et sépulture, 22/05/1779, Bessens, vues 7-8 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_17_6e017"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Baptême de Jean Labelle, 30/01/1781, Bessens, vue 3 (AD82)",
@@ -688,6 +760,53 @@
                                           "type": "acte",
                                           "titre": "Acte de décès n° 2 de Jean Labelle, 14/02/1850, Bessens, vue 1 (AD82)",
                                           "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_011_01_6e017"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Marguerite, six semaines",
+                                          "texte": "Marie et Jean ont une fille, Marguerite, le 5 avril 1779. Son parrain est son grand-père Pierre Labelle. Elle meurt le 21 mai, à six semaines. Leur fils Jean naît moins de deux ans plus tard.",
+                                          "liens": [
+                                            {
+                                              "titre": "Baptême et sépulture de 1779",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_17_6e017"
+                                            },
+                                            {
+                                              "titre": "Baptême de Jean",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_18_6e017"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Jean CAZALS",
+                                          "sexe": "M",
+                                          "note": "Tailleur d’habits à Bessens. Son nom est écrit Casals. Il est sans doute le parrain de Jean Labelle en 1781 : même nom, même métier.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Jean Labelle et Marie Casals, 11/02/1777, Bessens, vue 5 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_16_6e017"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Jean Labelle, 30/01/1781, Bessens, vue 3 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_18_6e017"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Marguerite MAYNADIER",
+                                          "sexe": "F",
+                                          "note": "Elle vit à Bessens. Son nom est aussi écrit Maynadié.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Jean Labelle et Marie Casals, 11/02/1777, Bessens, vue 5 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_16_6e017"
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
