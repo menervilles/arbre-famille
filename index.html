@@ -56,6 +56,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 ::view-transition-old(root){animation:none}::view-transition-new(root){animation:reveal .8s cubic-bezier(.3,0,.1,1)}@keyframes reveal{from{clip-path:circle(0 at var(--vx,80%) var(--vy,60px))}to{clip-path:circle(150vmax at var(--vx,80%) var(--vy,60px))}}
 @media(max-width:1099px){.top p{display:none}}
 @media(max-width:720px){.top{flex-wrap:wrap;padding-block:10px 8px}.fams{order:3;width:100%}.fams button{flex:1;text-align:center;padding-inline:6px!important;height:44px;min-height:44px}.fams [aria-pressed=true]{flex:1.25}.dock button{padding-inline:14px;font-size:15px}}
+/* Éventail sur téléphone : le bateau passe au-dessus du panneau, les cases voisines restent lisibles */
+@media(max-width:720px){[data-fam=stephane] .shore{padding-bottom:30px}[data-fam=stephane] .dock{margin-top:0}[data-fam=stephane] .boat{top:auto;bottom:22px;width:40px;z-index:2}}
+@media(max-width:599px){#fan.dim g[data-g]:not(:has(.on)):not(.par){opacity:.72}}
 </style>
 <header><div class="top"><div><h1>Nos arbres généalogiques</h1><p id="sub"></p></div>
 <div class="fams" id="fams"><button data-f="line">Famille de Line</button><button data-f="stephane">Famille de Stéphane</button></div>
@@ -206,12 +209,49 @@ const cadre=t=>{const k=Math.min(KM(),Math.max(1,t.k)),w=ecran(),L=2*E.R*k,x0=E.
 // Partie visible d'un secteur, en angles : le nom s'y place quand la case dépasse du cadre
 const visible=(g,rm,w)=>{const N=40;let deb=null,best=null;for(let i=0;i<=N+1;i++){const t=g.t0+(g.t1-g.t0)*i/N,a=t*Math.PI/180,x=T.x+T.k*(E.cx+rm*Math.cos(a)),y=T.y+T.k*(E.cy-rm*Math.sin(a)),v=i<=N&&x>w.g+6&&x<w.d-6&&y>w.h-4&&y<E.cy+1;
   if(v&&deb===null)deb=t;if(!v&&deb!==null){const f=g.t0+(g.t1-g.t0)*(i-1)/N;if(!best||deb-f>best[0]-best[1])best=[deb,f];deb=null}}return best&&best[0]-best[1]>(g.t0-g.t1)*.12?best:[g.t0,g.t1]};
-function textes(){const k=T.k,w=ecran(),tel=innerWidth<600,base=tel?14:15,arcs=[];for(const n of all[fam]){const e=n.tx,g=n.G;if(!e)continue;
+// Éventail sur téléphone : chaque case s'adapte à sa taille. Prénom, puis nom, puis années quand on zoome.
+// Un nom n'est jamais coupé ni écrit trop petit : s'il ne tient pas, la case reste vide jusqu'au prochain zoom
+const TEL=()=>innerWidth<600,LARG=new Map,regle=document.createElement('canvas').getContext('2d');
+const large=x=>{let v=LARG.get(x);if(v===undefined){regle.font='650 100px "Roboto Flex",Roboto,system-ui,sans-serif';LARG.set(x,v=regle.measureText(x).width/100)}return v};
+const annees=n=>{if(n.o.masque||miss(n))return'';const a=an4(n.o.naissance),b=an4(n.o.deces);return a&&b?`${a} – ${b}`:a?(n.o.sexe==='F'?'née ':'né ')+a:b?'† '+b:''};
+function textesTel(){const k=T.k,w=ecran(),arcs=[],lignee=new Set;for(let n=sel;n&&sel.d;n=n.k)lignee.add(n);if(sel.d)for(const p of sel.p)lignee.add(p);
+ for(const n of all[fam]){const e=n.tx,g=n.G;if(!e)continue;
+  const rm=g.rd?(g.r0+g.r1)/2:g.r1*.42,arc=(g.t0-g.t1)*Math.PI/180*rm*k,ring=(g.r1-g.r0)*k,am=(g.t0+g.t1)/2*Math.PI/180;
+  if(g.rd){const X=T.x+k*(E.cx+rm*Math.cos(am)),Y=T.y+k*(E.cy-rm*Math.sin(am)),q=Math.max(arc,ring)/2+12;if(X+q<w.g||X-q>w.d||Y+q<w.h-10||Y-q>E.cy+4){if(e.firstChild)e.textContent='';if(n.es)n.es.style.display='none';continue}}
+  // vide : espace entre deux cases ; rond : rayon des coins (mêmes calculs que dans draw)
+  const vide=Math.min(2,arc/k*.09)*k,rond=Math.min(9,E.ring*.13,arc/k*.26)*k,A=arc-2*vide,H=ring-2*vide,[va,vb]=g.rd?visible(g,rm,w):[g.t0,g.t1],Lt=(va-vb)*Math.PI/180*rm*k-2*vide;
+  const f1=parts(n)[0],nom=parts(n)[1],p1=f1.split(/[ -]/).find(x=>x!=='Saint')||f1,an=annees(n),oui=lignee.has(n)||g.rd===1;
+  const choix=miss(n)?[['?']]:g.rd?[...(nom&&an?[[f1,nom,an],[p1,nom,an]]:[]),...(nom?[[f1,nom],[p1,nom]]:[]),[f1||nom],[p1||nom]]:[[n.n],[p1]];
+  const sens=!g.rd?[true]:A>H*1.5?[false]:A<H*.75?[true]:A>H?[false,true]:[true,false],mini=miss(n)||!g.rd?7:9,tail=i=>i===2?.86:1;
+  const essai=(ls,rad,es)=>{const h=ls.reduce((q,x,i)=>q+1.1*tail(i),0),m=Math.max(...ls.map((x,i)=>large(x)*tail(i))),coin=es?es+3.5+rond*.3:0;
+   if(!g.rd){const f=Math.min(13,g.r1*k*1.4/m);return{f,dec:0}}
+   const L=(rad?H:Lt)-6;let f=Math.min(13,((rad?A:H)-(miss(n)?1:4))/h,L/m),dec=0;
+   // En rayon, la case se resserre vers le centre ; en courbe, la ligne du bas est plus courte
+   if(rad)f=Math.min(f,((rm*k-m*f/2)/(rm*k)*arc-2*vide-2)/h);else f=Math.min(f,L*(1-h*f/3/(rm*k))/m);
+   if(coin){const haut=(rad?A:H)/2-h*f/2,bout=(L+6-m*f)/2;if(haut<coin&&bout<coin+1){const f2=Math.min(f,(L-coin)/m);dec=Math.max(0,coin+1-(L+6-m*f2)/2);f=f2}}
+   return{f,dec}};
+  let bon=null,es=n.h?Math.min(9,A*.6,H*.34):0;if(es<4)es=0;
+  for(const t of es?[es,Math.min(es,6),0]:[0]){for(const ls of choix){for(const rad of sens){const r=essai(ls,rad,t);if(r.f>=mini){bon={ls,rad,...r};break}}if(bon)break}if(bon){es=t;break}}
+  // Personne choisie et ses parents, et les parents du centre : un nom dans tous les cas, quitte à l'écrire un peu plus petit
+  if(!bon&&g.rd&&oui&&!miss(n)){const ls=[p1||nom],[rad,r]=[true,false].map(x=>[x,essai(ls,x,0)]).sort((a,b)=>b[1].f-a[1].f)[0];if(r.f>=7){bon={ls,rad,...r};es=0}}
+  if(n.es){const marge=vide+es/2+2+rond*.3,mince=(bon?bon.rad:A<H)&&A<2*(es+3+rond*.3),ok=es>=4&&(bon||Math.min(A,H)>12)&&(mince||!g.rd||(va-g.t1)*Math.PI/180*g.r1*k>2*marge);n.es.style.display=ok?'':'none';
+   if(ok){const q=g.rd?g.r1-marge/k:g.r1*.8,a=!g.rd?Math.PI/2:mince?am:va*Math.PI/180-marge/(q*k);
+    n.es.setAttribute('transform',`translate(${(E.cx+q*Math.cos(a)).toFixed(2)} ${(E.cy-q*Math.sin(a)).toFixed(2)}) scale(${(es/20/k).toFixed(4)})`)}}
+  if(!bon){if(e.firstChild)e.textContent='';continue}
+  const{ls,rad,f,dec}=bon,fs=f/k,y=[];let y0=-ls.reduce((q,x,i)=>q+1.1*tail(i),0)*fs/2;ls.forEach((x,i)=>{const t=1.1*tail(i)*fs;y.push(y0+t/2+fs*tail(i)*.35);y0+=t});
+  const st=i=>i===2?` font-size="${(fs*.86).toFixed(3)}" font-weight="450"`:'';e.setAttribute('font-size',fs.toFixed(3));
+  if(!rad){const tm=((va+vb)/2)*Math.PI/180-dec/(rm*k);e.removeAttribute('transform');
+   e.innerHTML=ls.map((x,i)=>{const q=rm-y[i],h=large(x)*tail(i)*fs*.7/q,P=u=>(E.cx+q*Math.cos(u)).toFixed(3)+' '+(E.cy-q*Math.sin(u)).toFixed(3);arcs.push(`<path id="c${n.id}-${i}" d="M${P(tm+h)}A${q.toFixed(3)} ${q.toFixed(3)} 0 0 1 ${P(tm-h)}"/>`);return`<textPath href="#c${n.id}-${i}" startOffset="50%"${st(i)}>${esc(x)}</textPath>`}).join('')}
+  else{const a=g.rd?am:Math.PI/2,q=rm-dec/k,d=a*180/Math.PI;e.setAttribute('transform',`translate(${(E.cx+q*Math.cos(a)).toFixed(3)} ${(E.cy-q*Math.sin(a)).toFixed(3)}) rotate(${(g.rd?d<=90?-d:180-d:0).toFixed(2)})`);
+   e.innerHTML=ls.map((x,i)=>`<tspan x="0" y="${y[i].toFixed(3)}"${st(i)}>${esc(x)}</tspan>`).join('')}}
+ $('arcs').innerHTML=arcs.join('')}
+function textes(){if(TEL()){textesTel();return}
+ const k=T.k,w=ecran(),base=15,arcs=[];for(const n of all[fam]){const e=n.tx,g=n.G;if(!e)continue;
   let tm=(g.t0+g.t1)/2,courbe=false,bas=0;const rm=g.rd?(g.r0+g.r1)/2:g.r1*.42,arc=(g.t0-g.t1)*Math.PI/180*rm*k,ring=(g.r1-g.r0)*k,a=tm*Math.PI/180,rad=arc<=ring*1.05;
   // Case hors du cadre : rien à écrire
   {const X=T.x+k*(E.cx+rm*Math.cos(a)),Y=T.y+k*(E.cy-rm*Math.sin(a)),q=Math.max(arc,ring)/2+12;if(g.rd&&(X+q<w.g||X-q>w.d||Y+q<w.h-10||Y-q>E.cy+4)){if(e.firstChild)e.textContent='';if(n.es)n.es.style.display='none';continue}}
   // Dans une case assez large, l'étoile va dans le coin et laisse toute la longueur au nom
-  const coin=rad&&g.rd&&n.h&&arc>=30;let pe=n.h?Math.min(tel?15:17,arc-3,ring*.42,coin?arc*.36:99):0,dec=pe>5&&rad&&!coin?pe+3:0;
+  const coin=rad&&g.rd&&n.h&&arc>=30;let pe=n.h?Math.min(17,arc-3,ring*.42,coin?arc*.36:99):0,dec=pe>5&&rad&&!coin?pe+3:0;
   let[f,l]=parts(n),lines,rot=0,fs=base;const wd=s=>s.length*fs*(s===s.toUpperCase()?.72:.58);
   if(miss(n)){lines=['?'];if(Math.min(arc,ring)<15)lines=[]}
   else if(!g.rd){const av=g.r1*k*1.7;lines=[wd(n.n)>av?f.split(' ')[0]:n.n];fs=Math.min(fs,fs*av/wd(lines[0]))}
@@ -235,8 +275,9 @@ function anneaux(){const w=ecran(),k=T.k,y=T.y+k*E.cy,g=$('gl');if(!g)return;if(
  for(let i=1;i<=maxD;i++){const d=focus.d+i,t=d===1?['Parents']:d===2?['Grands-','parents']:d===3&&L>=62?['Arr.-grands-','parents']:[d+'e','génér.'];
   for(const c of[-1,1]){const x=T.x+k*(E.cx+c*(E.c0+(i-.5)*E.ring));if(x-L/2<w.g||x+L/2>w.d)continue;if(L<34){if(i%2===0||L*2>34)h+=`<text x="${(x+dx).toFixed(1)}" y="16" font-size="11">${i%2===0?d+'e':''}</text>`}else h+=t.map((s,j)=>`<text x="${(x+dx).toFixed(1)}" y="${(f+3+j*f*1.05).toFixed(1)}" font-size="${f.toFixed(1)}">${s}</text>`).join('')}}
  g.innerHTML=h}
-function appliquer(txt=true){anneaux();$('ez').setAttribute('transform',`translate(${T.x.toFixed(2)} ${T.y.toFixed(2)}) scale(${T.k.toFixed(4)})`);if(txt)textes();$('em').disabled=T.k<1.01;$('ep').disabled=T.k>KM()*.99}
-const mettre=t=>{cancelAnimationFrame(eAnim);Object.assign(T,cible=cadre(t));eAnim=requestAnimationFrame(()=>appliquer())};
+function appliquer(txt=true){anneaux();for(const h of $('ez').querySelectorAll('.halo'))h.style.strokeWidth=+h.dataset.l+6/T.k;$('ez').setAttribute('transform',`translate(${T.x.toFixed(2)} ${T.y.toFixed(2)}) scale(${T.k.toFixed(4)})`);if(txt)textes();$('em').disabled=T.k<1.01;$('ep').disabled=T.k>KM()*.99}
+// Pendant un pincement sur téléphone, les noms suivent le zoom et ne sont recalculés qu'une fois le geste ralenti
+let tNoms;const mettre=t=>{cancelAnimationFrame(eAnim);Object.assign(T,cible=cadre(t));eAnim=requestAnimationFrame(()=>appliquer(!TEL()));if(TEL()){clearTimeout(tNoms);tNoms=setTimeout(textes,90)}};
 function glisser(t){const b=cible=cadre(t),a={...T},t0=performance.now();cancelAnimationFrame(eAnim);if(matchMedia('(prefers-reduced-motion:reduce)').matches){Object.assign(T,b);appliquer();return}
  (function pas(now){const q=Math.min(1,Math.max(0,(now-t0)/650)),e=1-Math.pow(1-q,3);for(const c of'kxy')T[c]=a[c]+(b[c]-a[c])*e;appliquer(q===1);if(q<1)eAnim=requestAnimationFrame(pas)})(t0)}
 const autour=(f,px,py,b=T)=>{const k=Math.min(KM(),Math.max(1,b.k*f)),q=k/b.k;return{k,x:px-(px-b.x)*q,y:py-(py-b.y)*q}};
@@ -246,7 +287,7 @@ function placer(){if(!T.k)Object.assign(T,cadre(depart()));else Object.assign(T,
 // Cadre la personne avec ses parents et son enfant, sans bouger si tout est déjà lisible
 function viser(n){if(!n.d){glisser(depart());return}let X0=1e9,X1=-1e9,Y0=1e9,Y1=-1e9;for(const m of[n,...n.p,n.k]){const g=m.G;for(let i=0;i<=8;i++){const a=(g.t0+(g.t1-g.t0)*i/8)*Math.PI/180;for(const q of m===n.k?[(g.r0+g.r1)/2]:[g.r0,g.r1]){if(m===n.k&&(a*180/Math.PI>n.G.t0||a*180/Math.PI<n.G.t1))continue;const x=E.cx+q*Math.cos(a),y=E.cy-q*Math.sin(a);X0=Math.min(X0,x);X1=Math.max(X1,x);Y0=Math.min(Y0,y);Y1=Math.max(Y1,y)}}}
  const w=ecran(),W=w.d-w.g-32,H=E.cy-w.h-8,dans=w.g+8<=T.x+T.k*X0&&T.x+T.k*X1<=w.d-8&&w.h<=T.y+T.k*Y0&&T.y+T.k*Y1<=E.cy+2,lis=[n,...n.p].every(m=>miss(m)||m.tx?.textContent);
- if(dans&&lis)return;const k=Math.min(KM(),Math.max(1,Math.min(W/(X1-X0),H/(Y1-Y0),Math.max(T.k,62/E.ring))));T.libre=true;glisser({k,x:(w.g+w.d)/2-k*(X0+X1)/2,y:(w.h+E.cy)/2-k*(Y0+Y1)/2})}
+ if(dans&&lis)return;const k=Math.min(KM(),Math.max(1,Math.min(W/(X1-X0),H/(Y1-Y0),Math.max(T.k,62/E.ring,TEL()?20/Math.min(...[n,...n.p].filter(m=>!miss(m)).map(m=>(m.G.t0-m.G.t1)*Math.PI/180*(m.G.r0+m.G.r1)/2)):0))));T.libre=true;glisser({k,x:(w.g+w.d)/2-k*(X0+X1)/2,y:(w.h+E.cy)/2-k*(Y0+Y1)/2})}
 function draw(mode='lit'){const root=DATA[fam],W=$('vue').clientWidth,phone=W<600;
  focus=root;maxD=Math.max(...all[fam].map(n=>n.d));
  const R=phone?Math.min(W/2-20,300):Math.min(W/2-20,APP.matches?Math.max(220,$('fan').parentElement.clientHeight-92):Math.max(300,Math.min(innerHeight-290,820))),c0=R/(maxD+1)*(maxD>8?1.7:1.12),ring=(R-c0)/maxD,cx=R+10,cy=R+10;
@@ -256,7 +297,7 @@ function draw(mode='lit'){const root=DATA[fam],W=$('vue').clientWidth,phone=W<60
  (function go(n,t0,t1){const rd=n.d-focus.d;if(rd>maxD)return;
   const r0=rd?c0+(rd-1)*ring:0,r1=rd?r0+ring:c0,tm=(t0+t1)/2,rm=rd?(r0+r1)/2:c0*.42,arc=(t0-t1)*Math.PI/180*rm;
   const col=n.d&&byPlace?colP(n):n.d<1?'var(--ground)':`color-mix(in oklab,var(--${n.d<2?(n.b?'c':'a'):'abcd'[n.b]}),#000 ${(n.d%2)*13}%)`;
-  const ta=tm*Math.PI/180;arcs+=`<g data-g class="${n.k===sel&&sel.d?'par':''}" style="--n:${rd};--k:${((180-tm)/180).toFixed(2)};--dx:${(rd?Math.cos(ta)*7:0).toFixed(1)}px;--dy:${(rd?-Math.sin(ta)*7:0).toFixed(1)}px;--was:${n.u?'#fff':col};transform-origin:${cx}px ${cy}px">${n.k===sel&&sel.d&&!n.u?`<path class="halo" style="--f:var(--sun);stroke-width:${(rc(n,arc)*2+5).toFixed(1)}" d="${shape(r0,r1,t0,t1,rd,rc(n,arc)+ec(arc))}"/>`:''}<path data-id="${n.id}" tabindex="0" role="button" aria-label="${esc(n.n)}${n.h?n.h>1?`, ${n.h} histoires`:', 1 histoire':''}" class="${on.has(n)?'on':n.u?'u'+(arc<22?' tf':''):''}" ${n.u?'':`style="--f:${col};stroke-width:${(rc(n,arc)*2).toFixed(1)}"`} d="${shape(r0,r1,t0,t1,rd,rc(n,arc)+ec(arc))}"><title>${esc(n.n)}</title></path>`;
+  const ta=tm*Math.PI/180;arcs+=`<g data-g class="${n.k===sel&&sel.d?'par':''}" style="--n:${rd};--k:${((180-tm)/180).toFixed(2)};--dx:${(rd?Math.cos(ta)*7:0).toFixed(1)}px;--dy:${(rd?-Math.sin(ta)*7:0).toFixed(1)}px;--was:${n.u?'#fff':col};transform-origin:${cx}px ${cy}px">${n.k===sel&&sel.d&&!n.u?`<path class="halo" style="--f:var(--sun);" data-l="${(rc(n,arc)*2).toFixed(2)}" d="${shape(r0,r1,t0,t1,rd,rc(n,arc)+ec(arc))}"/>`:''}<path data-id="${n.id}" tabindex="0" role="button" aria-label="${esc(n.n)}${n.h?n.h>1?`, ${n.h} histoires`:', 1 histoire':''}" class="${on.has(n)?'on':n.u?'u'+(arc<22?' tf':''):''}" ${n.u?'':`style="--f:${col};stroke-width:${(rc(n,arc)*2).toFixed(1)}"`} d="${shape(r0,r1,t0,t1,rd,rc(n,arc)+ec(arc))}"><title>${esc(n.n)}</title></path>`;
   n.G={r0,r1,t0,t1,rd};arcs+=`<text data-t="${n.id}" class="${on.has(n)||n.u?'dk':''}"></text>${n.h?`<path class="et${n.h>1?' pl':''}${on.has(n)?' sur':''}" data-e="${n.id}" d="${ETO}"/>`:''}</g>`;
   let t=t0;for(const p of n.p){let q=vw(p,rd+1)/vw(n,rd);if(rd<4&&n.p.length===2){const m=rd<3?.15:.12;q=Math.min(1-m,Math.max(m,q))}const s=(t0-t1)*q;go(p,t,t-s);t-=s}})(focus,180,0);
  const s=$('fan');s.setAttribute('width',2*R+20);s.setAttribute('height',R+10);s.setAttribute('viewBox',`0 0 ${2*R+20} ${R+10}`);s.setAttribute('class','');s.innerHTML=`<defs id="arcs"></defs><g id="ez"><g class="${mode==='lit'?'lit':''}">${arcs}</g></g>`;for(const n of all[fam])n.tx=n.es=null;s.querySelectorAll('[data-t]').forEach(e=>all[fam][+e.dataset.t].tx=e);s.querySelectorAll('[data-e]').forEach(e=>all[fam][+e.dataset.e].es=e);E.R=R;E.cx=cx;E.cy=cy;E.c0=c0;E.ring=ring;E.fin=Math.min(...all[fam].filter(n=>n.G&&n.G.rd).map(n=>(n.G.t0-n.G.t1)*Math.PI/180*(n.G.r0+n.G.r1)/2));placer();bord();void s.getBoundingClientRect();s.setAttribute('class',(mode!=='lit'?mode:'')+(sel.d&&mode!=='play'?' dim':''))}
@@ -504,6 +545,8 @@ sombre.addEventListener('change',majTheme);majTheme();
  const centre=f=>{const w=ecran();T.libre=true;glisser(autour(f,(w.g+w.d)/2,sel.d?(w.h+E.cy)/2:E.cy))};$('ep').onclick=()=>centre(1.6);$('em').onclick=()=>centre(1/1.6)}
 $('play').onclick=play;$('lieu').onclick=()=>{halt();byPlace=!byPlace;$('lieu').setAttribute('aria-pressed',byPlace);legend();draw('unfold')};
 $('stop').onclick=()=>{const on=!$('stop').classList.contains('x');$('stop').classList.toggle('x',on);$('stop').textContent=on?'Relancer les animations du décor':'Arrêter les animations du décor';for(const e of document.querySelectorAll('.rays,#sky,.shore'))e.classList.toggle('still',on)};
+// Largeurs de texte mesurées avant l'arrivée de la police : on recommence avec la bonne
+document.fonts?.ready.then(()=>{LARG.clear();if(TEL()&&mode==='fan'&&T.k)appliquer()});
 let lw=innerWidth,lh=innerHeight;addEventListener('resize',()=>{if(innerWidth!==lw||APP.matches&&innerHeight!==lh){lw=innerWidth;lh=innerHeight;T.k=0;vue();if(mode==='fan'){draw();if(sel.d)viser(sel)}fiche()}});
 const lire=()=>{const[f,v]=location.hash.slice(1).split('-');if(['arbre','carte','liste'].includes(v))mode=v;else if(DATA[f])mode='fan';return DATA[f]?f:null};
 addEventListener('hashchange',()=>{const h=lire();if(h)show(h)});
