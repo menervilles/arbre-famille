@@ -1,14 +1,13 @@
 // Point d'entrée de la page : charge l'arbre, l'affiche, puis ajoute les histoires et les sources.
-import { initialiserAide } from './aide.js';
-import { initialiserCarte } from './carte.js';
+import { prechargerCarte } from './carte-acces.js';
 import { initialiserDecor } from './decor.js';
+import { initialiserFenetres, prechargerLeReste } from './differe.js';
 import { $ } from './dom.js';
 import { chargerArbre, chargerComplet, histoires, joindreHistoires, remplacer } from './donnees.js';
 import { initialiserEventail } from './eventail.js';
 import { afficherFiche } from './fiche.js';
 import { initialiserNavigation, reprendreApres } from './navigation.js';
 import { initialiserPanneau } from './panneau.js';
-import { initialiserRecherche } from './recherche.js';
 import { initialiserLecture } from './remonter-temps.js';
 import { initialiserTheme } from './theme.js';
 
@@ -39,6 +38,8 @@ async function completer() {
 }
 
 async function demarrer() {
+  // Arrivée directe sur la carte : son code arrive en même temps que l'arbre
+  if (location.hash.endsWith('-carte')) prechargerCarte().catch(() => {}); // échec traité à l'ouverture
   try {
     await chargerArbre();
   } catch {
@@ -46,15 +47,14 @@ async function demarrer() {
     return;
   }
   initialiserPanneau();
-  initialiserRecherche();
-  initialiserAide();
+  initialiserFenetres();
   initialiserTheme();
   initialiserDecor();
   initialiserEventail();
   initialiserLecture();
-  initialiserCarte();
   initialiserNavigation();
   if (histoires.enAttente) await completer();
+  prechargerLeReste();
 }
 
 await demarrer();

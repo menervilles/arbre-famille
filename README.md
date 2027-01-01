@@ -2,8 +2,8 @@
 
 Site statique : https://menervilles.github.io/arbre-famille/
 
-- `index.html` : la structure de la page, sans dépendance
-- `style.css` : toute la mise en forme
+- `index.html` : la structure de la page, sans dépendance, avec le style de base et de l'en-tête
+- `style.css` : le reste de la mise en forme
 - `js/` : le code, en modules JavaScript natifs (voir « Le code »)
 - `famille.json` : les données, **le seul fichier à modifier** pour compléter l'arbre
 - `arbre.json` : les mêmes données sans les histoires ni les sources, pour un affichage plus rapide. Fabriqué par `node alleger.mjs`, à relancer après chaque changement de `famille.json`. En cas d'oubli, la page utilise `famille.json`
@@ -51,13 +51,14 @@ Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie,
 | Module | Rôle |
 |---|---|
 | `main.js` | Démarrage : charge l'arbre, l'affiche, puis ajoute les histoires |
+| `differe.js` | Charge plus tard ce qui ne sert pas au départ : carte, recherche, aide |
 | `etat.js` | Ce qui est affiché en ce moment : famille, vue, personne choisie |
 | `donnees.js`, `preuve.js` | Lecture des JSON, niveau de preuve |
 | `personnes.js`, `couleurs.js`, `composants.js`, `dom.js`, `gestes.js` | Outils communs aux vues |
 | `navigation.js` | Passer d'une famille, d'une vue ou d'une personne à l'autre |
 | `eventail.js`, `eventail-repere.js`, `eventail-textes.js`, `remonter-temps.js`, `decor.js` | Vue éventail |
 | `arbre.js`, `liste.js` | Vues arbre et liste |
-| `carte.js`, `carte-donnees.js`, `carte-dessin.js`, `carte-liste.js` | Vue carte |
+| `carte-acces.js`, `carte.js`, `carte-donnees.js`, `carte-dessin.js`, `carte-liste.js` | Vue carte |
 | `fiche.js`, `panneau.js` | Fiche d'une personne, et panneau qui la porte |
 | `recherche.js`, `aide.js`, `theme.js` | Recherche, aide, thème clair ou sombre |
 

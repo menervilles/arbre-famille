@@ -7,7 +7,7 @@ import {
   replierAuDepart,
   toutBasculer,
 } from './arbre.js';
-import { afficherCarte, changerLieux, oublierCadrage } from './carte.js';
+import { afficherCarte, changerLieux, oublierCadrage } from './carte-acces.js';
 import { dessinerDecor } from './decor.js';
 import { $, avecTransition, cocher, defilementDoux, grandEcran, pageFixe } from './dom.js';
 import { notes, personnesAffichees, profondeur, racine, racines } from './donnees.js';

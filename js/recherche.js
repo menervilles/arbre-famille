@@ -92,7 +92,7 @@ function afficherResultats() {
   if (!partout) $('rl').scrollTop = 0;
 }
 
-function ouvrir() {
+export function ouvrir() {
   partout = false;
   const titre = `Chercher dans ${nomFamille(etat.famille)}`;
   $('q').placeholder = titre;
@@ -130,7 +130,6 @@ function cliquer(e) {
 export function initialiserRecherche() {
   const fenetre = $('rech');
   const champ = $('q');
-  $('cher').addEventListener('click', ouvrir);
   $('rx').addEventListener('click', () => fenetre.close());
   fenetre.addEventListener('click', cliquer);
   champ.addEventListener('input', () => {
@@ -145,12 +144,5 @@ export function initialiserRecherche() {
   fenetre.querySelector('form').addEventListener('submit', (/** @type {SubmitEvent} */ e) => {
     e.preventDefault();
     $('rl').querySelector('button')?.click();
-  });
-  addEventListener('keydown', (e) => {
-    const { tagName } = /** @type {Element} */ (e.target);
-    if (e.key !== '/' || /INPUT|TEXTAREA/.test(tagName)) return;
-    if (document.querySelector('dialog[open]')) return;
-    e.preventDefault();
-    ouvrir();
   });
 }

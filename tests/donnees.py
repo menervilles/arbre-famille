@@ -47,8 +47,13 @@ avant = (RACINE / 'arbre.json').read_bytes()
 subprocess.run(['node', 'alleger.mjs'], cwd=RACINE, check=True)
 apres = (RACINE / 'arbre.json').read_bytes()
 (RACINE / 'arbre.json').write_bytes(avant)
-modules = {f'js/{p.name}' for p in (RACINE / 'js').glob('*.js')}
+au_depart, a_lire = set(), ['main.js']
+while a_lire:
+    if (m := a_lire.pop()) not in au_depart:
+        au_depart.add(m)
+        a_lire += re.findall(r"^(?:import|\}) .*?from '\./([\w-]+\.js)'", (RACINE / 'js' / m).read_text(), re.M)
+modules = {f'js/{m}' for m in au_depart}
 cites = set(re.findall(r'(?:modulepreload" href|type="module" src)="([^"]+)"', (RACINE / 'index.html').read_text()))
-b(modules == cites, 'index.html : tous les modules de js/, et eux seuls', modules ^ cites)
+b(modules == cites, 'index.html : précharge les modules du départ, et eux seuls', modules ^ cites)
 b(avant == apres, 'arbre.json à jour', 'lancer « node alleger.mjs »')
 b.fin()

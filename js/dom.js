@@ -60,3 +60,32 @@ export function animer(duree, etape, retenir) {
   };
   pas(debut);
 }
+
+/**
+ * Prépare un module sans le charger.
+ * @template T
+ * @param {() => Promise<T>} importer
+ */
+export function differer(importer) {
+  /** @type {T | null} */
+  let module = null;
+  /** @type {Promise<T> | null} */
+  let demande = null;
+  return {
+    /** Le module, ou null s'il n'est pas encore là. */
+    get module() {
+      return module;
+    },
+    /** Après un échec, un nouvel appel refait un essai. */
+    async charger() {
+      demande ??= importer();
+      try {
+        module = await demande;
+      } catch (erreur) {
+        demande = null;
+        throw erreur;
+      }
+      return module;
+    },
+  };
+}

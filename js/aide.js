@@ -169,7 +169,7 @@ const AIDES = {
   }),
 };
 
-function ouvrir() {
+export function ouvrir() {
   const { titre, intro, points } = AIDES[etat.vue]();
   $('dt').textContent = titre;
   $('exp').innerHTML = intro;
@@ -182,7 +182,6 @@ function ouvrir() {
 
 export function initialiserAide() {
   const fenetre = $('dlg');
-  $('aide').addEventListener('click', ouvrir);
   $('dx').addEventListener('click', () => fenetre.close());
   $('dok').addEventListener('click', () => fenetre.close());
   fenetre.addEventListener('click', (/** @type {MouseEvent} */ e) => {

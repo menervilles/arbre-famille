@@ -25,8 +25,9 @@ Le format des données et le rôle de chaque module sont décrits dans `README.m
 
 Pièges connus :
 - `js/preuve.js` sert à la page **et** à `alleger.mjs` (Node) : ne jamais y toucher au document.
-- Nouveau module dans `js/` : l'ajouter aux `modulepreload` d'`index.html` (contrôlé par `tests/donnees.py`).
-- Un module ne fait rien à l'import : il exporte une fonction `initialiser…`, appelée par `js/main.js` une fois l'arbre chargé.
+- Nouveau module dans `js/` : s'il sert au premier affichage, l'ajouter aux `modulepreload` d'`index.html` (contrôlé par `tests/donnees.py`). Sinon, le charger à la demande (`js/differe.js`), et ne jamais l'importer avec un `import` classique depuis un module du départ.
+- Un module ne fait rien à l'import : il exporte une fonction `initialiser…`, appelée par `js/main.js` une fois l'arbre chargé, ou par `js/differe.js`.
+- Le style de base et de l'en-tête est dans `index.html`, pour que la page s'affiche sans attendre `style.css`, chargé juste après l'en-tête.
 - GitHub Pages garde les fichiers 10 minutes en cache : après une publication, recharger sans cache avant de conclure à un bug.
 - La liste des lieux (`#cl`) change de place entre la carte et le panneau de droite : `actualiserPanneau()` doit passer avant toute mesure de la carte.
 

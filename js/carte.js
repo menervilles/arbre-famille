@@ -1,9 +1,10 @@
 // Vue carte : chargement, cadrage, gestes, encart et curseur d'époque.
 // Les calculs sont dans carte-donnees.js, le dessin dans carte-dessin.js, la liste dans carte-liste.js.
 import { dessinerCarte, dessinerFond } from './carte-dessin.js';
+import { annoncerChargement } from './carte-acces.js';
 import { calculer, chargerFonds, estLieuChoisi, fonds, nomDuLieu } from './carte-donnees.js';
 import { NOMS_REGIONS, ecrireListeLieux, nomComplet } from './carte-liste.js';
-import { etoile, forme } from './composants.js';
+import { etoile } from './composants.js';
 import { $, animer, cocher, esc, grandEcran, sansAnimation } from './dom.js';
 import { etat } from './etat.js';
 import { forceMolette, moletteZoome, suivreGestes } from './gestes.js';
@@ -97,24 +98,10 @@ async function charger() {
     await chargerFonds();
     $('cw').className = '';
   } catch {
-    annoncerChargement({ panne: true });
+    annoncerChargement({ reessayer: afficherCarte });
   } finally {
     chargement = null;
   }
-}
-
-function annoncerChargement({ panne = false } = {}) {
-  $('cw').className = panne ? 'charge panne' : 'charge';
-  $('cl').innerHTML = panne ? '' : '<p>Les lieux s’affichent avec la carte.</p>';
-  const message = panne
-    ? 'La carte n’a pas pu se charger. Vérifiez votre connexion.'
-    : 'Chargement de la carte…';
-  $('att').innerHTML =
-    `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${forme(0)}"/></svg><p>${message}</p>${panne ? '<button>Réessayer</button>' : ''}`;
-  if (panne)
-    $('att')
-      .querySelector('button')
-      .addEventListener('click', () => afficherCarte());
 }
 
 /** Ajoute aux données la taille de la zone et le cadre de départ. @param {import('./carte-donnees.js').DonneesCarte} donnees */
