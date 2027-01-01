@@ -79,7 +79,7 @@ Avancement :
 
 - [x] 0. Noter le plan ici
 - [x] 1. Maquette du chapitre « 1848 » : style et cinq boutons sur une ligne validés par Stéphane le 01/01/2027. Chapitre publié sur le site à sa demande (vue `#stephane-recit`, tests dans `tests/recit.py`)
-- [ ] 2. Voyages vers la Guadeloupe : commencée, voir « Registres lus »
+- [ ] 2. Voyages vers la Guadeloupe : départs de Bordeaux 1749-1756 lus, le reste attend (visionneuse de la Gironde en panne), voir « Registres lus »
 - [ ] 3. Événements historiques dans les fiches
 - [ ] 4. Le récit complet
 - [ ] 5. Version à imprimer
@@ -124,19 +124,25 @@ Chercher les dates de traversée, d'abord dans les sources gratuites :
 
 #### Registres lus (01/01/2027)
 
-**Aucune traversée trouvée pour l'instant.**
+**Aucune traversée prouvée.** Une piste pour Pierre Bernard (1749), rien pour Bernard Saint-Auret.
 
 | Source | État |
 |---|---|
 | Gironde, 6B45 à 6B58 | Visionneuse toujours en panne (6B52, 1754-1763, essayé). Pas de registre entre 1784 et 1786 |
-| ANOM, COL F5B 39, embarquements de Bordeaux 1749-1758, 410 vues (`ark:/61561/666105.1748321`) | En ligne et bien lisible. Vues 1 et 5 seulement. Environ 15 noms par vue, dans l'ordre des départs : nom, navire, date, destination. Ni âge ni village |
+| ANOM, COL F5B 39, embarquements de Bordeaux 1749-1758, 410 vues (`ark:/61561/666105.1748321`) | **Lu de janvier 1749 à avril 1757** (vues 3 à 377). **L’année 1750 manque** : on passe de la vue 76 (31/12/1749) à la vue 78 (09/01/1751). Deux lignes restent à relire : bas de la vue 27 et bas de la vue 41. Copie de 1819, environ 15 noms par vue, dans l'ordre des départs : nom, souvent le métier, navire, date, destination. Ni âge ni village |
 | ANOM, COL F5B 56 (1714-1829) et 57 (La Rochelle) | Pas ouverts. Le port du 56 est à vérifier, sans doute Nantes |
 | Loré, Nantes vers les Antilles 1694-1743 (1988, 1 218 passagers) | Imprimé, pas trouvé en ligne |
 | Filae, relevés de Bordeaux par les Amitiés généalogiques bordelaises | Recherche gratuite : nom, année de naissance, département d'origine et destination visibles. Date et commune payantes |
 
+Ce que donne F5B 39 :
+
+- **Piste, Pierre Bernard** : vue 50, « Bernard Pierre, soldat », parti le 1er septembre 1749 sur L’Assomption pour la Martinique. Le nôtre avait 21 ans. Ni âge ni village dans le registre, et le nom est courant : homonyme possible.
+- Piste faible : vue 255, « Bernard, tailleur », sans prénom, parti le 13 mai 1754 sur Le Cerf pour la Martinique. Le père de Pierre Bernard était tailleur à Beautiran.
+- Bernard Saint-Auret : ni son nom ni une variante. Il n'est pas sur L’Assomption avec le soldat Pierre Bernard : rien ne montre un voyage ensemble.
+
 Recherches dans Filae, « Embarquements 1713-1787 » (fait d'après les 6B45 à 6B58) :
 
-- Sentourens et variantes (`S*tor*ns`, `S*orens`) : rien. `S*tor*ns` : rien non plus dans « Passagers 1671-1756 ».
+- Sentourens et variantes (`S*tor*ns`, `S*orens`) : rien. `S*tor*ns` : rien non plus dans « Passagers 1671-1756 ». Bernard + `Sai*` : 6 réponses, aucune ne convient. Bernard + `Sen*`, `San*`, `Cen*`, `Cin*` : rien.
 - Pierre Bernard : 9 réponses, aucune ne convient. Le seul Girondin est né vers 1703. Trois fiches d'un Pierre né vers 1727 sont d'origine martiniquaise.
 - Martineau : 10 réponses, aucun Pierre. Jean Baptiste Robert : un Girondin, né vers 1741, trop jeune.
 - Louis Poul…, Desami…, L…zeau : rien. Ricou : une Marie. Fayet… : pas de Guillaume.
@@ -144,7 +150,7 @@ Recherches dans Filae, « Embarquements 1713-1787 » (fait d'après les 6B45 à 
 
 Une absence ne prouve rien : nom mal lu, départ comme matelot ou par un autre port.
 
-À faire, dans l'ordre : lire F5B 39 de 1749 à 1756 (Saint-Auret, Bernard), puis les 6B quand la visionneuse remarche, puis F5B 56 et 57. Le site des ANOM bloque si on va trop vite (erreur 429) et chaque vue met plus de 6 secondes à venir : aller lentement.
+À faire, dans l'ordre : les 6B quand la visionneuse remarche (d'abord 1750, absent de F5B 39, et septembre 1749 pour l'âge et le village du soldat Pierre Bernard), puis F5B 56 et 57. Le site des ANOM bloque si on va trop vite (erreur 429) et chaque vue met plus de 6 secondes à venir : aller lentement.
 
 ### Étape 3 : événements historiques dans les fiches
 
