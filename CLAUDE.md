@@ -169,7 +169,7 @@ Famille de Stéphane :
 - [x] 1754, une île de cousins (`recit-1754.js`) : ton et longueur validés par Stéphane, publié le 01/01/2027
 - [ ] 1794-1802, la liberté reprise
 - [x] 1848. Reste à y raconter Julie Natendal et ses enfants, en piste
-- [ ] 1865, la barque du 17 novembre (`recit-1865.js`) : écrit, pas encore validé ni publié. Voir « Décès de 1865 »
+- [x] 1865, la barque du 17 novembre (`recit-1865.js`) : validé par Stéphane, publié le 01/01/2027. Voir « Décès de 1865 »
 - [ ] Jusqu'aux grands-parents de Stéphane
 
 Famille de Line :
