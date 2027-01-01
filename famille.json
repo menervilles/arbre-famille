@@ -2288,6 +2288,7 @@
                   ],
                   "parents": [
                     {
+                      "id": "daniel-emile-marc-1859",
                       "nom": "Daniel Emile MARC",
                       "sexe": "M",
                       "note": "Instituteur en 1882, comptable en 1922. Il est appelé David Emile dans l’acte de mariage de sa fille.",
@@ -2335,13 +2336,15 @@
                           "avec": "Marie Valérie ALBY"
                         }
                       ],
+                      "fratrie": "jean-david-marc-marie-combes",
                       "parents": [
                         {
+                          "id": "jean-david-marc-1822",
                           "nom": "Jean David MARC",
                           "sexe": "M",
-                          "naissance": "1822",
+                          "naissance": "27/11/1822",
                           "lieuNaissance": "Viane",
-                          "note": "Né à Pierre-Ségade, un hameau de Viane. L’acte de mariage oublie le mois de naissance. Cordonnier à Castres.",
+                          "note": "Né à Pierre-Ségade, un hameau de Viane, avec une sœur jumelle, Jeanne Marie. Cordonnier à Castres.",
                           "sources": [
                             {
                               "type": "acte",
@@ -2357,6 +2360,11 @@
                               "type": "acte",
                               "titre": "Acte de mariage n° 119 de Daniel Marc et Marie Valérie Alby, 17/08/1882, Castres (AD81)",
                               "url": "https://www.geneanet.org/registres/view/1354630/5"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance de Jean David et Jeanne Marie Marc, jumeaux, 28/11/1822, Viane (AD81)",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001275/4E31400108/813140046.jpg"
                             }
                           ],
                           "histoire": [
@@ -2401,12 +2409,13 @@
                               "avec": "Marie COMBES"
                             }
                           ],
+                          "fratrie": "daniel-marc-antoinette-cavailles",
                           "parents": [
                             {
                               "nom": "Daniel MARC",
                               "sexe": "M",
-                              "naissance": "vers 1789",
-                              "note": "Cordonnier à Castres.",
+                              "naissance": "17/09/1789",
+                              "note": "Né à Rieucros, « terre du Bousquet », commune de Mazamet. Cordonnier à Pierre-Ségade, puis à Castres. Remarié le 16 mars 1838, à Castres, avec Marie Julie Sudre.",
                               "sources": [
                                 {
                                   "type": "acte",
@@ -2417,9 +2426,87 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 1 de Jean David Marc et Marie Combes, 10/02/1855, Roquecourbe (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1392436/21"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 42 de Daniel Marc et Marie Julie Sudre, 16/03/1838, Castres (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000339/4E06507401/810650034.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 42 de Daniel Marc et Marie Julie Sudre, page suivante (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000339/4E06507401/810650035.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 153 de Daniel Marc, 11/04/1862, Castres (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000359/4E06510812/810650012.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance de Jean David et Jeanne Marie Marc, jumeaux, 28/11/1822, Viane (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001275/4E31400108/813140046.jpg"
                                 }
                               ],
-                              "metier": "cordonnier"
+                              "metier": "cordonnier",
+                              "lieuNaissance": "Mazamet",
+                              "deces": "11/04/1862",
+                              "lieuDeces": "Castres",
+                              "histoire": [
+                                {
+                                  "titre": "Ses grands-parents, perdus de vue",
+                                  "texte": "Daniel naît en septembre 1789, deux mois après la prise de la Bastille. Veuf, il se remarie à Castres en 1838, quatre mois après la mort d’Antoinette. Il ne peut pas fournir les actes de décès de son père ni de ses grands-parents : il jure qu’il ne sait pas où ils ont vécu en dernier. Il meurt à 72 ans, rue des Maçons.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1838",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000339/4E06507401/810650035.jpg"
+                                    },
+                                    {
+                                      "titre": "Décès de 1862",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000359/4E06510812/810650012.jpg"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Pierre MARC",
+                                  "sexe": "M",
+                                  "metier": "cordonnier",
+                                  "note": "Mort avant mars 1838, on ne sait pas où.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 42 de Daniel Marc et Marie Julie Sudre, page suivante (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000339/4E06507401/810650035.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 153 de Daniel Marc, 11/04/1862, Castres (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000359/4E06510812/810650012.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Jeanne ALQUIER",
+                                  "sexe": "F",
+                                  "deces": "04/09/1810",
+                                  "lieuDeces": "Viane",
+                                  "note": "Morte à Pierre-Ségade, un hameau de Viane.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 42 de Daniel Marc et Marie Julie Sudre, page suivante (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000339/4E06507401/810650035.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 153 de Daniel Marc, 11/04/1862, Castres (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000359/4E06510812/810650012.jpg"
+                                    }
+                                  ]
+                                }
+                              ]
                             },
                             {
                               "nom": "Antoinette Marie CAVAILLES",
@@ -2431,6 +2518,11 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 1 de Jean David Marc et Marie Combes, 10/02/1855, Roquecourbe (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1392436/21"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance de Jean David et Jeanne Marie Marc, jumeaux, 28/11/1822, Viane (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001275/4E31400108/813140046.jpg"
                                 }
                               ]
                             }
@@ -2439,7 +2531,7 @@
                         {
                           "nom": "Marie COMBES",
                           "sexe": "F",
-                          "naissance": "14/04/1830",
+                          "naissance": "14/04/1833",
                           "lieuNaissance": "Roquecourbe",
                           "sources": [
                             {
@@ -2451,6 +2543,21 @@
                               "type": "acte",
                               "titre": "Acte de naissance n° 407 de Daniel Marc, 19/09/1859, Castres (AD81)",
                               "url": "https://www.geneanet.org/registres/view/1355300/35"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 18 de Marie Combes, 14/04/1833, Roquecourbe (AD81)",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700701/812270009.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 624 d’Henri Marc, 31/12/1865, Castres (AD81)",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000321/4E06503713/810650024.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 154 d’Antoinette Marie Marc, 24/03/1868, Castres (AD81)",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000321/4E06503812/810650002.jpg"
                             }
                           ],
                           "mariages": [
@@ -2460,6 +2567,7 @@
                               "avec": "Jean David MARC"
                             }
                           ],
+                          "note": "L’acte de mariage de 1855 donne 1830. L’acte de naissance, avec les mêmes parents, le même jour et le même mois, est de 1833.",
                           "parents": [
                             {
                               "nom": "Jacques COMBES",
@@ -2493,6 +2601,7 @@
                       ]
                     },
                     {
+                      "id": "marie-valerie-alby-1858",
                       "nom": "Marie Valérie ALBY",
                       "sexe": "F",
                       "sources": [
@@ -2516,6 +2625,27 @@
                           "avec": "Daniel Emile MARC"
                         }
                       ],
+                      "histoire": [
+                        {
+                          "titre": "Le prénom de sa sœur",
+                          "texte": "Marie Valérie n’est pas la première de ce nom. Ses parents avaient perdu deux enfants en bas âge : une Marie Valérie, née la veille de Noël 1850 et morte l’été suivant, puis Louis Auguste, mort à trois mois et demi en 1852.",
+                          "liens": [
+                            {
+                              "titre": "Naissance de 1850",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000317/4E06503111/810650036.jpg"
+                            },
+                            {
+                              "titre": "Décès de 1851",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000358/4E06510417/810650008.jpg"
+                            },
+                            {
+                              "titre": "Naissance de 1852",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000318/4E06503209/810650017.jpg"
+                            }
+                          ]
+                        }
+                      ],
+                      "fratrie": "jean-louis-alby-suzanne-brenac",
                       "parents": [
                         {
                           "nom": "Jean Louis ALBY",
@@ -2532,16 +2662,25 @@
                               "type": "acte",
                               "titre": "Acte de mariage n° 119 de Daniel Marc et Marie Valérie Alby, 17/08/1882, Castres (AD81)",
                               "url": "https://www.geneanet.org/registres/view/1354630/5"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 262 de Louis Auguste Alby, 25/06/1852, Castres, avec le décès en marge (AD81)",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000318/4E06503209/810650017.jpg"
                             }
                           ],
                           "histoire": [
                             {
                               "titre": "De domestique à loueur de voitures",
-                              "texte": "Fils d’un tisserand mort quand il avait 11 ans, Jean Louis est domestique à Toulouse lorsqu’il épouse Suzanne, en 1850. En 1882, au mariage de sa fille, il est loueur de voitures à Castres. À l’époque, ce sont des voitures à cheval.",
+                              "texte": "Fils d’un tisserand mort quand il avait 11 ans, Jean Louis est domestique à Toulouse lorsqu’il épouse Suzanne, en 1850. La même année, il est épicier rue du Temple, à Castres. En 1882, au mariage de sa fille, il est loueur de voitures. À l’époque, ce sont des voitures à cheval.",
                               "liens": [
                                 {
                                   "titre": "Mariage de 1850",
                                   "url": "https://www.geneanet.org/registres/view/1354044/40"
+                                },
+                                {
+                                  "titre": "Naissance de 1850",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000317/4E06503111/810650036.jpg"
                                 },
                                 {
                                   "titre": "Mariage de 1882",
@@ -2550,7 +2689,7 @@
                               ]
                             }
                           ],
-                          "metier": "domestique, puis loueur de voitures à cheval",
+                          "metier": "domestique, épicier, puis loueur de voitures à cheval",
                           "mariages": [
                             {
                               "date": "07/03/1850",
@@ -2603,6 +2742,11 @@
                               "type": "acte",
                               "titre": "Acte de mariage n° 119 de Daniel Marc et Marie Valérie Alby, 17/08/1882, Castres (AD81)",
                               "url": "https://www.geneanet.org/registres/view/1354630/5"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 262 de Louis Auguste Alby, 25/06/1852, Castres, avec le décès en marge (AD81)",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000318/4E06503209/810650017.jpg"
                             }
                           ],
                           "metier": "blanchisseuse de dentelles",

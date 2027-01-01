@@ -13812,5 +13812,234 @@
         ]
       }
     ]
+  },
+  "jean-david-marc-marie-combes": {
+    "pere": "Jean David MARC",
+    "mere": "Marie COMBES",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables des naissances de Castres de 1853 à 1881 : tous les actes Marc ne sont pas encore ouverts, surtout après 1868. Plusieurs autres familles Marc vivent en ville."
+    },
+    "enfants": [
+      {
+        "voir": "daniel-emile-marc-1859"
+      },
+      {
+        "nom": "Antoinette Léa MARC",
+        "sexe": "F",
+        "naissance": "14/01/1856",
+        "lieuNaissance": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance d’Antoinette Léa Marc, janvier 1856, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000318/4E06503401/810650008.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Emilie MARC",
+        "sexe": "F",
+        "naissance": "02/11/1857",
+        "lieuNaissance": "Castres",
+        "deces": "15/10/1858",
+        "lieuDeces": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance d’Emilie Marc, novembre 1857, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000319/4E06503407/810650038.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 398 d’Emilie Marc, 15/10/1858, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000359/4E06510614/810650039.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Emilie MARC",
+        "sexe": "F",
+        "naissance": "16/12/1861",
+        "lieuNaissance": "Castres",
+        "note": "porte le prénom de sa sœur morte à onze mois",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance d’Emilie Marc, décembre 1861, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000319/4E06503608/810650040.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Louis Antoine MARC",
+        "sexe": "M",
+        "naissance": "02/01/1864",
+        "lieuNaissance": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Louis Antoine Marc, janvier 1864, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000320/4E06503705/810650002.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Henri MARC",
+        "sexe": "M",
+        "naissance": "31/12/1865",
+        "lieuNaissance": "Castres",
+        "note": "né rue d’Empare, le dernier jour de l’année",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 624 d’Henri Marc, 31/12/1865, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000321/4E06503713/810650024.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Antoinette Marie MARC",
+        "sexe": "F",
+        "naissance": "23/03/1868",
+        "lieuNaissance": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 154 d’Antoinette Marie Marc, 24/03/1868, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000321/4E06503812/810650002.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-louis-alby-suzanne-brenac": {
+    "pere": "Jean Louis ALBY",
+    "mere": "Suzanne Perpétue BRENAC",
+    "recherche": {
+      "complete": false,
+      "texte": "Naissances de Castres : les actes Alby de 1853 à 1866 ne sont pas tous ouverts."
+    },
+    "enfants": [
+      {
+        "voir": "marie-valerie-alby-1858"
+      },
+      {
+        "nom": "Marie Valérie ALBY",
+        "sexe": "F",
+        "naissance": "24/12/1850",
+        "lieuNaissance": "Castres",
+        "deces": "16/08/1851",
+        "lieuDeces": "Castres",
+        "note": "morte à sept mois et demi ; l’acte de décès dit dix-neuf mois",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 527 de Marie Valérie Alby, 26/12/1850, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000317/4E06503111/810650036.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 262 de Marie Valérie Alby, 17/08/1851, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000358/4E06510417/810650008.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Louis Auguste ALBY",
+        "sexe": "M",
+        "naissance": "24/06/1852",
+        "lieuNaissance": "Castres",
+        "deces": "14/10/1852",
+        "lieuDeces": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 262 de Louis Auguste Alby, 25/06/1852, Castres, avec le décès en marge (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000318/4E06503209/810650017.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "daniel-marc-antoinette-cavailles": {
+    "pere": "Daniel MARC",
+    "mere": "Antoinette Marie CAVAILLES",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables des naissances de Viane lues de 1802 à 1832. La famille part ensuite à Castres : les naissances de 1825 à 1837 restent à lire. Un autre couple Marc vit dans le même hameau, Mathieu et Anne Enjalbert."
+    },
+    "enfants": [
+      {
+        "voir": "jean-david-marc-1822"
+      },
+      {
+        "nom": "Marie Hélène MARC",
+        "sexe": "F",
+        "naissance": "13/10/1815",
+        "lieuNaissance": "Viane",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Marie Hélène Marc, octobre 1815, Viane (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001275/4E31400106/FRAD081_4E314_001_06_086.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Félix MARC",
+        "sexe": "M",
+        "naissance": "12/04/1818",
+        "lieuNaissance": "Viane",
+        "note": "sans doute le Félix Marc, cordonnier du même âge, témoin à la naissance de deux enfants de Jean David en 1865 et 1868",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Jean Félix Marc, 12/04/1818, Viane (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001275/4E31400107/813140027.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Jeanne Clémentine MARC",
+        "sexe": "F",
+        "naissance": "31/08/1820",
+        "lieuNaissance": "Viane",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Jeanne Clémentine Marc, 31/08/1820, Viane (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001275/4E31400107/813140078.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Jeanne Marie MARC",
+        "sexe": "F",
+        "naissance": "27/11/1822",
+        "lieuNaissance": "Viane",
+        "note": "jumelle de Jean David",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Jean David et Jeanne Marie Marc, jumeaux, 28/11/1822, Viane (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001275/4E31400108/813140046.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Jacques MARC",
+        "sexe": "M",
+        "naissance": "01/04/1825",
+        "lieuNaissance": "Viane",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 17 de Jacques Marc, 03/04/1825, Viane (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001276/4E31400601/813140059.jpg"
+          }
+        ]
+      }
+    ]
   }
 }

@@ -53,12 +53,22 @@ Reste : Jeanne Salamon, morte en août 1792 ; Savenès après 1792 et avant 1771
 
 Reste : Marie Grateloup (19/10/1811, naissances de 1811 reliées par erreur avec les mariages) ; Joseph Pascal Grateloup (04/1864, images de `1213` qui ne s'ouvraient pas le 01/01/2027) ; Anne Cadeillan (vers 1821) et Joseph Cadeillan (04/1834) ; Castera de Saint-Mézard, 1847 à 1849 ; frères et sœurs de Bernard Castera et de Marie Bonnefont (née à Lagarde) ; frères et sœurs de Gabrielle Grateloup hors du Pergain ; Georgette Castera.
 
+## Tarn : Castres, Roquecourbe, Viane
+
+Fait en partie : Marc × Combes, Alby × Brenac, Marc × Cavaillès.
+
+- Registres sans compte sur `https://recherche-archives.tarn.fr/`. Inventaire d'une commune : `/document/FRAD081_Ec_Castres` (aussi `Viane`, `Roquecourbe`, `Mazamet` ; `Montredon-Labessonnie` répond 404, nom à trouver). Chaque registre a une page `/archives/show/FRAD081_Ec_Castres_de-NUMERO`, qui donne sa série (`/viewer/series/…`), puis les images `/viewer/show/full/…jpg`.
+- **Quelques images à la fois, espacées.** Le 01/01/2027, plusieurs centaines ont été ouvertes à la suite : ne pas recommencer.
+- Castres, tables des naissances, `de-` suivi de : 3514 et 3515 (1813-22), 3520 à 3523 (1823-32), 3527 à 3531 (1833-42), 3535 à 3540 (1843-52), 3546 à 3548 (1853-62), 3554 à 3556 (1863-72), 3561 et 3562 (1873-82), 3566 à 3570 (1883-92), 3579 à 3582 (1893-1902), 3602 (1903-12). Mariages : 3532 (1833-42), 3541 (1843-52). Décès : 3543 (1843-52, A à E), 3550 à 3553 (1853-62).
+- Dans une table, chaque année reprend l'alphabet. Lettre M : 1823-27 et après dans 3522 ; 1863-72 dans 3555, images 49 à 72 ; 1873-82 dans 3562, images 50 à 69.
+- Viane : tables 350 (1803-12) à 357 (1873-82) ; naissances 207 (1813-16), 210 (1817-20), 214 (1821-22), 216 (1823-25). Roquecourbe : tables 299 (1803-12) à 306 ; naissances 166 (1826-28) à 187 (1841-42).
+- **Autres couples Marc de Castres, actes ouverts** : Léon Barthélemy × Mélanie Siguier, Pierre × Marie Marc, Philippe × Marie Valette, Alphonse Daniel × Julie Palazy, Jean Pierre Emmanuel × Marie Vergnes, David (tisserand) × Jeanne Gourc. À Pierre-Ségade : Mathieu × Anne Enjalbert.
+
+Reste : naissances Marc de Castres 1825-1837 (enfants de Daniel) et 1869-1881 ; naissances Alby 1853-1866 ; Combes × Vareilles (tables de Roquecourbe lues de 1823 à 1842, actes à ouvrir : beaucoup de Combes) ; Marc × Alby après 1882 ; Brenac × Huc ; Alby × Alby (Montredon) ; baptême de Daniel Marc (Mazamet, septembre 1789, peut-être protestant) et frères et sœurs de Daniel.
+
 ## Rien de commencé
 
-- **Tarn, méthode prête, aucune famille relevée.** Marc × Alby, Marc × Combes, Alby × Brenac, Combes × Vareilles, Marc × Cavaillès, Brenac × Huc, Alby × Alby.
-  - Registres sans compte sur `https://recherche-archives.tarn.fr/`. Inventaire d'une commune : `/document/FRAD081_Ec_Castres` (vérifier le nom pour Roquecourbe, Viane et Montredon). Chaque registre a une page `/archives/show/FRAD081_Ec_Castres_de-NUMERO`, qui donne sa série (`/viewer/series/…`) ; la page de la série liste les images `/viewer/show/full/…jpg`.
-  - Tables des naissances de Castres, `de-` suivi de : 3514 (1813-22, A à C), 3520 (1823-32, A à C), 3535 (1843-52, A à C), 3546 (1853-62, A à C), 3547 et 3548 (1853-62, C à Z), 3554 (1863-72, A à F), 3555 (1863-72, F à R), 3562 (1873-82, F à Z), 3568 (1883-92, G à M), 3581 (1893-1902, G à M), 3602 (1903-12).
-  - Dans une table, chaque année reprend l'alphabet du début. Lettre A, 1853-1862 : images 1 à 20 de `de-3546`, plusieurs Alby par an. Reste à relever leurs dates et à ouvrir les actes : Castres a des centaines de naissances par an, et beaucoup d'Alby et de Marc.
+
 - Indre-et-Loire : Avoine.
 
 Geneanet n'a aucun arbre repéré pour Bessens ni Pergain-Taillac. Sa recherche par nom du conjoint est payante.
