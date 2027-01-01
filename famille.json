@@ -6386,17 +6386,17 @@
                   "sexe": "?",
                   "histoire": [
                     {
-                      "titre": "Un nom né le 27 septembre 1848",
+                      "titre": "Sept candidats, deux îles",
                       "piste": true,
-                      "texte": "Ce jour-là, à Pointe-à-Pitre, Julie, 45 ans, ménagère, née à Marie-Galante, se présente à la mairie. L’esclavage est aboli depuis quatre mois. Elle reconnaît ses quatre enfants : Jeanne, 19 ans, cuisinière ; Mélanie, 17 ans, couturière ; Monrose, 14 ans ; Marguerite, 9 ans. L’officier leur donne « à tous cinq » le nom de Natendal. Les deux branches Natendal retrouvées, à Pointe-à-Pitre et à Marie-Galante, viennent d’elle : Julie est très probablement l’ancêtre d’Albert Marcel.",
+                      "texte": "Côté Pointe-à-Pitre, où naît Albert Marcel : Eugène Landry (33 ans en 1909), fils de Monrose. Côté Marie-Galante, l’île dont parle la famille, les enfants d’Elmire : Julien Emmanuel (42 ans), Médard Raphaël (38), Marie Désirée (36), Jean Alfred (34), Edouard Gabriel (33) et Achille Georges (31). L’arbre suit la branche de Marie-Galante, la plus proche du souvenir familial. Si c’est Eugène Landry, la lignée passe par Monrose, mais elle remonte aussi à Julie. D’autres Natendal restent à vérifier. Seul l’acte de naissance d’Albert Marcel dira lequel est le bon.",
                       "liens": [
                         {
-                          "titre": "Voir l’acte de 1848",
-                          "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_023_C.jpg"
+                          "titre": "Fiche militaire d’Eugène Landry",
+                          "url": "https://earchives.archivesguadeloupe.fr/viewer/viewer/R/1R036/FRAD971_1R036_257_C.jpg?matriculeID=FRAD971_01R0036_0004072"
                         },
                         {
-                          "titre": "Page suivante",
-                          "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_024_C.jpg"
+                          "titre": "Fiche militaire d’Edouard Gabriel",
+                          "url": "https://earchives.archivesguadeloupe.fr/viewer/viewer/R/1R036/FRAD971_1R036_046_C.jpg?matriculeID=FRAD971_01R0036_0003861"
                         }
                       ]
                     },
@@ -6414,54 +6414,191 @@
                           "url": "https://www.anchoukaj.org/resultats.php?nom=JACQUOT&button=rechercher"
                         }
                       ]
-                    },
+                    }
+                  ],
+                  "fratrie": "elmire-natendal",
+                  "parents": [
                     {
-                      "titre": "Elmire, de retour à Marie-Galante",
-                      "piste": true,
-                      "texte": "Le 12 décembre 1848, moins de trois mois après avoir reçu son nom, Mélanie met au monde Elmire, à Pointe-à-Pitre. Elmire devient domestique à Grand-Bourg, sur l’île où sa mère est née. Elle y déclare seule six enfants entre 1867 et 1877. Deux agents de police, Aristide Nortia et Sainte-Rose Noël, sont ses témoins en 1867, 1870, 1872 et 1874. Médard, né un 8 juin, porte le nom du saint du jour.",
-                      "liens": [
+                      "nom": "Elmire NATENDAL",
+                      "sexe": "F",
+                      "naissance": "12/12/1848",
+                      "lieuNaissance": "Pointe-à-Pitre",
+                      "metier": "domestique",
+                      "hypothese": "branche la plus probable, à confirmer par l’acte de naissance d’Albert Marcel",
+                      "histoire": [
                         {
-                          "titre": "Naissance d’Elmire, 1848",
+                          "titre": "Elmire, de retour à Marie-Galante",
+                          "texte": "Le 12 décembre 1848, moins de trois mois après avoir reçu son nom, Mélanie met au monde Elmire, à Pointe-à-Pitre. Elmire devient domestique à Grand-Bourg, sur l’île où sa mère est née. Elle y déclare seule six enfants entre 1867 et 1877. Deux agents de police, Aristide Nortia et Sainte-Rose Noël, sont ses témoins en 1867, 1870, 1872 et 1874. Médard, né un 8 juin, porte le nom du saint du jour.",
+                          "liens": [
+                            {
+                              "titre": "Naissance d’Elmire, 1848",
+                              "url": "https://www.geneanet.org/registres/view/362806/88"
+                            },
+                            {
+                              "titre": "Julien Emmanuel, 1867",
+                              "url": "https://www.geneanet.org/registres/view/363507/10"
+                            },
+                            {
+                              "titre": "Médard Raphaël, 1870",
+                              "url": "https://www.geneanet.org/registres/view/359257/22"
+                            },
+                            {
+                              "titre": "Marie Désirée, 1872",
+                              "url": "https://www.geneanet.org/registres/view/360624/20"
+                            },
+                            {
+                              "titre": "Jean Alfred, 1874",
+                              "url": "https://www.geneanet.org/registres/view/362958/15"
+                            },
+                            {
+                              "titre": "Edouard Gabriel, 1875",
+                              "url": "https://www.geneanet.org/registres/view/360782/47"
+                            },
+                            {
+                              "titre": "Achille Georges, 1877",
+                              "url": "https://www.geneanet.org/registres/view/363946/48"
+                            }
+                          ]
+                        }
+                      ],
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 332 d’Elmire, 21 décembre 1848, Pointe-à-Pitre",
                           "url": "https://www.geneanet.org/registres/view/362806/88"
                         },
                         {
-                          "titre": "Julien Emmanuel, 1867",
+                          "type": "acte",
+                          "titre": "Acte de naissance de Julien Emmanuel, 1867, Grand-Bourg",
                           "url": "https://www.geneanet.org/registres/view/363507/10"
                         },
                         {
-                          "titre": "Médard Raphaël, 1870",
+                          "type": "acte",
+                          "titre": "Acte de naissance de Médard Raphaël, 1870, Grand-Bourg",
                           "url": "https://www.geneanet.org/registres/view/359257/22"
                         },
                         {
-                          "titre": "Marie Désirée, 1872",
+                          "type": "acte",
+                          "titre": "Acte de naissance de Marie Désirée, 1872, Grand-Bourg",
                           "url": "https://www.geneanet.org/registres/view/360624/20"
                         },
                         {
-                          "titre": "Jean Alfred, 1874",
+                          "type": "acte",
+                          "titre": "Acte de naissance de Jean Alfred, 1874, Grand-Bourg",
                           "url": "https://www.geneanet.org/registres/view/362958/15"
                         },
                         {
-                          "titre": "Edouard Gabriel, 1875",
+                          "type": "acte",
+                          "titre": "Acte de naissance de Edouard Gabriel, 1875, Grand-Bourg",
                           "url": "https://www.geneanet.org/registres/view/360782/47"
                         },
                         {
-                          "titre": "Achille Georges, 1877",
+                          "type": "acte",
+                          "titre": "Acte de naissance de Achille Georges, 1877, Grand-Bourg",
                           "url": "https://www.geneanet.org/registres/view/363946/48"
                         }
-                      ]
-                    },
-                    {
-                      "titre": "Sept candidats, deux îles",
-                      "piste": true,
-                      "texte": "Côté Pointe-à-Pitre, où naît Albert Marcel : Eugène Landry (33 ans en 1909), fils de Monrose. Côté Marie-Galante, l’île dont parle la famille, les enfants d’Elmire : Julien Emmanuel (42 ans), Médard Raphaël (38), Marie Désirée (36), Jean Alfred (34), Edouard Gabriel (33) et Achille Georges (31). D’autres Natendal restent à vérifier. Seul l’acte de naissance d’Albert Marcel dira lequel est le bon.",
-                      "liens": [
+                      ],
+                      "parents": [
                         {
-                          "titre": "Fiche militaire d’Eugène Landry",
-                          "url": "https://earchives.archivesguadeloupe.fr/viewer/viewer/R/1R036/FRAD971_1R036_257_C.jpg?matriculeID=FRAD971_01R0036_0004072"
-                        },
-                        {
-                          "titre": "Fiche militaire d’Edouard Gabriel",
-                          "url": "https://earchives.archivesguadeloupe.fr/viewer/viewer/R/1R036/FRAD971_1R036_046_C.jpg?matriculeID=FRAD971_01R0036_0003861"
+                          "id": "melanie-natendal-1831",
+                          "nom": "Mélanie NATENDAL",
+                          "sexe": "F",
+                          "naissance": "vers 1831",
+                          "lieuNaissance": "Marie-Galante",
+                          "metier": "couturière",
+                          "hypothese": "branche la plus probable, à confirmer par l’acte de naissance d’Albert Marcel",
+                          "fratrie": "julie-natendal",
+                          "histoire": [
+                            {
+                              "titre": "Son numéro la suit",
+                              "texte": "Mélanie a 17 ans quand elle devient libre. En décembre 1848, quand elle déclare sa fille Elmire, la mairie note encore l’article 1859, celui de son inscription au registre des nouveaux libres. C’est ce numéro qui prouve qu’elle est bien la fille de Julie.",
+                              "liens": [
+                                {
+                                  "titre": "Naissance d’Elmire, 1848",
+                                  "url": "https://www.geneanet.org/registres/view/362806/88"
+                                },
+                                {
+                                  "titre": "Registre des nouveaux libres",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_024_C.jpg"
+                                }
+                              ]
+                            }
+                          ],
+                          "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Registre des nouveaux libres, page suivante",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_024_C.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 332 d’Elmire, 21 décembre 1848, Pointe-à-Pitre",
+                              "url": "https://www.geneanet.org/registres/view/362806/88"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Julie NATENDAL",
+                              "sexe": "F",
+                              "naissance": "vers 1803",
+                              "lieuNaissance": "Marie-Galante",
+                              "deces": "10/04/1868",
+                              "lieuDeces": "Pointe-à-Pitre",
+                              "metier": "ménagère",
+                              "hypothese": "ancêtre probable, à confirmer par l’acte de naissance d’Albert Marcel",
+                              "histoire": [
+                                {
+                                  "titre": "Elle reçoit un nom à 45 ans",
+                                  "texte": "Le 27 septembre 1848, Julie, ménagère, se présente à la mairie de Pointe-à-Pitre. Jusque-là, elle n’avait qu’un prénom et un numéro, le 5754. L’esclavage est aboli depuis quatre mois. Elle reconnaît ses quatre enfants : Jeanne, 19 ans, cuisinière ; Mélanie, 17 ans, couturière ; Monrose, 14 ans ; Marguerite, 9 ans. L’officier leur donne « à tous cinq » le nom de Natendal.",
+                                  "liens": [
+                                    {
+                                      "titre": "Voir l’acte de 1848",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_023_C.jpg"
+                                    },
+                                    {
+                                      "titre": "Page suivante",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_024_C.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "L’ancêtre des Natendal",
+                                  "texte": "Les deux branches Natendal retrouvées viennent d’elle : celle de son fils Monrose, marin à Pointe-à-Pitre, et celle de sa petite-fille Elmire, à Marie-Galante. D’après un arbre en ligne, Julie meurt à Pointe-à-Pitre en avril 1868.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de la fille de Monrose, 1902",
+                                      "url": "https://www.geneanet.org/registres/view/362753/102"
+                                    },
+                                    {
+                                      "titre": "Naissance d’Elmire, 1848",
+                                      "url": "https://www.geneanet.org/registres/view/362806/88"
+                                    },
+                                    {
+                                      "titre": "Julie, arbre de bretoncreole",
+                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=natendal&p=julie"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Registre des nouveaux libres, Pointe-à-Pitre, 27 septembre 1848, articles 1857 à 1861 (Archives de la Guadeloupe)",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_023_C.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Registre des nouveaux libres, page suivante",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_024_C.jpg"
+                                },
+                                {
+                                  "type": "arbre",
+                                  "titre": "Julie Natendal, arbre de bretoncreole (Geneanet)",
+                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=natendal&p=julie"
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     }

@@ -12711,5 +12711,151 @@
         "voir": "louis-taveau-1855"
       }
     ]
+  },
+  "elmire-natendal": {
+    "mere": "Elmire NATENDAL",
+    "enfants": [
+      {
+        "nom": "Julien Emmanuel NATENDAL",
+        "sexe": "M",
+        "naissance": "30/01/1867",
+        "lieuNaissance": "Grand-Bourg",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Julien Emmanuel, 1867, Grand-Bourg",
+            "url": "https://www.geneanet.org/registres/view/363507/10"
+          }
+        ]
+      },
+      {
+        "nom": "Médard Raphaël NATENDAL",
+        "sexe": "M",
+        "naissance": "08/06/1870",
+        "lieuNaissance": "Grand-Bourg",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Médard Raphaël, 1870, Grand-Bourg",
+            "url": "https://www.geneanet.org/registres/view/359257/22"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Désirée NATENDAL",
+        "sexe": "F",
+        "naissance": "14/05/1872",
+        "lieuNaissance": "Grand-Bourg",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Marie Désirée, 1872, Grand-Bourg",
+            "url": "https://www.geneanet.org/registres/view/360624/20"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Alfred NATENDAL",
+        "sexe": "M",
+        "naissance": "27/03/1874",
+        "lieuNaissance": "Grand-Bourg",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Jean Alfred, 1874, Grand-Bourg",
+            "url": "https://www.geneanet.org/registres/view/362958/15"
+          }
+        ]
+      },
+      {
+        "nom": "Edouard Gabriel NATENDAL",
+        "sexe": "M",
+        "naissance": "19/10/1875",
+        "lieuNaissance": "Grand-Bourg",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Edouard Gabriel, 1875, Grand-Bourg",
+            "url": "https://www.geneanet.org/registres/view/360782/47"
+          }
+        ]
+      },
+      {
+        "nom": "Achille Georges NATENDAL",
+        "sexe": "M",
+        "naissance": "novembre 1877",
+        "lieuNaissance": "Grand-Bourg",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Achille Georges, 1877, Grand-Bourg",
+            "url": "https://www.geneanet.org/registres/view/363946/48"
+          }
+        ]
+      }
+    ],
+    "recherche": {
+      "complete": false,
+      "texte": "L’un d’eux est peut-être le père ou la mère d’Albert Marcel. Registres de Grand-Bourg lus pour 1867, 1870, 1872, 1874, 1875 et 1877 seulement."
+    }
+  },
+  "julie-natendal": {
+    "mere": "Julie NATENDAL",
+    "enfants": [
+      {
+        "voir": "melanie-natendal-1831"
+      },
+      {
+        "nom": "Jeanne NATENDAL",
+        "sexe": "F",
+        "naissance": "vers 1829",
+        "lieuNaissance": "Marie-Galante",
+        "note": "cuisinière, libre en 1848. Elle portait le numéro 5755",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Registre des nouveaux libres, Pointe-à-Pitre, 27 septembre 1848, articles 1857 à 1861 (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_023_C.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Monrose NATENDAL",
+        "sexe": "M",
+        "naissance": "vers 1834",
+        "lieuNaissance": "Marie-Galante",
+        "note": "marin, libre en 1848. Époux de Simone Alphonsine Jacquot",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Registre des nouveaux libres, page suivante",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_024_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de sa fille Isaure Rosa, 3 décembre 1902, Pointe-à-Pitre",
+            "url": "https://www.geneanet.org/registres/view/362753/102"
+          }
+        ]
+      },
+      {
+        "nom": "Marguerite NATENDAL",
+        "sexe": "F",
+        "naissance": "vers 1839",
+        "lieuNaissance": "Marie-Galante",
+        "note": "libre en 1848, à 9 ans. Elle portait le numéro 5758",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Registre des nouveaux libres, page suivante",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_024_C.jpg"
+          }
+        ]
+      }
+    ],
+    "recherche": {
+      "complete": false,
+      "texte": "L’acte de 1848 nomme quatre enfants."
+    }
   }
 }
