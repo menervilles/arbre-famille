@@ -10624,12 +10624,20 @@
                                         },
                                         {
                                           "titre": "Qui était sa mère ?",
-                                          "texte": "À son mariage, en 1757, le curé lui donne pour mère « Jeanne Daman ». Mais un seul Bernard de ce nom a été trouvé à Beautiran vers cette date : baptisé en juillet 1725, fils de Jean, vigneron, et de Marguerite Videau. Sa marraine s’appelle Jeanne Camé. Orphelin de mère à 5 ans, Bernard a peut-être donné le nom de sa marraine, ou le curé a confondu.",
+                                          "texte": "À son mariage, en 1757, le curé lui donne pour mère « Jeanne Daman ». Mais un seul Bernard de ce nom a été trouvé à Beautiran vers cette date : baptisé en juillet 1725, fils de Jean, vigneron, et de Marguerite Videau. Les deux peuvent s’accorder. Marguerite est la fille d’Amand Videau et de Jeanne de Puch, et « d’Aman » sert de surnom à des Videau de Beautiran. Orphelin de mère à 5 ans, Bernard a peut-être donné le nom de sa grand-mère : Jeanne, femme d’Amand.",
                                           "piste": true,
                                           "liens": [
                                             {
                                               "titre": "Baptême de 1725",
                                               "url": "https://www.geneanet.org/registres/view/2287925/120"
+                                            },
+                                            {
+                                              "titre": "Baptême de Marguerite, 1690",
+                                              "url": "https://www.geneanet.org/registres/view/2287923/119"
+                                            },
+                                            {
+                                              "titre": "« Jean d’Aman Vidau », 1727",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/140"
                                             },
                                             {
                                               "titre": "Acte de 1757",
@@ -10890,11 +10898,16 @@
                                           "id": "videau",
                                           "nom": "Marguerite VIDEAU",
                                           "sexe": "F",
-                                          "naissance": "vers 1696",
+                                          "naissance": "27/08/1690",
                                           "deces": "26/01/1731",
                                           "lieuDeces": "Beautiran",
-                                          "hypothese": "filiation probable : l’acte de mariage de Bernard nomme une autre mère, Jeanne Daman",
+                                          "hypothese": "mère probable de Bernard : l’acte de mariage de son fils nomme « Jeanne Daman »",
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Marguerite Vidau, 27 août 1690, Beautiran (1 Mi EC 211-R2, vue 119)",
+                                              "url": "https://www.geneanet.org/registres/view/2287923/119"
+                                            },
                                             {
                                               "type": "acte",
                                               "titre": "Baptême d’Élisabeth Sentourens, 16 décembre 1715, Portets (1 Mi EC 72-R1, vue 126)",
@@ -10919,6 +10932,192 @@
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ],
+                                          "lieuNaissance": "Beautiran",
+                                          "histoire": [
+                                            {
+                                              "titre": "Ses parents retrouvés",
+                                              "texte": "Marguerite naît à Beautiran le 27 août 1690. Son père, Amand, est vigneron. Sa mère s’appelle Jeanne de Puch. C’est la seule Marguerite Videau trouvée dans les baptêmes de Beautiran entre 1684 et 1703. À sa mort, en 1731, le curé lui donne environ 35 ans : elle en a 40. Un autre acte confirme le lien. En 1718, elle appelle un fils Amand, et le parrain est Amand Videau.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Baptême de 1690",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/119"
+                                                },
+                                                {
+                                                  "titre": "Baptême de 1718",
+                                                  "url": "https://www.geneanet.org/registres/view/2402786/42"
+                                                },
+                                                {
+                                                  "titre": "Décès de 1731",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/169"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "fratrie": "amand-videau-jeanne-de-puch",
+                                          "parents": [
+                                            {
+                                              "id": "amand-videau",
+                                              "nom": "Amand VIDEAU",
+                                              "sexe": "M",
+                                              "metier": "vigneron, sacristain",
+                                              "hypothese": "lignée probable : Marguerite est bien fille d’Amand Videau, mais elle n’est que la mère probable de Bernard",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage d’Amand Vidau et Jeanne Dupuch, 3 mars 1685, Beautiran (1 Mi EC 211-R2, vue 19)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/19"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Marguerite Vidau, 27 août 1690, Beautiran (1 Mi EC 211-R2, vue 119)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/119"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de son fils Jean, 3 février 1686, Beautiran (1 Mi EC 211-R2, vue 44)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/44"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture de son fils Pierre, 7 septembre 1694 : Amand y est dit sacristain, Beautiran (1 Mi EC 211-R2, vue 25)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287922/25"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture de son frère Jean Vidau, 11 mai 1699, Beautiran (1 Mi EC 211-R2, vue 132)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/132"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture de sa nièce Jeanne Vidau, 3 octobre 1700, Beautiran (1 Mi EC 211-R2, vue 144)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/144"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême d’Amand « St Orens », 27 mai 1718, Portets (1 Mi EC 72-R1, vue 42)",
+                                                  "url": "https://www.geneanet.org/registres/view/2402786/42"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Jean « d’Aman » Vidau, 8 septembre 1727, Beautiran (1 Mi EC 211-R3, vue 140)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/140"
+                                                }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "Deux frères, deux noces",
+                                                  "texte": "Le 27 février 1685, Jean Videau épouse Jeanne Mercier à Beautiran. Quatre jours plus tard, le 3 mars, son frère Amand épouse Jeanne de Puch. Les deux actes sont sur la même page. Chacun sera le parrain d’un fils de l’autre.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Les deux mariages, 1685",
+                                                      "url": "https://www.geneanet.org/registres/view/2287923/19"
+                                                    },
+                                                    {
+                                                      "titre": "Baptême d’Amand, fils de Jean, 1685",
+                                                      "url": "https://www.geneanet.org/registres/view/2287923/41"
+                                                    },
+                                                    {
+                                                      "titre": "Baptême de Jean, fils d’Amand, 1686",
+                                                      "url": "https://www.geneanet.org/registres/view/2287923/44"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "titre": "Le surnom « d’Aman »",
+                                                  "texte": "À Beautiran, le prénom Amand semble servir de surnom à des Videau. En septembre 1727, le vicaire baptise un enfant et écrit « Jean d’Aman Vidau », pour le père comme pour le fils. Cela peut expliquer un vieux mystère de la famille. À La Désirade, en 1757, le curé appelle la mère de Bernard Saint-Auret « Jeanne Daman ».",
+                                                  "piste": true,
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Baptême de 1727",
+                                                      "url": "https://www.geneanet.org/registres/view/2287925/140"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "titre": "L’oncle qui recueille Jeanne",
+                                                  "texte": "Jean, le frère d’Amand, meurt le 10 mai 1699. Sa femme, Jeanne Mercier, meurt deux jours après lui. Leur fille Jeanne n’a pas un an. Elle meurt à son tour le 2 octobre 1700, « dans la maison d’Aman Vidau, son oncle paternel ». Quatre jours plus tard, Amand perd sa propre fille, Marie, qui avait une semaine.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Sépultures de 1699",
+                                                      "url": "https://www.geneanet.org/registres/view/2287923/132"
+                                                    },
+                                                    {
+                                                      "titre": "Sépultures de 1700",
+                                                      "url": "https://www.geneanet.org/registres/view/2287923/144"
+                                                    },
+                                                    {
+                                                      "titre": "Baptême de Jeanne, 1698",
+                                                      "url": "https://www.geneanet.org/registres/view/2287922/47"
+                                                    }
+                                                  ]
+                                                }
+                                              ],
+                                              "mariages": [
+                                                {
+                                                  "date": "03/03/1685",
+                                                  "lieu": "Beautiran",
+                                                  "avec": "Jeanne DE PUCH"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "id": "jeanne-de-puch",
+                                              "nom": "Jeanne DE PUCH",
+                                              "sexe": "F",
+                                              "hypothese": "lignée probable : Marguerite est bien fille d’Amand Videau, mais elle n’est que la mère probable de Bernard",
+                                              "note": "aussi écrit Dupuch ou Depuch",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage d’Amand Vidau et Jeanne Dupuch, 3 mars 1685, Beautiran (1 Mi EC 211-R2, vue 19)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/19"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Marguerite Vidau, 27 août 1690, Beautiran (1 Mi EC 211-R2, vue 119)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/119"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de son fils Jean, 3 février 1686, Beautiran (1 Mi EC 211-R2, vue 44)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/44"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de sa fille Marie, 29 septembre 1700, Beautiran (1 Mi EC 211-R2, vue 144)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/144"
+                                                }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "« Jeanne Daman », est-ce elle ?",
+                                                  "texte": "Bernard Saint-Auret perd sa mère à 5 ans. À son mariage, 26 ans plus tard, il ne sait pas écrire et le curé note pour mère « Jeanne Daman ». Or sa grand-mère s’appelle Jeanne, et son mari Amand. « Jeanne d’Aman » est peut-être cette grand-mère, dont Bernard aurait donné le nom. Rien ne le prouve : on ne sait pas qui l’a élevé, ni quand Jeanne est morte.",
+                                                  "piste": true,
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Baptême de Marguerite, 1690",
+                                                      "url": "https://www.geneanet.org/registres/view/2287923/119"
+                                                    },
+                                                    {
+                                                      "titre": "Baptême de Bernard, 1725",
+                                                      "url": "https://www.geneanet.org/registres/view/2287925/120"
+                                                    },
+                                                    {
+                                                      "titre": "Acte de 1757",
+                                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_023.jpg/full/1500,/0/default.jpg"
+                                                    }
+                                                  ]
+                                                }
+                                              ],
+                                              "mariages": [
+                                                {
+                                                  "date": "03/03/1685",
+                                                  "lieu": "Beautiran",
+                                                  "avec": "Amand VIDEAU"
+                                                }
+                                              ]
                                             }
                                           ]
                                         }
@@ -16604,12 +16803,21 @@
                                               "nom": "Bernard BERNARD",
                                               "sexe": "M",
                                               "naissance": "25/06/1664",
-                                              "note": "mort avant février 1716",
                                               "sources": [
                                                 {
                                                   "type": "acte",
                                                   "titre": "Baptême de Bernard Bernard, 29 juin 1664, Beautiran (1 Mi EC 211-R2, vue 30)",
                                                   "url": "https://www.geneanet.org/registres/view/2287920/30"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Bernard Bernard et Marie Grégoire, 31 janvier 1690, Beautiran (1 Mi EC 211-R2, vue 114)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/114"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture de Bernard Bernard, 7 août 1700, Beautiran (1 Mi EC 211-R2, vue 143)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/143"
                                                 },
                                                 {
                                                   "type": "acte",
@@ -16637,17 +16845,38 @@
                                                       "url": "https://www.geneanet.org/registres/view/2287923/84"
                                                     }
                                                   ]
+                                                },
+                                                {
+                                                  "titre": "Une noce en janvier",
+                                                  "texte": "Bernard épouse Marie Grégoire le 31 janvier 1690. Il a 25 ans, elle environ 22. Son frère Étienne et son beau-frère François Dutros sont ses témoins. Étienne est vigneron et sait signer ; Bernard, lui, ne sait pas. Dix ans plus tard, Bernard meurt. Leur fils François a 9 ans et le petit Pierre 18 mois.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Mariage de 1690",
+                                                      "url": "https://www.geneanet.org/registres/view/2287923/114"
+                                                    },
+                                                    {
+                                                      "titre": "Sépulture de 1700",
+                                                      "url": "https://www.geneanet.org/registres/view/2287923/143"
+                                                    },
+                                                    {
+                                                      "titre": "Baptême de Pierre, 1699",
+                                                      "url": "https://www.geneanet.org/registres/view/2287923/130"
+                                                    }
+                                                  ]
                                                 }
                                               ],
                                               "lieuNaissance": "Beautiran",
                                               "metier": "vigneron",
                                               "mariages": [
                                                 {
-                                                  "date": "1690",
+                                                  "date": "31/01/1690",
+                                                  "lieu": "Beautiran",
                                                   "avec": "Marie GRÉGOIRE"
                                                 }
                                               ],
                                               "fratrie": "arnaud-bernard-catherine-cousseillan",
+                                              "deces": "06/08/1700",
+                                              "lieuDeces": "Beautiran",
                                               "parents": [
                                                 {
                                                   "id": "arnaud-bernard-1621",
@@ -16789,6 +17018,11 @@
                                               "sources": [
                                                 {
                                                   "type": "acte",
+                                                  "titre": "Mariage de Bernard Bernard et Marie Grégoire, 31 janvier 1690, Beautiran (1 Mi EC 211-R2, vue 114)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287923/114"
+                                                },
+                                                {
+                                                  "type": "acte",
                                                   "titre": "Mariage Bernard et Savic, 8 février 1716, Beautiran",
                                                   "url": "https://www.geneanet.org/registres/view/2287925/9"
                                                 },
@@ -16805,27 +17039,50 @@
                                               ],
                                               "mariages": [
                                                 {
-                                                  "date": "1690",
+                                                  "date": "31/01/1690",
+                                                  "lieu": "Beautiran",
                                                   "avec": "Bernard BERNARD"
                                                 }
                                               ],
-                                              "fratrie": "pierre-gregoire-catherine-tramasset",
+                                              "fratrie": "pierre-gregoire-marguerite-tramasset",
+                                              "naissance": "vers 1668",
                                               "parents": [
                                                 {
                                                   "nom": "Pierre GRÉGOIRE",
                                                   "sexe": "M",
                                                   "sources": [
                                                     {
+                                                      "type": "acte",
+                                                      "titre": "Mariage de Bernard Bernard et Marie Grégoire, 31 janvier 1690, Beautiran (1 Mi EC 211-R2, vue 114)",
+                                                      "url": "https://www.geneanet.org/registres/view/2287923/114"
+                                                    },
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Sépulture de Marguerite Tramasset, 15 mai 1689, Beautiran (1 Mi EC 211-R2, vue 105)",
+                                                      "url": "https://www.geneanet.org/registres/view/2287923/105"
+                                                    },
+                                                    {
                                                       "type": "arbre",
                                                       "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                     }
-                                                  ]
+                                                  ],
+                                                  "metier": "vigneron"
                                                 },
                                                 {
-                                                  "nom": "Catherine TRAMASSET",
+                                                  "nom": "Marguerite TRAMASSET",
                                                   "sexe": "F",
                                                   "sources": [
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Mariage de Bernard Bernard et Marie Grégoire, 31 janvier 1690, Beautiran (1 Mi EC 211-R2, vue 114)",
+                                                      "url": "https://www.geneanet.org/registres/view/2287923/114"
+                                                    },
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Sépulture de Marguerite Tramasset, 15 mai 1689, Beautiran (1 Mi EC 211-R2, vue 105)",
+                                                      "url": "https://www.geneanet.org/registres/view/2287923/105"
+                                                    },
                                                     {
                                                       "type": "arbre",
                                                       "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -16834,17 +17091,27 @@
                                                   ],
                                                   "histoire": [
                                                     {
-                                                      "titre": "Catherine ou Marguerite ?",
-                                                      "texte": "Un Pierre Grégoire fait baptiser un fils à Beautiran en mai 1665. Sa femme s’appelle Marguerite Tramasset, pas Catherine. C’est peut-être le même couple, avec une erreur de prénom.",
-                                                      "piste": true,
+                                                      "titre": "Marguerite, pas Catherine",
+                                                      "texte": "Un arbre la prénomme Catherine. Trois actes disent Marguerite : le baptême de son fils Barthélemy en 1665, sa sépulture en 1689 et le mariage de sa fille Marie en 1690. Elle meurt le 14 mai 1689, à onze heures du soir. Le curé note qu’elle n’a pas eu le temps de recevoir l’extrême-onction, « sa mort ayant surpris ».",
                                                       "liens": [
                                                         {
                                                           "titre": "Baptême de 1665",
                                                           "url": "https://www.geneanet.org/registres/view/2287920/33"
+                                                        },
+                                                        {
+                                                          "titre": "Sépulture de 1689",
+                                                          "url": "https://www.geneanet.org/registres/view/2287923/105"
+                                                        },
+                                                        {
+                                                          "titre": "Mariage de 1690",
+                                                          "url": "https://www.geneanet.org/registres/view/2287923/114"
                                                         }
                                                       ]
                                                     }
-                                                  ]
+                                                  ],
+                                                  "naissance": "vers 1641",
+                                                  "deces": "14/05/1689",
+                                                  "lieuDeces": "Beautiran"
                                                 }
                                               ]
                                             }

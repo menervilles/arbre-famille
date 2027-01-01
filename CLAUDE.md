@@ -49,7 +49,7 @@ Fait : La Désirade de 1754 à 1900 (frères et sœurs) ; Bretagne relue ; Anger
 | Baptême Antoine Fayette, vers 1732 | Vollore ou environs (AD 63) | |
 | Baptêmes Marie Madelaine Fauchon (1705-1715) et Anne Roussel (1700-1708) | paroisses inconnues | peu de chances |
 
-Déjà cherchés sans succès : sépulture de François Ricou (27/08/1768, Angers) ; mariage Jean Sentourens × Marguerite Videau, vers 1714 ; mariage Bernard Bernard × Marie Grégoire, Beautiran, 1690 (l'année manque dans le registre en ligne, la date vient d'un arbre).
+Déjà cherchés sans succès : sépulture de François Ricou (27/08/1768, Angers) ; mariage Jean Sentourens × Marguerite Videau, vers 1714.
 
 Autres pistes : listes de passagers, pour comprendre les départs vers la Guadeloupe (voir l'étape 2 du plan « Récit »). Aucun document n'explique encore ces départs.
 
@@ -57,15 +57,13 @@ Autres pistes : listes de passagers, pour comprendre les départs vers la Guadel
 
 Il veut être prévenu pour passer sur un modèle plus puissant quand un acte reste illisible ou que des indices se contredisent. S'arrêter, décrire le point qui bloque, donner la cote et la vue. Cas connu :
 
-- **Filiation de Bernard Saint-Auret.** Son acte de mariage nomme une autre mère, Jeanne Daman. Jean « St Orens », baptisé à Portets le 09/02/1702, aurait eu 13 ans en 1715, à la naissance d'Élisabeth Sentourens.
-  - Sépulture d'Antoine Sentorens, Beautiran, 31/12/1721 (1 Mi EC 211-R3, vue 85) : mère nommée Marguerite Baillargeau, pas Videau. À son baptême (04/12/1721, vue 83), nom de la mère illisible ; parrain : Jean Sentorens, son grand-père, tailleur d'habits à Portets. Erreur du vicaire ou deuxième couple : non tranché.
-  - Le Jean mort à Beautiran le 11/06/1763 avait environ 60 ans selon l'étude de David Quénéhervé, donc né vers 1703 : âge faux, ou autre Jean.
-  - Même registre, vues 86 à 120 (janvier 1722 à juillet 1725) parcourues rapidement : aucun autre baptême Sentorens vu avant celui de Bernard. Haut de la vue 86 illisible.
-  - Reste à lire : vues 121 à 176 (1725-1731). Un enfant Sentorens × Baillargeau né à moins de neuf mois d'un enfant Videau prouverait deux couples.
+- **Filiation de Bernard Saint-Auret.** Mieux étayée le 02/01/2027, toujours pas prouvée. Son acte de mariage nomme pour mère « Jeanne Daman ». Marguerite Videau est fille d'Amand Videau et de Jeanne de Puch (baptême du 27/08/1690, 1 Mi EC 211-R2, Geneanet 2287923, vue 119), et « d'Aman » sert de surnom à des Videau (R3, vue 140) : « Jeanne d'Aman » serait sa grand-mère. Détail et reste à lire : `recherches/beautiran.md`.
+  - Non tranché : Antoine Sentorens, mort le 31/12/1721 (R3, vue 85), a pour mère Marguerite Baillargeau. Aucun autre enfant de ce couple de 1721 à 1731.
+  - Non tranché : Jean « St Orens », baptisé à Portets en 1702, aurait eu 13 ans à la naissance d'Élisabeth en 1715. Le Jean mort à Beautiran le 11/06/1763 avait environ 60 ans.
 
 ## Prochaines étapes
 
-1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade est faite (méthode, relevé et sources de presse dans `recherches/desirade.md`). Savigny est bien avancée (registres, relevé et reste à faire dans `recherches/savigny.md`). Côté Line, Bordeaux, Bessens, Verdun-sur-Garonne (Savenès), le Pergain-Taillac et Astaffort sont avancés ; le reste à faire est dans `recherches/line.md` (Bordeaux et Brest : restes ; Castres est faite, Montredon commencé). Avoine est faite (`recherches/savigny.md`). Côté Stéphane, le tronc ancien vient des descendances de l'arbre `bretoncreole` ; le détail et le reste à faire sont dans `recherches/stephane.md`. Les Ménerville aux Abymes, avec les Ignan, Brigit et Bellon, sont avancés (`recherches/abymes.md`). Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
+1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade est faite (méthode, relevé et sources de presse dans `recherches/desirade.md`). Savigny est bien avancée (registres, relevé et reste à faire dans `recherches/savigny.md`). Côté Line, Bordeaux, Bessens, Verdun-sur-Garonne (Savenès), le Pergain-Taillac et Astaffort sont avancés ; le reste à faire est dans `recherches/line.md` (Bordeaux et Brest : restes ; Castres est faite, Montredon commencé). Avoine est faite (`recherches/savigny.md`). Côté Stéphane, le tronc ancien vient des descendances de l'arbre `bretoncreole` ; le détail et le reste à faire sont dans `recherches/stephane.md`. Les Ménerville aux Abymes, avec les Ignan, Brigit et Bellon, sont avancés (`recherches/abymes.md`). Beautiran est bien avancé (`recherches/beautiran.md`). Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
 2. Actes de la liste ci-dessus.
 3. Plan « Récit », ci-dessous.
 

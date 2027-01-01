@@ -3878,7 +3878,7 @@
     "mere": "Marguerite VIDEAU",
     "recherche": {
       "complete": false,
-      "texte": "Registres de Beautiran parcourus de 1721 à juillet 1725. Reste à lire : 1725 à 1731."
+      "texte": "Registres de Beautiran parcourus de 1721 à janvier 1731, mort de la mère. Restent à lire : Beautiran de 1715 à 1720, et Portets entre ces naissances."
     },
     "enfants": [
       {
@@ -3931,6 +3931,38 @@
             "type": "acte",
             "titre": "Sépulture d’Antoine Sentorens, 31 décembre 1721, Beautiran (1 Mi EC 211-R3, vue 85)",
             "url": "https://www.geneanet.org/registres/view/2287925/85"
+          }
+        ]
+      },
+      {
+        "nom": "Jean SENTOURENS",
+        "sexe": "M",
+        "naissance": "juillet 1728",
+        "lieuNaissance": "Beautiran",
+        "hypothese": "frère probable : le vicaire écrit « Sauterel » pour le père et « Bidau » pour la mère",
+        "note": "baptisé le 7 juillet 1728",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jean « Sauterel », 7 juillet 1728, Beautiran (1 Mi EC 211-R3, vue 145)",
+            "url": "https://www.geneanet.org/registres/view/2287925/145"
+          }
+        ],
+        "histoire": [
+          {
+            "titre": "Encore un nom déformé",
+            "texte": "Le père s’appelle Jean Sauterel et la mère Marguerite Bidau. Ce sont sans doute Jean Sentourens et Marguerite Videau. Le vicaire signe « O Shiel », un nom irlandais : il a pu écrire ces noms comme il les entendait. Trois ans plus tôt, un autre vicaire avait écrit « Cinturau » au baptême de Bernard.",
+            "piste": true,
+            "liens": [
+              {
+                "titre": "Baptême de 1728",
+                "url": "https://www.geneanet.org/registres/view/2287925/145"
+              },
+              {
+                "titre": "Baptême de 1725",
+                "url": "https://www.geneanet.org/registres/view/2287925/120"
+              }
+            ]
           }
         ]
       }
@@ -10692,11 +10724,24 @@
     "mere": "Marie GRÉGOIRE",
     "recherche": {
       "complete": false,
-      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé."
+      "texte": "Registres de Beautiran parcourus du mariage, en 1690, à la mort du père, en 1700, d’après les noms en marge. Certains sont effacés : un enfant a pu être oublié."
     },
     "enfants": [
       {
         "voir": "bernF"
+      },
+      {
+        "nom": "Pierre BERNARD",
+        "sexe": "M",
+        "naissance": "04/02/1699",
+        "lieuNaissance": "Beautiran",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Pierre Bernard, 5 février 1699, Beautiran (1 Mi EC 211-R2, vue 130)",
+            "url": "https://www.geneanet.org/registres/view/2287923/130"
+          }
+        ]
       }
     ]
   },
@@ -10705,9 +10750,60 @@
     "mere": "Catherine COUSSEILLAN",
     "recherche": {
       "complete": false,
-      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé."
+      "texte": "Étienne et Marguerite sont connus par leurs mariages. Les baptêmes d’avant 1664 restent à lire."
     },
     "enfants": [
+      {
+        "nom": "Étienne BERNARD",
+        "sexe": "M",
+        "naissance": "vers 1655",
+        "mariages": [
+          {
+            "date": "29/06/1687",
+            "lieu": "Beautiran",
+            "avec": "Blanche ARBOUIN"
+          }
+        ],
+        "note": "vigneron ; nommé frère de Bernard aux mariages de 1687 et de 1690 ; il signe son acte de mariage",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage d’Étienne Bernard et Blanche Arbouin, 29 juin 1687, Beautiran (1 Mi EC 211-R2, vue 61)",
+            "url": "https://www.geneanet.org/registres/view/2287923/61"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Bernard Bernard et Marie Grégoire, 31 janvier 1690, Beautiran (1 Mi EC 211-R2, vue 114)",
+            "url": "https://www.geneanet.org/registres/view/2287923/114"
+          }
+        ]
+      },
+      {
+        "nom": "Marguerite BERNARD",
+        "sexe": "F",
+        "naissance": "vers 1660",
+        "lieuNaissance": "Beautiran",
+        "mariages": [
+          {
+            "date": "29/05/1688",
+            "lieu": "Beautiran",
+            "avec": "François DUTROS"
+          }
+        ],
+        "note": "son mari est le parrain de François Bernard en 1691",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage de François Dutros et Marguerite Bernard, 29 mai 1688, Beautiran (1 Mi EC 211-R2, vue 71)",
+            "url": "https://www.geneanet.org/registres/view/2287923/71"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Bernard Bernard et Marie Grégoire, 31 janvier 1690, Beautiran (1 Mi EC 211-R2, vue 114)",
+            "url": "https://www.geneanet.org/registres/view/2287923/114"
+          }
+        ]
+      },
       {
         "voir": "bernard-bernard-1664"
       }
@@ -13550,19 +13646,6 @@
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=savicq&p=francois&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
         ]
-      }
-    ]
-  },
-  "pierre-gregoire-catherine-tramasset": {
-    "pere": "Pierre GRÉGOIRE",
-    "mere": "Catherine TRAMASSET",
-    "recherche": {
-      "complete": false,
-      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé."
-    },
-    "enfants": [
-      {
-        "voir": "marie-gregoire"
       }
     ]
   },
@@ -17156,6 +17239,117 @@
             "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_080/FRAD971_1E36_080_128_117_C.jpg"
           }
         ]
+      }
+    ]
+  },
+  "amand-videau-jeanne-de-puch": {
+    "pere": "Amand VIDEAU",
+    "mere": "Jeanne DE PUCH",
+    "recherche": {
+      "complete": false,
+      "texte": "Registres de Beautiran parcourus du mariage, en 1685, à 1703, d’après les noms en marge. Une partie de 1685 n’en a pas. Reste à lire : 1703 à 1715."
+    },
+    "enfants": [
+      {
+        "nom": "Jean VIDEAU",
+        "sexe": "M",
+        "naissance": "02/02/1686",
+        "lieuNaissance": "Beautiran",
+        "deces": "11/02/1686",
+        "lieuDeces": "Beautiran",
+        "note": "parrain : Jean Videau, son oncle ; marraine : Jeanne de Puch, sa tante",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jean Vidau, 3 février 1686, Beautiran (1 Mi EC 211-R2, vue 44)",
+            "url": "https://www.geneanet.org/registres/view/2287923/44"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Jean Vidau, 11 février 1686, Beautiran (1 Mi EC 211-R2, vue 45)",
+            "url": "https://www.geneanet.org/registres/view/2287923/45"
+          }
+        ]
+      },
+      {
+        "nom": "Amand VIDEAU",
+        "sexe": "M",
+        "naissance": "30/10/1687",
+        "lieuNaissance": "Beautiran",
+        "note": "parrain : Amand Reau",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême d’Amand Vidau, 30 octobre 1687, Beautiran (1 Mi EC 211-R2, vue 63)",
+            "url": "https://www.geneanet.org/registres/view/2287923/63"
+          }
+        ]
+      },
+      {
+        "voir": "videau"
+      },
+      {
+        "nom": "Pierre VIDEAU",
+        "sexe": "M",
+        "naissance": "11/05/1694",
+        "lieuNaissance": "Beautiran",
+        "deces": "06/09/1694",
+        "lieuDeces": "Beautiran",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Pierre Vidau, 11 mai 1694, Beautiran (1 Mi EC 211-R2, vue 24)",
+            "url": "https://www.geneanet.org/registres/view/2287922/24"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Pierre Vidau, 7 septembre 1694, Beautiran (1 Mi EC 211-R2, vue 25)",
+            "url": "https://www.geneanet.org/registres/view/2287922/25"
+          }
+        ]
+      },
+      {
+        "nom": "Marie VIDEAU",
+        "sexe": "F",
+        "naissance": "29/09/1700",
+        "lieuNaissance": "Beautiran",
+        "deces": "06/10/1700",
+        "lieuDeces": "Beautiran",
+        "note": "marraine : Marie Grégoire",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême et sépulture de Marie Vidau, 29 septembre et 6 octobre 1700, Beautiran (1 Mi EC 211-R2, vue 144)",
+            "url": "https://www.geneanet.org/registres/view/2287923/144"
+          }
+        ]
+      }
+    ]
+  },
+  "pierre-gregoire-marguerite-tramasset": {
+    "pere": "Pierre GRÉGOIRE",
+    "mere": "Marguerite TRAMASSET",
+    "recherche": {
+      "complete": false,
+      "texte": "Barthélemy a été trouvé au passage. Les registres de Beautiran des années 1660 à 1680 restent à lire."
+    },
+    "enfants": [
+      {
+        "nom": "Barthélemy GRÉGOIRE",
+        "sexe": "M",
+        "naissance": "27/05/1665",
+        "lieuNaissance": "Beautiran",
+        "note": "parrain : Barthélemy Tramasset",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Barthélemy Grégoire, 28 mai 1665, Beautiran (1 Mi EC 211-R2, vue 33)",
+            "url": "https://www.geneanet.org/registres/view/2287920/33"
+          }
+        ]
+      },
+      {
+        "voir": "marie-gregoire"
       }
     ]
   }

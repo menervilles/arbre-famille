@@ -21,7 +21,7 @@ Homonyme : dans la liste des Léanville, « Jacques × Anne Le Blanc » est le f
 
 ## Reste
 
-Ménerville : voir `recherches/abymes.md`.
+Ménerville : voir `recherches/abymes.md`. Beautiran : voir `recherches/beautiran.md`.
 
 ## Natendal (grand-père paternel, piste)
 
