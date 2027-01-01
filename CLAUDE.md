@@ -179,7 +179,7 @@ Famille de Line :
 - [ ] Du champ au magasin
 - [ ] Bordeaux, ville d'arrivée (carte des trajets)
 - [ ] 1914-1918 (graphique : leurs guerres, mois par mois)
-- [ ] 1944-1953 : **demander l'accord de Line avant d'écrire**
+- [ ] 1944-1953 : accord de Line donné le 01/01/2027 (dit par Stéphane). Toujours rien sur les personnes vivantes
 
 #### Décès de 1865 à La Désirade
 
