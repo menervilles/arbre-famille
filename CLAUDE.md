@@ -166,7 +166,7 @@ Famille de Stéphane :
 
 - [ ] 1664, les premiers inscrits (recensement de 1664, esclaves de Léger Millard). Beaucoup de liens encore en piste
 - [ ] Traverser l'océan. Carte des origines, avec « arrivé avant telle date » : aucune traversée n'est prouvée
-- [ ] 1754, une île de cousins (`recit-1754.js`) : écrit, à faire valider avant publication
+- [x] 1754, une île de cousins (`recit-1754.js`) : ton et longueur validés par Stéphane, publié le 01/01/2027
 - [ ] 1794-1802, la liberté reprise
 - [x] 1848. Reste à y raconter Julie Natendal et ses enfants, en piste
 - [ ] 1865, le choléra, et après
