@@ -1,5 +1,6 @@
 """Récit : le chapitre s'affiche, ses liens ouvrent les fiches, rien ne dépasse, et il ne pèse pas au départ."""
-from commun import site, page, Bilan
+import json
+from commun import RACINE, site, page, Bilan
 
 b = Bilan()
 with site() as (nav, url):
@@ -16,7 +17,7 @@ with site() as (nav, url):
     g.wait_for_timeout(1200)
     r = g.evaluate('''()=>{const s='#v-recit ',t=document.querySelector(s).innerText;return{
       pressee:document.querySelector('[data-v="recit"]').getAttribute('aria-pressed'),
-      registre:document.querySelectorAll(s+'.reg:not(.prix) tbody tr').length,
+      registre:document.querySelectorAll('#chap-1848 .reg:not(.prix) tbody tr').length,
       sansLien:[...document.querySelectorAll(s+'.nm')].filter(e=>e.dataset.id==null).length,
       sources:[...document.querySelectorAll(s+'a[href^="http"]:not(.nm)')].filter(a=>!a.href.startsWith('https://')).length,
       vide:/undefined|null|NaN/.test(t),droite:t.includes("'")}}''')
@@ -37,6 +38,59 @@ with site() as (nav, url):
     g.locator('#v-recit .nm', has_text='Héloïse').first.click()
     g.wait_for_timeout(700)
     b('Héloïse' in g.locator('#lien details[open] h4').first.inner_text(), 'le lien Héloïse ouvre sa ligne dans la fiche')
+    # Chapitre « 1754 » : les comptes du graphique sont refaits ici, depuis famille.json
+    F = json.loads((RACINE / 'famille.json').read_text())['stephane']['arbre']
+    ids, rangs = {}, {}
+
+    def indexer(o):
+        if o.get('id'):
+            ids[o['id']] = o
+        for q in o.get('parents', []):
+            indexer(q)
+
+    def monter(o, n):
+        o = ids.get(o.get('voir'), o)
+        if not o.get('inconnu'):
+            rangs.setdefault(n, []).append(id(o))
+        for q in o.get('parents', []):
+            monter(q, n + 1)
+
+    indexer(F)
+    monter(F, 0)
+    b(len(set(rangs[4])) >= 10, 'les ancêtres d’un parent inconnu sont comptés', len(set(rangs[4])))
+    voulu = [f'{len(set(rangs[n]))} personnes pour {len(rangs[n])} places' for n in range(4, 10)]
+    lu = g.evaluate("[...document.querySelectorAll('.cou .val')].map(e=>e.textContent)")
+    b(lu == voulu, 'cousins : les comptes sont justes', (lu, voulu))
+    b(g.locator('.noc tbody tr').count() == 3 and g.locator('.noc .nm').count() == 6, 'trois noces, six liens')
+    b(g.evaluate("[...document.querySelectorAll('.som button b')].map(e=>e.textContent).join()") == '1754,1848', 'sommaire dans l’ordre')
+    haut = "document.querySelector('#chap-1848').getBoundingClientRect().top - document.querySelector('#v-recit').getBoundingClientRect().top"
+    g.click('.som [data-chap="1848"]')
+    g.wait_for_timeout(1200)
+    b(abs(g.evaluate(haut)) < 40, 'le sommaire mène au chapitre', g.evaluate(haut))
+    g.close()
+    for l, h in ((1400, 900), (390, 800)):  # de la fiche au récit
+        g = page(nav, f'{url}#stephane-liste', l, h)
+        g.wait_for_timeout(2500)
+        g.evaluate("[...document.querySelectorAll('#gens [data-id]')].find(e=>e.textContent.includes('Louis POULLIN')&&e.textContent.includes('Mesquer')).click()")
+        b(g.locator('#dr button').count() == 1, f'{l} : la fiche renvoie au chapitre', g.inner_text('#dr'))
+        g.locator('#dr button').click()
+        g.wait_for_timeout(1500)
+        y = g.evaluate("(()=>{const e=document.querySelector('#chap-1754 .nm.sel');if(!e)return null;const r=e.getBoundingClientRect();return[r.top,innerHeight,e.textContent]})()")
+        b(y and 0 < y[0] < y[1] and 'Poullin' in y[2] and not g.erreurs, f'{l} : on arrive sur son nom', (y, g.erreurs))
+        g.evaluate("location.hash='#stephane-liste'")
+        g.wait_for_timeout(500)
+        g.evaluate("[...document.querySelectorAll('#gens [data-id]')].find(e=>/ [A-ZÉ]\\.$/.test(e.querySelector('b').textContent)).click()")
+        b(not g.locator('#dr button').count(), f'{l} : rien pour un vivant')
+        g.close()
+    for l in (1400, 390, 320):
+        g = page(nav, f'{url}#stephane-recit', l, 800)
+        g.wait_for_selector('.tis')
+        g.wait_for_timeout(600)
+        x = g.evaluate("[...document.querySelectorAll('.tis button,.cou li,.noc td,.noc th')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.textContent)")
+        b(not x, f'{l} : aucun texte coupé dans les schémas', x)
+        g.close()
+    g = page(nav, f'{url}#stephane-recit')
+    g.wait_for_selector('#v-recit .chap')
     g.click('[data-f="line"]')
     g.wait_for_timeout(700)
     b('pas encore écrit' in g.inner_text('#v-recit') and not g.erreurs, 'Line : message en attendant le récit', g.erreurs)

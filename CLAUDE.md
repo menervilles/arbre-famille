@@ -81,7 +81,7 @@ Avancement :
 - [x] 1. Maquette du chapitre « 1848 » : style et cinq boutons sur une ligne validés par Stéphane le 01/01/2027. Chapitre publié sur le site à sa demande (vue `#stephane-recit`, tests dans `tests/recit.py`)
 - [ ] 2. Voyages vers la Guadeloupe : départs de Bordeaux 1749-1756 lus, le reste attend (visionneuse de la Gironde en panne), voir « Registres lus »
 - [x] 3. Événements historiques dans les fiches : 19 événements dans `evenements.json`, règle dans `README.md`, tests dans `tests/epoque.py`
-- [ ] 4. Le récit complet
+- [ ] 4. Le récit complet : plan validé par Stéphane le 01/01/2027, un chapitre à la fois, captures montrées avant chaque publication. Détail à l'étape 4
 - [ ] 5. Version à imprimer
 
 À chaque publication : tests du dépôt « ok », nouveaux tests pour les nouvelles vues, déploiement vérifié. Mesurer que le premier affichage ne ralentit pas : la nouvelle vue se charge à la demande (`js/differe.js`).
@@ -160,18 +160,30 @@ Cherché sans source assez précise, donc absent : La Désirade prise par les An
 
 ### Étape 4 : le récit complet
 
-Proposer d'abord le plan des chapitres, pour la famille de Stéphane et celle de Line. Idée pour celle de Stéphane :
+Plan validé le 01/01/2027. Un module `js/recit-ANNEE.js` par chapitre.
 
-1. Partis de Bordeaux, d'Angers et de Bretagne
-2. Les premiers colons de Guadeloupe
-3. La Désirade, une île de cousins
-4. 1848
-5. Marins, cultivateurs et couturières
-6. Jusqu'aux grands-parents de Stéphane
+Famille de Stéphane :
 
-Graphiques possibles : les trajets, les cousins (ancêtres différents par rapport au nombre théorique), les enfants morts jeunes si assez de fratries sont complètes. Pas de durée de vie moyenne des ancêtres : elle serait trompeuse, car tous ont vécu assez longtemps pour avoir un enfant.
+- [ ] 1664, les premiers inscrits (recensement de 1664, esclaves de Léger Millard). Beaucoup de liens encore en piste
+- [ ] Traverser l'océan. Carte des origines, avec « arrivé avant telle date » : aucune traversée n'est prouvée
+- [ ] 1754, une île de cousins (`recit-1754.js`) : écrit, à faire valider avant publication
+- [ ] 1794-1802, la liberté reprise
+- [x] 1848. Reste à y raconter Julie Natendal et ses enfants, en piste
+- [ ] 1865, le choléra, et après
+- [ ] Jusqu'aux grands-parents de Stéphane
 
-Les fiches renvoient au chapitre qui parle de la personne.
+Famille de Line :
+
+- [ ] Savigny, entre Loire et Vienne (graphique : qui sait signer)
+- [ ] Antoine, mort à Huningue
+- [ ] Du champ au magasin
+- [ ] Bordeaux, ville d'arrivée (carte des trajets)
+- [ ] 1914-1918 (graphique : leurs guerres, mois par mois)
+- [ ] 1944-1953 : **demander l'accord de Line avant d'écrire**
+
+Enfants morts jeunes : pas de graphique pour l'instant, trop peu de fratries complètes (20 sur 104, et 8 sur 58 côté Line). Pas de durée de vie moyenne des ancêtres : elle serait trompeuse, car tous ont vécu assez longtemps pour avoir un enfant.
+
+Les fiches renvoient au chapitre qui parle de la personne : bouton « Dans le récit », trouvé d'après les noms cliquables du texte (`chapitresDe` dans `recit.js`).
 
 ### Étape 5 : version à imprimer
 

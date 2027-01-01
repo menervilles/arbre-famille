@@ -673,6 +673,27 @@
 #lire .eto {
   margin: 0;
 }
+/* Renvois vers le récit */
+#dr:not(:empty) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+#dr button {
+  padding: 7px 18px;
+  border-radius: 20px;
+  text-align: left;
+  line-height: 1.25;
+  font-weight: 650;
+  background: var(--bg);
+  color: var(--ink);
+}
+#dr small {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+}
 #v-arbre {
   padding: clamp(12px, 1.6vw, 24px);
 }

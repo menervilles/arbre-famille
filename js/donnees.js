@@ -84,6 +84,9 @@ export const fratries = {};
 /** Où en sont les histoires et les sources, qui arrivent après l'arbre. */
 export const histoires = { enAttente: true, enPanne: false };
 
+/** Chapitres du récit qui nomment une personne, connus une fois le récit chargé (recit.js). @type {{ chapitres: (p: Personne) => { annee: string, titre: string }[] }} */
+export const recitDe = { chapitres: () => [] };
+
 /** La grande histoire, qui arrive en dernier (epoque.js). @type {{ vecus: (p: Personne) => import('./vie.js').Evenement[] }} */
 export const epoque = { vecus: () => [] };
 

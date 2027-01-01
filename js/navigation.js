@@ -16,7 +16,7 @@ import { afficherLegende, basDeLaCase, dessinerEventail, oublierZoom, viser } fr
 import { afficherFiche, animerFiche } from './fiche.js';
 import { afficherListe, viderListe } from './liste.js';
 import { actualiserPanneau, hauteurApercu, ouvrirFeuille } from './panneau.js';
-import { afficherRecit, oublierRecit } from './recit-acces.js';
+import { afficherRecit, allerAuChapitre, oublierRecit } from './recit-acces.js';
 import { arreterLecture } from './remonter-temps.js';
 
 /** @typedef {import('./donnees.js').Personne} Personne */
@@ -115,6 +115,13 @@ function changerVue(vue) {
   if (aChoisi || (pageFixe.matches && vue === 'arbre')) montrer(etat.choisie, true);
 }
 
+/** Ouvre le récit à un chapitre, à l'endroit qui nomme la personne si le lien vient de sa fiche. @param {HTMLElement} bouton */
+function ouvrirChapitre({ dataset: { chap, vers } }) {
+  if (etat.vue !== 'recit') changerVue('recit');
+  if (etat.feuille) ouvrirFeuille(''); // sur téléphone, la fiche cacherait le texte
+  allerAuChapitre(chap, vers && personnesAffichees()[Number(vers)]);
+}
+
 /** @param {HTMLElement} bouton */
 function changerFamille(bouton) {
   const famille = bouton.dataset.f;
@@ -209,9 +216,11 @@ function cliquer(e) {
   const bascule = bouton('[data-p]');
   const famille = bouton('[data-f]');
   const personne = bouton('[data-id]');
+  const chapitre = bouton('[data-chap]');
 
   if (bouton('[data-tout]')) toutBasculer();
   else if (bouton('#lire')) lireHistoires();
+  else if (chapitre) ouvrirChapitre(chapitre);
   else if (vue) changerVue(/** @type {import('./etat.js').Vue} */ (vue.dataset.v));
   else if (lieux) changerLieux(/** @type {any} */ (lieux.dataset.k));
   else if (bascule) basculer(personnesAffichees()[Number(bascule.dataset.p)]);
