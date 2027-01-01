@@ -37,4 +37,8 @@ Reste :
 - Décès du 15/03/1999, Les Abymes, acte n° 222.
 - Fiche militaire d'Albert Marcel, classe 1929, aux Archives de la Guadeloupe : pas dans la base en ligne.
 - Julie, décès le 10/04/1868, et Jeanne, décès le 25/01/1869, Pointe-à-Pitre (d'après l'arbre `bretoncreole`).
-- Elmire, mère d'Edouard Gabriel (Grand-Bourg, 1875) : lien avec Julie inconnu.
+- D'après la liste gratuite de Filae (88 réponses), d'autres Natendal à vérifier : Eustache Fénélon (1870), Justin Louis (1894, autre en 1897), Alexandre Marc Fernand (1886), Marie Zoé (1863), Henri Joseph (1857), Antony (1865). Monrose meurt entre 1902 et 1920.
+
+Branche d'Elmire, actes lus sur Geneanet :
+- Elmire, née le 12/12/1848 à Pointe-à-Pitre (362806, vue 88, n° 332), fille de Mélanie, inscrite au n° 1859 des nouveaux libres : donc petite-fille de Julie.
+- Ses enfants nés à Grand-Bourg, sans père nommé : Julien Emmanuel 30/01/1867 (363507, vue 10), Médard Raphaël 08/06/1870 (359257, vue 22), Marie Désirée 14/05/1872 (360624, vue 20), Jean Alfred 27/03/1874 (362958, vue 15), Edouard Gabriel 19/10/1875 (360782, vue 47), Achille Georges 11/1877 (363946, vue 48). Filae cite d'autres enfants : années 1866, 1868, 1869, 1871, 1873, 1876, 1878 et suivantes pas lues.
