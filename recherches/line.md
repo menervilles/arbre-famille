@@ -55,7 +55,7 @@ Reste : Marie Grateloup (19/10/1811, naissances de 1811 reliées par erreur avec
 
 ## Tarn : Castres, Roquecourbe, Viane
 
-Fait en partie : Marc × Combes, Alby × Brenac, Marc × Cavaillès.
+Fait en partie : Marc × Combes, Alby × Brenac, Marc × Cavaillès, Combes × Vareilles, Marc × Alby.
 
 - Registres sans compte sur `https://recherche-archives.tarn.fr/`. Inventaire d'une commune : `/document/FRAD081_Ec_Castres` (aussi `Viane`, `Roquecourbe`, `Mazamet` ; `Montredon-Labessonnie` répond 404, nom à trouver). Chaque registre a une page `/archives/show/FRAD081_Ec_Castres_de-NUMERO`, qui donne sa série (`/viewer/series/…`), puis les images `/viewer/show/full/…jpg`.
 - **Quelques images à la fois, espacées.** Le 01/01/2027, plusieurs centaines ont été ouvertes à la suite : ne pas recommencer.
@@ -64,7 +64,9 @@ Fait en partie : Marc × Combes, Alby × Brenac, Marc × Cavaillès.
 - Viane : tables 350 (1803-12) à 357 (1873-82) ; naissances 207 (1813-16), 210 (1817-20), 214 (1821-22), 216 (1823-25). Roquecourbe : tables 299 (1803-12) à 306 ; naissances 166 (1826-28) à 187 (1841-42).
 - **Autres couples Marc de Castres, actes ouverts** : Léon Barthélemy × Mélanie Siguier, Pierre × Marie Marc, Philippe × Marie Valette, Alphonse Daniel × Julie Palazy, Jean Pierre Emmanuel × Marie Vergnes, David (tisserand) × Jeanne Gourc. À Pierre-Ségade : Mathieu × Anne Enjalbert.
 
-Reste : naissances Marc de Castres 1825-1837 (enfants de Daniel) et 1869-1881 ; naissances Alby 1853-1866 ; Combes × Vareilles (tables de Roquecourbe lues de 1823 à 1842, actes à ouvrir : beaucoup de Combes) ; Marc × Alby après 1882 ; Brenac × Huc ; Alby × Alby (Montredon) ; baptême de Daniel Marc (Mazamet, septembre 1789, peut-être protestant) et frères et sœurs de Daniel.
+- D'autres couples Marc, actes ouverts : Joseph × Anne Bertrand (1826), Jean Pierre × Marie Mariou (1828), Jean × Marie David (1830, 1836), François × Mélanie Ramond (1830), Louis × Véronique Viala (1874), Théophile Emile Auguste, photographe × Jeanne Séray (1876, 1883), Jean David, tourneur × Marie Fau (1887), Paul François × Suzanne Armengaud (1888, 1890), Louis Etienne × Marie Louise Viraben (1889), Emile Jean Louis, tailleur de pierres × Augustine Vergnes (1891). À la lecture, « Max » et « Mas » ressemblent à « Marc ».
+
+Reste : actes Marc de Castres de 1825, 1833 à 1835, 1869, 1875 à 1880 et 1892 à 1901 (les derniers, enfants de Daniel Emile, dans les tables 3581 et 3582) ; mariage Combes × Vareilles, vers 1830 ; Brenac × Huc ; Alby × Alby (Montredon) ; baptême de Daniel Marc (Mazamet, septembre 1789, peut-être protestant) et ses frères et sœurs.
 
 ## Rien de commencé
 

@@ -13818,7 +13818,7 @@
     "mere": "Marie COMBES",
     "recherche": {
       "complete": false,
-      "texte": "Tables des naissances de Castres de 1853 à 1881 : tous les actes Marc ne sont pas encore ouverts, surtout après 1868. Plusieurs autres familles Marc vivent en ville."
+      "texte": "Tables des naissances de Castres lues de 1853 à 1881, jusqu’aux 48 ans de la mère. Quelques actes Marc de 1869 et de 1875 à 1880 restent à ouvrir. Plusieurs autres familles Marc vivent en ville."
     },
     "enfants": [
       {
@@ -13910,6 +13910,20 @@
             "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000321/4E06503812/810650002.jpg"
           }
         ]
+      },
+      {
+        "nom": "Marie Louise Henriette MARC",
+        "sexe": "F",
+        "naissance": "26/11/1873",
+        "lieuNaissance": "Castres",
+        "note": "c’est la sage-femme qui la déclare : son père est retenu à la maison par la maladie",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 536 de Marie Louise Henriette Marc, 27/11/1873, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000321/4E06504204/810650029.jpg"
+          }
+        ]
       }
     ]
   },
@@ -13918,7 +13932,7 @@
     "mere": "Suzanne Perpétue BRENAC",
     "recherche": {
       "complete": false,
-      "texte": "Naissances de Castres : les actes Alby de 1853 à 1866 ne sont pas tous ouverts."
+      "texte": "Tables des naissances de Castres lues de 1850 à 1867, jusqu’aux 48 ans de la mère : aucun autre enfant Alby trouvé. L’écriture des tables est difficile, un nom a pu échapper."
     },
     "enfants": [
       {
@@ -13967,7 +13981,7 @@
     "mere": "Antoinette Marie CAVAILLES",
     "recherche": {
       "complete": false,
-      "texte": "Tables des naissances de Viane lues de 1802 à 1832. La famille part ensuite à Castres : les naissances de 1825 à 1837 restent à lire. Un autre couple Marc vit dans le même hameau, Mathieu et Anne Enjalbert."
+      "texte": "Tables des naissances de Viane lues de 1802 à 1832. À Castres, les actes Marc de 1826 à 1832 et de 1836 sont ouverts : tous ont d’autres parents. Ceux de 1825 et de 1833 à 1835 restent à ouvrir. Un autre couple Marc vit dans le même hameau, Mathieu et Anne Enjalbert."
     },
     "enfants": [
       {
@@ -14566,6 +14580,141 @@
     "enfants": [
       {
         "voir": "reveste"
+      }
+    ]
+  },
+  "daniel-emile-marc-marie-valerie-alby": {
+    "pere": "Daniel Emile MARC",
+    "mere": "Marie Valérie ALBY",
+    "recherche": {
+      "complete": false,
+      "texte": "Naissances Marc de Castres lues de 1883 à 1891. Celles de 1892 à 1901 restent à ouvrir."
+    },
+    "enfants": [
+      {
+        "voir": "lucie-gabrielle-marc-1901"
+      },
+      {
+        "nom": "Charles Louis MARC",
+        "sexe": "M",
+        "naissance": "24/08/1883",
+        "lieuNaissance": "Castres",
+        "deces": "07/09/1883",
+        "lieuDeces": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 316 de Charles Louis Marc, 25/08/1883, Castres, avec le décès en marge (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000364/4E06511703/810650004.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Charles Louis MARC",
+        "sexe": "M",
+        "naissance": "27/07/1884",
+        "lieuNaissance": "Castres",
+        "note": "porte les prénoms de son frère, mort à deux semaines",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 272 de Charles Louis Marc, 28/07/1884, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000365/4E06511706/810650044.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Maurice Henri MARC",
+        "sexe": "M",
+        "naissance": "02/01/1886",
+        "lieuNaissance": "Castres",
+        "note": "ses deux grands-pères, David Marc et Louis Alby, signent sa naissance",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 6 de Maurice Henri Marc, 04/01/1886, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000364/4E06511801/810650003.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Marguerite Charlotte MARC",
+        "sexe": "F",
+        "naissance": "26/06/1889",
+        "lieuNaissance": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 236 de Marguerite Charlotte Marc, 26/06/1889, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000365/4E06511902/810650032.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "jacques-combes-elisabeth-vareilles": {
+    "pere": "Jacques COMBES",
+    "mere": "Elisabeth VAREILLES",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables des naissances de Roquecourbe lues de 1823 à 1842, année où la mère meurt. Les autres enfants Combes ouverts ont un autre père : Jean, Pierre ou un Jacques plus âgé. Mariage des parents à trouver."
+    },
+    "enfants": [
+      {
+        "voir": "marie-combes-1833"
+      },
+      {
+        "nom": "Jeanne COMBES",
+        "sexe": "F",
+        "naissance": "24/12/1830",
+        "lieuNaissance": "Roquecourbe",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 55 de Jeanne Combes, 24/12/1830, Roquecourbe (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001020/4E22700503/812270040.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Suzanne COMBES",
+        "sexe": "F",
+        "naissance": "14/06/1835",
+        "lieuNaissance": "Roquecourbe",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 29 de Suzanne Combes, 15/06/1835, Roquecourbe (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700702/812270010.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Louis COMBES",
+        "sexe": "M",
+        "naissance": "20/07/1838",
+        "lieuNaissance": "Roquecourbe",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 29 de Jean Louis Combes, 20/07/1838, Roquecourbe (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700703/812270035.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre Paul COMBES",
+        "sexe": "M",
+        "naissance": "23/08/1841",
+        "lieuNaissance": "Roquecourbe",
+        "note": "il a quatre mois quand sa mère meurt",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 41 de Pierre Paul Combes, 23/08/1841, Roquecourbe (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700705/812270015.jpg"
+          }
+        ]
       }
     ]
   }

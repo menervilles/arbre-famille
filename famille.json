@@ -2264,6 +2264,7 @@
                   ]
                 },
                 {
+                  "id": "lucie-gabrielle-marc-1901",
                   "nom": "Lucie Gabrielle MARC",
                   "sexe": "F",
                   "naissance": "16/12/1901",
@@ -2286,6 +2287,7 @@
                       "avec": "Jean Pierre CASTERA"
                     }
                   ],
+                  "fratrie": "daniel-emile-marc-marie-valerie-alby",
                   "parents": [
                     {
                       "id": "daniel-emile-marc-1859",
@@ -2307,6 +2309,16 @@
                           "type": "acte",
                           "titre": "Acte de mariage n° 177 de Jean Pierre Castera et Lucie Marc, 25/09/1922, Castres (AD81)",
                           "url": "https://www.geneanet.org/registres/view/1354675/46"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 316 de Charles Louis Marc, 25/08/1883, Castres, avec le décès en marge (AD81)",
+                          "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000364/4E06511703/810650004.jpg"
+                        },
+                        {
+                          "type": "etude",
+                          "titre": "Mathieu Peter, « La vocation des orphelinats de garçons du Tarn » (Université Toulouse 1 Capitole)",
+                          "url": "https://publications.ut-capitole.fr/id/eprint/24589/1/Foi%20et%20culture.Peter.pdf"
                         }
                       ],
                       "usage": "Emile",
@@ -2324,6 +2336,20 @@
                             {
                               "titre": "Loi du 28 mars 1882",
                               "url": "https://mjp.univ-perp.fr/france/1882enseignement.htm"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Instituteur des orphelins",
+                          "texte": "En août 1883, à la naissance de son premier fils, Daniel Emile est instituteur à l’orphelinat protestant de Castres. Fondé en 1841, c’est le premier orphelinat de garçons du Tarn. La famille habite rue du Temple.",
+                          "liens": [
+                            {
+                              "titre": "Naissance de 1883",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000364/4E06511703/810650004.jpg"
+                            },
+                            {
+                              "titre": "Les orphelinats du Tarn",
+                              "url": "https://publications.ut-capitole.fr/id/eprint/24589/1/Foi%20et%20culture.Peter.pdf"
                             }
                           ]
                         }
@@ -2365,6 +2391,11 @@
                               "type": "acte",
                               "titre": "Acte de naissance de Jean David et Jeanne Marie Marc, jumeaux, 28/11/1822, Viane (AD81)",
                               "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001275/4E31400108/813140046.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 536 de Marie Louise Henriette Marc, 27/11/1873, Castres (AD81)",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000321/4E06504204/810650029.jpg"
                             }
                           ],
                           "histoire": [
@@ -2529,6 +2560,7 @@
                           ]
                         },
                         {
+                          "id": "marie-combes-1833",
                           "nom": "Marie COMBES",
                           "sexe": "F",
                           "naissance": "14/04/1833",
@@ -2568,6 +2600,7 @@
                             }
                           ],
                           "note": "L’acte de mariage de 1855 donne 1830. L’acte de naissance, avec les mêmes parents, le même jour et le même mois, est de 1833.",
+                          "fratrie": "jacques-combes-elisabeth-vareilles",
                           "parents": [
                             {
                               "nom": "Jacques COMBES",
@@ -2579,6 +2612,16 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 1 de Jean David Marc et Marie Combes, 10/02/1855, Roquecourbe (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1392436/21"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 55 de Jeanne Combes, 24/12/1830, Roquecourbe (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001020/4E22700503/812270040.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 41 de Pierre Paul Combes, 23/08/1841, Roquecourbe (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700705/812270015.jpg"
                                 }
                               ],
                               "metier": "tisserand"
