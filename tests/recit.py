@@ -62,7 +62,7 @@ with site() as (nav, url):
     lu = g.evaluate("[...document.querySelectorAll('.cou .val')].map(e=>e.textContent)")
     b(lu == voulu, 'cousins : les comptes sont justes', (lu, voulu))
     b(g.locator('.noc tbody tr').count() == 3 and g.locator('.noc .nm').count() == 6, 'trois noces, six liens')
-    b(g.evaluate("[...document.querySelectorAll('.som button b')].map(e=>e.textContent).join()") == '1754,1794,1848,1865', 'sommaire dans l’ordre')
+    b(g.evaluate("[...document.querySelectorAll('.som button b')].map(e=>e.textContent).join()") == '1739,1754,1794,1848,1865', 'sommaire dans l’ordre')
     # Chapitre « 1865 » : le calendrier doit retrouver le total du texte, et nommer les onze proches
     c = g.evaluate('''()=>({n:[...document.querySelectorAll('.sem .val b')].map(e=>Number(e.textContent)),
       gens:document.querySelectorAll('.sem ul li').length,liens:document.querySelectorAll('.sem ul .nm').length,
@@ -93,8 +93,8 @@ with site() as (nav, url):
         g = page(nav, f'{url}#stephane-liste', l, h)
         g.wait_for_timeout(2500)
         g.evaluate("[...document.querySelectorAll('#gens [data-id]')].find(e=>e.textContent.includes('Louis POULLIN')&&e.textContent.includes('Mesquer')).click()")
-        b(g.locator('#dr button').count() == 1, f'{l} : la fiche renvoie au chapitre', g.inner_text('#dr'))
-        g.locator('#dr button').click()
+        b(g.locator('#dr button').count() == 2, f'{l} : la fiche renvoie aux deux chapitres', g.inner_text('#dr'))
+        g.locator('#dr [data-chap="1754"]').click()
         g.wait_for_timeout(1500)
         y = g.evaluate("(()=>{const e=document.querySelector('#chap-1754 .nm.sel');if(!e)return null;const r=e.getBoundingClientRect();return[r.top,innerHeight,e.textContent]})()")
         b(y and 0 < y[0] < y[1] and 'Poullin' in y[2] and not g.erreurs, f'{l} : on arrive sur son nom', (y, g.erreurs))
@@ -133,6 +133,33 @@ with site() as (nav, url):
         g.wait_for_timeout(600)
         x = g.evaluate("[document.documentElement.scrollWidth-innerWidth,[...document.querySelectorAll('.mor ol > li')].filter(e=>e.scrollWidth>e.clientWidth+1).length]")
         b(x[0] <= 0 and not x[1], f'{l} : Huningue tient dans la page', x)
+        g.close()
+    # Chapitre « 1739 », famille de Stéphane : les cartes des origines, et une fenêtre par traversée
+    for l in (1400, 390, 320):
+        g = page(nav, f'{url}#stephane-recit', l, 800)
+        g.wait_for_selector('#chap-1739 .oce')
+        g.wait_for_timeout(600)
+        x = g.evaluate("""() => {
+          const faux = [...document.querySelectorAll('.oce svg')].flatMap((svg) => {
+            const c = svg.getBoundingClientRect();
+            const b = [...svg.querySelectorAll('text')].map((t) => [t.textContent, t.getBoundingClientRect()]);
+            return [
+              ...b.filter(([, r]) => r.left < c.left || r.right > c.right || r.top < c.top || r.bottom > c.bottom).map(([n]) => 'coupé ' + n),
+              ...b.flatMap(([n, r], i) => b.slice(i + 1).filter(([, s]) => r.left < s.right && s.left < r.right && r.top + 3 < s.bottom && s.top + 3 < r.bottom).map(([m]) => n + '/' + m)),
+            ];
+          });
+          const barres = [...document.querySelectorAll('#chap-1739 .bar .fe')].filter((f) => {
+            const c = f.getBoundingClientRect();
+            const i = f.querySelector('i')?.getBoundingClientRect();
+            const p = f.querySelector('b').getBoundingClientRect();
+            return (i && (i.left < c.left - 1 || Math.abs(i.right - (p.left + p.width / 2)) > 2)) || p.right > c.right + 8;
+          }).length;
+          return [document.documentElement.scrollWidth - innerWidth, faux, document.querySelectorAll('#chap-1739 .bar li').length, barres];
+        }""")
+        b(x[0] <= 0 and not x[1] and x[2] == 14 and not x[3], f'{l} : lieux lisibles, quatorze voyageurs, barres justes', x)
+        if l == 1400:
+            t = g.evaluate("document.querySelector('#chap-1739').innerText")
+            b(not any(m in t for m in ('undefined', 'null', 'NaN', "'")) and not g.erreurs, 'texte propre, aucune erreur', g.erreurs)
         g.close()
     # Chapitre « 1794 », famille de Stéphane : les mots du registre, avant et après le 17 juillet 1802
     for l in (1400, 390, 320):

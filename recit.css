@@ -461,6 +461,160 @@
   font-weight: 700;
 }
 
+/* Origines : l'Atlantique et la France côte à côte */
+.oce {
+  display: grid;
+  gap: 12px;
+  margin: 20px 0 16px;
+  padding: clamp(10px, 2.5cqi, 24px);
+  border-radius: 24px;
+  background: var(--bg);
+}
+.oce svg {
+  display: block;
+  width: 100%;
+  border-radius: 16px;
+  background: light-dark(#dcecf2, #15262d);
+}
+.oce .fr {
+  fill: light-dark(#fff, #3b3034);
+}
+.oce .es {
+  fill: light-dark(#f1e9ea, #2b2326);
+}
+.oce circle {
+  fill: var(--lib);
+}
+.oce text {
+  fill: currentColor;
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: light-dark(#fff, #2b2326);
+  stroke-linejoin: round;
+}
+.oce .atl text {
+  font-size: 390px;
+  stroke-width: 80px;
+}
+.oce .vil text {
+  font-size: 54px;
+  stroke-width: 11px;
+}
+.oce .tr {
+  fill: none;
+  stroke: var(--lib);
+  stroke-width: 55;
+  stroke-linecap: round;
+}
+.oce .tr.for {
+  stroke: var(--pro);
+  stroke-width: 80;
+  stroke-dasharray: 1 170;
+}
+.oce .atl .gd {
+  font-weight: 800;
+}
+@container (min-width: 700px) {
+  .oce {
+    grid-template-columns: minmax(0, 1.66fr) minmax(0, 1fr);
+    align-items: stretch;
+  }
+  .oce svg {
+    height: 100%;
+  }
+  .oce .atl text {
+    font-size: 300px;
+  }
+  .oce .vil text {
+    font-size: 58px;
+  }
+}
+
+/* Fenêtre de la traversée : de la naissance à la première trace */
+.bar {
+  margin: 20px 0 16px;
+  padding: 18px clamp(14px, 3cqi, 28px) 8px;
+  border-radius: 24px;
+  background: var(--bg);
+}
+.bar .ans {
+  position: relative;
+  height: 24px;
+  margin: 0 12px 4px;
+  color: var(--dim);
+  font-size: 14px;
+}
+.bar .ans span {
+  position: absolute;
+  translate: -50%;
+}
+.bar ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.bar li {
+  padding: 9px 0 11px;
+  border-top: 1px solid color-mix(in srgb, var(--dim) 22%, transparent);
+}
+.bar li p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.35;
+}
+.bar li p span,
+.bar small {
+  color: var(--dim);
+  font-size: 15px;
+}
+.bar .fe {
+  position: relative;
+  height: 14px;
+  margin: 6px 12px 4px;
+}
+.bar .fe i {
+  position: absolute;
+  inset-block: 2px;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--lib) 45%, var(--bg));
+}
+.bar .fe .fl {
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--lib) 45%, var(--bg)));
+}
+.bar .fe i.for {
+  background: color-mix(in srgb, var(--pro) 45%, var(--bg));
+}
+.bar .fe b {
+  position: absolute;
+  top: 0;
+  width: 14px;
+  height: 14px;
+  translate: -50%;
+  border-radius: 50%;
+  background: var(--lib);
+}
+.bar .fe b.for {
+  background: var(--pro);
+}
+@container (min-width: 700px) {
+  .bar {
+    --g: 210px;
+    --d: 190px;
+  }
+  .bar .ans {
+    margin: 0 calc(var(--d) + 12px) 4px calc(var(--g) + 12px);
+  }
+  .bar li {
+    display: grid;
+    grid-template-columns: var(--g) minmax(0, 1fr) var(--d);
+    align-items: center;
+    padding: 8px 0;
+  }
+  .bar li p span {
+    display: block;
+  }
+}
+
 /* Les mots du registre, acte après acte ; au milieu, la coupure du 17 juillet 1802 */
 .mts {
   margin: 20px 0 16px;
