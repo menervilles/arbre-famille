@@ -3966,7 +3966,7 @@
       {
         "nom": "Sidoine MENERVILLE",
         "sexe": "M",
-        "note": "libre en 1848, comme sa mère. Il portait le numéro 3351. Il perd trois fils en trois semaines à l’automne 1856 : Paul, puis les jumeaux Elisée et Jean Paul",
+        "note": "libre en 1848, comme sa mère. Il portait le numéro 3351. Il perd trois fils en trois semaines à l’automne 1856 : Paul, puis les jumeaux Elisée et Jean Paul. Comme Ambroise, il meurt propriétaire",
         "sources": [
           {
             "type": "acte",
@@ -3977,18 +3977,25 @@
             "type": "acte",
             "titre": "Acte de mariage n° 79, 23 septembre 1851, Les Abymes (Archives de la Guadeloupe)",
             "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_049/FRAD971_1E1_049_101_053_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 235, 17 novembre 1883, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_148/FRAD971_1E1_148_101_064_C.jpg"
           }
         ],
         "naissance": "vers 1818",
         "lieuNaissance": "Les Abymes",
-        "metier": "cultivateur",
+        "metier": "cultivateur, puis propriétaire",
         "mariages": [
           {
             "date": "23/09/1851",
             "lieu": "Les Abymes",
             "avec": "Févriette Aristide MOUËZA"
           }
-        ]
+        ],
+        "deces": "16/11/1883",
+        "lieuDeces": "Les Abymes"
       },
       {
         "nom": "Annézine MENERVILLE",
@@ -4072,9 +4079,29 @@
     "mere": "Françoise IGNAN",
     "recherche": {
       "complete": false,
-      "texte": "L’un d’eux est probablement le père ou la mère d’Annoncia. Naissances lues dans les tables des Abymes de 1879 à 1901. Les registres de 1882, 1883, 1885, 1891, 1893 et 1895 à 1897 ne sont pas en ligne : une fille née ces années-là peut manquer. L’année 1880, sans table, reste à lire, et la fin de 1881 est en partie illisible (taches)."
+      "texte": "L’un d’eux est probablement le père ou la mère d’Annoncia. Naissances lues dans les tables des Abymes de 1879 à 1901. Les registres de 1882, 1883, 1885, 1891, 1893 et 1895 à 1897 ne sont pas en ligne : une fille née ces années-là peut manquer. L’année 1880, sans table, a été lue acte par acte. La fin de 1881 est en partie illisible (taches)."
     },
     "enfants": [
+      {
+        "nom": "Gautier IGNAN",
+        "sexe": "M",
+        "naissance": "08/04/1874",
+        "lieuNaissance": "Les Abymes",
+        "deces": "07/11/1878",
+        "lieuDeces": "Les Abymes",
+        "demi": {
+          "par": "mere",
+          "avec": "un père non nommé"
+        },
+        "note": "mort à 4 ans, trois ans avant le mariage de sa mère",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 242, 8 novembre 1878, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_138/FRAD971_1E1_138_101_061_C.jpg"
+          }
+        ]
+      },
       {
         "nom": "Charles MENERVILLE",
         "sexe": "M",
@@ -16901,16 +16928,39 @@
     "mere": "Fanchon IGNAN",
     "recherche": {
       "complete": false,
-      "texte": "L’acte de mariage de 1854 nomme cinq enfants, et Emile naît l’année suivante. Tables des Abymes lues pour 1850, puis de 1852 à 1864. Les registres des esclaves d’avant 1848 et l’année 1851 restent à lire : d’autres enfants ont pu mourir jeunes."
+      "texte": "Registres des esclaves des Abymes lus de 1842 à 1848, puis tables des naissances de 1850 à 1865 et de 1867. L’année 1841 est en partie illisible et 1849 n’est pas en ligne. Des enfants nés avant 1841 ont pu exister."
     },
     "enfants": [
       {
+        "nom": "Oculi",
+        "sexe": "M",
+        "naissance": "25/08/1842",
+        "lieuNaissance": "Les Abymes",
+        "demi": {
+          "par": "mere",
+          "avec": "un père non nommé"
+        },
+        "note": "né esclave, sous le numéro 3719. L’acte ne nomme pas son père : c’est peut-être Jean. Il n’est pas avec la famille en 1848",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Registre des esclaves, Les Abymes, 1842 : naissance d’Oculi, acte n° 48 (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_002/FRAD971_1E35_002_101_026_C.jpg"
+          }
+        ]
+      },
+      {
         "nom": "Jeanne IGNAN",
         "sexe": "F",
-        "naissance": "vers 1845",
+        "naissance": "vers juillet 1844",
         "lieuNaissance": "Les Abymes",
-        "note": "née esclave, libre à 3 ans. Elle portait le numéro 4397",
+        "note": "née esclave, déclarée le 6 juillet 1844 par lettre de la veuve Terrasson. Libre en 1848. Elle portait le numéro 4397",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Registre des esclaves, Les Abymes, 1844 : naissance de Jeanne, acte n° 22 (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_004/FRAD971_1E35_004_101_011_C.jpg"
+          },
           {
             "type": "acte",
             "titre": "Même acte, page suivante (Archives de la Guadeloupe)",
@@ -16926,10 +16976,15 @@
       {
         "nom": "Marie Noël IGNAN",
         "sexe": "F",
-        "naissance": "vers 1846",
+        "naissance": "01/12/1845",
         "lieuNaissance": "Les Abymes",
         "note": "née esclave, libre à 2 ans. Elle portait le numéro 4398",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Registre des esclaves, Les Abymes, 1845 : naissance de Marie Noël, acte n° 85 (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_005/FRAD971_1E35_005_101_032_C.jpg"
+          },
           {
             "type": "acte",
             "titre": "Même acte, page suivante (Archives de la Guadeloupe)",
@@ -16945,11 +17000,16 @@
       {
         "nom": "Petit Jean IGNAN",
         "sexe": "M",
-        "naissance": "vers janvier 1848",
+        "naissance": "11/02/1848",
         "lieuNaissance": "Les Abymes",
         "metier": "cultivateur",
-        "note": "né esclave quelques mois avant l’abolition. Il déclare la mort de son père en 1873 et il est témoin au mariage de Françoise en 1881",
+        "note": "né esclave trois mois et demi avant l’abolition. Il déclare la mort de son père en 1873 et celle de sa mère en 1886. Il est témoin au mariage de Françoise en 1881",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Registre des esclaves, Les Abymes, 1848 : naissance de Petit Jean, acte n° 13 (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_008/FRAD971_1E35_008_101_008_C.jpg"
+          },
           {
             "type": "acte",
             "titre": "Même acte, page suivante (Archives de la Guadeloupe)",

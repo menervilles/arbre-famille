@@ -9819,7 +9819,6 @@
                               "sexe": "F",
                               "naissance": "vers 1796",
                               "lieuNaissance": "Sainte-Anne",
-                              "note": "encore vivante le 7 décembre 1864, à la mort de son mari",
                               "metier": "cultivatrice",
                               "hypothese": "lignée probable, à confirmer par l’acte de naissance d’Annoncia",
                               "mariages": [
@@ -9845,6 +9844,11 @@
                                   "type": "acte",
                                   "titre": "Mariage de Charles Brigit et Fanchon Bellon, 23 janvier 1856, Les Abymes (Archives de la Guadeloupe)",
                                   "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_069/FRAD971_1E1_069_101_005_C.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 40 de Fanchon Bellon, 8 mars 1870, Les Abymes (Archives de la Guadeloupe)",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_118/FRAD971_1E1_118_101_013_C.jpg"
                                 }
                               ],
                               "histoire": [
@@ -9872,8 +9876,28 @@
                                       "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_080/FRAD971_1E36_080_128_110_C.jpg"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Elle survit à sa fille et à son mari",
+                                  "texte": "Fanchon perd sa fille Christonne en 1861, puis son mari Charles en 1864. Elle meurt à 74 ans, le 7 mars 1870, à cinq heures de l’après-midi, dans la case n° 3 du hameau Dothémare, près du bourg des Abymes. Ce sont deux voisins qui vont déclarer sa mort. Son petit-fils François n’a pas encore 12 ans.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès, 1870",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_118/FRAD971_1E1_118_101_013_C.jpg"
+                                    },
+                                    {
+                                      "titre": "Décès de Christonne, 1861",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_090/FRAD971_1E1_090_101_007_C.jpg"
+                                    },
+                                    {
+                                      "titre": "Décès de Charles, 1864",
+                                      "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_098/FRAD971_1E1_098_101_063_C.jpg"
+                                    }
+                                  ]
                                 }
-                              ]
+                              ],
+                              "deces": "07/03/1870",
+                              "lieuDeces": "Les Abymes"
                             }
                           ]
                         }
@@ -9900,9 +9924,13 @@
                           ]
                         },
                         {
-                          "titre": "Vingt ans de naissances",
-                          "texte": "Entre 1879 et 1899, Françoise met au monde au moins sept enfants. Le premier, Charles, naît avant le mariage et porte d’abord son nom à elle, Ignan.",
+                          "titre": "Vingt-cinq ans de naissances",
+                          "texte": "Entre 1874 et 1899, Françoise met au monde au moins huit enfants. Le premier, Gautier, n’a pas de père nommé. Il meurt à 4 ans, le 7 novembre 1878, au hameau Boisneuf. Charles naît un an plus tard. Il porte d’abord son nom à elle, Ignan, jusqu’à son mariage avec François.",
                           "liens": [
+                            {
+                              "titre": "Décès de Gautier, 1878",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_138/FRAD971_1E1_138_101_061_C.jpg"
+                            },
                             {
                               "titre": "Valentine, 1884",
                               "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_149/FRAD971_1E1_149_101_014_C.jpg"
@@ -10051,7 +10079,6 @@
                           "sexe": "F",
                           "naissance": "vers 1817",
                           "lieuNaissance": "Afrique",
-                          "note": "encore vivante le 9 août 1881",
                           "metier": "cultivatrice",
                           "hypothese": "lignée probable, à confirmer par l’acte de naissance d’Annoncia",
                           "mariages": [
@@ -10081,12 +10108,37 @@
                               "type": "acte",
                               "titre": "Mariage de sa fille Françoise, 9 août 1881, Les Abymes (Archives de la Guadeloupe)",
                               "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_142/FRAD971_1E1_142_101_026_C.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Registre des esclaves, Les Abymes, 1842 : naissance d’Oculi, acte n° 48 (Archives de la Guadeloupe)",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_002/FRAD971_1E35_002_101_026_C.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Registre des esclaves, Les Abymes, 1844 : naissance de Jeanne, acte n° 22 (Archives de la Guadeloupe)",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_004/FRAD971_1E35_004_101_011_C.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Registre des esclaves, Les Abymes, 1845 : naissance de Marie Noël, acte n° 85 (Archives de la Guadeloupe)",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_005/FRAD971_1E35_005_101_032_C.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Registre des esclaves, Les Abymes, 1848 : naissance de Petit Jean, acte n° 13 (Archives de la Guadeloupe)",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_008/FRAD971_1E35_008_101_008_C.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 54 de Fanchon Ignan, 11 mars 1886, Les Abymes (Archives de la Guadeloupe)",
+                              "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_155/FRAD971_1E1_155_101_018_C.jpg"
                             }
                           ],
                           "histoire": [
                             {
                               "titre": "Née en Afrique, elle aussi",
-                              "texte": "En octobre 1848, Fanchon a environ 31 ans. Elle est « née en Afrique » et porte le numéro 3094. Elle vit sur l’habitation du citoyen Hourticq, alors que Jean est sur une autre habitation des Abymes. Ils ont déjà trois enfants. C’est la mairie qui leur donne, à tous les cinq, le même nom.",
+                              "texte": "En octobre 1848, Fanchon a environ 31 ans. Elle est « née en Afrique » et porte le numéro 3054. Elle vit sur l’habitation du citoyen Hourticq, alors que Jean est sur une autre habitation des Abymes. Ils ont déjà trois enfants. C’est la mairie qui leur donne, à tous les cinq, le même nom.",
                               "liens": [
                                 {
                                   "titre": "L’acte de 1848",
@@ -10099,9 +10151,41 @@
                               ]
                             },
                             {
+                              "titre": "Elle change de propriétaire avec sa fille",
+                              "texte": "En août 1842 et en juillet 1844, Fanchon appartient à la veuve Terrasson. En décembre 1845, elle est sur l’habitation Duroulin, chez un autre propriétaire, M. Hourticq. Sa fille Jeanne y est aussi inscrite. Elles ont donc changé de maître entre ces deux dates, par une vente ou un héritage : les actes ne le disent pas. C’est son numéro, le 3054, qui permet de la suivre.",
+                              "liens": [
+                                {
+                                  "titre": "Chez la veuve Terrasson, 1842",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_002/FRAD971_1E35_002_101_026_C.jpg"
+                                },
+                                {
+                                  "titre": "Naissance de Jeanne, 1844",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_004/FRAD971_1E35_004_101_011_C.jpg"
+                                },
+                                {
+                                  "titre": "Chez M. Hourticq, 1845",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_005/FRAD971_1E35_005_101_032_C.jpg"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Oculi, l’enfant qui manque",
+                              "texte": "Le 25 août 1842, Fanchon met au monde un garçon, Oculi. Il reçoit tout de suite un numéro, le 3719. En 1848, quand Jean et Fanchon reconnaissent leurs enfants, il n’est pas avec eux. Son acte de décès n’a pas été trouvé.",
+                              "liens": [
+                                {
+                                  "titre": "Naissance d’Oculi, 1842",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E35_002/FRAD971_1E35_002_101_026_C.jpg"
+                                },
+                                {
+                                  "titre": "Les enfants reconnus en 1848",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_002/FRAD971_1E36_002_101_031_C.jpg"
+                                }
+                              ]
+                            },
+                            {
                               "titre": "Déportée alors que la traite était interdite ?",
                               "piste": true,
-                              "texte": "Cinq actes, de 1848 à 1855, la font naître vers 1817 ou 1818. Or une ordonnance du roi interdit la traite des Noirs le 8 janvier 1817. Si cet âge est juste, Fanchon a été amenée en Guadeloupe par la traite clandestine, sans doute très jeune.",
+                              "texte": "Plusieurs actes, de 1842 à 1886, la font naître vers 1817 ou 1818. Or une ordonnance du roi interdit la traite des Noirs le 8 janvier 1817. Si cet âge est juste, Fanchon a été amenée en Guadeloupe par la traite clandestine, sans doute très jeune.",
                               "liens": [
                                 {
                                   "titre": "La traite clandestine, G. Lafleur (Société d’histoire de la Guadeloupe, 2018)",
@@ -10122,8 +10206,20 @@
                                   "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_142/FRAD971_1E1_142_101_026_C.jpg"
                                 }
                               ]
+                            },
+                            {
+                              "titre": "Son fils jusqu’au bout",
+                              "texte": "Fanchon meurt le 11 mars 1886, à une heure du matin, au hameau Leconte-Desravinières, dans la section des Hauteurs. Elle a 69 ans. Son fils Petit Jean est près d’elle et va déclarer sa mort le jour même. Presque quarante ans après l’abolition, l’acte rappelle encore qu’elle est « née en Afrique », de parents inconnus.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès, 1886",
+                                  "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_155/FRAD971_1E1_155_101_018_C.jpg"
+                                }
+                              ]
                             }
-                          ]
+                          ],
+                          "deces": "11/03/1886",
+                          "lieuDeces": "Les Abymes"
                         }
                       ]
                     }
