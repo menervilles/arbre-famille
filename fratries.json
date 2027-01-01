@@ -3155,7 +3155,9 @@
           }
         ]
       }
-    ]
+    ],
+    "pere": "Pierre PAGE",
+    "mere": "Renée DUFRESNE"
   },
   "fratrie-francois-leon-1815": {
     "enfants": [
@@ -8290,7 +8292,7 @@
     "mere": "Rose DEVANT",
     "recherche": {
       "complete": false,
-      "texte": "Tables des naissances de Savigny lues de 1893 à 1912. Le couple s’est marié à Anché en 1890 : les naissances de 1890 à 1894 restent à chercher là ou autour."
+      "texte": "Tables des naissances de Savigny lues de 1893 à 1912, et d’Anché de 1883 à 1902 : aucun autre enfant. Restent les naissances de 1890 à 1892 dans les communes voisines."
     },
     "enfants": [
       {
@@ -8745,7 +8747,7 @@
     "mere": "Jeanne DUPUY",
     "recherche": {
       "complete": false,
-      "texte": "Les tables de 1833 à 1852 sont lues, mais les actes des enfants Moreau restent à ouvrir pour vérifier les parents."
+      "texte": "Table des naissances de Savigny lue de 1833 à 1842, actes ouverts. Restent les actes Moreau de 1843 à 1852."
     },
     "enfants": [
       {
@@ -8754,9 +8756,14 @@
       {
         "nom": "Antoine Jacques MOREAU",
         "sexe": "M",
-        "naissance": "vers 1834",
+        "naissance": "04/12/1834",
         "note": "témoin à la naissance de sa nièce Marie Louise Boucher, en 1857",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 29, 05/12/1834, Savigny-en-Véron, vue 7 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/8gwnl56j49cf/a8fd28b9-8c9b-48ab-a3a0-f8c86562da70"
+          },
           {
             "type": "acte",
             "titre": "Naissance de Marie Louise Boucher, 1857 : il est témoin (AD37)",
@@ -8767,20 +8774,27 @@
             "titre": "Fiche Geneanet, arbre de Valerie M.",
             "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=moreau&p=antoine+jacques"
           }
-        ]
+        ],
+        "lieuNaissance": "Savigny"
       },
       {
         "nom": "Charles MOREAU",
         "sexe": "M",
-        "naissance": "vers 1838",
+        "naissance": "28/10/1837",
         "note": "témoin au remariage de sa sœur Jeanne, en 1865",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 19, 30/10/1837, Savigny-en-Véron, vue 41 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/8gwnl56j49cf/c0c0c334-b2da-4aa1-a58a-295f5f3391d5"
+          },
           {
             "type": "arbre",
             "titre": "Fiche Geneanet, arbre de Valerie M.",
             "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=moreau&p=antoine+jacques"
           }
-        ]
+        ],
+        "lieuNaissance": "Savigny"
       }
     ]
   },
@@ -9419,7 +9433,7 @@
     "mere": "Marie LÉON",
     "recherche": {
       "complete": false,
-      "texte": "Tables des naissances de Beaumont lues de 1863 à 1892. Restent à ouvrir : Henri Désiré (1879), et Marie, Louis et Honoré (entre 1883 et 1892), dont les parents ne sont pas vérifiés."
+      "texte": "Tables des naissances de Beaumont lues de 1863 à 1892. Les autres enfants Plouzeau ont une autre mère : Henri Désiré (1879), Marie Louise (1883), Louis Joseph (1885) et Honoré Léon (1888) sont ceux d’un autre Louis, marié à Victoire Taveau."
     },
     "enfants": [
       {
@@ -12254,6 +12268,447 @@
             "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1302/FRAD032_5E_1302_0133.jpg"
           }
         ]
+      }
+    ]
+  },
+  "francois-leon-marie-rouzier": {
+    "pere": "François LÉON",
+    "mere": "Marie ROUZIER",
+    "recherche": {
+      "complete": true,
+      "texte": "Tables des naissances de Huismes lues de 1833 à 1862, jusqu’aux 49 ans de la mère. Les autres enfants Léon ont d’autres parents."
+    },
+    "enfants": [
+      {
+        "voir": "marie-leon-1845"
+      },
+      {
+        "nom": "François LÉON",
+        "sexe": "M",
+        "naissance": "25/12/1840",
+        "lieuNaissance": "Huismes",
+        "note": "né à Condebault, à onze heures du soir, le jour de Noël",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 25 de François Léon, 26/12/1840, Huismes (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/x35mhnvjg6wq/1c414cdb-0747-4d47-a806-3fe2ac2f2ca1"
+          }
+        ]
+      }
+    ]
+  },
+  "simon-plouzeau-jeanne-rouzier": {
+    "pere": "Simon PLOUZEAU",
+    "mere": "Jeanne ROUZIER",
+    "recherche": {
+      "complete": false,
+      "texte": "Aucun frère ni sœur trouvé. Tables des naissances de Beaumont lues de 1833 à 1892 : les autres enfants Plouzeau ont d’autres parents, actes ouverts. La famille a pu vivre ailleurs un moment."
+    },
+    "enfants": [
+      {
+        "voir": "louis-simon-plouzeau-1844"
+      }
+    ]
+  },
+  "rene-leger-sourdais-marie-angelliaume": {
+    "pere": "René Léger SOURDAIS",
+    "mere": "Marie ANGELLIAUME",
+    "recherche": {
+      "complete": true,
+      "texte": "Tables des naissances de Cravant lues de 1843 à 1882, du mariage aux 49 ans de la mère. Les autres enfants Sourdais de ces années ont d’autres parents : actes ouverts."
+    },
+    "enfants": [
+      {
+        "voir": "auguste-sourdais-1860"
+      },
+      {
+        "nom": "René Louis SOURDAIS",
+        "sexe": "M",
+        "naissance": "17/08/1852",
+        "lieuNaissance": "Cravant",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 13, 17/08/1852, Cravant-les-Côteaux, vue 98 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/qbvj0t9l5fn1/7da331f5-7781-45d7-8cdf-c9d4daef1d9f"
+          }
+        ]
+      },
+      {
+        "nom": "Désiré SOURDAIS",
+        "sexe": "M",
+        "naissance": "08/11/1854",
+        "lieuNaissance": "Cravant",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 11, 08/11/1854, Cravant-les-Côteaux, vue 110 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/qbvj0t9l5fn1/74eeae8d-4d8b-45ed-bbe0-0e75a9f74dd9"
+          }
+        ]
+      },
+      {
+        "nom": "Léon SOURDAIS",
+        "sexe": "M",
+        "naissance": "19/04/1858",
+        "lieuNaissance": "Cravant",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 6, 19/04/1858, Cravant-les-Côteaux, vue 133 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/qbvj0t9l5fn1/bb78e1f5-c3d0-48e1-87d8-d9756f866355"
+          }
+        ]
+      },
+      {
+        "nom": "Jean SOURDAIS",
+        "sexe": "M",
+        "naissance": "26/03/1863",
+        "lieuNaissance": "Cravant",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 3, 27/03/1863, Cravant-les-Côteaux, vue 161 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/qbvj0t9l5fn1/2846ce35-fa57-4c9c-8a0e-289c109ac38b"
+          }
+        ]
+      },
+      {
+        "nom": "Marie SOURDAIS",
+        "sexe": "F",
+        "naissance": "16/09/1867",
+        "lieuNaissance": "Cravant",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 20, 17/09/1867, Cravant-les-Côteaux, vue 190 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/qbvj0t9l5fn1/6cafc446-28b7-4eaa-946a-e31bc91b7193"
+          }
+        ]
+      },
+      {
+        "nom": "Joséphine SOURDAIS",
+        "sexe": "F",
+        "naissance": "20/06/1870",
+        "lieuNaissance": "Cravant",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 5, 20/06/1870, Cravant-les-Côteaux, vue 206 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/qbvj0t9l5fn1/80728a51-51c1-4f70-b644-e93735119104"
+          }
+        ]
+      },
+      {
+        "nom": "Françoise SOURDAIS",
+        "sexe": "F",
+        "naissance": "23/02/1875",
+        "lieuNaissance": "Cravant",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 2, 23/02/1875, Cravant-les-Côteaux, vue 235 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/qbvj0t9l5fn1/9b15a74b-13b1-43a8-8888-ce9c07a771ba"
+          }
+        ]
+      }
+    ]
+  },
+  "rene-devant-francoise-boiry": {
+    "pere": "René DEVANT",
+    "mere": "Françoise BOIRY",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables des naissances de Braye-sous-Faye lues de 1853 à 1882. Le mariage des parents n’est pas trouvé : des enfants plus âgés ont pu naître ailleurs."
+    },
+    "enfants": [
+      {
+        "voir": "rose-devant-1865"
+      },
+      {
+        "nom": "Marie DEVANT",
+        "sexe": "F",
+        "naissance": "18/05/1863",
+        "lieuNaissance": "Braye-sous-Faye",
+        "note": "née à la Mer Rouge, comme sa sœur",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 5 de Marie Devant, 19/05/1863, Braye-sous-Faye, vue 101 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/ckql7gwzm032/46ab5552-c4bd-4d6b-8beb-34f787cda40a"
+          }
+        ]
+      }
+    ]
+  },
+  "desire-martin-henriette-bougars": {
+    "pere": "Désiré MARTIN",
+    "mere": "Henriette BOUGARS",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables des naissances de Vallères lues de 1893 à 1922. Le mariage des parents n’est pas dans ces tables."
+    },
+    "enfants": [
+      {
+        "voir": "desiree-martin-1905"
+      },
+      {
+        "nom": "Emile Alphonse BOUGARS",
+        "sexe": "M",
+        "naissance": "21/07/1908",
+        "lieuNaissance": "Vallères",
+        "deces": "19/12/1985",
+        "lieuDeces": "Beaumont",
+        "note": "son acte de naissance nomme sa mère, mais pas son père",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 7 d’Emile Alphonse, 21/07/1908, Vallères, avec son décès en marge, vue 16 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/tw3b279qrnzd/9cf76b5f-d0ff-4990-a521-c96b1cdf5e5f"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-page-louise-babouard": {
+    "pere": "Jean PAGE",
+    "mere": "Louise BABOUARD",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables des naissances de Savigny lues du mariage de 1813 à 1842. Les autres enfants Page d’avant 1832 ont d’autres parents. Restent à ouvrir : Henri et François, nés en 1835."
+    },
+    "enfants": [
+      {
+        "voir": "francois-page-1829"
+      },
+      {
+        "nom": "Jean PAGE",
+        "sexe": "M",
+        "naissance": "23/11/1813",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance, 23/11/1813, Savigny-en-Véron, vue 302 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/9dcfb36f-98fd-427d-bce7-69bbb419b927"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre PAGE",
+        "sexe": "M",
+        "naissance": "03/10/1814",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance, 04/10/1814, Savigny-en-Véron, vue 17 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/063ed7b8-65c7-438c-82ec-ef06e18e5bdc"
+          }
+        ]
+      },
+      {
+        "nom": "Louise PAGE",
+        "sexe": "F",
+        "naissance": "31/08/1816",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance, 01/09/1816, Savigny-en-Véron, vue 76 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/b6a95915-2436-46fd-a114-2d6f67d27921"
+          }
+        ]
+      },
+      {
+        "nom": "Marie PAGE",
+        "sexe": "F",
+        "naissance": "17/04/1818",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance, 17/04/1818, Savigny-en-Véron, vue 115 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/0d1c6cec-143a-4948-aca3-6402a151ff92"
+          }
+        ]
+      },
+      {
+        "nom": "Jean PAGE",
+        "sexe": "M",
+        "naissance": "03/02/1820",
+        "lieuNaissance": "Savigny",
+        "note": "deuxième garçon appelé Jean",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance, 04/02/1820, Savigny-en-Véron, vue 167 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/e1c901cb-d872-44ec-964a-6aff4f1087e4"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre PAGE",
+        "sexe": "M",
+        "naissance": "22/12/1821",
+        "lieuNaissance": "Savigny",
+        "note": "deuxième garçon appelé Pierre",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance, 22/12/1821, Savigny-en-Véron, vue 233 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/3f483d35-ee72-49b6-aba5-c5b7ec536f66"
+          }
+        ]
+      },
+      {
+        "nom": "Marie PAGE",
+        "sexe": "F",
+        "naissance": "25/09/1826",
+        "lieuNaissance": "Savigny",
+        "note": "deuxième fille appelée Marie",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance, 25/09/1826, Savigny-en-Véron, vue 117 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/77cd4b4a-bcd6-419f-a5cd-c87681a9f150"
+          }
+        ]
+      }
+    ]
+  },
+  "michel-babouard-jeanne-galle": {
+    "pere": "Michel BABOUARD",
+    "mere": "Jeanne GALLÉ",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables des naissances de Savigny lues du mariage de 1816 à 1842. Reste à ouvrir : Louise Babouard, née en juin 1830."
+    },
+    "enfants": [
+      {
+        "voir": "marie-babouard-1827"
+      },
+      {
+        "nom": "Jeanne BABOUARD",
+        "sexe": "F",
+        "naissance": "14/03/1818",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance, 14/03/1818, Savigny-en-Véron, vue 113 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/f28499a6-9aee-40a0-bfd9-03d3c134acd9"
+          }
+        ]
+      },
+      {
+        "nom": "Michel BABOUARD",
+        "sexe": "M",
+        "naissance": "01/09/1820",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance, 01/09/1820, Savigny-en-Véron, vue 190 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/bd150d61-b030-4396-ad12-4976f1bf7524"
+          }
+        ]
+      },
+      {
+        "nom": "Jean BABOUARD",
+        "sexe": "M",
+        "naissance": "19/02/1823",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance, 19/02/1823, Savigny-en-Véron, vue 8 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/146ef342-8341-49c0-be1d-1df8652f3a50"
+          }
+        ]
+      },
+      {
+        "nom": "François BABOUARD",
+        "sexe": "M",
+        "naissance": "22/12/1825",
+        "lieuNaissance": "Savigny",
+        "deces": "26/12/1825",
+        "lieuDeces": "Savigny",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Actes de naissance n° 76 et de décès n° 77, 23 et 27/12/1825, Savigny-en-Véron, vue 90 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/e37536c9-56ad-44c9-83b4-b692172a45a3"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-mureau-anne-emilie-blandin": {
+    "pere": "Jean MUREAU",
+    "mere": "Anne Emilie BLANDIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Table des naissances de Savigny lue de 1833 à 1842. Les actes Mureau de 1843 à 1852 restent à ouvrir : ils sont très nombreux."
+    },
+    "enfants": [
+      {
+        "voir": "anne-emilie-mureau-1833"
+      },
+      {
+        "nom": "Pierre Jean MUREAU",
+        "sexe": "M",
+        "naissance": "25/06/1838",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 14 de Pierre Jean Mureau, 25/06/1838, Savigny-en-Véron, vue 49 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/8gwnl56j49cf/92b25d12-df05-48b9-8f37-d27bae6b97c7"
+          }
+        ]
+      },
+      {
+        "nom": "Louise MUREAU",
+        "sexe": "F",
+        "naissance": "14/03/1841",
+        "lieuNaissance": "Savigny",
+        "note": "jumelle de Marie",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 12 de Louise Mureau, 15/03/1841, Savigny-en-Véron, vue 82 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/8gwnl56j49cf/8639ac8f-11d6-4c83-af01-d19125b864b6"
+          }
+        ]
+      },
+      {
+        "nom": "Marie MUREAU",
+        "sexe": "F",
+        "naissance": "14/03/1841",
+        "lieuNaissance": "Savigny",
+        "note": "jumelle de Louise",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 13 de Marie Mureau, 15/03/1841, Savigny-en-Véron, vue 83 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/8gwnl56j49cf/e8f5c508-7f0e-41f4-ba0c-16d55f79471c"
+          }
+        ]
+      }
+    ]
+  },
+  "louis-taveau-anne-emilie-mureau": {
+    "pere": "Louis TAVEAU",
+    "mere": "Anne Emilie MUREAU",
+    "recherche": {
+      "complete": true,
+      "texte": "Aucun frère ni sœur. Tables des naissances de Savigny lues de 1853 à 1882, du mariage de 1854 aux 49 ans de la mère."
+    },
+    "enfants": [
+      {
+        "voir": "louis-taveau-1855"
       }
     ]
   }

@@ -13,7 +13,7 @@ for(const t of document.querySelectorAll('#fan [data-t]')){const id=t.dataset.t,
  if(n&&t.textContent){r.nommes++;if(/\d{4}/.test(t.textContent)){r.annees++;if(/ [A-Z]\.(,|$)/.test(nom))r.vivants.push(nom)}if(/\./.test(t.textContent)&&!/ [A-Z]\.(,|$)/.test(nom))r.coupe.push(t.textContent);if(fs<(t.textContent=='?'||id==0||p.classList.contains('on')||p.closest('.par')||/^(Christian|Suzette|Bernard|Monique)/.test(nom)?6.9:8.95))r.petit.push([t.textContent,fs]);
   const M=t.getScreenCTM();for(let i=0;i<n;i++){let a,z,ro;try{a=t.getStartPositionOfChar(i);z=t.getEndPositionOfChar(i);ro=t.getRotationOfChar(i)*Math.PI/180}catch{continue}const h=+t.getAttribute('font-size')*.62;for(const q of[a,z])for(const hh of[0,h]){const s=new DOMPoint(q.x+Math.sin(ro)*hh,q.y-Math.cos(ro)*hh).matrixTransform(M);pts.push([s.x,s.y])}}
   const o=pts.filter(q=>!dans(...q)).length;if(o>0)r.debord.push([t.textContent,o])}
- else if(id!=0&&(p.closest('.par')||p.classList.contains('on')))r.vides.push(nom);
+ else if(id!=0&&(p.closest('.par')||p.classList.contains('on'))&&(b.left+b.right)/2>S.left&&(b.left+b.right)/2<S.right)r.vides.push(nom);
  const e=document.querySelector(`#fan [data-e="${id}"]`);if(e&&getComputedStyle(e).display!='none'){const q=e.getBoundingClientRect(),cx=q.left+q.width/2,cy=q.top+q.height/2,R=q.width/2;r.gros=Math.max(r.gros,+q.width.toFixed(1));
   for(let i=0;i<8;i++)if(!dans(cx+R*.9*Math.cos(i*Math.PI/4),cy+R*.9*Math.sin(i*Math.PI/4))){r.etoile.push(['hors case',nom]);break}
   if(pts.some(u=>Math.hypot(u[0]-cx,u[1]-cy)<R*1.05))r.etoile.push(['touche le nom',nom])}}

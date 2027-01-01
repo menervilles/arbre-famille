@@ -23,12 +23,11 @@ Images sans compte : `https://viewer-recherche.archives82.fr/show/full/002_etat_
 
 Tables décennales : 1833-42 `7gn1x0brkmch`, 1843-52 `97w8l0s6f1hb`, 1853-62 `712435shfdpg`, 1863-72 `9pmtq3k04bwl`, 1873-82 `kc9qj2fd7nbs`, 1883-92 `wmb0c4lq3th1`. Naissances : 1829-42 `kbcs4dg2rxjv`, 1843-52 `qnp456xfwz7h`, 1853-62 `h7d02zwqslbg`, 1863-99 `jwnprv6b14s7`.
 
-- Plouzeau × Léon : Louis (1868) et Marie Louise (1873). À ouvrir : Henri Désiré, 11/05/1879 ; Marie, Louis et Honoré, entre 1883 et 1892. Écartés : Emile François 1868, Henri 1874, Victoire Joséphine 1877.
-- Plouzeau × Rouzier : la table confirme « Simon », né le 04/01/1844. À ouvrir : Renée ou René François, juin 1847 ; Marie, juillet 1857 ; Louise, avril 1860 ; et ceux de 1839 à 1841.
+- Plouzeau × Léon : Louis (1868) et Marie Louise (1873). Écartés, enfants d’un autre Louis Plouzeau et de Victoire Taveau : Henri Désiré 1879, Marie Louise 1883, Louis Joseph 1885, Honoré Léon 1888. Plouzeau × Rouzier : Simon (1844) seul.
 
 ## Huismes (Indre-et-Loire)
 
-Tables : 1833-42 `6qwl0s2z5ch9`, 1843-52 `5f7bj2n80ld6`, 1853-62 `b1qnwltm249k`. Naissances 1834-64 `x35mhnvjg6wq`. Rien de lu.
+Tables : 1833-42 `6qwl0s2z5ch9`, 1843-52 `5f7bj2n80ld6`, 1853-62 `b1qnwltm249k`. Naissances 1834-64 `x35mhnvjg6wq`. Léon × Rouzier : François (25/12/1840) et Marie (26/07/1845), rien d’autre. Reste : leur mariage, et les parents de François Léon et de Marie Rouzier (avant 1833).
 
 ## Verdun-sur-Garonne, Savenès, Aucamville, Montbartier, Campsas (Tarn-et-Garonne)
 
@@ -57,6 +56,6 @@ Reste : Marie Grateloup (19/10/1811, naissances de 1811 reliées par erreur avec
 ## Rien de commencé
 
 - Tarn : Marc × Alby, Marc × Combes, Alby × Brenac, Combes × Vareilles, Marc × Cavaillès, Brenac × Huc.
-- Indre-et-Loire : Avoine, Cravant, Braye-sous-Faye, Vallères.
+- Indre-et-Loire : Avoine.
 
 Geneanet n'a aucun arbre repéré pour Bessens ni Pergain-Taillac. Sa recherche par nom du conjoint est payante.

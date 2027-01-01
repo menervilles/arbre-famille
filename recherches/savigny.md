@@ -11,6 +11,18 @@ Registres gratuits, sans compte : archives.touraine.fr (AD37). Adresse d'une pag
 
 **Pièges.** La table des naissances de 1883-1892 a oublié la lettre T (Auguste Taveau, 1885, n'y est pas). Les années se lisent mal dans les tables (signe « idem ») : ouvrir l'acte. Beaucoup d'homonymes : vérifier toujours les deux parents.
 
+- **Registres mêlés (naissances, mariages, décès)** : 1793-an II `1pnchbfx8r57`, an III-an IX `r4bgsk8v9723`, an X-1806 `02vxtb4fqk1z`, 1807-1813 `3jd60m9fbwk2`, 1814-1822 `cxhm4ksfqtp0`.
+
+« Babouard » s’écrit aussi Babouan, Babois, Babouw.
+
+## Autres communes (faites le 01/01/2027)
+
+- **Cravant-les-Côteaux** : tables 1843-52 `l8xw2cmf5jn7`, 1853-62 `z0gb5cdsxtkp`, 1863-72 `xtqfdz47vc8l`, 1873-82 `r47x9np86vd3` ; naissances 1837-1889 `qbvj0t9l5fn1` ; mariages 1837-1890 `r28lhx54qtg6`. Autres couples Sourdais : René × Duchesne, Jean × Gasnier, Pierre Désiré × Juette, Simon × Gasnier, René × Bouchet.
+- **Braye-sous-Faye** : tables 1853-62 `n6zh93q2xkj0`, 1863-72 `0kmjc3h8rbqt`, 1873-82 `910h2pcdkzxg` ; naissances 1837-1905 `ckql7gwzm032` ; mariages 1837-1905 `tl1f3m47r6kn`. Le René Devant remarié le 12/06/1861, 62 ans, né à La Chapelle-sur-Loire, est un autre.
+- **Vallères** : tables 1893-1902 `ft7q4bk6rnpg`, 1903-12 `lbmph9ns0jqx`, 1913-22 `stbgxn0lvwr9` ; naissances 1885-1905 `31zdx2w9fmr0`, 1906-22 `tw3b279qrnzd` ; mariages 1906-22 `j436d2vzcftg`. Chercher au nom de Bougars, Bongars ou Bongart.
+- **Anché** : tables 1883-92 `q2wt6l0mgvdp`, 1893-1902 `fp50mgwdrkqx`.
+- Trouver un registre : `/search/results?q=COMMUNE&facet_titleProper=Registres d'état civil numérisés`, avec `&page=2`. Aller lentement.
+
 ## Arbres qui servent de guide
 
 - `mexmain` (Dominique Mexmain, Geneanet) : cote et numéro de chaque acte, témoins, notes. Très sûr sur ce qui a été vérifié. Il remonte au 18e siècle pour Mesmin, Plouzeau, Dupuy et Fouquet : **une ou deux générations à ajouter à l'arbre**, après lecture des actes de mariage de 1841 et 1850.
@@ -25,12 +37,14 @@ Actes ouverts et écartés (autres parents) : Anne Page 1858, Louis François Pa
 
 ## Reste à faire
 
-- Enfants Moreau × Dupuy (1832-1852), Mureau × Blandin, Babouard × Gallé, Page × Babouan : ouvrir les actes. Candidats Moreau : Antoine Jacques, décembre 1834 ; Charles, 30/10/1837 ; Eugène, 1838.
+- Enfants Mureau × Blandin et Moreau × Dupuy de 1843 à 1852 : table `6z5d92wqvhnm` vues 7-8, beaucoup de Mureau, actes à ouvrir.
+- Page × Babouard : Henri (03/1835) et François (06/1835), parents à vérifier. Babouard × Gallé : Louise (06/1830).
+- Michel Babouard, père de Louise (mère Duchesne) et de Michel (mère Buisson) : prouver que c’est le même, par son remariage (1794-1795, registres an II à an III).
 - Tables de 1913 à 1922 pour Page et Plouzeau ; actes de 1883 à 1892 pour Taveau.
-- Sourdais × Devant : naissances de 1890 à 1894 (Anché, Champigny).
+- Sourdais × Devant : rien à Anché de 1883 à 1902. Restent 1890-1892 à Champigny et autour.
 - Auguste Léon Sourdais : la marge de l'acte de naissance de Berthe Bourguignon (16/03/1895) la dit mariée à Savigny « le 28 avril 1894 » avec « Sourdais Léon Auguste ». L'année est impossible, et ce mariage n'est ni dans la table de 1913-1922, ni parmi les actes n° 1, 2, 3, 5, 7 et 9 de 1924. À chercher après 1924. Rien ne prouve encore que ce soit lui.
 - Registres matricules : Emile Plouzeau (classe 1915), Auguste Léon Sourdais (classe 1918).
-- Beaumont (Plouzeau × Léon, Plouzeau × Rouzier), Huismes (Léon × Rouzier), Avoine (Boucher × Mureau), Cravant (Sourdais × Angelliaume), Braye-sous-Faye (Devant × Boiry), Vallères (Martin × Bougars).
+- Avoine : Boucher × Mureau, et les frères et sœurs de Jean Mureau (1810).
 
 ## Presse et études
 
