@@ -10,13 +10,13 @@ const LOINTAIN = {
 /** Rangs de vigne, qui partent tous du même point. */
 const vignes = () =>
   Array.from({ length: 34 }, (_, i) => {
-    const x = 600 + (i - 16.5) * 20;
-    return `<path d="M${x} 42L${600 + (i - 16.5) * 88} 110" stroke="var(--mid)" stroke-width="4" opacity=".55"/>`;
+    const x = 600 + (i - 16.5) * 42;
+    return `<path d="M${x} 80L${600 + (i - 16.5) * 88} 110" stroke="var(--mid)" stroke-width="4" opacity=".55"/>`;
   }).join('');
 /** Rive, au premier plan. @type {Record<string, () => string>} */
 const RIVE = {
   line: () =>
-    '<path fill="var(--mid)" d="M0 0H1200V110H0Z"/><path fill="var(--water,#8ec6cf)" d="M0 10C260 2 420 14 640 9S1000 2 1200 9V60H0Z"/><path class="swell" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round" d="M90 22H190M250 34H330M470 20H540M620 36H740M820 22H890M960 34H1080M1110 20H1160"/><path fill="var(--ground)" d="M0 48C300 30 700 58 1200 40V110H0Z"/>' +
+    '<path fill="var(--mid)" d="M0 0H1200V110H0Z"/><path fill="var(--water,#8ec6cf)" d="M0 10C260 2 420 14 640 9S1000 2 1200 9V96H0Z"/><path class="swell" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round" d="M90 30H190M250 58H330M470 24H540M620 64H740M820 34H890M960 60H1080M1110 26H1160M30 70H110M400 46H460M780 72H850"/><path fill="var(--ground)" d="M0 84C300 76 700 88 1200 79V110H0Z"/>' +
     vignes(),
   stephane: () =>
     '<path fill="var(--mid)" d="M0 0H1200V110H0Z"/><path fill="var(--far)" opacity=".7" d="M470 8H730L715 14H490ZM500 24H700L680 31H525ZM540 42H665L650 48H555Z"/><path class="swell" fill="var(--ground)" d="M-120 62C-80 46 -40 46 0 62V110H-120ZM1200 62C1240 46 1290 46 1320 62V110H1200ZM0 62C100 46 200 46 300 62S500 78 600 62 800 46 900 62 1100 78 1200 62V110H0Z"/>',

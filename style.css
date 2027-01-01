@@ -169,7 +169,11 @@
 [data-fam='line'] .boat {
   width: clamp(44px, 4.6vw, 66px);
   top: auto;
-  bottom: 46%;
+  bottom: 37%;
+}
+/* La Loire est assez large pour la barque, sous le nom des générations */
+[data-fam='line'] #near {
+  height: clamp(64px, 7.8vw, 110px);
 }
 .swell {
   animation: swell 7s ease-in-out infinite alternate;
