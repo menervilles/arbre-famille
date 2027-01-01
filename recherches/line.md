@@ -55,7 +55,10 @@ Reste : Marie Grateloup (19/10/1811, naissances de 1811 reliées par erreur avec
 
 ## Rien de commencé
 
-- Tarn : Marc × Alby, Marc × Combes, Alby × Brenac, Combes × Vareilles, Marc × Cavaillès, Brenac × Huc.
+- **Tarn, méthode prête, aucune famille relevée.** Marc × Alby, Marc × Combes, Alby × Brenac, Combes × Vareilles, Marc × Cavaillès, Brenac × Huc, Alby × Alby.
+  - Registres sans compte sur `https://recherche-archives.tarn.fr/`. Inventaire d'une commune : `/document/FRAD081_Ec_Castres` (vérifier le nom pour Roquecourbe, Viane et Montredon). Chaque registre a une page `/archives/show/FRAD081_Ec_Castres_de-NUMERO`, qui donne sa série (`/viewer/series/…`) ; la page de la série liste les images `/viewer/show/full/…jpg`.
+  - Tables des naissances de Castres, `de-` suivi de : 3514 (1813-22, A à C), 3520 (1823-32, A à C), 3535 (1843-52, A à C), 3546 (1853-62, A à C), 3547 et 3548 (1853-62, C à Z), 3554 (1863-72, A à F), 3555 (1863-72, F à R), 3562 (1873-82, F à Z), 3568 (1883-92, G à M), 3581 (1893-1902, G à M), 3602 (1903-12).
+  - Dans une table, chaque année reprend l'alphabet du début. Lettre A, 1853-1862 : images 1 à 20 de `de-3546`, plusieurs Alby par an. Reste à relever leurs dates et à ouvrir les actes : Castres a des centaines de naissances par an, et beaucoup d'Alby et de Marc.
 - Indre-et-Loire : Avoine.
 
 Geneanet n'a aucun arbre repéré pour Bessens ni Pergain-Taillac. Sa recherche par nom du conjoint est payante.
