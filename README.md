@@ -2,7 +2,9 @@
 
 Site statique : https://menervilles.github.io/arbre-famille/
 
-- `index.html` : la page (HTML, CSS, JavaScript, SVG), sans dépendance
+- `index.html` : la structure de la page, sans dépendance
+- `style.css` : toute la mise en forme
+- `js/` : le code, en modules JavaScript natifs (voir « Le code »)
 - `famille.json` : les données, **le seul fichier à modifier** pour compléter l'arbre
 - `arbre.json` : les mêmes données sans les histoires ni les sources, pour un affichage plus rapide. Fabriqué par `node alleger.mjs`, à relancer après chaque changement de `famille.json`. En cas d'oubli, la page utilise `famille.json`
 - `roboto-flex.woff2` : la police Roboto Flex (licence SIL OFL, voir `LICENCE-police.txt`)
@@ -41,6 +43,30 @@ Chaque personne contient ses `parents`, le père puis la mère. Seul `nom` est o
 | `masque: true` | N'affiche que le nom. À mettre pour **toute personne vivante** |
 | `inconnu: true` | Case en pointillés « ? », ajoutée à « Ce qu'il reste à trouver » |
 | `hypothese` | `true`, ou un texte : case en pointillés, marquée comme à confirmer |
+
+## Le code
+
+Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie, ni étape de build. `js/main.js` est le point d'entrée.
+
+| Module | Rôle |
+|---|---|
+| `main.js` | Démarrage : charge l'arbre, l'affiche, puis ajoute les histoires |
+| `etat.js` | Ce qui est affiché en ce moment : famille, vue, personne choisie |
+| `donnees.js`, `preuve.js` | Lecture des JSON, niveau de preuve |
+| `personnes.js`, `couleurs.js`, `composants.js`, `dom.js`, `gestes.js` | Outils communs aux vues |
+| `navigation.js` | Passer d'une famille, d'une vue ou d'une personne à l'autre |
+| `eventail.js`, `eventail-repere.js`, `eventail-textes.js`, `remonter-temps.js`, `decor.js` | Vue éventail |
+| `arbre.js`, `liste.js` | Vues arbre et liste |
+| `carte.js`, `carte-donnees.js`, `carte-dessin.js`, `carte-liste.js` | Vue carte |
+| `fiche.js`, `panneau.js` | Fiche d'une personne, et panneau qui la porte |
+| `recherche.js`, `aide.js`, `theme.js` | Recherche, aide, thème clair ou sombre |
+
+Les types sont décrits en commentaires (JSDoc). Facultatif, avec Node :
+
+```
+npm run verifier
+npm run formater
+```
 
 ## La carte
 

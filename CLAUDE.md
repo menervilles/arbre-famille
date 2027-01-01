@@ -2,7 +2,7 @@
 
 Arbres généalogiques de Stéphane (Menerville, Saint-Auret, Guadeloupe) et de Line (Castera).
 Site : https://menervilles.github.io/arbre-famille/ (GitHub Pages, branche `main`).
-Le format des données est décrit dans `README.md`.
+Le format des données et le rôle de chaque module sont décrits dans `README.md`.
 
 ## Règles
 
@@ -20,12 +20,15 @@ Le format des données est décrit dans `README.md`.
 1. `git pull`
 2. Modifier `famille.json` (indentation de 2, UTF-8, retour à la ligne final). En Python : `json.dumps(d, ensure_ascii=False, indent=2) + '\n'`.
 3. `node alleger.mjs`, qui refait `arbre.json`. Nouveau lieu : compléter `lieux.json`.
-4. `python3 tests/tout.py` : tout doit être « ok ». Un seul contrôle : `python3 tests/tout.py donnees` (rapide, sans navigateur). Il faut `playwright` pour Python et Chrome (variable `CHROME` s'il n'est pas trouvé).
+4. `python3 tests/tout.py` : tout doit être « ok ». Code modifié : `npm run verifier` (types) et `npm run formater`. Un seul contrôle : `python3 tests/tout.py donnees` (rapide, sans navigateur). Il faut `playwright` pour Python et Chrome (variable `CHROME` s'il n'est pas trouvé).
 5. Commit, push sur `main`, puis attendre la fin du déploiement dans les Actions GitHub.
 
 Pièges connus :
-- La fonction `preuve` existe dans `index.html` **et** dans `alleger.mjs` : changer les deux ensemble.
-- La liste des lieux (`#cl`) change de place entre la carte et le panneau de droite : `panneau()` doit passer avant toute mesure de la carte.
+- `js/preuve.js` sert à la page **et** à `alleger.mjs` (Node) : ne jamais y toucher au document.
+- Nouveau module dans `js/` : l'ajouter aux `modulepreload` d'`index.html` (contrôlé par `tests/donnees.py`).
+- Un module ne fait rien à l'import : il exporte une fonction `initialiser…`, appelée par `js/main.js` une fois l'arbre chargé.
+- GitHub Pages garde les fichiers 10 minutes en cache : après une publication, recharger sans cache avant de conclure à un bug.
+- La liste des lieux (`#cl`) change de place entre la carte et le panneau de droite : `actualiserPanneau()` doit passer avant toute mesure de la carte.
 
 ## État des recherches
 
@@ -58,6 +61,5 @@ Il veut être prévenu pour passer sur un modèle plus puissant quand un acte re
 
 ## Prochaines étapes
 
-1. Découper `index.html` en petits fichiers (`style.css`, `js/donnees.js`, `eventail.js`, `arbre.js`, `carte.js`, `liste.js`, `fiche.js`), sans librairie ni build, à l'identique pour le visiteur.
-2. Frères et sœurs : dans la fiche, sous les parents, du plus âgé au plus jeune, avec l'ancêtre à sa place. Demi-frères et demi-sœurs à part. Un frère qui est aussi un ancêtre renvoie à sa fiche. Dans l'arbre, seulement une pastille « +4 ». Pas dans l'éventail. Rien pour les générations où il y a des vivants. Commencer par ceux déjà cités dans les histoires, puis les Saint-Auret.
-3. Actes de la liste ci-dessus.
+1. Frères et sœurs : dans la fiche, sous les parents, du plus âgé au plus jeune, avec l'ancêtre à sa place. Demi-frères et demi-sœurs à part. Un frère qui est aussi un ancêtre renvoie à sa fiche. Dans l'arbre, seulement une pastille « +4 ». Pas dans l'éventail. Rien pour les générations où il y a des vivants. Commencer par ceux déjà cités dans les histoires, puis les Saint-Auret.
+2. Actes de la liste ci-dessus.

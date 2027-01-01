@@ -1,4 +1,4 @@
-"""Données : vie privée, sources, liens internes, arbre.json à jour. Sans navigateur."""
+"""Données : vie privée, sources, liens internes, arbre.json à jour, modules préchargés. Sans navigateur."""
 import json, re, subprocess
 from commun import RACINE, Bilan
 
@@ -47,5 +47,8 @@ avant = (RACINE / 'arbre.json').read_bytes()
 subprocess.run(['node', 'alleger.mjs'], cwd=RACINE, check=True)
 apres = (RACINE / 'arbre.json').read_bytes()
 (RACINE / 'arbre.json').write_bytes(avant)
+modules = {f'js/{p.name}' for p in (RACINE / 'js').glob('*.js')}
+cites = set(re.findall(r'(?:modulepreload" href|type="module" src)="([^"]+)"', (RACINE / 'index.html').read_text()))
+b(modules == cites, 'index.html : tous les modules de js/, et eux seuls', modules ^ cites)
 b(avant == apres, 'arbre.json à jour', 'lancer « node alleger.mjs »')
 b.fin()

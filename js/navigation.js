@@ -1,0 +1,277 @@
+// Passer d'une famille, d'une vue ou d'une personne à l'autre, et garder l'adresse de la page à jour.
+// Adresses : #line, #stephane, puis -arbre, -carte ou -liste. Sans suite, c'est l'éventail.
+import {
+  LARGEUR_COLONNES,
+  basculer,
+  dessinerArbre,
+  replierAuDepart,
+  toutBasculer,
+} from './arbre.js';
+import { afficherCarte, changerLieux, oublierCadrage } from './carte.js';
+import { dessinerDecor } from './decor.js';
+import { $, avecTransition, cocher, defilementDoux, grandEcran, pageFixe } from './dom.js';
+import { notes, personnesAffichees, profondeur, racine, racines } from './donnees.js';
+import { etat } from './etat.js';
+import { afficherLegende, basDeLaCase, dessinerEventail, oublierZoom, viser } from './eventail.js';
+import { afficherFiche, animerFiche } from './fiche.js';
+import { afficherListe, viderListe } from './liste.js';
+import { actualiserPanneau, hauteurApercu, ouvrirFeuille } from './panneau.js';
+import { arreterLecture } from './remonter-temps.js';
+
+/** @typedef {import('./donnees.js').Personne} Personne */
+
+/** @type {import('./etat.js').Vue[]} */
+const VUES = ['arbre', 'fan', 'carte', 'liste'];
+
+/** Village d'où vient une grande partie de chaque famille. @type {Record<string, { nom: string, complet: string }>} */
+const BERCEAUX = {
+  line: { nom: 'Savigny', complet: 'Savigny-en-Véron, en Touraine' },
+  stephane: { nom: 'La Désirade', complet: 'La Désirade, en Guadeloupe' },
+};
+
+// ---------- Adresse de la page
+
+/** @param {string} famille */
+export function ecrireAdresse(famille) {
+  const suite = etat.vue === 'fan' ? '' : `-${etat.vue}`;
+  history.replaceState(null, '', `#${famille}${suite}`);
+}
+
+/** Lit la vue et la famille dans l'adresse. @returns {string | null} la famille, si elle existe */
+function lireAdresse() {
+  const [famille, vue] = location.hash.slice(1).split('-');
+  if (vue !== 'fan' && VUES.includes(/** @type {any} */ (vue))) {
+    etat.vue = /** @type {import('./etat.js').Vue} */ (vue);
+  } else if (racines[famille]) etat.vue = 'fan';
+  return racines[famille] ? famille : null;
+}
+
+// ---------- Familles et vues
+
+/** Affiche une famille depuis son point de départ. @param {string} famille */
+export function afficherFamille(famille) {
+  arreterLecture();
+  if (etat.feuille) ouvrirFeuille('');
+  oublierCadrage();
+  oublierZoom();
+  etat.famille = famille;
+  etat.choisie = racine();
+  replierAuDepart();
+  viderListe();
+
+  const page = document.documentElement;
+  page.dataset.fam = famille;
+  $('sub').textContent = presenter(famille);
+  $('notes').textContent = notes[famille].replace(
+    'Cases en pointillés : à trouver ou non prouvé. ',
+    '',
+  );
+  cocher('[data-f]', (bouton) => bouton.dataset.f === famille);
+  dessinerDecor(famille);
+  afficherLegende();
+  afficherVue();
+  if (etat.vue === 'fan') dessinerEventail('unfold');
+  afficherFiche();
+  page.classList.remove('att');
+  if (pageFixe.matches && etat.vue === 'arbre') montrer(etat.choisie, true);
+}
+
+/** Phrase sous le titre de la page. @param {string} famille */
+function presenter(famille) {
+  const { nom, complet } = BERCEAUX[famille];
+  const neAuVillage = new RegExp(`^Née? .*, ${nom}$`);
+  const nombre = personnesAffichees().filter(
+    (p) => !p.doublon && p.lignes[0] && neAuVillage.test(p.lignes[0]),
+  ).length;
+  return `${profondeur()} générations d'ancêtres, dont ${nombre} personnes nées à ${complet}.`;
+}
+
+/** Montre la vue ouverte. L'éventail se dessine à part, avec son animation. */
+function afficherVue() {
+  for (const vue of VUES) $(`v-${vue}`).hidden = vue !== etat.vue;
+  cocher('[data-v]', (bouton) => bouton.dataset.v === etat.vue);
+  if (etat.vue === 'arbre') dessinerArbre();
+  if (etat.vue === 'carte') afficherCarte();
+  if (etat.vue === 'liste') afficherListe();
+}
+
+/** @param {import('./etat.js').Vue} vue */
+function changerVue(vue) {
+  const aChoisi = etat.choisie.generation > 0;
+  etat.vue = vue;
+  ecrireAdresse(etat.famille);
+  arreterLecture();
+  if (etat.feuille === 'plein') ouvrirFeuille('peek');
+  afficherVue();
+  if (vue === 'fan') {
+    oublierZoom();
+    dessinerEventail('unfold');
+    if (aChoisi) viser(etat.choisie);
+  }
+  afficherFiche();
+  if (aChoisi || (pageFixe.matches && vue === 'arbre')) montrer(etat.choisie, true);
+}
+
+/** @param {HTMLElement} bouton */
+function changerFamille(bouton) {
+  const famille = bouton.dataset.f;
+  ecrireAdresse(famille);
+  if (famille !== etat.famille) avecTransition(bouton, () => afficherFamille(famille));
+}
+
+// ---------- Personnes
+
+/**
+ * Choisit une personne : sa lignée s'allume et sa fiche s'ouvre.
+ * @param {number} id
+ * @param {{ montrer?: boolean }} [options] montrer : l'amener à l'écran, si le clic vient d'ailleurs que de la vue
+ */
+export function choisir(id, { montrer: aMontrer = false } = {}) {
+  const p = personnesAffichees()[id];
+  if (!p) return;
+  arreterLecture();
+  etat.choisie = p;
+  // Toute sa lignée doit être visible. En colonnes, ses parents aussi.
+  const depuis = innerWidth < LARGEUR_COLONNES ? p.enfant : p;
+  for (let d = depuis; d; d = d.enfant) etat.repliees.delete(d);
+
+  if (etat.vue === 'fan') {
+    dessinerEventail('lit');
+    viser(p);
+  }
+  animerFiche();
+  afficherVue();
+  afficherFiche();
+  const petitEcran = !grandEcran.matches;
+  if (petitEcran && !etat.feuille) ouvrirFeuille('peek');
+  else actualiserPanneau();
+  if (aMontrer) montrer(p);
+  if (petitEcran && (etat.vue === 'fan' || !aMontrer)) degager(p);
+}
+
+/** Case d'une personne dans l'arbre ou la liste. @param {Personne} p @returns {HTMLElement | null} */
+function caseDe(p) {
+  if (etat.vue === 'arbre') return $('tree').querySelector(`[data-id="${p.id}"]`);
+  if (etat.vue === 'liste') return $('gens').querySelector(`[data-id="${p.id}"]`);
+  return null;
+}
+
+/** Amène la personne à l'écran quand elle vient de la recherche ou de la fiche. @param {Personne} p @param {boolean} [vite] */
+function montrer(p, vite = false) {
+  // La liste ne montre qu'une fois les ancêtres présents dans deux branches
+  const affichee =
+    etat.vue === 'liste' && p.doublon
+      ? personnesAffichees().find((a) => a.fiche === p.fiche && !a.doublon)
+      : p;
+  const element = caseDe(affichee);
+  if (!element) {
+    if ($('vue').getBoundingClientRect().top < -40) {
+      scrollTo({ top: 0, behavior: defilementDoux() });
+    }
+    return;
+  }
+  const groupe = element.closest('details');
+  if (groupe) groupe.open = true;
+  element.scrollIntoView({
+    block: grandEcran.matches ? 'center' : 'start',
+    inline: 'center',
+    behavior: vite || etat.vue === 'liste' ? 'auto' : defilementDoux(),
+  });
+}
+
+/** Fait défiler la page si la fiche recouvre la personne choisie. @param {Personne} p */
+function degager(p) {
+  if (etat.vue === 'fan' && !p.generation) return;
+  const bas = etat.vue === 'fan' ? basDeLaCase(p) : caseDe(p)?.getBoundingClientRect().bottom;
+  const cache = bas - (innerHeight - hauteurApercu() - 14);
+  if (cache > 0) scrollBy({ top: cache, behavior: defilementDoux() });
+}
+
+function lireHistoires() {
+  const surPetitEcran = !grandEcran.matches;
+  if (surPetitEcran) ouvrirFeuille('plein');
+  const entete = surPetitEcran ? $('tete').offsetHeight : 0;
+  $('pan').scrollTo({ top: $('hist').offsetTop - entete - 8, behavior: defilementDoux() });
+}
+
+// ---------- Clics et fenêtre
+
+/** Un seul écouteur pour toute la page : les boutons sont sans cesse réécrits. @param {MouseEvent} e */
+function cliquer(e) {
+  /** @param {string} selecteur @returns {HTMLElement | null} */
+  const bouton = (selecteur) => /** @type {Element} */ (e.target).closest(selecteur);
+  const vue = bouton('[data-v]');
+  const lieux = bouton('[data-k]');
+  const bascule = bouton('[data-p]');
+  const famille = bouton('[data-f]');
+  const personne = bouton('[data-id]');
+
+  if (bouton('[data-tout]')) toutBasculer();
+  else if (bouton('#lire')) lireHistoires();
+  else if (vue) changerVue(/** @type {import('./etat.js').Vue} */ (vue.dataset.v));
+  else if (lieux) changerLieux(/** @type {any} */ (lieux.dataset.k));
+  else if (bascule) basculer(personnesAffichees()[Number(bascule.dataset.p)]);
+  else if (famille) changerFamille(famille);
+  else if (personne) {
+    choisir(Number(personne.dataset.id), { montrer: !personne.closest('#vue') });
+  }
+}
+
+/** Redessine quand la largeur change. Sur téléphone, la hauteur bouge sans cesse : on l'ignore. */
+function surveillerTaille() {
+  let largeur = innerWidth;
+  let hauteur = innerHeight;
+  addEventListener('resize', () => {
+    const aChange = innerWidth !== largeur || (pageFixe.matches && innerHeight !== hauteur);
+    if (!aChange) return;
+    largeur = innerWidth;
+    hauteur = innerHeight;
+    oublierZoom();
+    afficherVue();
+    if (etat.vue === 'fan') {
+      dessinerEventail();
+      if (etat.choisie.generation) viser(etat.choisie);
+    }
+    afficherFiche();
+  });
+}
+
+/** Branche la navigation, puis affiche la famille de l'adresse. */
+export function initialiserNavigation() {
+  document.addEventListener('click', cliquer);
+  $('back').addEventListener('click', () => choisir(0, { montrer: true }));
+  $('lieu').addEventListener('click', () => {
+    arreterLecture();
+    etat.parLieu = !etat.parLieu;
+    $('lieu').setAttribute('aria-pressed', etat.parLieu);
+    afficherLegende();
+    dessinerEventail('unfold');
+  });
+  // Les cases de l'éventail sont des dessins : le clavier doit être géré à la main
+  $('fan').addEventListener('keydown', (/** @type {KeyboardEvent} */ e) => {
+    const { id } = /** @type {SVGElement} */ (e.target).dataset;
+    if (!id || (e.key !== 'Enter' && e.key !== ' ')) return;
+    e.preventDefault();
+    choisir(Number(id));
+    $('fan').querySelector(`[data-id="${id}"]`)?.focus();
+  });
+  surveillerTaille();
+  addEventListener('hashchange', () => {
+    const famille = lireAdresse();
+    if (famille) afficherFamille(famille);
+  });
+  afficherFamille(lireAdresse() || 'line');
+}
+
+/** Reprend l'affichage après l'arrivée de données différentes, sans perdre la personne choisie. @param {() => void} changer */
+export function reprendreApres(changer) {
+  const { nom, generation } = etat.choisie;
+  const { feuille } = etat;
+  changer();
+  afficherFamille(etat.famille);
+  const p =
+    generation && personnesAffichees().find((a) => a.nom === nom && a.generation === generation);
+  if (!p) return;
+  choisir(p.id);
+  ouvrirFeuille(feuille);
+}
