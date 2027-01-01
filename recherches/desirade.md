@@ -176,3 +176,10 @@ B : baptême. M : mariage. S : sépulture ou décès. Nos familles seulement.
 - 1886 : 361632 · 1889 : 362515 · 1890 : 360140 · 1891 : 360378 · 1892 : 363905 · 1893 : 363716 · 1894 : 361951 · 1895 : 359147
 - 1896 : 362594 · 1897 : 361238 · 1898 : 362424 · 1899 : 361767 · 1900 : 360363 · 1901 : 361709 · 1902 : 360844 · 1903 : 360329
 - 1904 : 360278 · 1905 : 359261
+
+## 1794-1802, la liberté et sa fin (02/01/2027)
+
+- **À corriger dans les fiches** de Pierre Etienne Devarieux et de Marie Madeleine Robin (histoires « Août 1802 : appartenant à ») : le mot « appartenant » ne revient pas le 29 août 1802, il est déjà écrit le 7 et le 19 juin. Ce qui disparaît en août, c’est « citoyenne » et « cultivatrice ». Rien n’a été modifié.
+- Huit naissances de l’an X, relevées par D. Quénéhervé : Lucile (09/02/1802), Anne Victoire (18/04, son article écrit « an VIII » par erreur), Gabriel Thézénasse (19/06), puis Samson, Valentin, Fanchonnette, Jean Pierre et Victorine (29/08). Parrains et marraines de nos familles : Gédéon Saint-Auret et Marie Madeleine Favreau, Jean Baptiste Julien Robin, Marie Françoise Devarieux, Benjamin Robin.
+- Chronologie : médiathèque Caraïbe (lameca.org), dossier « 1802, la rébellion en Guadeloupe ».
+- **Recensements de 1796 et 1797** saisis par D. Quénéhervé, publiés en images : https://famillesdeladesirade.over-blog.com/2016/06/recensement-de-la-desirade-de-1796.html et https://famillesdeladesirade.over-blog.com/2016/05/recensement-de-la-desirade-de-1797.html. À lire : foyers et cultivateurs de nos familles, avec les âges. Overblog refuse le navigateur en ligne de Claude (erreur 429), et les ANOM aussi (403).

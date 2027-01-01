@@ -62,7 +62,7 @@ with site() as (nav, url):
     lu = g.evaluate("[...document.querySelectorAll('.cou .val')].map(e=>e.textContent)")
     b(lu == voulu, 'cousins : les comptes sont justes', (lu, voulu))
     b(g.locator('.noc tbody tr').count() == 3 and g.locator('.noc .nm').count() == 6, 'trois noces, six liens')
-    b(g.evaluate("[...document.querySelectorAll('.som button b')].map(e=>e.textContent).join()") == '1754,1848,1865', 'sommaire dans l’ordre')
+    b(g.evaluate("[...document.querySelectorAll('.som button b')].map(e=>e.textContent).join()") == '1754,1794,1848,1865', 'sommaire dans l’ordre')
     # Chapitre « 1865 » : le calendrier doit retrouver le total du texte, et nommer les onze proches
     c = g.evaluate('''()=>({n:[...document.querySelectorAll('.sem .val b')].map(e=>Number(e.textContent)),
       gens:document.querySelectorAll('.sem ul li').length,liens:document.querySelectorAll('.sem ul .nm').length,
@@ -129,6 +129,21 @@ with site() as (nav, url):
         g.wait_for_timeout(600)
         x = g.evaluate("[document.documentElement.scrollWidth-innerWidth,[...document.querySelectorAll('.mor ol > li')].filter(e=>e.scrollWidth>e.clientWidth+1).length]")
         b(x[0] <= 0 and not x[1], f'{l} : Huningue tient dans la page', x)
+        g.close()
+    # Chapitre « 1794 », famille de Stéphane : les mots du registre, avant et après le 17 juillet 1802
+    for l in (1400, 390, 320):
+        g = page(nav, f'{url}#stephane-recit', l, 800)
+        g.wait_for_selector('#chap-1794 .mts')
+        g.wait_for_timeout(600)
+        x = g.evaluate("""() => {
+          const listes = [...document.querySelectorAll('.mts ol')].map((o) => ['mot-libre', 'mot-entre', 'mot-bien'].map((c) => o.querySelectorAll('.' + c).length));
+          const larges = [...document.querySelectorAll('.mts mark')].filter((m) => m.getBoundingClientRect().right > m.closest('.mts').getBoundingClientRect().right).length;
+          return [document.documentElement.scrollWidth - innerWidth, listes, larges];
+        }""")
+        b(x[0] <= 0 and x[1] == [[8, 2, 2], [0, 0, 5]] and not x[2], f'{l} : plus aucun mot de liberté après le 17 juillet', x)
+        if l == 1400:
+            t = g.evaluate("document.querySelector('#chap-1794').innerText")
+            b(not any(m in t for m in ('undefined', 'null', "'")) and not g.erreurs, 'texte propre, aucune erreur', g.erreurs)
         g.close()
     # Chapitre « 1944 », famille de Line : la carte du train, et rien sur les personnes vivantes
     for l in (1400, 390, 320):

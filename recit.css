@@ -461,6 +461,73 @@
   font-weight: 700;
 }
 
+/* Les mots du registre, acte après acte ; au milieu, la coupure du 17 juillet 1802 */
+.mts {
+  margin: 20px 0 16px;
+  max-width: 820px;
+  border-radius: 24px;
+  background: var(--bg);
+  overflow: hidden;
+}
+.mts ol {
+  list-style: none;
+  margin: 0;
+  padding: 10px clamp(16px, 3cqi, 28px);
+}
+.mts li {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  gap: 12px;
+  padding: 13px 0;
+}
+.mts li + li {
+  border-top: 1px solid color-mix(in srgb, var(--dim) 22%, transparent);
+}
+.mts li p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.55;
+}
+.mts li > b {
+  font-size: 15px;
+  line-height: 1.85;
+}
+.mts small {
+  display: block;
+  margin-top: 2px;
+  color: var(--dim);
+  font-size: 15px;
+}
+.mts mark {
+  padding: 1px 5px;
+  border-radius: 6px;
+  background: none;
+  color: inherit;
+  font-weight: 700;
+}
+.mts .mot-libre {
+  background: color-mix(in srgb, var(--lib) 24%, transparent);
+}
+.mts .mot-entre {
+  border-bottom: 2px dashed var(--dim);
+  border-radius: 0;
+  padding-inline: 0;
+}
+.mts .mot-bien {
+  background: var(--pro);
+  color: var(--bg);
+}
+.mts .mot-loi {
+  margin: 0;
+  padding: 16px clamp(16px, 3cqi, 28px);
+  background: light-dark(#04485c, #0d3a49);
+  color: #fff;
+  line-height: 1.5;
+}
+.mts .mot-loi b {
+  display: block;
+}
+
 /* La guerre mois par mois : une frise par soldat, juillet 1917 en bande verticale */
 .gue {
   margin: 20px 0 16px;
