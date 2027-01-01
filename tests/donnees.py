@@ -1,0 +1,51 @@
+"""Données : vie privée, sources, liens internes, arbre.json à jour. Sans navigateur."""
+import json, re, subprocess
+from commun import RACINE, Bilan
+
+b = Bilan()
+F = json.loads((RACINE / 'famille.json').read_text())
+tous, ids = [], {}
+
+
+def lire(n):
+    tous.append(n)
+    if n.get('id'):
+        ids[n['id']] = n
+    for p in n.get('parents', []):
+        lire(p)
+
+
+for f in F.values():
+    lire(f['arbre'])
+gens = [n for n in tous if not n.get('voir')]
+vivants = [n for n in gens if n.get('masque')]
+ancetres = [n for n in gens if not n.get('masque') and not n.get('inconnu')]
+annee = lambda x: int((re.search(r'\d{4}', x or '') or [0])[0])
+
+PRIVE = ('naissance', 'deces', 'lieuNaissance', 'lieuDeces', 'metier', 'mariages', 'note', 'histoire')
+x = [n['nom'] for n in vivants if any(n.get(k) for k in PRIVE)]
+b(not x, 'personnes vivantes : aucune date, aucun lieu, aucune histoire', x)
+x = [n['nom'] for n in vivants if not re.search(r' [A-ZÉ]\.$', n['nom'])]
+b(not x, 'personnes vivantes : prénom et initiale seulement', x)
+x = [n['nom'] for n in ancetres if annee(n.get('naissance')) > 1915 and not n.get('deces')]
+b(not x, 'né après 1915 sans décès connu : doit être masqué', x)
+noms = {n['nom'] for n in ancetres}
+x = [(n['nom'], m['avec']) for n in ancetres for m in n.get('mariages', []) if m['avec'] not in noms]
+b(not x, 'mariages : le conjoint est un ancêtre affiché', x)
+x = [n['nom'] for n in ancetres if not n.get('sources')]
+b(not x, 'chaque ancêtre a au moins une source', x)
+x = [n['voir'] for n in tous if n.get('voir') and n['voir'] not in ids]
+b(not x, 'renvois « voir » valides', x)
+x = [(n['nom'], m['date'], n['deces']) for n in ancetres for m in n.get('mariages', []) if annee(n.get('deces')) and annee(m['date']) > annee(n['deces'])]
+b(not x, 'aucun mariage après un décès', x)
+
+x = [p.name for p in RACINE.rglob('*') if p.suffix in ('.html', '.json', '.md', '.mjs', '.js', '.css', '.py') and '.git' not in p.parts
+     and re.search(r'[\w.+-]+@[\w-]+\.[a-z]{2,}', p.read_text())]
+b(not x, 'aucune adresse e-mail dans le dépôt', x)
+
+avant = (RACINE / 'arbre.json').read_bytes()
+subprocess.run(['node', 'alleger.mjs'], cwd=RACINE, check=True)
+apres = (RACINE / 'arbre.json').read_bytes()
+(RACINE / 'arbre.json').write_bytes(avant)
+b(avant == apres, 'arbre.json à jour', 'lancer « node alleger.mjs »')
+b.fin()

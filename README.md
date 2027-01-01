@@ -59,3 +59,9 @@ La page lit `famille.json` par `fetch`, qui ne marche pas en ouvrant le fichier 
 ```
 npx serve
 ```
+
+Contrôles automatiques (Python, `playwright` et Chrome) :
+
+```
+python3 tests/tout.py
+```

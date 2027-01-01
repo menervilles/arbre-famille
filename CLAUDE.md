@@ -1,0 +1,64 @@
+# Arbre de famille : reprise du travail
+
+Arbres généalogiques de Stéphane (Menerville, Saint-Auret, Guadeloupe) et de Line (Castera).
+Site : https://menervilles.github.io/arbre-famille/ (GitHub Pages, branche `main`).
+Le format des données est décrit dans `README.md`.
+
+## Règles
+
+- Répondre en français, simple et court, en tutoyant.
+- **Dépôt public.** Personnes vivantes : prénom(s) et initiale du nom, sans date, lieu ni histoire (`masque: true`). Jamais d'adresse e-mail, de téléphone ni de pièce d'identité. Ne rien écrire ici qui soit privé.
+- Une personne par tuile, prénoms officiels complets.
+- Chaque fiche a ses sources, officielles le plus possible. Ce qui n'est pas prouvé est marqué comme piste (`hypothese`, ou `"piste": true` dans une histoire).
+- Pour chaque ancêtre ajouté, chercher d'office des histoires et anecdotes sourcées (presse, registres, études). Ne jamais en inventer.
+- Site lisible par la famille sans compte, style Material 3 Expressive, clair et sombre, ordinateur et téléphone. Sans librairie ni étape de build.
+- Textes du site en français, apostrophe typographique ’.
+- Un acte prouve ce qu'il dit, pas plus. L'acte de mariage d'un enfant cite ses parents : ce n'est pas leur mariage.
+
+## Modifier et publier
+
+1. `git pull`
+2. Modifier `famille.json` (indentation de 2, UTF-8, retour à la ligne final). En Python : `json.dumps(d, ensure_ascii=False, indent=2) + '\n'`.
+3. `node alleger.mjs`, qui refait `arbre.json`. Nouveau lieu : compléter `lieux.json`.
+4. `python3 tests/tout.py` : tout doit être « ok ». Un seul contrôle : `python3 tests/tout.py donnees` (rapide, sans navigateur). Il faut `playwright` pour Python et Chrome (variable `CHROME` s'il n'est pas trouvé).
+5. Commit, push sur `main`, puis attendre la fin du déploiement dans les Actions GitHub.
+
+Pièges connus :
+- La fonction `preuve` existe dans `index.html` **et** dans `alleger.mjs` : changer les deux ensemble.
+- La liste des lieux (`#cl`) change de place entre la carte et le panneau de droite : `panneau()` doit passer avant toute mesure de la carte.
+
+## État des recherches
+
+Le site liste lui-même ce qui manque : vue Liste, « Ce qu'il reste à trouver » et « Sans acte pour l'instant ».
+
+Fait : Bretagne relue ; Angers ; une grande partie de Beautiran ; Portets (1702, 1715, 1718).
+
+### Actes à chercher
+
+| Acte | Où | Remarque |
+|---|---|---|
+| Mariage Jean Baptiste Fayette × Marie Cheze, 12/02/1731 | Vollore (AD 63) | |
+| Mariage Antoine Fayette × Louise Béal, 17/01/1765 | Olmet (AD 63) | |
+| Baptême Guillaume Fayette, 01/12/1765 | Courpière (AD 63) | |
+| Sépulture Antoine Fayette, 28/08/1791 | Courpière (AD 63) | |
+| Baptême Antoine Fayette, vers 1732 | Vollore ou environs (AD 63) | |
+| Baptême Marie Magdeleine Elisabeth Gollin, 1747 à 1756 | La Désirade ou Saint-François (ANOM) | mariée en 1769, naissance « vers 1755 » douteuse |
+| Baptême Marie Françoise Devarieux, 1755 à 1766 | La Désirade ou Saint-François (ANOM) | mariée en 1778, naissance « vers 1766 » douteuse |
+| Baptêmes Marie Madelaine Fauchon (1705-1715) et Anne Roussel (1700-1708) | paroisses inconnues | peu de chances |
+
+Déjà cherchés sans succès : sépulture de François Ricou (27/08/1768, Angers) ; mariage Jean Sentourens × Marguerite Videau, vers 1714.
+
+Autres pistes : listes de passagers de Bordeaux, pour comprendre les départs vers la Guadeloupe (Bernard Saint-Auret, Pierre Bernard, Pierre Martineau, Jean Baptiste Robert). Aucun document n'explique encore ces départs.
+
+### Cas difficiles : prévenir Stéphane
+
+Il veut être prévenu pour passer sur un modèle plus puissant quand un acte reste illisible ou que des indices se contredisent. S'arrêter, décrire le point qui bloque, donner la cote et la vue. Cas connus :
+
+- **Filiation de Bernard Saint-Auret.** Son acte de mariage nomme une autre mère, Jeanne Daman. Jean « St Orens », baptisé à Portets le 09/02/1702, aurait eu 13 ans en 1715, à la naissance d'Élisabeth Sentourens.
+- **Mariage Bernard Bernard × Marie Grégoire, 1690.** L'année n'est pas lisible sur l'acte.
+
+## Prochaines étapes
+
+1. Découper `index.html` en petits fichiers (`style.css`, `js/donnees.js`, `eventail.js`, `arbre.js`, `carte.js`, `liste.js`, `fiche.js`), sans librairie ni build, à l'identique pour le visiteur.
+2. Frères et sœurs : dans la fiche, sous les parents, du plus âgé au plus jeune, avec l'ancêtre à sa place. Demi-frères et demi-sœurs à part. Un frère qui est aussi un ancêtre renvoie à sa fiche. Dans l'arbre, seulement une pastille « +4 ». Pas dans l'éventail. Rien pour les générations où il y a des vivants. Commencer par ceux déjà cités dans les histoires, puis les Saint-Auret.
+3. Actes de la liste ci-dessus.
