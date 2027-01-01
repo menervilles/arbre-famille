@@ -166,7 +166,7 @@ Famille de Stéphane :
 - [ ] 1664, les premiers inscrits (recensement de 1664, esclaves de Léger Millard). Beaucoup de liens encore en piste
 - [ ] Traverser l'océan. Carte des origines, avec « arrivé avant telle date » : aucune traversée n'est prouvée
 - [x] 1754, une île de cousins (`recit-1754.js`) : ton et longueur validés par Stéphane, publié le 01/01/2027
-- [ ] 1794, la liberté reprise (`recit-1794.js`) : écrit, à faire valider par Stéphane. Sources et reste à faire dans `recherches/desirade.md`, « 1794-1802 »
+- [x] 1794, la liberté reprise (`recit-1794.js`) : validé par Stéphane, publié le 02/01/2027. Sources et reste à faire dans `recherches/desirade.md`, « 1794-1802 »
 - [x] 1848. Reste à y raconter Julie Natendal et ses enfants, en piste
 - [x] 1865, la barque du 17 novembre (`recit-1865.js`) : validé par Stéphane, publié le 01/01/2027. Voir « Décès de 1865 »
 - [ ] Jusqu'aux grands-parents de Stéphane
