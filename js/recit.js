@@ -11,13 +11,14 @@ import { chapitre1865 } from './recit-1865.js';
 import { chapitre1868 } from './recit-1868.js';
 import { chapitre1898 } from './recit-1898.js';
 import { chapitre1917 } from './recit-1917.js';
+import { chapitre1944 } from './recit-1944.js';
 
 /** @typedef {import('./donnees.js').Personne} Personne */
 /** @typedef {{ annee: string, titre: string, ecrire: () => string }} Chapitre l'année sert aussi d'identifiant */
 
 /** Chapitres de chaque famille, dans l'ordre du temps. @type {Record<string, Chapitre[]>} */
 const CHAPITRES = {
-  line: [chapitre1806, chapitre1856, chapitre1868, chapitre1898, chapitre1917],
+  line: [chapitre1806, chapitre1856, chapitre1868, chapitre1898, chapitre1917, chapitre1944],
   stephane: [chapitre1754, chapitre1848, chapitre1865],
 };
 

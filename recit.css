@@ -568,44 +568,53 @@
 }
 
 /* Carte des arrivées à Bordeaux, et la liste à côté */
-.arr {
+.arr,
+.tra {
   margin: 20px 0 16px;
   padding: clamp(10px, 2.5cqi, 24px);
   border-radius: 24px;
   background: var(--bg);
 }
-.arr svg {
+.arr svg,
+.tra svg {
   display: block;
   width: 100%;
   border-radius: 16px;
   background: light-dark(#dcecf2, #15262d);
 }
-.arr .fr {
+.arr .fr,
+.tra .fr {
   fill: light-dark(#fff, #3b3034);
 }
-.arr .es {
+.arr .es,
+.tra .es {
   fill: light-dark(#f1e9ea, #2b2326);
 }
-.arr .ga {
+.arr .ga,
+.tra .ga {
   fill: none;
   stroke: var(--pro);
   stroke-width: 5;
   stroke-linejoin: round;
 }
-.arr .tr {
+.arr .tr,
+.tra .tr {
   fill: none;
   stroke: var(--lib);
   stroke-width: 5;
   stroke-linecap: round;
 }
-.arr .ar {
+.arr .ar,
+.tra .ar {
   stroke-dasharray: 1 13;
   stroke-width: 7;
 }
-.arr circle {
+.arr circle,
+.tra circle {
   fill: var(--lib);
 }
-.arr text {
+.arr text,
+.tra text {
   fill: currentColor;
   font-size: 29px;
   font-weight: 600;
@@ -614,16 +623,19 @@
   stroke-width: 7px;
   stroke-linejoin: round;
 }
-.arr text.bx {
+.arr text.bx,
+.tra text.bx {
   font-size: 36px;
   font-weight: 800;
 }
-.arr ol {
+.arr ol,
+.tra ol {
   list-style: none;
   margin: 16px 4px 0;
   padding: 0;
 }
-.arr li {
+.arr li,
+.tra li {
   display: grid;
   grid-template-columns: 46px minmax(0, 1fr);
   gap: 10px;
@@ -632,20 +644,60 @@
   line-height: 1.45;
 }
 @container (min-width: 700px) {
-  .arr {
+  .arr,
+  .tra {
     display: grid;
     grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
     gap: 24px;
     align-items: center;
   }
-  .arr text {
+  .arr text,
+  .tra text {
     font-size: 25px;
   }
-  .arr text.bx {
+  .arr text.bx,
+  .tra text.bx {
     font-size: 32px;
   }
-  .arr ol {
+  .arr ol,
+  .tra ol {
     margin: 0;
+  }
+}
+
+/* Trajet du Train fantôme : carte large, étapes en dessous */
+.tra text {
+  font-size: 58px;
+  stroke-width: 12px;
+}
+.tra .tr {
+  stroke-width: 10;
+}
+.tra .ar {
+  stroke-width: 12;
+  stroke-dasharray: 1 24;
+}
+.tra .cp {
+  fill: var(--pro);
+}
+.tra li {
+  grid-template-columns: 70px minmax(0, 1fr);
+}
+@container (min-width: 700px) {
+  .tra {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tra text {
+    font-size: 36px;
+    stroke-width: 9px;
+  }
+  .tra ol {
+    columns: 2;
+    column-gap: 32px;
+    margin: 0 8px;
+  }
+  .tra li {
+    break-inside: avoid;
   }
 }
 

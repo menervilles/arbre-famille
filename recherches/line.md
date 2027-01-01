@@ -115,3 +115,13 @@ Geneanet n'a aucun arbre repéré pour Bessens ni Pergain-Taillac. Sa recherche 
 Classe 1918, matricule 417, recrutement d’Agen (AD32, 1 R 649) : https://www.archives32.fr/archives_numerisees/portail/matricules_militaires/rm/visu/?image=FRAD032_1R_649_0417_0001.jpg&annee=1918&num=417
 
 Né le « 25 juin 1898 » à Toulouse (le mariage dit le 24), étudiant puis comptable, fils de François et de Gabrielle Grateloup. 3e groupe d’aviation le 04/05/1917, 2e groupe le 01/08/1917, service auxiliaire (commission de Bar-le-Duc, 22/09/1917), caporal secrétaire le 20/05/1919, 2e régiment d’aviation de bombardement le 01/01/1920, renvoyé chez lui le 28/05/1920. Rappelé au dépôt d’artillerie n° 17 le 25/10/1939, maréchal des logis le 01/01/1940. À Agen en 1939, avenue Michelet.
+
+## Henri Rimont, déporté (lu le 02/01/2027)
+
+**À reporter dans sa fiche** : rien n’y a été modifié.
+
+- **Il est bien dans le Train fantôme** : Livre-Mémorial de la Fondation pour la mémoire de la déportation, liste I.261, matricule 93975 à Dachau, puis Mauthausen (Gusen). https://www.bddm.org/liv/details.php?id=I.261.
+- **Deux dates de décès** : 01/01/1945 (Amicale de Mauthausen), 11/01/1945 (Livre-Mémorial). À trancher avec la mention de son acte de naissance (Geneanet 1442852/180, bloqué pour Claude) ou son dossier.
+- Dossier GR 16 P 511770, Service historique de la Défense, Vincennes : pas consulté. Il peut dire son réseau et son arrestation, inconnus.
+- Étapes du train : http://www.lesdeportesdutrainfantome.org/ (une page par ville, et la liste datée des évadés).
+- Accident de Pierre Castera : le site aa-ceam.fr ne répondait pas le 02/01/2027, texte d’après sa fiche. Aérostèles dit « rentrait du Maroc », le rapport BAAA dit d’Alger.
