@@ -3878,7 +3878,7 @@
     "mere": "Marguerite VIDEAU",
     "recherche": {
       "complete": false,
-      "texte": "Registres de Beautiran parcourus de 1721 à janvier 1731, mort de la mère. Restent à lire : Beautiran de 1715 à 1720, et Portets entre ces naissances."
+      "texte": "Registres de Beautiran parcourus de 1713 à janvier 1731, mort de la mère, et de Portets d’août 1711 à avril 1721. Des pages sont effacées ou tachées : un enfant a pu être oublié."
     },
     "enfants": [
       {
@@ -10620,7 +10620,7 @@
     "mere": "Marie SAVICQ",
     "recherche": {
       "complete": false,
-      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier."
+      "texte": "Liste de l’arbre de David Quénéhervé. Actes retrouvés à Beautiran pour Françoise, Berthoumieu, Jean, Marie et Pierre. Restent à ouvrir ceux de François, d’Antoine et de Jeanne."
     },
     "enfants": [
       {
@@ -10633,11 +10633,17 @@
         "lieuNaissance": "Beautiran",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de Françoise Bernard, 23 décembre 1716, Beautiran (1 Mi EC 211-R3, vue 16)",
+            "url": "https://www.geneanet.org/registres/view/2287925/16"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de Pierre Bernard, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=pierre&oc=4&m=D&t=I&v=5&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
-        ]
+        ],
+        "note": "marraine : Françoise Guérin, sa grand-mère"
       },
       {
         "nom": "Berthoumieu BERNARD",
@@ -10645,6 +10651,11 @@
         "naissance": "1717",
         "lieuNaissance": "Beautiran",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Berthoumieu Bernard, fin 1717, Beautiran (1 Mi EC 211-R3, vue 24)",
+            "url": "https://www.geneanet.org/registres/view/2287925/24"
+          },
           {
             "type": "arbre",
             "titre": "Descendance de Pierre Bernard, arbre de David Quénéhervé (Geneanet)",
@@ -10658,6 +10669,11 @@
         "naissance": "1720",
         "lieuNaissance": "Beautiran",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jean Bernard, avril 1720, Beautiran (1 Mi EC 211-R3, vue 57)",
+            "url": "https://www.geneanet.org/registres/view/2287925/57"
+          },
           {
             "type": "arbre",
             "titre": "Descendance de Pierre Bernard, arbre de David Quénéhervé (Geneanet)",
@@ -10684,6 +10700,11 @@
         "naissance": "1725",
         "lieuNaissance": "Beautiran",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Marie Bernard, 10 mars 1725, Beautiran (1 Mi EC 211-R3, vue 117)",
+            "url": "https://www.geneanet.org/registres/view/2287925/117"
+          },
           {
             "type": "arbre",
             "titre": "Descendance de Pierre Bernard, arbre de David Quénéhervé (Geneanet)",
@@ -17247,7 +17268,7 @@
     "mere": "Jeanne DE PUCH",
     "recherche": {
       "complete": false,
-      "texte": "Registres de Beautiran parcourus du mariage, en 1685, à 1703, d’après les noms en marge. Une partie de 1685 n’en a pas. Reste à lire : 1703 à 1715."
+      "texte": "Registres de Beautiran parcourus du mariage, en 1685, à 1703, puis de 1713 à 1721. Certains noms sont effacés. Reste à lire : 1703 à 1712."
     },
     "enfants": [
       {
@@ -17276,12 +17297,24 @@
         "sexe": "M",
         "naissance": "30/10/1687",
         "lieuNaissance": "Beautiran",
-        "note": "parrain : Amand Reau",
+        "note": "vigneron ; il signe « amand bidau » à son mariage ; parrain à son baptême : Amand Reau",
         "sources": [
           {
             "type": "acte",
             "titre": "Baptême d’Amand Vidau, 30 octobre 1687, Beautiran (1 Mi EC 211-R2, vue 63)",
             "url": "https://www.geneanet.org/registres/view/2287923/63"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage d’Amand Vidau fils et Jeanne Barreire, 22 février 1716, Beautiran (1 Mi EC 211-R3, vue 10)",
+            "url": "https://www.geneanet.org/registres/view/2287925/10"
+          }
+        ],
+        "mariages": [
+          {
+            "date": "22/02/1716",
+            "lieu": "Beautiran",
+            "avec": "Jeanne BARREIRE"
           }
         ]
       },

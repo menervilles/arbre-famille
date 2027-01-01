@@ -10624,7 +10624,7 @@
                                         },
                                         {
                                           "titre": "Qui était sa mère ?",
-                                          "texte": "À son mariage, en 1757, le curé lui donne pour mère « Jeanne Daman ». Mais un seul Bernard de ce nom a été trouvé à Beautiran vers cette date : baptisé en juillet 1725, fils de Jean, vigneron, et de Marguerite Videau. Les deux peuvent s’accorder. Marguerite est la fille d’Amand Videau et de Jeanne de Puch, et « d’Aman » sert de surnom à des Videau de Beautiran. Orphelin de mère à 5 ans, Bernard a peut-être donné le nom de sa grand-mère : Jeanne, femme d’Amand.",
+                                          "texte": "À son mariage, en 1757, le curé lui donne pour mère « Jeanne Daman ». Mais un seul Bernard de ce nom a été trouvé à Beautiran vers cette date : baptisé en juillet 1725, fils de Jean, vigneron, et de Marguerite Videau. Les deux peuvent s’accorder. Marguerite est la fille d’Amand Videau et de Jeanne de Puch, et « d’Aman » sert de surnom à des Videau de Beautiran. Orphelin de mère à 5 ans, Bernard a peut-être donné le nom de sa grand-mère, Jeanne, femme d’Amand, ou celui de sa tante, Jeanne aussi, femme d’Amand le fils.",
                                           "piste": true,
                                           "liens": [
                                             {
@@ -10638,6 +10638,10 @@
                                             {
                                               "titre": "« Jean d’Aman Vidau », 1727",
                                               "url": "https://www.geneanet.org/registres/view/2287925/140"
+                                            },
+                                            {
+                                              "titre": "Mariage de l’oncle Amand, 1716",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/10"
                                             },
                                             {
                                               "titre": "Acte de 1757",
@@ -10721,6 +10725,21 @@
                                               ]
                                             },
                                             {
+                                              "titre": "Un mariage presque effacé",
+                                              "texte": "Au début de 1715, un Jean « St Orens » se marie à Portets. L’encre a presque disparu : on devine son nom, mais pas celui de la mariée. Élisabeth, fille de Jean Sentourens et de Marguerite Videau, naît le 15 décembre de la même année. C’est peut-être leur mariage.",
+                                              "piste": true,
+                                              "liens": [
+                                                {
+                                                  "titre": "Mariage de 1715",
+                                                  "url": "https://www.geneanet.org/registres/view/2402786/24"
+                                                },
+                                                {
+                                                  "titre": "Baptême d’Élisabeth, 1715",
+                                                  "url": "https://www.geneanet.org/registres/view/2402785/126"
+                                                }
+                                              ]
+                                            },
+                                            {
                                               "titre": "Veuf et vite remarié",
                                               "texte": "Marguerite Videau meurt en janvier 1731, vers 35 ans. En septembre, Jean épouse Blanche Rabot, veuve elle aussi. Bernard a 6 ans.",
                                               "piste": true,
@@ -10737,7 +10756,7 @@
                                             },
                                             {
                                               "titre": "Le bon Jean ?",
-                                              "texte": "Un Jean « St Orens » est baptisé à Portets le 9 février 1702. Mais Jean et Marguerite Videau ont déjà une fille en décembre 1715 : il aurait eu 13 ans. Le mari de Marguerite est donc sans doute un autre Jean de la même famille. Pourtant, le Jean qui meurt à Beautiran en 1763 a environ 60 ans, ce qui le ferait naître vers 1703 : son âge est faux, ou c’est un autre Jean. L’acte de mariage de Jean et Marguerite n’a pas été trouvé.",
+                                              "texte": "Un Jean « St Orens » est baptisé à Portets le 9 février 1702. Mais Jean et Marguerite Videau ont déjà une fille en décembre 1715 : il aurait eu 13 ans. Le mari de Marguerite est donc sans doute un autre Jean de la même famille. Pourtant, le Jean qui meurt à Beautiran en 1763 a environ 60 ans, ce qui le ferait naître vers 1703 : son âge est faux, ou c’est un autre Jean.",
                                               "liens": [
                                                 {
                                                   "titre": "Baptême de 1702",
@@ -10825,6 +10844,11 @@
                                               "type": "etude",
                                               "titre": "Étude sur Bernard Saint-Auret",
                                               "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage d’un Jean « St Orens », début 1715, Portets, encre très effacée (1 Mi EC 72-R1, vue 24)",
+                                              "url": "https://www.geneanet.org/registres/view/2402786/24"
                                             }
                                           ],
                                           "metier": "vigneron",
@@ -10881,7 +10905,7 @@
                                               "histoire": [
                                                 {
                                                   "titre": "Marraine en 1718",
-                                                  "texte": "Une Jeanne Moras est la marraine d’Amand, fils de Jean St Orens et de Marguerite Videau, en mai 1718. C’est peut-être sa grand-mère. Cela relie les deux couples, sans prouver la filiation.",
+                                                  "texte": "Une Jeanne Moras est la marraine d’Amand, fils de Jean St Orens et de Marguerite Videau, en mai 1718. Le parrain est Amand Videau, sans doute le père de Marguerite. Un grand-père d’un côté, une grand-mère de l’autre : c’était courant. Le mari de Marguerite serait donc bien un fils de Jeanne Mora. L’acte ne le dit pas : cela reste une piste.",
                                                   "liens": [
                                                     {
                                                       "titre": "Baptême de 1718",
@@ -10932,6 +10956,11 @@
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage d’un Jean « St Orens », début 1715, Portets, encre très effacée (1 Mi EC 72-R1, vue 24)",
+                                              "url": "https://www.geneanet.org/registres/view/2402786/24"
                                             }
                                           ],
                                           "lieuNaissance": "Beautiran",
@@ -11003,6 +11032,11 @@
                                                   "type": "acte",
                                                   "titre": "Baptême de Jean « d’Aman » Vidau, 8 septembre 1727, Beautiran (1 Mi EC 211-R3, vue 140)",
                                                   "url": "https://www.geneanet.org/registres/view/2287925/140"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage d’Amand Vidau fils et Jeanne Barreire, 22 février 1716, Beautiran (1 Mi EC 211-R3, vue 10)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/10"
                                                 }
                                               ],
                                               "histoire": [
@@ -11021,6 +11055,20 @@
                                                     {
                                                       "titre": "Baptême de Jean, fils d’Amand, 1686",
                                                       "url": "https://www.geneanet.org/registres/view/2287923/44"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "titre": "Son fils signe, pas lui",
+                                                  "texte": "Le 22 février 1716, Amand marie son fils, qui s’appelle Amand comme lui. La mariée, Jeanne Barreire, habite Bordeaux. Les parents sont là, mais seul le marié sait écrire : il signe « amand bidau ». Deux ans plus tard, à Portets, le parrain Amand Videau déclare ne pas savoir signer. Ce n’est donc pas le fils : c’est sans doute le grand-père.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Mariage de 1716",
+                                                      "url": "https://www.geneanet.org/registres/view/2287925/10"
+                                                    },
+                                                    {
+                                                      "titre": "Baptême de 1718",
+                                                      "url": "https://www.geneanet.org/registres/view/2402786/42"
                                                     }
                                                   ]
                                                 },
@@ -11088,17 +11136,26 @@
                                                   "type": "acte",
                                                   "titre": "Baptême de sa fille Marie, 29 septembre 1700, Beautiran (1 Mi EC 211-R2, vue 144)",
                                                   "url": "https://www.geneanet.org/registres/view/2287923/144"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage d’Amand Vidau fils et Jeanne Barreire, 22 février 1716, Beautiran (1 Mi EC 211-R3, vue 10)",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/10"
                                                 }
                                               ],
                                               "histoire": [
                                                 {
                                                   "titre": "« Jeanne Daman », est-ce elle ?",
-                                                  "texte": "Bernard Saint-Auret perd sa mère à 5 ans. À son mariage, 26 ans plus tard, il ne sait pas écrire et le curé note pour mère « Jeanne Daman ». Or sa grand-mère s’appelle Jeanne, et son mari Amand. « Jeanne d’Aman » est peut-être cette grand-mère, dont Bernard aurait donné le nom. Rien ne le prouve : on ne sait pas qui l’a élevé, ni quand Jeanne est morte.",
+                                                  "texte": "Bernard Saint-Auret perd sa mère à 5 ans. À son mariage, 26 ans plus tard, il ne sait pas écrire et le curé note pour mère « Jeanne Daman ». Or sa grand-mère s’appelle Jeanne, et son mari Amand. « Jeanne d’Aman » est peut-être cette grand-mère, dont Bernard aurait donné le nom. Mais son oncle Amand a aussi épousé une Jeanne, en 1716 : ce peut être cette tante. Rien ne le prouve, et on ne sait pas qui a élevé Bernard. Jeanne de Puch est encore en vie en février 1716.",
                                                   "piste": true,
                                                   "liens": [
                                                     {
                                                       "titre": "Baptême de Marguerite, 1690",
                                                       "url": "https://www.geneanet.org/registres/view/2287923/119"
+                                                    },
+                                                    {
+                                                      "titre": "Mariage de l’oncle Amand, 1716",
+                                                      "url": "https://www.geneanet.org/registres/view/2287925/10"
                                                     },
                                                     {
                                                       "titre": "Baptême de Bernard, 1725",

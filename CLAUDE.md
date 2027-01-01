@@ -49,7 +49,7 @@ Fait : La Désirade de 1754 à 1900 (frères et sœurs) ; Bretagne relue ; Anger
 | Baptême Antoine Fayette, vers 1732 | Vollore ou environs (AD 63) | |
 | Baptêmes Marie Madelaine Fauchon (1705-1715) et Anne Roussel (1700-1708) | paroisses inconnues | peu de chances |
 
-Déjà cherchés sans succès : sépulture de François Ricou (27/08/1768, Angers) ; mariage Jean Sentourens × Marguerite Videau, vers 1714.
+Déjà cherchés sans succès : sépulture de François Ricou (27/08/1768, Angers) .
 
 Autres pistes : listes de passagers, pour comprendre les départs vers la Guadeloupe (voir l'étape 2 du plan « Récit »). Aucun document n'explique encore ces départs.
 
@@ -57,8 +57,9 @@ Autres pistes : listes de passagers, pour comprendre les départs vers la Guadel
 
 Il veut être prévenu pour passer sur un modèle plus puissant quand un acte reste illisible ou que des indices se contredisent. S'arrêter, décrire le point qui bloque, donner la cote et la vue. Cas connu :
 
-- **Filiation de Bernard Saint-Auret.** Mieux étayée le 02/01/2027, toujours pas prouvée. Son acte de mariage nomme pour mère « Jeanne Daman ». Marguerite Videau est fille d'Amand Videau et de Jeanne de Puch (baptême du 27/08/1690, 1 Mi EC 211-R2, Geneanet 2287923, vue 119), et « d'Aman » sert de surnom à des Videau (R3, vue 140) : « Jeanne d'Aman » serait sa grand-mère. Détail et reste à lire : `recherches/beautiran.md`.
-  - Non tranché : Antoine Sentorens, mort le 31/12/1721 (R3, vue 85), a pour mère Marguerite Baillargeau. Aucun autre enfant de ce couple de 1721 à 1731.
+- **Filiation de Bernard Saint-Auret.** Mieux étayée le 02/01/2027, toujours pas prouvée. Son acte de mariage nomme pour mère « Jeanne Daman ». Marguerite Videau est fille d'Amand Videau et de Jeanne de Puch (baptême du 27/08/1690, 1 Mi EC 211-R2, Geneanet 2287923, vue 119), et « d'Aman » sert de surnom à des Videau (R3, vue 140) : « Jeanne d'Aman » serait sa grand-mère, ou sa tante Jeanne Barreire, femme d'Amand fils (1716). Détail et reste à lire : `recherches/beautiran.md`.
+  - **Acte illisible** : mariage d'un Jean « St Orens » à Portets, début 1715 (1 Mi EC 72-R1, Geneanet 2402786, vue 24, page de gauche, premier acte). Le nom de l'épouse est effacé sur l'image : voir l'original aux Archives de la Gironde.
+  - Non tranché : Antoine Sentorens, mort le 31/12/1721 (R3, vue 85), a pour mère Marguerite Baillargeau. Aucun autre enfant de ce couple de 1713 à 1731, mais des pages sont tachées.
   - Non tranché : Jean « St Orens », baptisé à Portets en 1702, aurait eu 13 ans à la naissance d'Élisabeth en 1715. Le Jean mort à Beautiran le 11/06/1763 avait environ 60 ans.
 
 ## Prochaines étapes
