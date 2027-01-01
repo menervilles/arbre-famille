@@ -456,6 +456,84 @@
   text-underline-offset: 4px;
 }
 
+/* Morts à l'hôpital : un point par soldat, une colonne par mois */
+.mor {
+  margin: 20px 0 16px;
+  padding: 20px clamp(14px, 3cqi, 24px) 16px;
+  max-width: 860px;
+  border-radius: 24px;
+  background: var(--bg);
+}
+.mor ol,
+.mor ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.mor ol {
+  display: grid;
+  grid-template-columns: repeat(17, minmax(0, 1fr));
+  align-items: end;
+}
+.mor ol span:not(.lu) {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 4px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--dim);
+}
+.mor i {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--aut);
+}
+.mor .an {
+  background: var(--lib);
+}
+.mor .be {
+  background: var(--pro);
+}
+.mor ol b {
+  min-height: 1.3em;
+  font-size: 15px;
+  line-height: 1.3;
+}
+.mor small {
+  display: block;
+  padding-top: 6px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.2;
+  color: var(--dim);
+}
+.mor .ans {
+  display: grid;
+  grid-template-columns: 12fr 5fr;
+  margin: 2px 0 16px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.mor ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  font-size: 16px;
+}
+.mor ul li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+@container (min-width: 700px) {
+  .mor i {
+    width: 20px;
+    height: 20px;
+  }
+}
+
 /* Signatures : un trait de plume, ou une ligne restée vide */
 .sig {
   margin: 20px 0 16px;

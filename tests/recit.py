@@ -106,6 +106,30 @@ with site() as (nav, url):
         x = g.evaluate("[...document.querySelectorAll('.tis button,.cou li,.sem li,.noc td,.noc th')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.textContent)")
         b(not x, f'{l} : aucun texte coupé dans les schémas', x)
         g.close()
+    # Chapitre « 1806 », famille de Line : un point par acte relevé dans recherches/huningue.md
+    import collections
+    import re
+    from commun import RACINE
+    notes = (RACINE / 'recherches/huningue.md').read_text()
+    actes = re.findall(r'^\| (?:\d\d/|fin )(\d\d)/(\d{4}) \|', notes, re.M)
+    par_mois = collections.Counter((a, m) for m, a in actes)
+    g = page(nav, f'{url}#line-recit')
+    g.wait_for_selector('#chap-1806 .mor')
+    b(g.evaluate("[...document.querySelectorAll('.som button b')].map(e=>e.textContent).join()") == '1806,1856', 'sommaire de Line')
+    m = g.evaluate("[...document.querySelectorAll('.mor ol > li')].map(l=>[l.querySelectorAll('i').length,l.querySelector('.an,.be')?.className||''])")
+    attendu = [par_mois[(str(1806 + i // 12), f'{i % 12 + 1:02}')] for i in range(17)]
+    b(len(actes) == 41 and [x[0] for x in m] == attendu, 'un point par soldat, comme dans le relevé', (len(actes), m, attendu))
+    b(m[11][1] == 'an' and m[13][1] == 'be', 'Antoine en décembre 1806, Bernard en février 1807')
+    t = g.evaluate("document.querySelector('#chap-1806').innerText")
+    b('41 soldats' in t and not any(x in t for x in ('undefined', 'null', "'")) and not g.erreurs, 'texte propre, aucune erreur', g.erreurs)
+    g.close()
+    for l in (1400, 390, 320):
+        g = page(nav, f'{url}#line-recit', l, 800)
+        g.wait_for_selector('.mor')
+        g.wait_for_timeout(600)
+        x = g.evaluate("[document.documentElement.scrollWidth-innerWidth,[...document.querySelectorAll('.mor ol > li')].filter(e=>e.scrollWidth>e.clientWidth+1).length]")
+        b(x[0] <= 0 and not x[1], f'{l} : Huningue tient dans la page', x)
+        g.close()
     # Chapitre « 1856 », famille de Line : un tracé par signature, et les comptes du texte
     g = page(nav, f'{url}#stephane-recit')
     g.wait_for_selector('#v-recit .chap')
