@@ -10,7 +10,8 @@ Le format des données et le rôle de chaque module sont décrits dans `README.m
 - **Dépôt public.** Personnes vivantes : prénom(s) et initiale du nom, sans date, lieu ni histoire (`masque: true`). Jamais d'adresse e-mail, de téléphone ni de pièce d'identité. Ne rien écrire ici qui soit privé.
 - Une personne par tuile, prénoms officiels complets.
 - Chaque fiche a ses sources, officielles le plus possible. Ce qui n'est pas prouvé est marqué comme piste (`hypothese`, ou `"piste": true` dans une histoire).
-- Pour chaque ancêtre ajouté, chercher d'office des histoires et anecdotes sourcées (presse, registres, études). Ne jamais en inventer.
+- Pour chaque ancêtre ajouté, chercher d'office des histoires et anecdotes sourcées (presse, registres, études). Ne jamais en inventer. Chercher systématiquement dans la presse ancienne (Gallica) et les études historiques, pour les frères et sœurs aussi.
+- Ne jamais ouvrir des dizaines de pages d’un site à la suite depuis le navigateur de Stéphane : Overblog l’a bloqué le 01/01/2027. Peu de pages, espacées.
 - Site lisible par la famille sans compte, style Material 3 Expressive, clair et sombre, ordinateur et téléphone. Sans librairie ni étape de build.
 - Textes du site en français, apostrophe typographique ’.
 - Un acte prouve ce qu'il dit, pas plus. L'acte de mariage d'un enfant cite ses parents : ce n'est pas leur mariage.
@@ -35,7 +36,7 @@ Pièges connus :
 
 Le site liste lui-même ce qui manque : vue Liste, « Ce qu'il reste à trouver » et « Sans acte pour l'instant ».
 
-Fait : La Désirade de 1804 à 1878 et de 1889 à 1900 (frères et sœurs) ; Bretagne relue ; Angers ; une grande partie de Beautiran ; Portets (1702, 1715, 1718).
+Fait : La Désirade de 1754 à 1900 (frères et sœurs) ; Bretagne relue ; Angers ; une grande partie de Beautiran ; Portets (1702, 1715, 1718).
 
 ### Actes à chercher
 
@@ -46,8 +47,6 @@ Fait : La Désirade de 1804 à 1878 et de 1889 à 1900 (frères et sœurs) ; Bre
 | Baptême Guillaume Fayette, 01/12/1765 | Courpière (AD 63) | |
 | Sépulture Antoine Fayette, 28/08/1791 | Courpière (AD 63) | |
 | Baptême Antoine Fayette, vers 1732 | Vollore ou environs (AD 63) | |
-| Baptême Marie Magdeleine Elisabeth Gollin, 1747 à 1756 | La Désirade ou Saint-François (ANOM) | mariée en 1769, naissance « vers 1755 » douteuse |
-| Baptême Marie Françoise Devarieux, 1755 à 1766 | La Désirade ou Saint-François (ANOM) | mariée en 1778, naissance « vers 1766 » douteuse |
 | Baptêmes Marie Madelaine Fauchon (1705-1715) et Anne Roussel (1700-1708) | paroisses inconnues | peu de chances |
 
 Déjà cherchés sans succès : sépulture de François Ricou (27/08/1768, Angers) ; mariage Jean Sentourens × Marguerite Videau, vers 1714 ; mariage Bernard Bernard × Marie Grégoire, Beautiran, 1690 (l'année manque dans le registre en ligne, la date vient d'un arbre).
@@ -66,5 +65,5 @@ Il veut être prévenu pour passer sur un modèle plus puissant quand un acte re
 
 ## Prochaines étapes
 
-1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade (19e siècle fait ; restent 1879 à 1888 et 1754 à 1803, méthode et relevé dans `recherches/desirade.md`), puis Saint-François et le reste de la Guadeloupe, puis côté Line Savigny, Bordeaux, le Tarn-et-Garonne et Castres, enfin Angers et Beautiran. Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
+1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade est faite (méthode, relevé et sources de presse dans `recherches/desirade.md`). Ensuite côté Line Savigny, Bordeaux, le Tarn-et-Garonne et Castres, puis Saint-François avant 1754, Angers et Beautiran. Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
 2. Actes de la liste ci-dessus.

@@ -5330,11 +5330,21 @@
                                   "id": "jdd",
                                   "nom": "Jean-de-Dieu Etienne SAINT-AURET",
                                   "sexe": "M",
-                                  "naissance": "vers 1759",
+                                  "naissance": "juin 1759",
                                   "lieuNaissance": "La Désirade",
-                                  "deces": "vers 1798",
+                                  "deces": "novembre 1798",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Jean-de-Dieu Etienne Saint-Auret, 14 juin 1759, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/361134/4"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Sépulture de Jean-de-Dieu Etienne Saint-Auret, 14 brumaire an VII (4 novembre 1798), La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/361988/6"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Mariage Saint-Auret et Poullin, 17 mai 1784",
@@ -5350,6 +5360,23 @@
                                     {
                                       "date": "17/05/1784",
                                       "avec": "Victoire POULLIN"
+                                    }
+                                  ],
+                                  "fratrie": "bernard-saint-auret-marie-jeanne-foy",
+                                  "histoire": [
+                                    {
+                                      "titre": "Un demi-frère à son enterrement",
+                                      "texte": "Jean-de-Dieu est enterré le 4 novembre 1798, à 39 ans. Il habitait le quartier du Souffleur. L’acte nomme ceux qui sont là : Joseph Vangout, son demi-frère, né du premier mariage de sa mère, et Jean Baptiste Dolobarats, son cousin. Son parrain était déjà un Vangout.",
+                                      "liens": [
+                                        {
+                                          "titre": "Sépulture, 14 brumaire an VII",
+                                          "url": "https://www.geneanet.org/registres/view/361988/6"
+                                        },
+                                        {
+                                          "titre": "Baptême, 14 juin 1759",
+                                          "url": "https://www.geneanet.org/registres/view/361134/4"
+                                        }
+                                      ]
                                     }
                                   ],
                                   "parents": [
@@ -5419,6 +5446,11 @@
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Bernard Saint-Auret, « Européen natif de la paroisse de Saint-Michel de Beautiran », juillet 1782",
+                                          "url": "https://www.geneanet.org/registres/view/362593/1"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Baptême probable de Bernard « Cinturau », 27 juillet 1725, Beautiran",
@@ -5701,6 +5733,11 @@
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Marie Jeanne Foy, 1er mai 1792, La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/363271/2"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Mariage Saint-Auret et Foy, 8 février 1757",
@@ -6350,6 +6387,20 @@
                                           "url": "https://www.geneanet.org/registres/view/359982/7"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "titre": "Août 1802 : « appartenant à »",
+                                      "texte": "Le 29 août 1802, deux petits garçons, Samson et Valentin, sont inscrits au registre. Leur mère, Marie Anne, est dite « négresse appartenant à la citoyenne veuve Favreau », à la Baie-Mahault. C’est Marie Madeleine. L’esclavage, aboli en 1794, est alors en train d’être rétabli. Le parrain de Valentin est Gédéon Saint-Auret, 16 ans, qui épousera la fille de Marie Madeleine l’année suivante.",
+                                      "liens": [
+                                        {
+                                          "titre": "Actes du 11 fructidor an X",
+                                          "url": "https://www.geneanet.org/registres/view/361229/10"
+                                        },
+                                        {
+                                          "titre": "Le rétablissement de l’esclavage à la Guadeloupe (Niort et Richard, 2009)",
+                                          "url": "https://www.erudit.org/revue/bshg/2009/v/n152/1036868ar.pdf"
+                                        }
+                                      ]
                                     }
                                   ],
                                   "mariages": [
@@ -6374,6 +6425,11 @@
                                       "sources": [
                                         {
                                           "type": "acte",
+                                          "titre": "Sépulture d’Elisabeth Seveaux, 25 février 1763, La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/361871/4"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Mariage Robin et Seveaux, 4 octobre 1750, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/363840/12"
                                         },
@@ -6395,14 +6451,35 @@
                                           "avec": "Jean Baptiste ROBIN"
                                         }
                                       ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Morte en couches",
+                                          "texte": "Marie Magdelaine Elisabeth meurt le 24 février 1763, à 31 ans. Elle est enterrée le 25. Le lendemain, on baptise sa dernière fille, Marie Catherine Joseph.",
+                                          "liens": [
+                                            {
+                                              "titre": "Sépulture, 25 février 1763",
+                                              "url": "https://www.geneanet.org/registres/view/361871/4"
+                                            },
+                                            {
+                                              "titre": "Jean Baptiste Robin et ses trois mariages (GHC n° 139)",
+                                              "url": "https://www.ghcaraibe.org/bul/ghc139/p3248.rtf"
+                                            }
+                                          ]
+                                        }
+                                      ],
                                       "parents": [
                                         {
                                           "id": "seveauxJB",
                                           "nom": "Jean Baptiste SEVEAUX",
                                           "sexe": "M",
-                                          "deces": "1767",
+                                          "deces": "décembre 1767",
                                           "lieuDeces": "La Désirade",
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture de Jean Baptiste Seveaux, 29 décembre 1767, La Désirade",
+                                              "url": "https://www.geneanet.org/registres/view/362940/7"
+                                            },
                                             {
                                               "type": "releve",
                                               "titre": "Mariage Seveaux et Fauchon, 13 mai 1727, Saint-François",
@@ -6427,9 +6504,14 @@
                                           "nom": "Marie Madelaine FAUCHON",
                                           "sexe": "F",
                                           "naissance": "vers 1715",
-                                          "deces": "1790",
+                                          "deces": "janvier 1790",
                                           "lieuDeces": "La Désirade",
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture de Marie Madeleine Fauchon, 75 ans, 14 janvier 1790, La Désirade",
+                                              "url": "https://www.geneanet.org/registres/view/362649/6"
+                                            },
                                             {
                                               "type": "releve",
                                               "titre": "Mariage Seveaux et Fauchon, 13 mai 1727, Saint-François",
@@ -7732,11 +7814,16 @@
                                   "id": "bernMT",
                                   "nom": "Marie Thérèse BERNARD",
                                   "sexe": "F",
-                                  "naissance": "vers 1758",
+                                  "naissance": "mars 1758",
                                   "lieuNaissance": "La Désirade",
                                   "deces": "28/06/1803",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Marie Thérèse Bernard, 30 mars 1758, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/361757/3"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Baptême de Jean Joseph Poullin, 2 août 1789",
@@ -7807,8 +7894,12 @@
                         },
                         {
                           "titre": "1896, deux deuils",
-                          "texte": "Deux de ses enfants meurent la même année : Marie Françoise, née en 1882, et Jude, né en 1886. Son mari Firmin meurt deux ans après.",
+                          "texte": "Le 17 novembre 1896, son fils Jude meurt à 10 ans. Six jours après, sa fille Marie Françoise meurt à 14 ans, dans la même maison, au quartier du Souffleur. C’est Louis Saint-Ange Sablon, le fils de son premier mariage, qui déclare les deux décès. Son mari Firmin meurt deux ans après.",
                           "liens": [
+                            {
+                              "titre": "Actes de décès de Jude et Marie Françoise",
+                              "url": "https://www.geneanet.org/registres/view/362594/31"
+                            },
                             {
                               "titre": "Arbre de D. Quénéhervé",
                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=louise"
@@ -8267,7 +8358,7 @@
                               "id": "devPE",
                               "nom": "Pierre Etienne DEVARIEUX",
                               "sexe": "M",
-                              "naissance": "vers 1759",
+                              "naissance": "janvier 1759",
                               "lieuNaissance": "La Désirade",
                               "deces": "03/02/1818",
                               "lieuDeces": "La Désirade",
@@ -8285,9 +8376,32 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Août 1802 : « appartenant à »",
+                                  "texte": "L’esclavage est aboli en Guadeloupe depuis 1794. Les registres parlent alors de citoyens et de cultivateurs. Mais le 29 août 1802, l’année où Bonaparte rétablit l’esclavage, le mot « appartenant » revient. Deux bébés nommés ce jour-là, Fanchonnette et Jean Pierre, sont les enfants de deux femmes « appartenant au citoyen Étienne Devarieux ». Le parrain de Jean Pierre est Benjamin Robin, autre ancêtre de Stéphane.",
+                                  "liens": [
+                                    {
+                                      "titre": "Actes du 11 fructidor an X",
+                                      "url": "https://www.geneanet.org/registres/view/361229/11"
+                                    },
+                                    {
+                                      "titre": "Les huit naissances de l’an X (D. Quénéhervé)",
+                                      "url": "https://famillesdeladesirade.over-blog.com/2017/12/les-huit-naissances-d-enfants-de-cultivatrices-en-l-an-x.html"
+                                    },
+                                    {
+                                      "titre": "Le rétablissement de l’esclavage à la Guadeloupe (Niort et Richard, 2009)",
+                                      "url": "https://www.erudit.org/revue/bshg/2009/v/n152/1036868ar.pdf"
+                                    }
+                                  ]
                                 }
                               ],
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Baptême de Pierre Etienne Devarieux, 18 janvier 1759, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/361134/3"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Mariage Devarieux et Favreau, 15 avril 1805, La Désirade",
@@ -8312,6 +8426,7 @@
                                   "avec": "Marie Julie FAVREAU"
                                 }
                               ],
+                              "fratrie": "pierre-devarieux-marie-anne-robin",
                               "parents": [
                                 {
                                   "id": "devP24",
@@ -8322,6 +8437,11 @@
                                   "deces": "11/11/1768",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Sépulture de Pierre Devarieux, 11 novembre 1768, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/363996/7"
+                                    },
                                     {
                                       "type": "releve",
                                       "titre": "Mariage Devarieux et Robin, 8 février 1741, Saint-François",
@@ -8421,6 +8541,22 @@
                                     }
                                   ],
                                   "fratrie": "louis-robin-marie-anne-millard",
+                                  "histoire": [
+                                    {
+                                      "titre": "Remariée à un soldat",
+                                      "texte": "Veuve de Pierre Devarieux en novembre 1768, Marie Anne se remarie quatre mois plus tard. Son second mari, Jacques Noël dit Mondidier, vient de Picardie. Il a servi douze ans au régiment de Saintonge.",
+                                      "liens": [
+                                        {
+                                          "titre": "Les Devarieux de La Désirade (GHC n° 126)",
+                                          "url": "https://www.ghcaraibe.org/bul/ghc126/p2878.rtf"
+                                        },
+                                        {
+                                          "titre": "Mariage, mars 1769",
+                                          "url": "https://www.geneanet.org/registres/view/363021/4"
+                                        }
+                                      ]
+                                    }
+                                  ],
                                   "parents": [
                                     {
                                       "id": "robinL",
@@ -8636,6 +8772,11 @@
                                       "deces": "20/02/1763",
                                       "lieuDeces": "La Désirade",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Marie Millard, 21 février 1763, La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/361871/4"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Inhumation de Marie Millard, 21 février 1763, La Désirade",
@@ -8896,6 +9037,22 @@
                                 }
                               ],
                               "fratrie": "louis-favreau-marie-madeleine-robin",
+                              "histoire": [
+                                {
+                                  "titre": "Veuve à 26 ans",
+                                  "texte": "Marie Julie se marie une première fois à 16 ans, le 7 juin 1790, avec Pierre Marie Martineau. Il meurt en décembre 1800. Elle épouse en 1805 Pierre Etienne Devarieux, veuf lui aussi.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage, 7 juin 1790",
+                                      "url": "https://www.geneanet.org/registres/view/361500/2"
+                                    },
+                                    {
+                                      "titre": "Décès de Pierre Marie Martineau",
+                                      "url": "https://www.geneanet.org/registres/view/360165/5"
+                                    }
+                                  ]
+                                }
+                              ],
                               "parents": [
                                 {
                                   "voir": "favreauL"
@@ -9054,6 +9211,38 @@
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "titre": "Des exilés du roi pour voisins",
+                                      "texte": "De 1764 à 1767, le roi envoie à La Désirade des « mauvais sujets » : des jeunes gens dont les parents demandent l’exil. Ils sont gardés au quartier des Galets, sous les ordres du gouverneur Villejouin. Le registre en garde une trace : le 25 mars 1766, on enterre André Louis de Saint Paul, « prisonnier par ordre du Roy », né à Versailles. Le gouverneur assiste à l’enterrement. Jean Baptiste est alors capitaine et syndic de la paroisse.",
+                                      "liens": [
+                                        {
+                                          "titre": "Sépulture, 25 mars 1766",
+                                          "url": "https://www.geneanet.org/registres/view/363227/3"
+                                        },
+                                        {
+                                          "titre": "Les « mauvais sujets » de la Désirade (B. et P. Rossignol, 2009)",
+                                          "url": "https://www.erudit.org/en/revue/bshg/2009/v/n153/1036864ar.pdf"
+                                        },
+                                        {
+                                          "titre": "The “bad subjects” of Désirade (É. Fougère)",
+                                          "url": "https://insularidades.letras.ulisboa.pt/?p=4820"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Ses fils autour de sa tombe",
+                                      "texte": "Jean Baptiste est enterré le 9 octobre 1788, à 70 ans. Trois de ses fils sont présents : Michel, Joseph et Benjamin. Moins de huit ans plus tard, Michel et Joseph ont quitté l’île pour la Martinique. Benjamin reste, et commandera l’île à son tour.",
+                                      "liens": [
+                                        {
+                                          "titre": "Jean Baptiste Robin et ses trois mariages (GHC n° 139)",
+                                          "url": "https://www.ghcaraibe.org/bul/ghc139/p3248.rtf"
+                                        },
+                                        {
+                                          "titre": "Les enfants de Jean Baptiste Robin (GHC n° 139)",
+                                          "url": "https://www.ghcaraibe.org/bul/ghc139/p3249.rtf"
+                                        }
+                                      ]
                                     }
                                   ],
                                   "sources": [
@@ -9098,11 +9287,16 @@
                                   "id": "gollinME",
                                   "nom": "Marie Magdeleine Elisabeth GOLLIN",
                                   "sexe": "F",
-                                  "naissance": "vers 1755",
+                                  "naissance": "août 1755",
                                   "lieuNaissance": "La Désirade",
                                   "deces": "13/08/1828",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Marie Magdeleine Elisabeth Gollin, 24 août 1755, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/360704/6"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Mariage Robin et Gollin, 17 janvier 1769",
@@ -9120,6 +9314,33 @@
                                       "avec": "Jean Baptiste ROBIN"
                                     }
                                   ],
+                                  "fratrie": "louis-gollin-marie-anne-baillancourt",
+                                  "histoire": [
+                                    {
+                                      "titre": "Mariée à 13 ans",
+                                      "texte": "Son acte de baptême le prouve : Marie Magdeleine est baptisée le 24 août 1755. Le 17 janvier 1769, à 13 ans, elle épouse Jean Baptiste Robin, commandant de l’île. Il a 50 ans et il est deux fois veuf.",
+                                      "liens": [
+                                        {
+                                          "titre": "Baptême, 24 août 1755",
+                                          "url": "https://www.geneanet.org/registres/view/360704/6"
+                                        },
+                                        {
+                                          "titre": "Jean Baptiste Robin et ses trois mariages (GHC n° 139)",
+                                          "url": "https://www.ghcaraibe.org/bul/ghc139/p3248.rtf"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Veuve et cotonnière",
+                                      "texte": "Jean Baptiste meurt en 1788. Au recensement de l’an IV (1795-1796), la « veuve Robin » tient une habitation de coton, avec trois de ses enfants : Julien, 18 ans, garde national, Rose, 16 ans, et Jean Louis, 12 ans. Elle meurt au quartier des Galets en 1828.",
+                                      "liens": [
+                                        {
+                                          "titre": "Jean Baptiste Robin et ses trois mariages (GHC n° 139)",
+                                          "url": "https://www.ghcaraibe.org/bul/ghc139/p3248.rtf"
+                                        }
+                                      ]
+                                    }
+                                  ],
                                   "parents": [
                                     {
                                       "id": "gollinL",
@@ -9129,6 +9350,11 @@
                                       "deces": "02/09/1788",
                                       "lieuDeces": "La Désirade",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Louis Gollin, 3 septembre 1788, La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/363093/4"
+                                        },
                                         {
                                           "type": "releve",
                                           "titre": "Mariage Gollin et Baillancourt, septembre 1746, Saint-François",
@@ -9153,6 +9379,18 @@
                                         }
                                       ],
                                       "fratrie": "michel-gollin-marie-anne-maugin",
+                                      "histoire": [
+                                        {
+                                          "titre": "Trente-cinq ans sur l’île",
+                                          "texte": "Louis est enterré le 3 septembre 1788, à environ 65 ans. L’acte précise qu’il vivait à La Désirade depuis environ trente-cinq ans, donc depuis 1753. La paroisse de l’île est créée l’année suivante.",
+                                          "liens": [
+                                            {
+                                              "titre": "Sépulture, 3 septembre 1788",
+                                              "url": "https://www.geneanet.org/registres/view/363093/4"
+                                            }
+                                          ]
+                                        }
+                                      ],
                                       "parents": [
                                         {
                                           "voir": "gollinM"
@@ -9327,6 +9565,7 @@
                                       "avec": "Louis POULLIN"
                                     }
                                   ],
+                                  "fratrie": "francois-leanville-marie-reveste",
                                   "parents": [
                                     {
                                       "id": "leanvilleF",
@@ -9447,7 +9686,7 @@
                                           "nom": "Anne LEBLANC",
                                           "sexe": "F",
                                           "naissance": "vers 1688",
-                                          "deces": "1783",
+                                          "deces": "octobre 1783",
                                           "lieuDeces": "La Désirade",
                                           "histoire": [
                                             {
@@ -9462,6 +9701,11 @@
                                             }
                                           ],
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture d’Anne Leblanc, 95 ans, 12 octobre 1783, La Désirade",
+                                              "url": "https://www.geneanet.org/registres/view/363092/2"
+                                            },
                                             {
                                               "type": "releve",
                                               "titre": "Mariage Léanville et Reveste, 16 novembre 1745, Saint-François",
@@ -9822,16 +10066,22 @@
                                   "avec": "Charles LEZEAU"
                                 }
                               ],
+                              "fratrie": "jean-pierre-martineau-marie-rose-robin",
                               "parents": [
                                 {
                                   "id": "martineauJP",
                                   "nom": "Jean Pierre MARTINEAU",
                                   "sexe": "M",
-                                  "naissance": "vers 1754",
+                                  "naissance": "juillet 1754",
                                   "lieuNaissance": "La Désirade",
                                   "deces": "17/10/1807",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Jean Pierre Martineau, 1754, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/361658/3"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -9845,15 +10095,47 @@
                                     }
                                   ],
                                   "fratrie": "pierre-martineau-jeanne-roussel",
+                                  "histoire": [
+                                    {
+                                      "titre": "Garde-magasin de la République",
+                                      "texte": "Le 27 novembre 1798, Jean Pierre vient déclarer un décès à la mairie. Le registre donne son métier : « garde-magasin de la République ». Il gère donc les réserves de l’État sur l’île.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte du 7 frimaire an VII",
+                                          "url": "https://www.geneanet.org/registres/view/361988/6"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Un Martineau emmené par les Anglais",
+                                      "texte": "En 1794, les Anglais prennent la Guadeloupe. Parmi les habitants de La Désirade emmenés figure « Salinière Martineau fils ». On ne sait pas qui c’est : ce peut être un fils de Jean Pierre, ou de son frère Pierre Louis, autre ancêtre de Stéphane.",
+                                      "liens": [
+                                        {
+                                          "titre": "Déportés de la Guadeloupe, 1794 (GHC)",
+                                          "url": "https://www.ghcaraibe.org/docu/guadeloupe/DEPORTES.html"
+                                        },
+                                        {
+                                          "titre": "Deux Désiradiens déportés (D. Quénéhervé)",
+                                          "url": "https://famillesdeladesirade.over-blog.com/2018/11/deux-desiradiens-deportes-par-les-anglais-en-1794.html"
+                                        }
+                                      ],
+                                      "piste": true
+                                    }
+                                  ],
                                   "parents": [
                                     {
                                       "id": "martineauP",
                                       "nom": "Pierre MARTINEAU",
                                       "sexe": "M",
                                       "lieuNaissance": "Bordeaux",
-                                      "deces": "1763",
+                                      "deces": "août 1763",
                                       "lieuDeces": "La Désirade",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Pierre Martineau, 28 août 1763, La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/361871/5"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Mariage Martineau et Roussel, 29 octobre 1738, Saint-François",
@@ -9952,6 +10234,11 @@
                                       "sources": [
                                         {
                                           "type": "acte",
+                                          "titre": "Acte de décès de Jeanne Roussel, veuve Martineau, 4e jour complémentaire an V (20 septembre 1797), La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/359343/3"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Mariage Martineau et Roussel, 29 octobre 1738, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/361272/8"
                                         },
@@ -10028,11 +10315,21 @@
                                   "id": "robinMR58",
                                   "nom": "Marie Rose ROBIN",
                                   "sexe": "F",
-                                  "naissance": "vers 1758",
+                                  "naissance": "mai 1758",
                                   "lieuNaissance": "La Désirade",
-                                  "deces": "1781",
+                                  "deces": "octobre 1781",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Rose Robin, mai 1758, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/361757/4"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Sépulture de Rose Robin, 8 octobre 1781, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/360277/2"
+                                    },
                                     {
                                       "type": "arbre",
                                       "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
@@ -10120,6 +10417,7 @@
                                   "avec": "Marie Françoise DEVARIEUX"
                                 }
                               ],
+                              "fratrie": "pierre-robert-marie-marthe-desiree-martineau",
                               "parents": [
                                 {
                                   "id": "robertP56",
@@ -10152,6 +10450,7 @@
                                       "avec": "Marie Marthe Désirée MARTINEAU"
                                     }
                                   ],
+                                  "fratrie": "pierre-david-robert-jeanne-louise-roussel",
                                   "parents": [
                                     {
                                       "id": "robertPD",
@@ -10160,6 +10459,11 @@
                                       "naissance": "26/06/1729",
                                       "lieuNaissance": "Saint-François",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Pierre David Robert, 7 août 1781, La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/360277/1"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Mariage Robert et Roussel, 15 juillet 1755, Saint-François",
@@ -10183,6 +10487,8 @@
                                           "avec": "Jeanne Louise ROUSSEL"
                                         }
                                       ],
+                                      "deces": "août 1781",
+                                      "lieuDeces": "La Désirade",
                                       "parents": [
                                         {
                                           "voir": "robertJB05"
@@ -10199,6 +10505,11 @@
                                       "naissance": "19/04/1737",
                                       "lieuNaissance": "Saint-François",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Jeanne Louise Roussel, 29 décembre 1763, La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/361871/7"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Mariage Robert et Roussel, 15 juillet 1755, Saint-François",
@@ -10220,6 +10531,20 @@
                                           "date": "15/07/1755",
                                           "lieu": "Saint-François",
                                           "avec": "Pierre David ROBERT"
+                                        }
+                                      ],
+                                      "deces": "décembre 1763",
+                                      "lieuDeces": "La Désirade",
+                                      "histoire": [
+                                        {
+                                          "titre": "Morte à 26 ans",
+                                          "texte": "Jeanne Louise est enterrée à La Désirade le 29 décembre 1763. Elle a 26 ans. Son fils Pierre, 7 ans, est le seul enfant qu’on lui connaisse. Son mari se remarie un an et demi plus tard.",
+                                          "liens": [
+                                            {
+                                              "titre": "Sépulture, 29 décembre 1763",
+                                              "url": "https://www.geneanet.org/registres/view/361871/7"
+                                            }
+                                          ]
                                         }
                                       ],
                                       "parents": [
@@ -10279,11 +10604,16 @@
                                   "id": "martineauMM",
                                   "nom": "Marie Marthe Désirée MARTINEAU",
                                   "sexe": "F",
-                                  "naissance": "vers 1765",
+                                  "naissance": "juin 1765",
                                   "lieuNaissance": "La Désirade",
                                   "deces": "19/12/1839",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Marie Désirée Martineau, 17 juin 1765, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/359307/3"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Mariage Robert et Devarieux, 10 janvier 1815, La Désirade",
@@ -10299,6 +10629,19 @@
                                     {
                                       "date": "08/07/1783",
                                       "avec": "Pierre ROBERT"
+                                    }
+                                  ],
+                                  "fratrie": "pierre-louis-martineau-marie-dieudonnee-leanville",
+                                  "histoire": [
+                                    {
+                                      "titre": "Filleule de sa grand-mère",
+                                      "texte": "Marie Marthe Désirée est baptisée le 17 juin 1765. Sa marraine est Anne Leblanc, la mère de sa mère. Elle a environ 77 ans et vivra encore dix-huit ans.",
+                                      "liens": [
+                                        {
+                                          "titre": "Baptême, 17 juin 1765",
+                                          "url": "https://www.geneanet.org/registres/view/359307/3"
+                                        }
+                                      ]
                                     }
                                   ],
                                   "parents": [
@@ -10430,11 +10773,16 @@
                                   "id": "pouMF68",
                                   "nom": "Marie Françoise POULLIN",
                                   "sexe": "F",
-                                  "naissance": "vers 1768",
+                                  "naissance": "novembre 1768",
                                   "lieuNaissance": "La Désirade",
                                   "deces": "25/12/1804",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Marie Françoise Poullin, 11 novembre 1768, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/363996/7"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Baptême de Marie Françoise Poullin, 11 novembre 1768",
@@ -10714,6 +11062,20 @@
                                       "url": "https://www.geneanet.org/registres/view/360969/45"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Des esclaves dans le contrat de mariage",
+                                  "texte": "Michel possède des esclaves, et sa femme aussi. Leur contrat de mariage, en août 1835, en donne la liste, avec l’âge et le prix de chacun. Félicien, 8 ans, y est estimé 400 francs. Il est probablement le « Félixien » de 12 ans dont Michel déclare la mort en décembre 1840, sur son habitation de La Désirade.",
+                                  "liens": [
+                                    {
+                                      "titre": "Félicien (D. Quénéhervé)",
+                                      "url": "https://famillesdeladesirade.over-blog.com/2021/02/felicien.html"
+                                    },
+                                    {
+                                      "titre": "Les esclaves du contrat de mariage (D. Quénéhervé)",
+                                      "url": "https://famillesdeladesirade.over-blog.com/2018/07/identification-des-esclaves-de-michel-robin-cites-dans-son-contrat-de-mariage.html"
+                                    }
+                                  ]
                                 }
                               ],
                               "fratrie": "benjamin-robin-marie-dieudonnee-bernard",
@@ -10746,6 +11108,18 @@
                                     }
                                   ],
                                   "fratrie": "jean-baptiste-robin-marie-magdeleine-elisabeth-gollin",
+                                  "histoire": [
+                                    {
+                                      "titre": "Cotonnier, puis commandant de l’île",
+                                      "texte": "Au recensement de l’an IV (1795-1796), Benjamin cultive le coton et sert dans la garde nationale. Quand il meurt, en août 1820, dans sa maison du bourg, le registre le dit « habitant et commandant de l’île ». Son père l’avait été avant lui.",
+                                      "liens": [
+                                        {
+                                          "titre": "Les enfants de Jean Baptiste Robin (GHC n° 139)",
+                                          "url": "https://www.ghcaraibe.org/bul/ghc139/p3249.rtf"
+                                        }
+                                      ]
+                                    }
+                                  ],
                                   "parents": [
                                     {
                                       "voir": "robinJB18"
@@ -10829,9 +11203,24 @@
                                               "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_025.jpg/full/1500,/0/default.jpg"
                                             }
                                           ]
+                                        },
+                                        {
+                                          "titre": "« Natif de Beautiran »",
+                                          "texte": "À sa mort, dans la nuit du 29 au 30 janvier 1803, ses fils Pierre et François font écrire qu’il avait 74 ans et qu’il était « natif de Beautiran, paroisse de Saint-Michel, département de Bordeaux ». Son baptême l’avait déjà prouvé : ses enfants ne l’avaient pas oublié.",
+                                          "liens": [
+                                            {
+                                              "titre": "Décès, 10 pluviôse an XI",
+                                              "url": "https://www.geneanet.org/registres/view/361723/4"
+                                            }
+                                          ]
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès de Pierre Bernard père, 10 pluviôse an XI (30 janvier 1803), La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/361723/4"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Baptême de Pierre Bernard, 1er août 1728, Beautiran",
@@ -11273,6 +11662,11 @@
                                       "deces": "15/08/1801",
                                       "lieuDeces": "La Désirade",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès d’Elisabeth Desamis, 27 thermidor an IX (15 août 1801), La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/361342/5"
+                                        },
                                         {
                                           "type": "releve",
                                           "titre": "Baptême de Magdelaine Elisabeth Desamis, 5 août 1739, Trois-Rivières",
@@ -13123,9 +13517,14 @@
                                       "sexe": "F",
                                       "naissance": "vers 1719",
                                       "lieuNaissance": "Saint-François",
-                                      "deces": "1791",
+                                      "deces": "09/12/1791",
                                       "lieuDeces": "La Désirade",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Marie Jeanne Gollin, 72 ans, 10 décembre 1791, La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/359945/4"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Mariage Poullin et Gollin, 3 novembre 1739, Saint-François",
@@ -13200,23 +13599,32 @@
                                   "id": "devMF66",
                                   "nom": "Marie Françoise DEVARIEUX",
                                   "sexe": "F",
-                                  "naissance": "vers 1766",
+                                  "naissance": "mars 1766",
                                   "lieuNaissance": "La Désirade",
                                   "deces": "02/12/1822",
                                   "lieuDeces": "La Désirade",
                                   "histoire": [
                                     {
-                                      "titre": "Mariée presque enfant",
-                                      "texte": "Marie Françoise serait née vers 1766 et se marie en juin 1778. Elle aurait donc eu environ 12 ans, si son âge est exact.",
+                                      "titre": "Mariée à 12 ans",
+                                      "texte": "Marie Françoise est baptisée le 29 mars 1766. Son parrain est François Sablon, sa marraine Marie Françoise Sablon. Le 2 juin 1778, à 12 ans, elle épouse Jean Baptiste Poullin, qui va en avoir 29. Leur premier enfant naît l’année suivante.",
                                       "liens": [
                                         {
-                                          "titre": "Ancêtres de Michel Archange (D. Quénéhervé)",
-                                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                          "titre": "Baptême, 29 mars 1766",
+                                          "url": "https://www.geneanet.org/registres/view/363227/3"
+                                        },
+                                        {
+                                          "titre": "Mariage, 2 juin 1778",
+                                          "url": "https://www.geneanet.org/registres/view/361440/5"
                                         }
                                       ]
                                     }
                                   ],
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Marie Françoise Devarieux, 29 mars 1766, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/363227/3"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Mariage Poullin et Devarieux, 2 juin 1778",
@@ -13242,9 +13650,14 @@
                                       "sexe": "M",
                                       "naissance": "26/12/1721",
                                       "lieuNaissance": "Saint-François",
-                                      "deces": "1795",
+                                      "deces": "décembre 1795",
                                       "lieuDeces": "La Désirade",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Pierre Charles Devarieux, 73 ans, 27 frimaire an IV (18 décembre 1795), La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/363245/9"
+                                        },
                                         {
                                           "type": "releve",
                                           "titre": "Mariage Devarieux et Reveste, 6 novembre 1754, Saint-François",
@@ -13598,6 +14011,7 @@
                                   "avec": "Jean Baptiste POULLIN"
                                 }
                               ],
+                              "fratrie": "mathieu-robert-marie-elisabeth-devarieux",
                               "parents": [
                                 {
                                   "id": "robertMat",
@@ -13625,6 +14039,7 @@
                                       "avec": "Marie Elisabeth DEVARIEUX"
                                     }
                                   ],
+                                  "fratrie": "jean-baptiste-robert-marie-anne-rose-gollin",
                                   "parents": [
                                     {
                                       "id": "robertJB05",
@@ -13635,6 +14050,11 @@
                                       "deces": "24/05/1760",
                                       "lieuDeces": "La Désirade",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Jean Baptiste Robert, mai 1760, La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/360447/4"
+                                        },
                                         {
                                           "type": "releve",
                                           "titre": "Mariage Robert et Gollin, 2 juin 1739, Saint-François",

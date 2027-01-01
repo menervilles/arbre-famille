@@ -17,10 +17,19 @@ Liste par commune : https://www.geneanet.org/registres/ puis la recherche.
 
 ## Ce qui est lu
 
-- **Naissances, 1804 à 1878 et 1889 à 1900** : tout est lu, relevé ci-dessous.
-- **Naissances, 1879 à 1888** : tables vues, écriture trop fine, à relire en agrandissant (utile pour Firmin Saint-Auret, Justin Devarieux et Marie Joseph Robin).
-- **Décès** : 1804 à 1837, 1839, 1841 à 1848, 1850, 1857, 1859, 1865 (sauf la vue 109), 1886, 1888, 1899, 1901, 1903, 1904.
-- **Reste à lire** : 1754 à 1803 (environ 330 vues, sans table), pour les couples du 18e siècle dont la liste vient encore d'un arbre.
+- **1754 à 1803** : noms en marge lus sur toutes les vues (pas de table). 1802 est très pâle, quelques noms y restent illisibles. Ces registres sont des copies : celui de 1763 est certifié « conforme à l'original » en 1777. Une erreur de copie est donc possible (dans l'acte de 1781, le père de Pierre David Robert est nommé François, comme son grand-père).
+- **Naissances, 1804 à 1900** : tout est lu, relevé ci-dessous.
+- **Décès** : 1804 à 1837, 1839, 1841 à 1848, 1850, 1857, 1859, 1865 (sauf la vue 109), 1885, 1886, 1888, 1896, 1899, 1901, 1903, 1904.
+- **Reste à lire** : Saint-François avant 1754, pour les couples mariés entre 1738 et 1753.
+
+## Presse et études
+
+- **Gallica** : Journal officiel de la Guadeloupe, adresse d'un numéro par sa date : `https://gallica.bnf.fr/ark:/12148/cb344233953/dateAAAAMMJJ`, puis `/texteBrut` pour le texte.
+- **Geneanet, « Recherche bibliothèque »** (`https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=...`) : donne la date du journal et un extrait. Le document est payant chez eux, mais souvent gratuit sur Gallica. Saint-Auret : lu. Devarieux : première page lue. Restent Robin, Poullin, Lezeau, Tuder, Ricou, Robert, Martineau.
+- **GHC** (ghcaraibe.org), bulletins en `bul/ghcNNN/pPPPP.rtf` : n° 126 p. 2878 (Devarieux), n° 139 p. 3248-3249 (Robin), n° 149 p. 3543 (Julien Robin), n° 218 p. 5674 et suivantes (Ricou).
+- **Blog de David Quénéhervé** (famillesdeladesirade.over-blog.com) : ne jamais ouvrir beaucoup de pages d'un coup, Overblog bloque l'adresse internet de Stéphane (arrivé le 01/01/2027).
+- **Érudit** : refuse la lecture automatique. À lire par Stéphane : Rossignol 2009 (« mauvais sujets ») et Rossignol 2016 (Guadeloupéens partis en Guyane, utile pour les Léanville et les Martineau).
+- À chercher : quel accident a eu lieu au Souffleur dans la nuit du 28 au 29 novembre 1896 (Journal officiel du 15 décembre 1896).
 
 ## Relevé des tables et des actes
 
@@ -81,6 +90,15 @@ Liste par commune : https://www.geneanet.org/registres/ puis la recherche.
 - 1857 D 42d,43g: 7 Robin Guillaume Benjamin 6/3. 1859 D 48d,49g: 26 Robin Michel Julien 26/6; 7 Tuder Michel Archange 28/2; 43 Poullin Benjamin Jurcy 9/11
 - 1865 D 2e cahier vue 110: 130 Robin Médard 14/12; 164 Robin dame née Fayette M Joseph 18/12. 1899 D 33g: Robin Michel Archange 8/10; Robin Michel Julien veuve 7/12
 
+### 1879 à 1888
+
+- 1879 N 11g : 1 Dev Paul Vincent Marius 27/1 ; 44 SA Hélène (père de 31 ans, pas Willeb) ; jumelles Daney 22/10 (mère Augusta Robin). 1880 N 13g : 1 Dev M Joséphine 26/1 ; 32 Dev M Athanase 23/8 ; Robert x2 ; SA Joseph 27/5 ; SA Rupert Adolphe 3/4
+- 1881 N 13g : Dev x2 ; Poullin ; Robert ; SA M Rose Hélène ; SA Paul François 1/10. 1882 N 11g : 5 SA M Françoise 23/2 ; SA Modeste ; Dev M Eugène ; Lezeau ; Tuder
+- 1883 N 12g : SA Abélard, SA M Joseph, SA Sylvain ; Lezeau Athénaïs ; Martineau x2. 1884 N 12g : SA Gabrielle, Julien, M Denise, Virginie ; Marie Narcilie 5/11 (30) ; Tuder x2
+- 1885 N 14d-15g : SA Julienne 27/2 ; Poullin Joseph Charles Auguste ; Lezeau ; Tuder. D 27g : Robin M Anne Octavie 10/7 ; SA Virginie 12/5 ; SA M Louise 18/5
+- 1887 (vol. 1886) N 12d : SA Françoise 11/4, SA Hilaire Gertrude 13/6 ; Poullin ; Robert. 1888 N 31d : Dev Clément 29/11 ; Poullin Delphine ; SA François Olympe 9/7, SA Gertrude 24/3. Aucun Robin de 1879 à 1888, sauf Marie Narcilie (sans nom) et Louis Michel Ernest (1886)
+- 1896 D 32d-33g : 34 SA Jude 18/11 (vue 31g) ; 37 SA M Françoise 24/11 (31d) ; 39 et 40, enfants Dupuis et Congré, 29/11 (32g), nuit de l'accident du Souffleur ; 41 SA Marie 13/12
+
 ### Avant 1838, par vue
 
 - 1805: 15 Louis Joseph Poullin; 16 Anne Félicia Robin; 18 Alexis D Poullin; 23-24 mar Tuder x M Cath Poullin; 21 D M Dés. Léanville; 12 D M Fse Poullin ép Dev; 14 mar PE Dev x M Julie Favreau; 20 Amédée Fréd Lezeau
@@ -107,6 +125,35 @@ Liste par commune : https://www.geneanet.org/registres/ puis la recherche.
 - 1829: 3 Louis Robin (JL), Fs Hilaire Poullin; 5 D ve Benjamin Robin, Zoé Poullin; 8 M Dieud Poullin; 12 D Gédéon Poullin
 - 1830 table 13d: 1 D Robin M Dieudonnée 25/1; 2 D SA Gédéon 14/2; D Robin Jean Louis 30/4; D Robin Cécile 1/6; D Ricou François 1/11
 - 1831 table 11d: Poullin Isabelle Lorvélie 14/3 (n°5); D Poullin François. 1832 table 8d: D Dev Pierre; Robin François 6/1. 1833 table 20d: 20 mar Lezeau Amédée x Angélique Robin 14/8; 18 D Poullin Joseph Cadet 30/7; 2 D Lezeau Charles fils
+
+### 1754 à 1803, par vue
+
+B : baptême. M : mariage. S : sépulture ou décès. Nos familles seulement.
+
+- 1754 : 3g François Brunard ; 3d Jean Pierre Martineau ; 4g M Thérèse Robin, Rose Constance Poullin ; 5g Anne Judith Robin ; 6g François Marie Dev ; 6d M Magdeleine Poullin
+- 1755 : 4g Pierre Marie Léanville ; 6d **M Magdeleine Elisabeth Gollin 24/8** ; 6d-7g M Rose Brunard. 1756 : 4g S Louis Robin ; 4d Victoire Poullin ; 5g M Anne Gervaise Dev ; 6g M Elisabeth Robin
+- 1757 : 3g Elisabeth Léanville, M Saint-Auret x Foy ; 5g M Bernard x Desamis ; 6g Jean Pierre Martineau ; 6d M Noël Gollin. 1758 : 3g M Thérèse Bernard ; 3d Noël Bernard SA ; 4g Rose Robin ; 6g-6d Jean François et Marie Dev
+- 1759 : 3g Pierre Etienne Dev ; 3d Pierre Balthazar Bernard ; 4g M Désirée Léanville ; 4d Jean de Dieu SA. 1760 : 3g M Léanville x Martineau ; 4g Michel Robin ; 4d S JB Robert ; 7g Marie Dev ; 8d Jean Pierre Léanville
+- 1761 : 3d Jean François Bernard ; 5g M Jeanne Gollin, M Marthe Léanville ; 6d M Ladoyée x Poullin ; 7g M Mirre x Dev. 1762 : 2d Jean Pierre SA, Louis Bernard ; 3g Michel Dev ; 3d M Pic x Robin ; 4d M Poullin x Léanville
+- 1763 : 2d M Vangout x Gollin ; 4g S Millard, S Seveaux ; 4d M Catherine Joseph Robin ; 5d S Pierre Martineau, M Blanchet x Poullin ; 6g Jacques Léanville ; 6d M Anne Rosaire Bernard ; 7g **S Jeanne Louise Roussel 29/12**
+- 1764 : 3g M Martineau x Léanville ; 4g S Elisabeth Léanville ; 5g M Jeanne Elisabeth Bernard ; 5d S Louis Bernard. 1765 : 3g-3d **M Désirée Martineau 17/6** ; 3d M Jeanne Françoise Léanville ; 4d M Elisabeth Léanville ; 5d Pierre François Dev ; 6g M Robin x Lescure ; 6d S Michel Dev
+- 1766 : 2d Jean Michel Bernard ; 3g S André Louis de Saint Paul (prisonnier du roi), **M Françoise Dev 29/3** ; 3d M Favreau x Robin ; 5g M Léanville x Vangout. 1767 : 2d M Robin x Léanville ; 3d Anne Marie Bernard, Pierre Marie Martineau ; 4d JB Gabriel Robin ; 5d Bernard Sébastien SA ; 6g Joseph Léanville ; 7g S JB Seveaux
+- 1768 : 2d M Magdeleine Bernard ; 4g JJ Louis Favreau ; 4d Pierre Augustin Dev ; 5g M Ruillier x Poullin ; 5d (Pierre ?) Louis Robin ; 7d M Françoise Poullin, S Pierre Dev. 1769 : 2d M Robin x Gollin ; 3g JB Robin ; 3d JJ Martineau ; 4d M Noël x veuve Dev ; 5d Charles Robert ; 6d JJ Robin ; 7d S François Robert
+- 1771 : 2d Geneviève Robin ; 3g Benjamin Léanville ; 3d Louis Jean Marie Poullin ; 4g S M Noël Gollin ; 5d M Catherine Dev ; 6g Victoire Anastasie Robert ; 6d Jacques Martineau. 1773 : 5g JB Robin ; 7g M Poullin x Poullin ; 8d François Xavier Poullin ; 9d S Rose Constance Poullin
+- 1775 : 7d M Françoise Dieudonnée Robert ; 10g M Dev x Seveaux. 1776 : 2d Louis François Robin ; 4d Louis Augustin et Victoire Poullin ; 6g Michel Frédéric Favreau ; 7g JB et M Jeanne Bernard ; 7d M Desamis x Poullin ; 8d M Poullin x Dev ; 9d Jean Pierre Martineau
+- 1777 : 3g Louis Michel Martineau ; 3d S Pierre Robin ; 5g M Dieudonnée Dev ; 5d Louis Charles François Poullin. 1778 : 3g M Charlas x Robin ; 5g M Poullin x Dev ; 7d JB Julien Robin, Anne Théotiste Poullin ; 9g Charles François Martineau
+- 1779 : 3g Henry Victoire Poullin ; 4g François Archange Poullin ; 5g fin. 1780 : 2g M Elisabeth Robert ; 2d S François Archange Poullin
+- 1781 : 1g S François, Joseph Martineau, Françoise Dev ; 1d **S Pierre David Robert 7/8**, S Pierre Augustin Dev ; 2g S Rose Robin 8/10. 1782 : 1d-2g S Joseph Bernard, S Bernard SA
+- 1783 : 2g S François Martineau ; 2d S Marie Dev, S Anne Leblanc 12/10, S Louis Poullin (15 janvier, écrit 1783, sans doute 1784) ; 3d M Dieudonnée Robin, M Geneviève Bernard ; 4g M Madeleine Robert ; 5g Jean Louis Poullin, Rose Martineau ; 5d Jean Mathieu Robert ; 6g M Françoise Poullin ; 8d M Robert x Martineau ; 14g M Catherine Poullin
+- 1784 : 2g M Madelaine Poullin, M Françoise Dev ; 3d M SA x Poullin. 1785 : 2g Anne Louise Favreau, M Madelaine Robert ; 2d Jean Louis Robin ; 3g Pierre Louis Robert, M Thérèse Elisabeth Poullin ; 4g M Bernard x Léanville. 1786 : 2d Gédéon SA, Pierre Augustin Poullin ; 3g Charles Etienne Hilaire Poullin ; 3d Elisabeth Geneviève Dev ; 4g M Elisabeth Robert
+- 1787 : 2d JB Poullin, Etienne Robert ; 3d M Rachel Poullin ; 4g M Joséphine Soulange SA. 1788 : 1g Louis Alexandre Favreau ; 1d Pierre Elie Bernard, Pierre Etienne Dev ; 3g M Dieudonnée Robert, M Contaret x Robert ; 4g S Louis Gollin ; 8 à 9 S M Anne Dev, Elisabeth Bernard, JB Robin
+- 1789 : 2d M Anne Dieudonnée Poullin ; 3d M SA x Robin ; 4d JJ Poullin ; 5g S Louis Poullin ; 5d Anne Théotiste Dev, M Anne Francillette Robert ; 6g S M Madeleine Fauchon (14/1/1790). 1790 : 2g M Martineau x Favreau ; 2d M Ruillier x Dev ; 3d M Anne Fortunée et M Josèphe Angélique Poullin ; 4g S Bernard Sébastien SA, S M Anne Robin
+- 1791 : 1d M Françoise Robert ; 2g-2d M Michel et Pierre Bernard ; 3g M François Dev x Poullin ; 3d S Elie Bernard, S François Poullin ; 4g S M Anne (Jeanne) Gollin ; 4d M Joseph Théotiste Robert, M Dieudonnée Dev. 1792 : 2g Jean Sébastien Poullin, S M Jeanne Foy ; 3g M Louis Jean Marie Poullin ; 3d Jean Michel Frédéric SA ; 4d S M Madelaine Bernard
+- 1793 : 1d M Sablon x Dev, S Jean Michel SA. 1794 : 3g Joseph Salomon Poullin ; 3d JJ Robert ; 4g S M Jeanne Poullin ; 4d S Rachel Poullin, S Pierre François Dev ; 5g S (Louis) François Robin ; 6g S M Rose Dev
+- 1795 : 9g S Pierre Charles Dev, M Gabrielle SA. 1797 : 1d Anne Adélaïde Dev ; 2g Rachelle Robert ; 2d Jean Michel Martineau ; 3g S Jeanne Roussel, pub. Martiny x Bernard. 1798 : 2g M Poullin x Martineau ; 4g-5g M Louis Poullin x Dev ; 6g S Jean de Dieu SA, S Henry Poullin
+- 1799 : 2d S Victoire Poullin ; 6g M Clémentine Dev ; 8g M Martineau x Bernard ; 10g Monvillier (Gédéon) Poullin ; 10d S Anne Marie Léanville. 1800 : 3d S M Rose Bernard ; 5g S Pierre Marie Martineau
+- 1801 : 2g S Pierre Martineau ; 4d M Madelaine Robert ; 5g S Jean Marie Poullin ; 5d S Elisabeth Desamis ; 6g Thierry Dev, M Poullin x Robin ; 7d M Lezeau x Martineau. 1802 : 8g M Michel Favreau ; 9d à 11d enfants d'esclaves (11 fructidor an X) ; 19d-20g S M Josèphe Angélique et M Madelaine Poullin
+- 1803 : 2g S M Elisabeth Dev ; 3d S M Joseph Théotiste Robert ; 4g S Pierre Bernard père ; 7g M David Robert ; 8g M Gédéon SA x Favreau ; 9g S Pierre Augustin Dev ; 9d S Thérèse Bernard, S François Bernard
 
 ## Numéros
 

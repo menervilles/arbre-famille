@@ -538,12 +538,74 @@
   "jean-de-dieu-etienne-saint-auret-victoire-poullin": {
     "pere": "Jean-de-Dieu Etienne SAINT-AURET",
     "mere": "Victoire POULLIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Registres de La Désirade lus de 1784, année du mariage, à la mort des parents en 1798 et 1799. Les quatre enfants y sont. Seul celui de 1796 manque."
+    },
     "enfants": [
       {
         "voir": "gedeon"
       },
       {
         "voir": "marie-joseph-solange-saint-auret-1787"
+      },
+      {
+        "nom": "Jean Michel Frédéric SAINT-AURET",
+        "sexe": "M",
+        "naissance": "03/05/1792",
+        "lieuNaissance": "La Désirade",
+        "deces": "14/01/1793",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1792, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363271/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1793, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/364000/1"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint auret&p=jean+michel+frederic"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Gabrielle SAINT-AURET",
+        "sexe": "F",
+        "naissance": "vers le 22/12/1795",
+        "lieuNaissance": "La Désirade",
+        "deces": "23/11/1865",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "06/02/1815",
+            "lieu": "La Désirade",
+            "avec": "Jean Joseph ROBERT"
+          },
+          {
+            "date": "21/08/1833",
+            "lieu": "La Désirade",
+            "avec": "François FORTIN"
+          }
+        ],
+        "note": "mère de dix enfants ; son frère Gédéon, 10 ans, est cité dans l’acte de sa naissance",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de naissance, registre de 1795, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363245/9"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint auret&p=marie+gabrielle"
+          }
+        ]
       }
     ]
   },
@@ -552,7 +614,7 @@
     "mere": "Marie Jeanne GOLLIN",
     "recherche": {
       "complete": false,
-      "texte": "Liste donnée par un arbre. Restent à lire les registres de Saint-François à partir de 1739, et ceux de La Désirade de 1754 à 1767."
+      "texte": "Registres de La Désirade lus à partir de 1754 : les deux filles baptisées cette année-là y sont. Ceux de Saint-François, de 1739 à 1753, restent à lire."
     },
     "enfants": [
       {
@@ -593,6 +655,26 @@
         "note": "mariée trois fois, mère de treize enfants",
         "sources": [
           {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1761, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361008/6"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1763, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361871/5"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1776, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360041/7"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1794, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361842/4"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=marie+jeanne+marguerite"
@@ -628,6 +710,21 @@
         ],
         "sources": [
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1754, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361658/4"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1768, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363996/5"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1773, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363463/9"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=rose+constance"
@@ -649,6 +746,16 @@
         "note": "mère de cinq enfants",
         "sources": [
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1754, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361658/6"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1773, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363463/7"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=marie+magdeleine"
@@ -660,12 +767,172 @@
   "louis-favreau-marie-madeleine-robin": {
     "pere": "Louis FAVREAU",
     "mere": "Marie Madeleine ROBIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre, retrouvée en partie dans les registres. Registres de La Désirade lus de 1754 à 1829, sauf ceux de 1770, 1772, 1774 et 1796, absents du site."
+    },
     "enfants": [
       {
         "voir": "favreauMM"
       },
       {
         "voir": "favreauMJu"
+      },
+      {
+        "nom": "Jean Joseph Louis FAVREAU",
+        "sexe": "M",
+        "naissance": "1768",
+        "lieuNaissance": "La Désirade",
+        "note": "baptisé le 20 avril 1768",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1768, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363996/4"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=favreau&p=jean+joseph+louis"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Renée FAVREAU",
+        "sexe": "F",
+        "naissance": "1770",
+        "lieuNaissance": "La Désirade",
+        "note": "baptisée le 16 janvier 1770",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=favreau&p=marie+renee"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Baptiste Martial FAVREAU",
+        "sexe": "M",
+        "naissance": "25/09/1771",
+        "lieuNaissance": "Saint-François",
+        "deces": "décembre 1772",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=favreau&p=jean+baptiste+martial"
+          }
+        ]
+      },
+      {
+        "nom": "Michel Frédéric FAVREAU",
+        "sexe": "M",
+        "naissance": "21/01/1776",
+        "lieuNaissance": "La Désirade",
+        "deces": "06/08/1817",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "19/07/1802",
+            "lieu": "La Désirade",
+            "avec": "Marie Dieudonnée BRETON"
+          }
+        ],
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1776, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360041/6"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1802, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361229/8"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=favreau&p=michel+frederic"
+          }
+        ]
+      },
+      {
+        "nom": "Rose Henriette FAVREAU",
+        "sexe": "F",
+        "naissance": "1778",
+        "lieuNaissance": "La Désirade",
+        "deces": "16/05/1835",
+        "lieuDeces": "Le Moule",
+        "mariages": [
+          {
+            "date": "11/04/1796",
+            "lieu": "Le Moule",
+            "avec": "Sébastien FRANCESCHY"
+          }
+        ],
+        "note": "mère de huit enfants",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=favreau&p=rose+henriette"
+          }
+        ]
+      },
+      {
+        "nom": "Anne Louise FAVREAU",
+        "sexe": "F",
+        "naissance": "19/06/1784",
+        "lieuNaissance": "La Désirade",
+        "deces": "29/12/1797",
+        "lieuDeces": "Le Moule",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1785, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359854/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=favreau&p=anne+louise"
+          }
+        ]
+      },
+      {
+        "nom": "Ambroise FAVREAU",
+        "sexe": "M",
+        "naissance": "1786",
+        "lieuNaissance": "La Désirade",
+        "deces": "1796",
+        "lieuDeces": "Le Moule",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=favreau&p=ambroise"
+          }
+        ]
+      },
+      {
+        "nom": "Louis Alexandre FAVREAU",
+        "sexe": "M",
+        "naissance": "19/10/1787",
+        "lieuNaissance": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1788, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363093/1"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=favreau&p=louis+alexandre"
+          }
+        ]
       }
     ]
   },
@@ -674,7 +941,7 @@
     "mere": "Marie Magdelaine Elisabeth SEVEAUX",
     "recherche": {
       "complete": false,
-      "texte": "Liste donnée par un arbre. Les registres de 1754 à 1763 restent à lire. Huit autres enfants sont nés du mariage suivant, avec Marie Magdeleine Elisabeth Gollin."
+      "texte": "Registres de La Désirade lus de 1754 à la mort de la mère en 1763 : tous les enfants nés dans ces années y sont. Ceux de Saint-François et des Saintes, avant 1754, restent à lire. Huit autres enfants sont nés du mariage suivant, avec Marie Magdeleine Elisabeth Gollin."
     },
     "enfants": [
       {
@@ -704,6 +971,11 @@
             "url": "https://www.geneanet.org/registres/view/363509/2"
           },
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1754, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361658/5"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=anne+judith"
@@ -723,6 +995,11 @@
           }
         ],
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1754, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361658/4"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -746,6 +1023,11 @@
         ],
         "sources": [
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1756, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362229/6"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=marie+elisabeth"
@@ -768,9 +1050,26 @@
         ],
         "sources": [
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1760, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360447/4"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel&oc=3"
+          }
+        ],
+        "histoire": [
+          {
+            "titre": "Émigré pendant la Révolution",
+            "texte": "D’après une étude sur la famille, Michel est « émigré en l’an IV » (1795-1796), comme son demi-frère Jean Joseph. Tous deux finissent leur vie à Saint-Pierre, en Martinique, une île alors tenue par les Anglais.",
+            "liens": [
+              {
+                "titre": "Les enfants de Jean Baptiste Robin (GHC n° 139)",
+                "url": "https://www.ghcaraibe.org/bul/ghc139/p3249.rtf"
+              }
+            ]
           }
         ]
       },
@@ -789,6 +1088,16 @@
           }
         ],
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1763, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361871/4"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1778, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361440/3"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -813,6 +1122,11 @@
           "avec": "Geneviève GRESSANT"
         },
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1765, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359307/6"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -845,6 +1159,11 @@
         },
         "sources": [
           {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1762, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362188/3"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=genevieve&oc=2"
@@ -869,6 +1188,16 @@
           "avec": "Geneviève GRESSANT"
         },
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1767, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362940/2"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1777, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362075/3"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -1148,8 +1477,8 @@
     "pere": "François POULLIN",
     "mere": "Marie Thérèse BERNARD",
     "recherche": {
-      "complete": false,
-      "texte": "Liste donnée par un arbre. Les registres de 1776 à 1792 restent à lire."
+      "complete": true,
+      "texte": "Registres de La Désirade lus de 1776 à 1792 : toute la famille y est, du premier mariage du père à sa mort en juillet 1791. L’enfant sans prénom n’est connu que par un arbre."
     },
     "enfants": [
       {
@@ -1165,6 +1494,11 @@
         "lieuNaissance": "La Désirade",
         "sources": [
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1786, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362063/2"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=pierre+augustin"
@@ -1179,6 +1513,16 @@
         "deces": "1794",
         "lieuDeces": "La Désirade",
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1787, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360067/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de décès, registre de 1794, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361842/4"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -1228,6 +1572,11 @@
             "url": "https://www.geneanet.org/registres/view/359272/68"
           },
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1790, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361500/3"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=marie+rose+fortunee"
@@ -1242,6 +1591,11 @@
         "deces": "25/01/1793",
         "lieuDeces": "La Désirade",
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1792, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363271/2"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -1285,6 +1639,16 @@
             "url": "https://www.geneanet.org/registres/view/361878/17"
           },
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1777, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362075/5"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1798, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361988/2"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=louis+charles+francois"
@@ -1303,6 +1667,16 @@
           "avec": "Marie DEVARIEUX"
         },
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1779, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363356/4"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1780, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362081/2"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -1333,6 +1707,11 @@
         },
         "sources": [
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1783, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363092/5"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean+louis&oc=1"
@@ -1352,6 +1731,16 @@
         },
         "sources": [
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1784, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361086/2"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de décès, registre de 1802, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361229/20"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=marie+magdeleine&oc=1"
@@ -1363,12 +1752,398 @@
   "pierre-bernard-magdeleine-elisabeth-desamis": {
     "pere": "Pierre BERNARD",
     "mere": "Magdeleine Elisabeth DESAMIS",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre, retrouvée presque entière dans les registres. Registres de La Désirade lus de 1754 à 1829, sauf ceux de 1770, 1772, 1774 et 1796, absents du site."
+    },
     "enfants": [
       {
         "voir": "bernMT"
       },
       {
         "voir": "bernDi"
+      },
+      {
+        "nom": "Pierre Balthazar BERNARD",
+        "sexe": "M",
+        "naissance": "1759",
+        "lieuNaissance": "La Désirade",
+        "mariages": [
+          {
+            "date": "07/06/1791",
+            "lieu": "La Désirade",
+            "avec": "Marie Louise Elisabeth PHILLION"
+          }
+        ],
+        "note": "baptisé le 16 avril 1759",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1759, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361134/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1791, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359945/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=pierre+balthazar"
+          }
+        ],
+        "histoire": [
+          {
+            "titre": "Officier municipal sous la Révolution",
+            "texte": "En novembre 1795, la mairie de La Désirade dresse la liste des habitants emmenés par les Anglais lors de la prise de la Guadeloupe, en 1794. Elle est signée par le maire Martiny et par « Pierre Bernard fils », officier municipal. En 1800, le même homme, devenu adjoint, reçoit les actes de décès.",
+            "liens": [
+              {
+                "titre": "Déportés de la Guadeloupe, 1794 (GHC)",
+                "url": "https://www.ghcaraibe.org/docu/guadeloupe/DEPORTES.html"
+              },
+              {
+                "titre": "Acte de décembre 1800",
+                "url": "https://www.geneanet.org/registres/view/360165/5"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nom": "Jean François BERNARD",
+        "sexe": "M",
+        "naissance": "1761",
+        "lieuNaissance": "La Désirade",
+        "deces": "16/07/1803",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "17/04/1785",
+            "lieu": "La Désirade",
+            "avec": "Anne Marie LÉANVILLE"
+          }
+        ],
+        "note": "père de six enfants ; responsable des biens de la paroisse (« fabriqueur ») en 1788",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1761, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361008/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1785, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359854/4"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de décès, registre de 1803, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361723/9"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=jean+francois"
+          }
+        ]
+      },
+      {
+        "nom": "Louis BERNARD",
+        "sexe": "M",
+        "naissance": "1762",
+        "lieuNaissance": "La Désirade",
+        "deces": "1764",
+        "lieuDeces": "La Désirade",
+        "note": "baptisé le 14 mars 1762",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1762, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362188/2"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1764, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360932/5"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=louis&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Anne Rosaire BERNARD",
+        "sexe": "F",
+        "naissance": "1763",
+        "lieuNaissance": "La Désirade",
+        "deces": "27/12/1843",
+        "lieuDeces": "La Désirade",
+        "note": "baptisée le 1er octobre 1763",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1763, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361871/6"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=marie+anne+rosaire"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Jeanne Elisabeth BERNARD",
+        "sexe": "F",
+        "naissance": "1764",
+        "lieuNaissance": "La Désirade",
+        "deces": "14/10/1788",
+        "lieuDeces": "La Désirade",
+        "note": "baptisée le 22 novembre 1764",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1764, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360932/5"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1788, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363093/9"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=marie+jeanne+elisabeth"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Michel BERNARD",
+        "sexe": "M",
+        "naissance": "1766",
+        "lieuNaissance": "La Désirade",
+        "deces": "avant 1797",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "06/06/1791",
+            "lieu": "La Désirade",
+            "avec": "Jeanne Rose PIC"
+          }
+        ],
+        "note": "père de trois enfants",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1766, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363227/2"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1791, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359945/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=jean+michel"
+          }
+        ]
+      },
+      {
+        "nom": "Anne Marie BERNARD",
+        "sexe": "F",
+        "naissance": "1767",
+        "lieuNaissance": "La Désirade",
+        "deces": "29/04/1772",
+        "lieuDeces": "La Désirade",
+        "note": "baptisée le 28 février 1767",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1767, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362940/3"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=anne+marie"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Magdeleine BERNARD",
+        "sexe": "F",
+        "naissance": "1768",
+        "lieuNaissance": "La Désirade",
+        "deces": "19/10/1792",
+        "lieuDeces": "La Désirade",
+        "note": "baptisée le 6 mars 1768",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1768, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363996/2"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1792, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363271/4"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=marie+magdeleine"
+          }
+        ]
+      },
+      {
+        "nom": "Judith BERNARD",
+        "sexe": "F",
+        "naissance": "30/07/1769",
+        "lieuNaissance": "La Désirade",
+        "deces": "1796",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=judith"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Rose BERNARD",
+        "sexe": "F",
+        "naissance": "07/11/1771",
+        "lieuNaissance": "La Désirade",
+        "deces": "23/07/1800",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "22/11/1797",
+            "lieu": "La Désirade",
+            "avec": "Pierre Joseph Emery MARTINY"
+          }
+        ],
+        "note": "son mari est le maire de l’île",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1797, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359343/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de décès, registre de 1800, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360165/3"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=marie+rose"
+          }
+        ]
+      },
+      {
+        "nom": "Joseph BERNARD",
+        "sexe": "M",
+        "naissance": "20/12/1773",
+        "lieuNaissance": "La Désirade",
+        "deces": "juin 1782",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1782, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362593/1"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=joseph&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Baptiste BERNARD",
+        "sexe": "M",
+        "naissance": "21/06/1775",
+        "lieuNaissance": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1776, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360041/7"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=jean+baptiste"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Jeanne BERNARD",
+        "sexe": "F",
+        "naissance": "16/10/1776",
+        "lieuNaissance": "La Désirade",
+        "deces": "décembre 1780",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1776, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360041/7"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=marie+jeanne&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Anne Geneviève BERNARD",
+        "sexe": "F",
+        "naissance": "07/12/1780",
+        "lieuNaissance": "La Désirade",
+        "deces": "01/02/1820",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "30/07/1799",
+            "lieu": "La Désirade",
+            "avec": "Charles François MARTINEAU"
+          },
+          {
+            "date": "09/11/1813",
+            "lieu": "La Désirade",
+            "avec": "Louis Pierre Honoré RUILLIER"
+          }
+        ],
+        "note": "mère de dix enfants",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1783, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363092/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1799, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362064/8"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bernard&p=marie+anne+genevieve"
+          }
+        ]
       }
     ]
   },
@@ -1436,7 +2211,7 @@
     "mere": "Marie Magdeleine Elisabeth GOLLIN",
     "recherche": {
       "complete": false,
-      "texte": "Liste donnée par un arbre. Les registres de 1769 à 1789 restent à lire. Dix autres enfants sont nés des deux premiers mariages du père."
+      "texte": "Registres de La Désirade lus de 1769, année du mariage, à la mort du père en 1788, sauf ceux de 1770, 1772 et 1774, absents du site. Dix autres enfants sont nés des deux premiers mariages du père."
     },
     "enfants": [
       {
@@ -1453,6 +2228,11 @@
         "deces": "1796",
         "lieuDeces": "Saint-Pierre (Martinique)",
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1769, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363021/6"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -1496,9 +2276,30 @@
             "url": "https://www.geneanet.org/registres/view/361708/4"
           },
           {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1789, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362649/3"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=marie+sophie"
+          }
+        ],
+        "histoire": [
+          {
+            "titre": "Trois maris, dont un tailleur allemand",
+            "texte": "Marie Sophie se marie trois fois : avec Bernard Sébastien Saint-Auret, mort après dix-huit mois de mariage, avec Louis Jean Marie Poullin, puis en 1807 avec Thomas Leufgent. Ce dernier est tailleur. Son père était forgeron à Düren, en Rhénanie.",
+            "liens": [
+              {
+                "titre": "Mariage de 1789",
+                "url": "https://www.geneanet.org/registres/view/362649/3"
+              },
+              {
+                "titre": "Les enfants de Jean Baptiste Robin (GHC n° 139)",
+                "url": "https://www.ghcaraibe.org/bul/ghc139/p3249.rtf"
+              }
+            ]
           }
         ]
       },
@@ -1523,6 +2324,16 @@
         "deces": "1794",
         "lieuDeces": "La Désirade",
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1776, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360041/2"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de décès, registre de 1794, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361842/5"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -1550,6 +2361,16 @@
             "type": "registre",
             "titre": "Table des naissances, mariages et décès de 1830, La Désirade : acte n° 1",
             "url": "https://www.geneanet.org/registres/view/360879/13"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1783, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363092/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1801, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361342/6"
           },
           {
             "type": "arbre",
@@ -1585,6 +2406,11 @@
             "url": "https://www.geneanet.org/registres/view/361505/23"
           },
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1785, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359854/2"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=jean+louis"
@@ -1613,7 +2439,7 @@
     "mere": "Marie Françoise LÉANVILLE",
     "recherche": {
       "complete": false,
-      "texte": "Liste donnée par un arbre. Les registres de 1762 à 1784 restent à lire."
+      "texte": "Registres de La Désirade lus de 1762, année du mariage, à la mort du père en 1784, sauf ceux de 1770, 1772 et 1774, absents du site."
     },
     "enfants": [
       {
@@ -1637,6 +2463,21 @@
           }
         ],
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1771, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360622/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1792, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363271/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de décès, registre de 1801, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361342/5"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -1666,6 +2507,16 @@
             "url": "https://www.geneanet.org/registres/view/359385/77"
           },
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1773, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363463/8"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1801, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361342/6"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=francois+xavier"
@@ -1691,6 +2542,16 @@
             "type": "registre",
             "titre": "Table des naissances, mariages et décès de 1825, La Désirade",
             "url": "https://www.geneanet.org/registres/view/361878/17"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1776, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360041/4"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1791, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359945/3"
           },
           {
             "type": "arbre",
@@ -1721,6 +2582,16 @@
             "url": "https://www.geneanet.org/registres/view/363143/8"
           },
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1776, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360041/4"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1798, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361988/5"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=louis+augustin&oc=1"
@@ -1744,12 +2615,64 @@
   "pierre-martineau-jeanne-roussel": {
     "pere": "Pierre MARTINEAU",
     "mere": "Jeanne ROUSSEL",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre. Les registres de Saint-François, de 1738 à 1753, restent à lire."
+    },
     "enfants": [
       {
         "voir": "martineauJP"
       },
       {
         "voir": "martineauPL"
+      },
+      {
+        "nom": "Marie Jeanne MARTINEAU",
+        "sexe": "F",
+        "naissance": "22/02/1742",
+        "lieuNaissance": "Saint-François",
+        "deces": "23/01/1773",
+        "lieuDeces": "Sinnamary (Guyane)",
+        "mariages": [
+          {
+            "date": "15/04/1760",
+            "lieu": "La Désirade",
+            "avec": "Louis LÉANVILLE"
+          }
+        ],
+        "note": "partie en Guyane avec son mari, elle y meurt à 30 ans",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1760, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360447/3"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=martineau&p=marie+jeanne"
+          }
+        ]
+      },
+      {
+        "nom": "François MARTINEAU",
+        "sexe": "M",
+        "naissance": "30/06/1749",
+        "lieuNaissance": "La Désirade",
+        "deces": "mars 1783",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1783, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363092/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=martineau&p=francois&oc=1"
+          }
+        ]
       }
     ]
   },
@@ -1770,7 +2693,7 @@
     "mere": "Marie Françoise DEVARIEUX",
     "recherche": {
       "complete": false,
-      "texte": "Liste donnée par un arbre. Les registres de 1778 à 1803 restent à lire."
+      "texte": "Registres de La Désirade lus de 1778, année du mariage, à 1814, année des 48 ans de la mère. Les neuf enfants y sont. Seul celui de 1796 manque."
     },
     "enfants": [
       {
@@ -1788,6 +2711,16 @@
         "lieuDeces": "La Désirade",
         "sources": [
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1779, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363356/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de décès, registre de 1798, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361988/6"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=henry+victoire"
@@ -1800,6 +2733,11 @@
         "naissance": "17/06/1783",
         "lieuNaissance": "La Désirade",
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1783, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363092/6"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -1815,6 +2753,11 @@
         "deces": "08/12/1797",
         "lieuDeces": "Saint-François",
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1786, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362063/3"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -1844,6 +2787,11 @@
             "url": "https://www.geneanet.org/registres/view/363781/14"
           },
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1789, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362649/2"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=marie+anne+dieudonnee"
@@ -1858,6 +2806,16 @@
         "deces": "11/12/1802",
         "lieuDeces": "La Désirade",
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1790, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361500/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de décès, registre de 1802, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361229/19"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -1877,6 +2835,11 @@
             "type": "registre",
             "titre": "Acte de décès, registre de 1817, La Désirade",
             "url": "https://www.geneanet.org/registres/view/361708/13"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1794, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361842/3"
           },
           {
             "type": "arbre",
@@ -1911,6 +2874,11 @@
             "url": "https://www.geneanet.org/registres/view/359836/12"
           },
           {
+            "type": "registre",
+            "titre": "Acte de naissance, registre de 1799, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362064/10"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=louis+michel+gedeon"
@@ -1922,12 +2890,228 @@
   "pierre-charles-devarieux-marie-elisabeth-louise-revestre": {
     "pere": "Pierre Charles DEVARIEUX",
     "mere": "Marie Elisabeth Louise REVESTRE",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre, retrouvée presque entière dans les registres. Registres de La Désirade lus de 1754 à 1829, sauf ceux de 1770, 1772, 1774 et 1796, absents du site."
+    },
     "enfants": [
       {
         "voir": "devMF66"
       },
       {
         "voir": "devME55"
+      },
+      {
+        "nom": "Marie DEVARIEUX",
+        "sexe": "F",
+        "naissance": "1758",
+        "lieuNaissance": "La Désirade",
+        "deces": "septembre 1783",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "06/11/1776",
+            "lieu": "La Désirade",
+            "avec": "François POULLIN"
+          }
+        ],
+        "note": "baptisée le 30 novembre 1758, le même jour que son frère Jean François ; son veuf se remarie avec Marie Thérèse Bernard, et ce couple est ancêtre de Stéphane",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1758, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361757/6"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1776, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360041/8"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1783, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363092/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=marie&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Jean François DEVARIEUX",
+        "sexe": "M",
+        "naissance": "1758",
+        "lieuNaissance": "La Désirade",
+        "note": "baptisé le 30 novembre 1758, le même jour que sa sœur Marie",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1758, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361757/6"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=jean+francois"
+          }
+        ]
+      },
+      {
+        "nom": "Marie DEVARIEUX",
+        "sexe": "F",
+        "naissance": "1760",
+        "lieuNaissance": "La Désirade",
+        "note": "baptisée le 3 septembre 1760",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1760, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360447/7"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=marie&oc=2"
+          }
+        ]
+      },
+      {
+        "nom": "Françoise DEVARIEUX",
+        "sexe": "F",
+        "naissance": "vers 1764",
+        "deces": "juillet 1781",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1781, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360277/1"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=francoise&oc=2"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre Augustin DEVARIEUX",
+        "sexe": "M",
+        "naissance": "1768",
+        "lieuNaissance": "La Désirade",
+        "deces": "juillet 1781",
+        "lieuDeces": "La Désirade",
+        "note": "mort à 13 ans, deux semaines après sa sœur Françoise",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1768, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363996/4"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1781, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360277/1"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=pierre+augustin&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Catherine DEVARIEUX",
+        "sexe": "F",
+        "naissance": "03/03/1771",
+        "lieuNaissance": "La Désirade",
+        "deces": "07/03/1834",
+        "lieuDeces": "Saint-François",
+        "mariages": [
+          {
+            "date": "08/05/1786",
+            "lieu": "Saint-François",
+            "avec": "Michel Joseph CHASTAN"
+          },
+          {
+            "date": "31/01/1801",
+            "lieu": "Saint-François",
+            "avec": "François SABLON"
+          }
+        ],
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1771, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360622/5"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=marie+catherine"
+          }
+        ]
+      },
+      {
+        "nom": "Anne Rose Désirée DEVARIEUX",
+        "sexe": "F",
+        "naissance": "1774",
+        "lieuNaissance": "La Désirade",
+        "deces": "05/01/1841",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "08/06/1790",
+            "lieu": "La Désirade",
+            "avec": "Louis Honoré RUILLIER"
+          }
+        ],
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1790, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361500/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=anne+rose+desiree"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Dieudonnée DEVARIEUX",
+        "sexe": "F",
+        "naissance": "17/03/1777",
+        "lieuNaissance": "La Désirade",
+        "deces": "07/02/1816",
+        "lieuDeces": "Saint-François",
+        "mariages": [
+          {
+            "date": "14/01/1793",
+            "lieu": "La Désirade",
+            "avec": "Toussaint SABLON"
+          }
+        ],
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1777, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362075/5"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1793, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/364000/1"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=marie+dieudonnee"
+          }
+        ]
       }
     ]
   },
@@ -2890,7 +4074,7 @@
     "mere": "Louise SAINT-AURET",
     "recherche": {
       "complete": false,
-      "texte": "Liste donnée par un arbre. Les registres de 1871 à 1890 restent à lire."
+      "texte": "Toutes les tables des naissances de La Désirade ont été lues de 1871 à 1900. Les enfants du couple y sont. D’autres Saint-Auret y figurent, dont les parents n’ont pas tous été vérifiés."
     },
     "enfants": [
       {
@@ -2936,6 +4120,11 @@
         ],
         "sources": [
           {
+            "type": "registre",
+            "titre": "Table des naissances de 1878, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361373/11"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=philippe+sebastien"
@@ -2949,8 +4138,18 @@
         "lieuNaissance": "La Désirade",
         "deces": "23/11/1896",
         "lieuDeces": "La Désirade",
-        "note": "morte six jours après son frère Jude",
+        "note": "morte six jours après son petit frère Jude",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 37, 24 novembre 1896, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362594/31"
+          },
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1882, La Désirade : acte n° 5",
+            "url": "https://www.geneanet.org/registres/view/360627/11"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -2967,6 +4166,16 @@
         "lieuDeces": "La Désirade",
         "sources": [
           {
+            "type": "registre",
+            "titre": "Table des naissances de 1884, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360986/12"
+          },
+          {
+            "type": "registre",
+            "titre": "Table des décès de 1885, La Désirade : acte n° 17",
+            "url": "https://www.geneanet.org/registres/view/362493/27"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=virginie"
@@ -2982,11 +4191,22 @@
         "lieuDeces": "La Désirade",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Acte de décès n° 34, 18 novembre 1896, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362594/31"
+          },
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1886, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362493/36"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=jude+saint+charles"
           }
-        ]
+        ],
+        "note": "déclaré par son demi-frère Louis Saint-Ange"
       },
       {
         "nom": "Marie Eugénie SABLON",
@@ -3017,6 +4237,33 @@
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=louise"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès de Jude, déclaré par Louis Saint-Ange, 18 novembre 1896",
+            "url": "https://www.geneanet.org/registres/view/362594/31"
+          },
+          {
+            "type": "presse",
+            "titre": "Journal officiel de la Guadeloupe, 15 décembre 1896 (Gallica)",
+            "url": "https://gallica.bnf.fr/ark:/12148/bpt6k5572614v"
+          }
+        ],
+        "metier": "marin",
+        "histoire": [
+          {
+            "titre": "Félicité pour un sauvetage",
+            "texte": "En novembre 1896, Louis Saint-Ange a 22 ans. En une semaine, il déclare à la mairie la mort de son demi-frère Jude, puis de sa demi-sœur Marie Françoise. Dans la nuit du 28 au 29, un accident fait des victimes au quartier du Souffleur. Il fait partie des neuf hommes qui reçoivent pour cela un témoignage officiel de satisfaction du gouverneur. Le journal ne dit pas quel accident c’était. Deux enfants de deux ans sont morts cette nuit-là au Souffleur.",
+            "liens": [
+              {
+                "titre": "Journal officiel, 15 décembre 1896",
+                "url": "https://gallica.bnf.fr/ark:/12148/bpt6k5572614v"
+              },
+              {
+                "titre": "Actes de décès du 29 novembre 1896",
+                "url": "https://www.geneanet.org/registres/view/362594/32"
+              }
+            ]
           }
         ]
       }
@@ -3027,7 +4274,7 @@
     "mere": "Isabelle Lorvélie POULLIN",
     "recherche": {
       "complete": false,
-      "texte": "Tables des naissances de La Désirade lues de 1863 à 1878 : les trois enfants y sont. D’autres enfants Saint-Auret y figurent, et leurs parents restent à vérifier. La table de 1879 reste à relire."
+      "texte": "Tables des naissances de La Désirade lues de 1863 à 1879, année des 48 ans de la mère : les trois enfants y sont. D’autres enfants Saint-Auret y figurent, et leurs parents n’ont pas tous été vérifiés."
     },
     "enfants": [
       {
@@ -3295,6 +4542,11 @@
         "note": "père de neuf enfants",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Acte n° 34 du 24 novembre 1884, La Désirade, où Michel est témoin",
+            "url": "https://www.geneanet.org/registres/view/360986/10"
+          },
+          {
             "type": "registre",
             "titre": "Table des naissances de 1842, La Désirade : acte n° 5",
             "url": "https://www.geneanet.org/registres/view/363282/15"
@@ -3303,6 +4555,23 @@
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel&oc=2"
+          }
+        ],
+        "metier": "lieutenant de port au Moule",
+        "histoire": [
+          {
+            "titre": "Lieutenant de port",
+            "texte": "En novembre 1884, Michel a 42 ans. Il est lieutenant de port au Moule, sur la Grande-Terre. Il revient à La Désirade comme témoin : Louis Thionville y reconnaît ses sept enfants en une seule fois. Michel meurt l’été suivant.",
+            "liens": [
+              {
+                "titre": "Acte n° 34 de 1884",
+                "url": "https://www.geneanet.org/registres/view/360986/10"
+              },
+              {
+                "titre": "Note de C. Vangout (GHC, 2021)",
+                "url": "https://www.ghcaraibe.org/articles/2021-art29.pdf"
+              }
+            ]
           }
         ]
       },
@@ -3748,6 +5017,26 @@
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+julien"
           }
+        ],
+        "histoire": [
+          {
+            "titre": "Maître, puis maire",
+            "texte": "Avant 1848, Michel Julien est propriétaire d’esclaves : les registres de 1845 à 1847 notent leurs naissances et leurs décès. Après l’abolition, plusieurs familles libérées vivent encore sur son habitation. En 1851, c’est lui, officier d’état civil, qui inscrit au registre le nom de famille d’anciens esclaves.",
+            "liens": [
+              {
+                "titre": "Registre des esclaves de 1845 (D. Quénéhervé)",
+                "url": "https://famillesdeladesirade.over-blog.com/2016/08/registre-des-esclaves-de-1845"
+              },
+              {
+                "titre": "Les nouveaux libres, articles 1 à 50",
+                "url": "https://famillesdeladesirade.over-blog.com/2016/09/les-nouveaux-libres-articles-1-a-50.html"
+              },
+              {
+                "titre": "Nomination du 7 avril 1851 (CM98)",
+                "url": "http://www.anchoukaj.org/detail_personne.php?idre=1458&id=190171&print=1"
+              }
+            ]
+          }
         ]
       },
       {
@@ -3901,7 +5190,7 @@
     "mere": "Marie Joseph ROBIN",
     "recherche": {
       "complete": false,
-      "texte": "On ne sait pas si les trois sœurs ont le même père. Tables des naissances lues de 1889 à 1900. Celles de 1879 à 1888 restent à relire."
+      "texte": "On ne sait pas si les trois sœurs ont le même père. Toutes les tables des naissances de La Désirade ont été lues de 1875 à 1900 : aucun autre enfant Robin sans père connu."
     },
     "enfants": [
       {
@@ -4378,7 +5667,7 @@
     "mere": "Marie Françoise POULLIN",
     "recherche": {
       "complete": false,
-      "texte": "Liste donnée par un arbre. Les registres de 1783 à 1803 restent à lire. Quatre autres enfants sont nés du second mariage du père, avec Marie Julie Favreau."
+      "texte": "Registres de La Désirade lus de 1784 à la mort de la mère en 1804. Seul celui de 1796 manque. Quatre autres enfants sont nés du second mariage du père, avec Marie Julie Favreau."
     },
     "enfants": [
       {
@@ -4410,6 +5699,11 @@
             "url": "https://www.geneanet.org/registres/view/363781/110"
           },
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1786, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362063/3"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=marie+elisabeth+genevieve"
@@ -4424,6 +5718,11 @@
         "deces": "1788",
         "lieuDeces": "La Désirade",
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1788, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363093/1"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -4450,6 +5749,11 @@
             "url": "https://www.geneanet.org/registres/view/362603/20"
           },
           {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1789, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362649/5"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=anne+theotiste"
@@ -4468,6 +5772,11 @@
             "type": "registre",
             "titre": "Table des naissances, mariages et décès de 1834, La Désirade : acte n° 54",
             "url": "https://www.geneanet.org/registres/view/363669/23"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1791, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359945/4"
           },
           {
             "type": "arbre",
@@ -4511,6 +5820,11 @@
             "url": "https://www.geneanet.org/registres/view/362334/12"
           },
           {
+            "type": "registre",
+            "titre": "Acte de naissance, registre de 1797, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359343/1"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=anne+adelaide"
@@ -4548,6 +5862,11 @@
             "url": "https://www.geneanet.org/registres/view/359903/39"
           },
           {
+            "type": "registre",
+            "titre": "Acte de naissance, registre de 1799, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362064/6"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=marie+clementine"
@@ -4562,6 +5881,11 @@
         "deces": "30/07/1877",
         "lieuDeces": "La Désirade",
         "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de naissance, registre de 1801, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361342/6"
+          },
           {
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -4811,6 +6135,11 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Reconnaissance de sept enfants par Louis Thionville, 24 novembre 1884, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360986/10"
+          },
+          {
             "type": "registre",
             "titre": "Table des naissances de 1844, La Désirade : acte n° 36",
             "url": "https://www.geneanet.org/registres/view/364019/21"
@@ -4819,6 +6148,23 @@
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=lezeau&p=carmeline+josephine"
+          }
+        ],
+        "note": "mère de sept enfants",
+        "histoire": [
+          {
+            "titre": "Sept enfants reconnus le même jour",
+            "texte": "Le 24 novembre 1884, Louis Thionville, propriétaire, reconnaît à la mairie ses sept enfants, nés entre 1869 et 1884. Cinq mois plus tard, le 20 avril 1885, il épouse Carméline, et les enfants deviennent légitimes.",
+            "liens": [
+              {
+                "titre": "Reconnaissance de 1884",
+                "url": "https://www.geneanet.org/registres/view/360986/10"
+              },
+              {
+                "titre": "Note de C. Vangout (GHC, 2021)",
+                "url": "https://www.ghcaraibe.org/articles/2021-art29.pdf"
+              }
+            ]
           }
         ]
       },
@@ -4869,7 +6215,7 @@
     "mere": "Marie Rose MARTINEAU",
     "recherche": {
       "complete": false,
-      "texte": "Registres de La Désirade lus de 1804 à 1829. Ceux de 1801 à 1803 restent à lire."
+      "texte": "Registres de La Désirade lus de 1801, année du mariage, à 1829, année des 48 ans de la mère. Ceux de 1802 sont très pâles : l’acte de naissance de Charles Jouanville n’y a pas été reconnu."
     },
     "enfants": [
       {
@@ -5076,6 +6422,1758 @@
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=lezeau&p=louis+clement"
+          }
+        ]
+      }
+    ]
+  },
+  "pierre-devarieux-marie-anne-robin": {
+    "pere": "Pierre DEVARIEUX",
+    "mere": "Marie Anne ROBIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre, retrouvée en partie dans les registres. Ceux de Saint-François, de 1741 à 1753, restent à lire. Registres de La Désirade lus de 1754 à 1829, sauf ceux de 1770, 1772, 1774 et 1796, absents du site."
+    },
+    "enfants": [
+      {
+        "voir": "devPE"
+      },
+      {
+        "nom": "Marie Magdeleine DEVARIEUX",
+        "sexe": "F",
+        "naissance": "29/07/1741",
+        "lieuNaissance": "Saint-François",
+        "mariages": [
+          {
+            "date": "15/02/1763",
+            "lieu": "La Désirade",
+            "avec": "Pierre Dumein BABIN"
+          },
+          {
+            "date": "07/07/1783",
+            "lieu": "La Désirade",
+            "avec": "Benoni VANGOUT"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=marie+magdeleine&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Anne Gervaise DEVARIEUX",
+        "sexe": "F",
+        "naissance": "1742",
+        "lieuNaissance": "Saint-François",
+        "note": "baptisée en 1743 ; ses parents habitent déjà La Désirade",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=marie+anne+gervaise&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre Augustin DEVARIEUX",
+        "sexe": "M",
+        "naissance": "vers 1743",
+        "deces": "26/06/1803",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "01/06/1775",
+            "lieu": "La Désirade",
+            "avec": "Marie Rose SEVEAUX"
+          }
+        ],
+        "note": "père de cinq enfants",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1775, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361952/10"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de décès, registre de 1803, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361723/9"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=pierre+augustin"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Thérèse DEVARIEUX",
+        "sexe": "F",
+        "naissance": "16/04/1744",
+        "lieuNaissance": "Saint-François",
+        "deces": "29/12/1825",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "18/08/1761",
+            "lieu": "La Désirade",
+            "avec": "Laurent MIRRE"
+          }
+        ],
+        "note": "mère de treize enfants ; marraine de son frère Pierre Etienne",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1761, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361008/7"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=marie+therese&oc=2"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre DEVARIEUX",
+        "sexe": "M",
+        "naissance": "mai 1746",
+        "lieuNaissance": "Saint-François",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=pierre&oc=2"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Baptiste DEVARIEUX",
+        "sexe": "M",
+        "naissance": "12/06/1749",
+        "lieuNaissance": "La Désirade",
+        "mariages": [
+          {
+            "date": "14/02/1793",
+            "lieu": "La Désirade",
+            "avec": "Marie Joseph BLANCHET"
+          }
+        ],
+        "note": "père de huit enfants",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=jean+baptiste"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Jeanne DEVARIEUX",
+        "sexe": "F",
+        "naissance": "04/10/1750",
+        "lieuNaissance": "La Désirade",
+        "deces": "07/01/1817",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "17/08/1774",
+            "lieu": "La Désirade",
+            "avec": "Isaïe Jean Baptiste VANGOUT"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=marie+jeanne&oc=2"
+          }
+        ]
+      },
+      {
+        "nom": "François Marie DEVARIEUX",
+        "sexe": "M",
+        "naissance": "1754",
+        "lieuNaissance": "La Désirade",
+        "deces": "avril 1781",
+        "lieuDeces": "La Désirade",
+        "note": "baptisé le 8 septembre 1754",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1754, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361658/6"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1781, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360277/1"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=francois+marie"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Anne Gervaise DEVARIEUX",
+        "sexe": "F",
+        "naissance": "1756",
+        "lieuNaissance": "La Désirade",
+        "deces": "1788",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "08/07/1783",
+            "lieu": "La Désirade",
+            "avec": "Louis SEVEAUX"
+          }
+        ],
+        "note": "baptisée le 20 juin 1756",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1756, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362229/5"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1788, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363093/8"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=marie+anne+gervaise"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Rose DEVARIEUX",
+        "sexe": "F",
+        "naissance": "vers 1756",
+        "deces": "novembre 1794",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "28/06/1774",
+            "lieu": "La Désirade",
+            "avec": "Joseph VANGOUT"
+          }
+        ],
+        "note": "mère de dix enfants",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de décès, registre de 1794, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361842/6"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=marie+rose&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Michel DEVARIEUX",
+        "sexe": "M",
+        "naissance": "1762",
+        "lieuNaissance": "La Désirade",
+        "deces": "décembre 1765",
+        "lieuDeces": "La Désirade",
+        "note": "baptisé le 14 mars 1762",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1762, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362188/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1765, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359307/6"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=michel&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre François DEVARIEUX",
+        "sexe": "M",
+        "naissance": "1765",
+        "lieuNaissance": "La Désirade",
+        "deces": "mars 1794",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "04/06/1791",
+            "lieu": "La Désirade",
+            "avec": "Victoire Marie Joseph POULLIN"
+          }
+        ],
+        "note": "baptisé le 17 octobre 1765",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1765, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359307/5"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1791, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359945/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1794, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361842/4"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=pierre+francois"
+          }
+        ]
+      }
+    ]
+  },
+  "bernard-saint-auret-marie-jeanne-foy": {
+    "pere": "Bernard SAINT-AURET",
+    "mere": "Marie Jeanne FOY",
+    "recherche": {
+      "complete": true,
+      "texte": "Registres de La Désirade lus de 1757, année du mariage, à 1769, année des 48 ans de la mère. Les quatre enfants du couple y sont. Marie Jeanne avait aussi des enfants de son premier mariage, avec Gilles Vangout : ils restent à relever."
+    },
+    "enfants": [
+      {
+        "voir": "jdd"
+      },
+      {
+        "nom": "Noël Bernard SAINT-AURET",
+        "sexe": "M",
+        "naissance": "1758",
+        "lieuNaissance": "La Désirade",
+        "note": "baptisé le 30 avril 1758",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1758, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361757/3"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint auret&p=noel+bernard"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Pierre SAINT-AURET",
+        "sexe": "M",
+        "naissance": "1762",
+        "lieuNaissance": "La Désirade",
+        "note": "baptisé le 7 février 1762",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1762, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362188/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint auret&p=jean+pierre"
+          }
+        ]
+      },
+      {
+        "nom": "Bernard Sébastien SAINT-AURET",
+        "sexe": "M",
+        "naissance": "1767",
+        "lieuNaissance": "La Désirade",
+        "deces": "05/12/1790",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "08/06/1789",
+            "lieu": "La Désirade",
+            "avec": "Marie Sophie ROBIN"
+          }
+        ],
+        "note": "baptisé le 9 juillet 1767 ; mort dix-huit mois après son mariage",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1767, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362940/5"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1789, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362649/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1790, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361500/4"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint auret&p=bernard+sebastien"
+          }
+        ]
+      }
+    ]
+  },
+  "louis-gollin-marie-anne-baillancourt": {
+    "pere": "Louis GOLLIN",
+    "mere": "Marie Anne BAILLANCOURT",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre. Les deux filles nées à La Désirade après 1754 sont dans les registres. Ceux de Saint-François, de 1746 à 1753, restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "gollinME"
+      },
+      {
+        "nom": "Marie Anne GOLLIN",
+        "sexe": "F",
+        "naissance": "1747",
+        "lieuNaissance": "La Désirade",
+        "deces": "1782",
+        "lieuDeces": "Le Gosier",
+        "mariages": [
+          {
+            "date": "18/01/1763",
+            "lieu": "La Désirade",
+            "avec": "Jacques Noël VANGOUT"
+          }
+        ],
+        "note": "baptisée le 23 décembre 1747 ; mère de huit enfants",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1763, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361871/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=gollin&p=marie+anne"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Catherine GOLLIN",
+        "sexe": "F",
+        "naissance": "1753",
+        "lieuNaissance": "Saint-François",
+        "deces": "mars 1773",
+        "lieuDeces": "Le Gosier",
+        "mariages": [
+          {
+            "date": "08/01/1772",
+            "lieu": "Le Gosier",
+            "avec": "Benoni VANGOUT"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=gollin&p=marie+catherine"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Noël GOLLIN",
+        "sexe": "F",
+        "naissance": "1757",
+        "lieuNaissance": "La Désirade",
+        "deces": "14/11/1770",
+        "lieuDeces": "La Désirade",
+        "note": "baptisée le jour de Noël 1757",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1757, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363656/6"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=gollin&p=marie+noel"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Jeanne GOLLIN",
+        "sexe": "F",
+        "naissance": "1761",
+        "lieuNaissance": "La Désirade",
+        "deces": "février 1770",
+        "lieuDeces": "La Désirade",
+        "note": "baptisée le 12 avril 1761",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1761, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361008/5"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=gollin&p=marie+jeanne&oc=1"
+          }
+        ]
+      }
+    ]
+  },
+  "francois-leanville-marie-reveste": {
+    "pere": "François LÉANVILLE",
+    "mere": "Marie REVESTE",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre, retrouvée en partie dans les registres de La Désirade, lus de 1754 à 1776. Ceux de Saint-François avant 1754, et ceux de Guyane, restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "leanvilleMF"
+      },
+      {
+        "nom": "Marie Jeanne Françoise LÉANVILLE",
+        "sexe": "F",
+        "naissance": "23/06/1748",
+        "lieuNaissance": "La Désirade",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=marie+jeanne+francoise&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Anne Marie LÉANVILLE",
+        "sexe": "F",
+        "naissance": "27/03/1751",
+        "lieuNaissance": "Saint-François",
+        "deces": "21/10/1799",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "13/01/1767",
+            "lieu": "La Désirade",
+            "avec": "Pierre ROBIN"
+          },
+          {
+            "date": "17/04/1785",
+            "lieu": "La Désirade",
+            "avec": "Jean François BERNARD"
+          }
+        ],
+        "note": "ses deux maris sont des frères d’ancêtres de Stéphane",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1767, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362940/2"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1785, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359854/4"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de décès, registre de 1799, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362064/10"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=anne+marie"
+          }
+        ]
+      },
+      {
+        "nom": "Jean François LÉANVILLE",
+        "sexe": "M",
+        "naissance": "1753",
+        "lieuNaissance": "Saint-François",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=jean+francois"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre Marie LÉANVILLE",
+        "sexe": "M",
+        "naissance": "1755",
+        "lieuNaissance": "La Désirade",
+        "note": "baptisé le 13 avril 1755",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1755, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360704/4"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=pierre+marie"
+          }
+        ]
+      },
+      {
+        "nom": "Elisabeth LÉANVILLE",
+        "sexe": "F",
+        "naissance": "1757",
+        "lieuNaissance": "La Désirade",
+        "deces": "juillet 1764",
+        "lieuDeces": "La Désirade",
+        "note": "baptisée le 30 janvier 1757",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1757, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363656/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1764, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360932/4"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=elisabeth&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Désirée LÉANVILLE",
+        "sexe": "F",
+        "naissance": "1759",
+        "lieuNaissance": "La Désirade",
+        "deces": "27/05/1759",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1759, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361134/4"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=marie+desiree"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Marthe LÉANVILLE",
+        "sexe": "F",
+        "naissance": "1761",
+        "lieuNaissance": "La Désirade",
+        "mariages": [
+          {
+            "date": "23/05/1786",
+            "lieu": "Approuague (Guyane)",
+            "avec": "Jean Pierre BOSCHÉ"
+          }
+        ],
+        "note": "baptisée le 17 mai 1761 ; partie en Guyane avec ses parents",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1761, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361008/5"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=marie+marthe"
+          }
+        ]
+      },
+      {
+        "nom": "Jacques LÉANVILLE",
+        "sexe": "M",
+        "naissance": "14/08/1763",
+        "lieuNaissance": "La Désirade",
+        "deces": "1788",
+        "lieuDeces": "Approuague (Guyane)",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1763, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361871/6"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=jacques&oc=4"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Elisabeth LÉANVILLE",
+        "sexe": "F",
+        "naissance": "1765",
+        "lieuNaissance": "La Désirade",
+        "note": "baptisée le 26 août 1765",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1765, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359307/4"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=marie+elisabeth"
+          }
+        ]
+      },
+      {
+        "nom": "Joseph LÉANVILLE",
+        "sexe": "M",
+        "naissance": "1767",
+        "lieuNaissance": "La Désirade",
+        "note": "baptisé le 30 octobre 1767",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1767, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362940/6"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=joseph"
+          }
+        ]
+      },
+      {
+        "nom": "Benjamin LÉANVILLE",
+        "sexe": "M",
+        "naissance": "29/11/1770",
+        "lieuNaissance": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1771, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360622/3"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=benjamin"
+          }
+        ]
+      },
+      {
+        "nom": "Rose LÉANVILLE",
+        "sexe": "F",
+        "naissance": "vers 1774",
+        "deces": "23/12/1777",
+        "lieuDeces": "Approuague (Guyane)",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=rose"
+          }
+        ]
+      },
+      {
+        "nom": "Anne Rose LÉANVILLE",
+        "sexe": "F",
+        "naissance": "1776",
+        "lieuNaissance": "Approuague (Guyane)",
+        "note": "première enfant du couple née en Guyane",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=anne+rose"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-pierre-martineau-marie-rose-robin": {
+    "pere": "Jean Pierre MARTINEAU",
+    "mere": "Marie Rose ROBIN",
+    "recherche": {
+      "complete": true,
+      "texte": "Registres de La Désirade lus de 1776, année du mariage, à la mort de la mère en 1781. Les trois enfants du couple y sont."
+    },
+    "enfants": [
+      {
+        "voir": "martineauMR"
+      },
+      {
+        "nom": "Jean Pierre MARTINEAU",
+        "sexe": "M",
+        "naissance": "01/11/1776",
+        "lieuNaissance": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1776, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360041/9"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=martineau&p=jean+pierre&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Charles François MARTINEAU",
+        "sexe": "M",
+        "naissance": "1778",
+        "lieuNaissance": "La Désirade",
+        "deces": "05/03/1809",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "30/07/1799",
+            "lieu": "La Désirade",
+            "avec": "Marie Anne Geneviève BERNARD"
+          }
+        ],
+        "note": "baptisé le 6 décembre 1778 ; père de cinq enfants",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1778, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361440/9"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1799, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362064/8"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=martineau&p=charles+francois"
+          }
+        ]
+      }
+    ]
+  },
+  "pierre-robert-marie-marthe-desiree-martineau": {
+    "pere": "Pierre ROBERT",
+    "mere": "Marie Marthe Désirée MARTINEAU",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre, retrouvée presque entière dans les registres. Registres de La Désirade lus de 1754 à 1829, sauf ceux de 1770, 1772, 1774 et 1796, absents du site."
+    },
+    "enfants": [
+      {
+        "voir": "robertPL"
+      },
+      {
+        "nom": "Marie Elisabeth ROBERT",
+        "sexe": "F",
+        "naissance": "09/04/1786",
+        "lieuNaissance": "La Désirade",
+        "deces": "13/02/1834",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "15/02/1814",
+            "lieu": "La Désirade",
+            "avec": "Louis Charles François POULLIN"
+          }
+        ],
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1786, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362063/4"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1814, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359522/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+elisabeth&oc=2"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Dieudonnée ROBERT",
+        "sexe": "F",
+        "naissance": "27/04/1788",
+        "lieuNaissance": "La Désirade",
+        "deces": "12/03/1805",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1788, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363093/3"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+dieudonnee"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Françoise ROBERT",
+        "sexe": "F",
+        "naissance": "04/05/1791",
+        "lieuNaissance": "La Désirade",
+        "note": "un arbre en fait un garçon, mais l’acte dit « fille légitime »",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1791, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359945/1"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+francoise"
+          }
+        ]
+      },
+      {
+        "nom": "Joseph ROBERT",
+        "sexe": "M",
+        "naissance": "vers 1792",
+        "deces": "16/01/1836",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances, mariages et décès de 1836, La Désirade : acte n° 1",
+            "url": "https://www.geneanet.org/registres/view/361505/23"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=joseph&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Rachelle ROBERT",
+        "sexe": "F",
+        "naissance": "vers 1796",
+        "lieuNaissance": "La Désirade",
+        "deces": "vers le 30/10/1806",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de naissance, registre de 1797, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359343/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=rachelle"
+          }
+        ]
+      },
+      {
+        "nom": "Rose ROBERT",
+        "sexe": "F",
+        "naissance": "vers 1799",
+        "lieuNaissance": "La Désirade",
+        "deces": "02/06/1870",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=rose&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Madeleine ROBERT",
+        "sexe": "F",
+        "naissance": "07/06/1800",
+        "lieuNaissance": "La Désirade",
+        "deces": "29/04/1831",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de naissance, registre de 1801, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361342/4"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+madeleine"
+          }
+        ]
+      },
+      {
+        "nom": "Solitude ROBERT",
+        "sexe": "F",
+        "naissance": "01/04/1803",
+        "lieuNaissance": "La Désirade",
+        "deces": "27/11/1808",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de naissance, registre de 1803, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361723/14"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=solitude"
+          }
+        ]
+      },
+      {
+        "nom": "Anne Angèle ROBERT",
+        "sexe": "F",
+        "naissance": "vers 1809",
+        "lieuNaissance": "La Désirade",
+        "deces": "07/04/1886",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "22/06/1847",
+            "lieu": "La Désirade",
+            "avec": "Michel Frédéric SAINT-AURET"
+          }
+        ],
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de naissance, registre de 1809, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363509/10"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=anne+angele"
+          }
+        ]
+      }
+    ]
+  },
+  "pierre-louis-martineau-marie-dieudonnee-leanville": {
+    "pere": "Pierre Louis MARTINEAU",
+    "mere": "Marie Dieudonnée LÉANVILLE",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre, retrouvée presque entière dans les registres. Registres de La Désirade lus de 1754 à 1829, sauf ceux de 1770, 1772, 1774 et 1796, absents du site."
+    },
+    "enfants": [
+      {
+        "voir": "martineauMM"
+      },
+      {
+        "nom": "Pierre Marie MARTINEAU",
+        "sexe": "M",
+        "naissance": "1767",
+        "lieuNaissance": "La Désirade",
+        "deces": "14/12/1800",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "07/06/1790",
+            "lieu": "La Désirade",
+            "avec": "Marie Julie FAVREAU"
+          }
+        ],
+        "note": "baptisé le 28 février 1767 ; sa veuve se remarie avec Pierre Etienne Devarieux, et ce couple est ancêtre de Stéphane",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1767, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362940/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1790, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361500/2"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de décès, registre de 1800, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360165/5"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=martineau&p=pierre+marie"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Joseph MARTINEAU",
+        "sexe": "M",
+        "naissance": "1769",
+        "lieuNaissance": "La Désirade",
+        "deces": "juin 1781",
+        "lieuDeces": "La Désirade",
+        "note": "baptisé le 2 mai 1769",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1769, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363021/3"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1781, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360277/1"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=martineau&p=jean+joseph&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Jacques MARTINEAU",
+        "sexe": "M",
+        "naissance": "15/04/1771",
+        "lieuNaissance": "La Désirade",
+        "deces": "25/03/1846",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "25/06/1839",
+            "lieu": "La Désirade",
+            "avec": "Marie Michel FRANCHIPANNE"
+          }
+        ],
+        "note": "père de dix enfants, il se marie à 68 ans",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1771, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360622/6"
+          },
+          {
+            "type": "registre",
+            "titre": "Table des décès de 1846, La Désirade : acte n° 10",
+            "url": "https://www.geneanet.org/registres/view/361109/53"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=martineau&p=jacques"
+          }
+        ]
+      },
+      {
+        "nom": "Anne Julie MARTINEAU",
+        "sexe": "F",
+        "naissance": "10/03/1774",
+        "lieuNaissance": "La Désirade",
+        "deces": "1812",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "10/04/1798",
+            "lieu": "La Désirade",
+            "avec": "Louis Charles François POULLIN"
+          }
+        ],
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1798, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361988/2"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de décès, registre de 1812, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362513/4"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=martineau&p=anne+julie&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Louis Michel MARTINEAU",
+        "sexe": "M",
+        "naissance": "1777",
+        "lieuNaissance": "La Désirade",
+        "note": "baptisé le 17 août 1777",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1777, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362075/3"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=martineau&p=louis+michel"
+          }
+        ]
+      }
+    ]
+  },
+  "pierre-david-robert-jeanne-louise-roussel": {
+    "pere": "Pierre David ROBERT",
+    "mere": "Jeanne Louise ROUSSEL",
+    "recherche": {
+      "complete": false,
+      "texte": "Registres de La Désirade lus de 1755, année du mariage, à la mort de la mère en 1763 : aucun autre enfant du couple. Ceux de Saint-François restent à lire. Sept enfants sont nés du second mariage du père."
+    },
+    "enfants": [
+      {
+        "voir": "robertP56"
+      },
+      {
+        "nom": "François David ROBERT",
+        "sexe": "M",
+        "naissance": "1768",
+        "lieuNaissance": "La Désirade",
+        "deces": "14/09/1841",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "24/05/1803",
+            "lieu": "La Désirade",
+            "avec": "Adélaïde ARNOUX"
+          }
+        ],
+        "demi": {
+          "par": "pere",
+          "avec": "Marie Françoise SABLON"
+        },
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1803, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361723/7"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=francois+david"
+          }
+        ]
+      },
+      {
+        "nom": "Charles ROBERT",
+        "sexe": "M",
+        "naissance": "1769",
+        "lieuNaissance": "La Désirade",
+        "demi": {
+          "par": "pere",
+          "avec": "Marie Françoise SABLON"
+        },
+        "note": "baptisé le 12 juin 1769",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1769, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363021/5"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=charles"
+          }
+        ]
+      },
+      {
+        "nom": "Victoire Anastasie ROBERT",
+        "sexe": "F",
+        "naissance": "22/04/1771",
+        "lieuNaissance": "La Désirade",
+        "deces": "31/03/1840",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "05/08/1788",
+            "lieu": "La Désirade",
+            "avec": "George CONTARET"
+          }
+        ],
+        "demi": {
+          "par": "pere",
+          "avec": "Marie Françoise SABLON"
+        },
+        "note": "mère de dix enfants",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1771, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360622/6"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de mariage, registre de 1788, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363093/3"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=victoire+anastasie"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Françoise Dieudonnée ROBERT",
+        "sexe": "F",
+        "naissance": "02/04/1775",
+        "lieuNaissance": "La Désirade",
+        "mariages": [
+          {
+            "date": "10/08/1803",
+            "lieu": "Pointe-à-Pitre",
+            "avec": "Jean Baptiste DUPONT"
+          }
+        ],
+        "demi": {
+          "par": "pere",
+          "avec": "Marie Françoise SABLON"
+        },
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1775, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361952/7"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+francoise+dieudonnee"
+          }
+        ]
+      },
+      {
+        "nom": "Etienne ROBERT",
+        "sexe": "M",
+        "naissance": "26/06/1777",
+        "lieuNaissance": "La Désirade",
+        "deces": "06/03/1778",
+        "lieuDeces": "La Désirade",
+        "demi": {
+          "par": "pere",
+          "avec": "Marie Françoise SABLON"
+        },
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=etienne&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Elisabeth ROBERT",
+        "sexe": "F",
+        "naissance": "30/05/1780",
+        "lieuNaissance": "La Désirade",
+        "deces": "décembre 1780",
+        "lieuDeces": "La Désirade",
+        "demi": {
+          "par": "pere",
+          "avec": "Marie Françoise SABLON"
+        },
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1780, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362081/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+elisabeth&oc=3"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Magdelaine ROBERT",
+        "sexe": "F",
+        "naissance": "21/05/1781",
+        "lieuNaissance": "La Désirade",
+        "deces": "11/01/1828",
+        "lieuDeces": "La Désirade",
+        "demi": {
+          "par": "pere",
+          "avec": "Marie Françoise SABLON"
+        },
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1783, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363092/4"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+magdelaine&oc=1"
+          }
+        ]
+      }
+    ]
+  },
+  "mathieu-robert-marie-elisabeth-devarieux": {
+    "pere": "Mathieu ROBERT",
+    "mere": "Marie Elisabeth DEVARIEUX",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre, retrouvée en partie dans les registres. Registres de La Désirade lus de 1754 à 1829, sauf ceux de 1770, 1772, 1774 et 1796, absents du site."
+    },
+    "enfants": [
+      {
+        "voir": "robertF"
+      },
+      {
+        "nom": "Marie Joseph Elisabeth ROBERT",
+        "sexe": "F",
+        "naissance": "23/09/1775",
+        "lieuNaissance": "La Désirade",
+        "deces": "29/06/1817",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+joseph+elisabeth"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Dieudonnée ROBERT",
+        "sexe": "F",
+        "naissance": "19/05/1777",
+        "lieuNaissance": "La Désirade",
+        "deces": "11/12/1808",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+dieudonnee&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Enfant sans prénom ROBERT",
+        "sexe": "F",
+        "naissance": "1779",
+        "lieuNaissance": "La Désirade",
+        "deces": "1779",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=anonyme"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Mathieu ROBERT",
+        "sexe": "M",
+        "naissance": "09/05/1781",
+        "lieuNaissance": "La Désirade",
+        "deces": "03/10/1843",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "08/12/1819",
+            "lieu": "La Désirade",
+            "avec": "Marie Catherine TONDU"
+          }
+        ],
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1783, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363092/5"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=jean+mathieu"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Magdelaine ROBERT",
+        "sexe": "F",
+        "naissance": "20/11/1784",
+        "lieuNaissance": "La Désirade",
+        "deces": "17/10/1863",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "27/01/1818",
+            "lieu": "La Désirade",
+            "avec": "Jean Joseph POULLIN"
+          }
+        ],
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1785, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359854/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+magdelaine"
+          }
+        ]
+      },
+      {
+        "nom": "Etienne ROBERT",
+        "sexe": "M",
+        "naissance": "09/01/1787",
+        "lieuNaissance": "La Désirade",
+        "mariages": [
+          {
+            "date": "13/06/1810",
+            "lieu": "La Désirade",
+            "avec": "Marie Françoise DEVARIEUX"
+          }
+        ],
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1787, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/360067/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=etienne"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Joseph Théotiste ROBERT",
+        "sexe": "F",
+        "naissance": "27/11/1791",
+        "lieuNaissance": "La Désirade",
+        "deces": "janvier 1803",
+        "lieuDeces": "La Désirade",
+        "note": "morte un mois après sa mère",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1791, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359945/4"
+          },
+          {
+            "type": "registre",
+            "titre": "Acte de décès, registre de 1803, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361723/3"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+joseph+theotiste"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Joseph ROBERT",
+        "sexe": "M",
+        "naissance": "24/01/1794",
+        "lieuNaissance": "La Désirade",
+        "deces": "22/06/1828",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "06/02/1815",
+            "lieu": "La Désirade",
+            "avec": "Marie Gabrielle SAINT-AURET"
+          }
+        ],
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de baptême, registre de 1794, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361842/3"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=jean+joseph"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Anne Anasthasie ROBERT",
+        "sexe": "F",
+        "naissance": "15/01/1796",
+        "lieuNaissance": "La Désirade",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+anne+anasthasie"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-baptiste-robert-marie-anne-rose-gollin": {
+    "pere": "Jean Baptiste ROBERT",
+    "mere": "Marie Anne Rose GOLLIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre. Les registres de Saint-François restent à lire. Le père avait déjà quatre enfants de son premier mariage, avec Marie Catherine Desbonnes, dont Pierre David Robert, autre ancêtre."
+    },
+    "enfants": [
+      {
+        "voir": "robertMat"
+      },
+      {
+        "nom": "François ROBERT",
+        "sexe": "M",
+        "naissance": "27/04/1740",
+        "lieuNaissance": "Saint-François",
+        "deces": "décembre 1769",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Acte de sépulture, registre de 1769, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363021/7"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=francois&oc=2"
+          }
+        ]
+      },
+      {
+        "nom": "Etienne ROBERT",
+        "sexe": "M",
+        "naissance": "28/08/1742",
+        "lieuNaissance": "Saint-François",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=etienne&oc=3"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Anne Rose Désirée ROBERT",
+        "sexe": "F",
+        "naissance": "07/09/1745",
+        "lieuNaissance": "La Désirade",
+        "mariages": [
+          {
+            "date": "16/06/1767",
+            "lieu": "La Désirade",
+            "avec": "François Xavier BLANCHET"
+          }
+        ],
+        "note": "mère de neuf enfants",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+anne+rose+desiree"
+          }
+        ]
+      },
+      {
+        "nom": "Elisabeth ROBERT",
+        "sexe": "F",
+        "naissance": "01/05/1752",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=elisabeth&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Catherine ROBERT",
+        "sexe": "F",
+        "naissance": "1727",
+        "lieuNaissance": "Capesterre-de-Marie-Galante",
+        "demi": {
+          "par": "pere",
+          "avec": "Marie Catherine DESBONNES"
+        },
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=catherine"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Catherine ROBERT",
+        "sexe": "F",
+        "naissance": "31/01/1733",
+        "lieuNaissance": "Saint-François",
+        "demi": {
+          "par": "pere",
+          "avec": "Marie Catherine DESBONNES"
+        },
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+catherine"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Catherine ROBERT",
+        "sexe": "F",
+        "naissance": "28/05/1735",
+        "lieuNaissance": "Saint-François",
+        "demi": {
+          "par": "pere",
+          "avec": "Marie Catherine DESBONNES"
+        },
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=marie+catherine&oc=1"
           }
         ]
       }
