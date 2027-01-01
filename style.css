@@ -988,6 +988,28 @@
 .vie b {
   font-weight: 650;
 }
+/* Événement historique : discret, avec un rond vide */
+.vie .ev {
+  font-size: 14px;
+}
+.vie .ev b {
+  font-weight: 450;
+}
+.vie .ev span {
+  font-size: 13px;
+  opacity: 0.85;
+}
+.vie .ev a {
+  color: inherit;
+}
+.vie .ev::before {
+  background: none;
+  box-shadow: inset 0 0 0 2px var(--pri);
+}
+#info .lev {
+  font-size: 13px;
+  opacity: 0.85;
+}
 #info p {
   margin: 6px 0 0;
 }

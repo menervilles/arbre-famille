@@ -1,11 +1,16 @@
-// Frise de vie : naissance, mariages, enfant dont on descend, décès.
+// Frise de vie : naissance, mariages, enfant dont on descend, décès, et la grande histoire (epoque.js).
 // À n'appeler que pour des personnes décédées ou nées il y a plus de 100 ans.
 import { esc, pluriel } from './dom.js';
 import { estFemme, majuscule, prenom } from './personnes.js';
+import { lienWeb } from './sources.js';
 
 /** @typedef {import('./donnees.js').Fiche} Fiche */
 /** @typedef {import('./donnees.js').Personne} Personne */
-/** @typedef {{ quoi: string, date?: string, lieu?: string, age?: string }} Evenement */
+/**
+ * Un moment de la frise. `sources` : seulement pour un événement historique.
+ * `ordre` : jour qui sert à ranger, quand la date affichée est trop vague.
+ * @typedef {{ quoi: string, date?: string, lieu?: string, age?: string, ordre?: string, sources?: { titre: string, url: string }[] }} Evenement
+ */
 
 /** Année, mois et jour d'une date complète, ou null. @param {string} [date] */
 function decouperDate(date) {
@@ -30,8 +35,8 @@ export function ageA(naissance, date) {
   return `à ${ans} an${pluriel(ans)}`;
 }
 
-/** @param {Fiche} fiche @param {boolean} femme @param {Personne | null} [enfant] enfant dans la lignée @returns {Evenement[]} */
-function evenements(fiche, femme, enfant) {
+/** @param {Fiche} fiche @param {boolean} femme @param {Personne | null} enfant enfant dans la lignée @param {Evenement[]} histoire @returns {Evenement[]} */
+function evenements(fiche, femme, enfant, histoire) {
   const { naissance, lieuNaissance, deces, lieuDeces, mariages = [] } = fiche;
   const age = (/** @type {string} */ date) => ageA(naissance, date);
   /** @type {Evenement[]} */
@@ -47,24 +52,34 @@ function evenements(fiche, femme, enfant) {
     const quoi = `Naissance de ${estFemme(enfant) ? 'sa fille' : 'son fils'} ${prenom(enfant)}`;
     vie.push({ quoi, date, lieu, age: age(date) });
   }
-  vie.sort((a, b) => ordreDate(a.date) - ordreDate(b.date));
+  vie.push(...histoire);
+  vie.sort((a, b) => ordreDate(a.ordre ?? a.date) - ordreDate(b.ordre ?? b.date));
   if (deces || lieuDeces) {
     vie.push({ quoi: femme ? 'Morte' : 'Mort', date: deces, lieu: lieuDeces, age: age(deces) });
   }
   return vie;
 }
 
-/** Métier, frise et remarques, en HTML. @param {Fiche} fiche @param {boolean} femme @param {Personne | null} [enfant] */
-export function friseVie(fiche, femme, enfant = null) {
+/** @param {Evenement} evenement */
+function moment({ quoi, date, lieu, age, sources }) {
+  const titre = esc(quoi) + (age ? `, ${age}` : '');
+  const quand = esc([date, lieu].filter(Boolean).join(', '));
+  if (!sources) return `<li><b>${titre}</b><span>${quand}</span></li>`;
+  const liens = sources.map(lienWeb).join(', ');
+  return `<li class="ev"><b>${titre}</b><span>${quand}, source${pluriel(sources.length)} : ${liens}</span></li>`;
+}
+
+/** Métier, frise et remarques, en HTML. @param {Fiche} fiche @param {boolean} femme @param {Personne | null} [enfant] @param {Evenement[]} [histoire] événements historiques */
+export function friseVie(fiche, femme, enfant = null, histoire = []) {
   const { metier, hypothese, note } = fiche;
-  const vie = evenements(fiche, femme, enfant).map(({ quoi, date, lieu, age }) => {
-    const titre = esc(quoi) + (age ? `, ${age}` : '');
-    return `<li><b>${titre}</b><span>${esc([date, lieu].filter(Boolean).join(', '))}</span></li>`;
-  });
+  const vie = evenements(fiche, femme, enfant, histoire).map(moment);
   const remarques = [hypothese === true ? 'hypothèse non prouvée' : hypothese, note];
   return [
     metier ? `<p class="me"><small>Métier</small>${esc(metier)}</p>` : '',
     vie.length ? `<ol class="vie">${vie.join('')}</ol>` : '',
+    histoire.length
+      ? `<p class="lev">Ronds vides : la grande histoire, là où ${femme ? 'elle' : 'il'} vivait d’après les dates connues.</p>`
+      : '',
     ...remarques
       .filter((remarque) => typeof remarque === 'string' && remarque)
       .map((remarque) => `<p>${esc(majuscule(/** @type {string} */ (remarque)))}</p>`),

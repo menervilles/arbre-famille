@@ -1,7 +1,7 @@
 // Fiche de la personne choisie : vie, parents, histoires et sources.
 import { cartePersonne, etoile, forme, prenomUsage } from './composants.js';
 import { $, esc } from './dom.js';
-import { histoires, personnesAffichees, racine } from './donnees.js';
+import { epoque, histoires, personnesAffichees, racine } from './donnees.js';
 import { etat } from './etat.js';
 import { freresEtSoeurs, autresEnfants } from './fratrie.js';
 import { actualiserPanneau } from './panneau.js';
@@ -63,7 +63,7 @@ function situer(p) {
 const resume = (p) =>
   (p.fiche.masque || estATrouver(p) || !p.generation
     ? ''
-    : friseVie(p.fiche, estFemme(p), p.enfant)) ||
+    : friseVie(p.fiche, estFemme(p), p.enfant, epoque.vecus(p))) ||
   p.lignes.map(esc).join('<br>') ||
   (p.generation ? 'Dates non affichées.' : 'Touchez un ancêtre pour voir sa fiche et sa lignée.');
 

@@ -7,6 +7,7 @@ Site statique : https://menervilles.github.io/arbre-famille/
 - `js/` : le code, en modules JavaScript natifs (voir « Le code »)
 - `famille.json` : les données, **le seul fichier à modifier** pour compléter l'arbre
 - `arbre.json` : les mêmes données sans les histoires ni les sources, pour un affichage plus rapide. Fabriqué par `node alleger.mjs`, à relancer après chaque changement de `famille.json`. En cas d'oubli, la page utilise `famille.json`
+- `evenements.json` : les événements historiques montrés dans les frises (voir « La grande histoire »)
 - `roboto-flex.woff2` : la police Roboto Flex (licence SIL OFL, voir `LICENCE-police.txt`)
 
 ## Une fiche
@@ -85,6 +86,7 @@ Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie,
 | `recit-acces.js`, `recit.js`, `recit-outils.js`, `recit-vies.js`, puis un module par chapitre (`recit-1848.js`) | Vue récit, avec son style dans `recit.css`, chargé à la demande |
 | `fiche.js`, `panneau.js` | Fiche d'une personne, et panneau qui la porte |
 | `vie.js`, `sources.js`, `fratrie.js` | Morceaux de la fiche : frise, preuves et sources, frères et sœurs |
+| `epoque.js` | Événements historiques de la frise, chargés après l’arbre |
 | `recherche.js`, `aide.js`, `theme.js` | Recherche, aide, thème clair ou sombre |
 
 Les types sont décrits en commentaires (JSDoc). Facultatif, avec Node :
@@ -93,6 +95,12 @@ Les types sont décrits en commentaires (JSDoc). Facultatif, avec Node :
 npm run verifier
 npm run formater
 ```
+
+## La grande histoire
+
+`evenements.json` : une liste d'événements, chacun avec `id`, `quoi`, `date` (texte affiché), `le` (jour qui sert aux calculs), `lieux` (écrits comme dans `famille.json`), `poids` (le plus fort passe devant), `sources`, et `guerre: true` si un homme en âge d'être soldat était peut-être ailleurs.
+
+La page choisit toute seule qui l'a vécu, et en montre deux au plus par personne. Il faut que la personne soit en vie, et que la dernière date connue avant l'événement et la première après soient toutes les deux dans les `lieux` touchés. Rien pour les personnes vivantes. Un nouvel ancêtre reçoit donc ses événements sans rien faire de plus.
 
 ## La carte
 

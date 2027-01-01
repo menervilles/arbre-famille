@@ -80,7 +80,7 @@ Avancement :
 - [x] 0. Noter le plan ici
 - [x] 1. Maquette du chapitre « 1848 » : style et cinq boutons sur une ligne validés par Stéphane le 01/01/2027. Chapitre publié sur le site à sa demande (vue `#stephane-recit`, tests dans `tests/recit.py`)
 - [ ] 2. Voyages vers la Guadeloupe : départs de Bordeaux 1749-1756 lus, le reste attend (visionneuse de la Gironde en panne), voir « Registres lus »
-- [ ] 3. Événements historiques dans les fiches
+- [x] 3. Événements historiques dans les fiches : 19 événements dans `evenements.json`, règle dans `README.md`, tests dans `tests/epoque.py`
 - [ ] 4. Le récit complet
 - [ ] 5. Version à imprimer
 
@@ -155,6 +155,8 @@ Une absence ne prouve rien : nom mal lu, départ comme matelot ou par un autre p
 ### Étape 3 : événements historiques dans les fiches
 
 Un ou deux par personne au maximum, discrets dans la frise de vie, avec l'âge. Seulement si l'événement a touché la personne ou son lieu de vie, avec une source. Rien pour les personnes vivantes.
+
+Cherché sans source assez précise, donc absent : La Désirade prise par les Anglais en 1759 ; les Vendéens à Chinon en juin 1793 et la guerre de 1914-1918 à Savigny ; rien cherché pour Castres, Brest, Astaffort, Pergain-Taillac ni Verdun-sur-Garonne. Le choléra n'est attesté à La Désirade qu'à partir de décembre 1865 : il ne s'affiche pas pour un décès plus tôt.
 
 ### Étape 4 : le récit complet
 

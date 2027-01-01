@@ -3,7 +3,7 @@ import subprocess, sys
 from pathlib import Path
 
 ICI = Path(__file__).parent
-noms = sys.argv[1:] or ['donnees', 'fiches', 'fratries', 'carte', 'survol', 'zoom', 'mobile', 'recit']
+noms = sys.argv[1:] or ['donnees', 'fiches', 'fratries', 'carte', 'survol', 'zoom', 'mobile', 'recit', 'epoque']
 rate = []
 for n in noms:
     r = subprocess.run([sys.executable, str(ICI / f'{n}.py')], capture_output=True, text=True)

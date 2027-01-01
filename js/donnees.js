@@ -84,6 +84,9 @@ export const fratries = {};
 /** Où en sont les histoires et les sources, qui arrivent après l'arbre. */
 export const histoires = { enAttente: true, enPanne: false };
 
+/** La grande histoire, qui arrive en dernier (epoque.js). @type {{ vecus: (p: Personne) => import('./vie.js').Evenement[] }} */
+export const epoque = { vecus: () => [] };
+
 /** @type {Record<string, Famille>} */
 let familles;
 

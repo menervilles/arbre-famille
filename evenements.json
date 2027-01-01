@@ -1,0 +1,409 @@
+[
+  {
+    "id": "grand-hiver",
+    "quoi": "Le Grand Hiver : le gel détruit les récoltes",
+    "date": "janvier 1709",
+    "le": "06/01/1709",
+    "lieux": [
+      "Angers",
+      "Beautiran",
+      "Mesquer"
+    ],
+    "poids": 5,
+    "sources": [
+      {
+        "titre": "Geneawiki",
+        "url": "https://fr.geneawiki.com/wiki/Le_Grand_Hiver"
+      }
+    ]
+  },
+  {
+    "id": "anglais-1759",
+    "quoi": "Les Anglais prennent la Guadeloupe",
+    "date": "mai 1759",
+    "le": "01/05/1759",
+    "lieux": [
+      "Saint-François",
+      "Capesterre-Belle-Eau",
+      "Trois-Rivières",
+      "Pointe-à-Pitre"
+    ],
+    "poids": 5,
+    "sources": [
+      {
+        "titre": "Anna Forestier, 2018",
+        "url": "https://www.erudit.org/fr/livres/hors-collection/les-occupations-anglaises-guadeloupe-978-2-900339-41-1/004485co.pdf"
+      }
+    ]
+  },
+  {
+    "id": "exiles-1764",
+    "quoi": "Le roi exile des jeunes gens à La Désirade",
+    "date": "août 1764",
+    "le": "15/08/1764",
+    "lieux": [
+      "La Désirade"
+    ],
+    "poids": 5,
+    "sources": [
+      {
+        "titre": "B. et P. Rossignol, 2009",
+        "url": "https://www.erudit.org/en/revue/bshg/2009/v/n153/1036864ar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "anglais-1794",
+    "quoi": "Les Anglais prennent la Guadeloupe et La Désirade",
+    "date": "20/04/1794",
+    "le": "20/04/1794",
+    "lieux": [
+      "La Désirade"
+    ],
+    "poids": 6,
+    "sources": [
+      {
+        "titre": "London Gazette, 1794",
+        "url": "https://www.thegazette.co.uk/London/issue/13659/data.pdf"
+      }
+    ]
+  },
+  {
+    "id": "retablissement-1802",
+    "quoi": "Bonaparte rétablit l’esclavage en Guadeloupe",
+    "date": "juillet 1802",
+    "le": "16/07/1802",
+    "lieux": [
+      "La Désirade",
+      "Les Abymes",
+      "Pointe-à-Pitre",
+      "Marie-Galante",
+      "Grand-Bourg",
+      "Saint-François",
+      "Capesterre-Belle-Eau",
+      "Trois-Rivières",
+      "Petit-Bourg",
+      "Anse-Bertrand",
+      "Terre-de-Haut",
+      "Terre-de-Bas",
+      "Les Saintes"
+    ],
+    "poids": 8,
+    "sources": [
+      {
+        "titre": "Niort et Richard, 2009",
+        "url": "https://www.erudit.org/revue/bshg/2009/v/n152/1036868ar.pdf"
+      }
+    ]
+  },
+  {
+    "id": "anglais-1808",
+    "quoi": "Les Anglais prennent La Désirade et détruisent ses batteries",
+    "date": "mars 1808",
+    "le": "15/03/1808",
+    "lieux": [
+      "La Désirade"
+    ],
+    "poids": 6,
+    "sources": [
+      {
+        "titre": "Histoire navale de W. James",
+        "url": "https://sites.rootsweb.com/~pbtyc/Naval_History/Vol_V/P_092.html"
+      },
+      {
+        "titre": "étude sur Marie-Galante",
+        "url": "https://www.erudit.org/fr/livres/hors-collection/les-occupations-anglaises-guadeloupe-978-2-900339-41-1/004488co.pdf"
+      }
+    ]
+  },
+  {
+    "id": "seisme-1843",
+    "quoi": "Un tremblement de terre ravage la Guadeloupe",
+    "date": "08/02/1843",
+    "le": "08/02/1843",
+    "lieux": [
+      "La Désirade",
+      "Les Abymes",
+      "Pointe-à-Pitre",
+      "Marie-Galante",
+      "Grand-Bourg",
+      "Saint-François",
+      "Capesterre-Belle-Eau",
+      "Trois-Rivières",
+      "Petit-Bourg",
+      "Anse-Bertrand",
+      "Terre-de-Haut",
+      "Terre-de-Bas",
+      "Les Saintes"
+    ],
+    "poids": 7,
+    "sources": [
+      {
+        "titre": "RCI",
+        "url": "https://rci.fm/guadeloupe/infos/Culture/Il-y-180-ans-un-seisme-faisait-3-000-morts-en-Guadeloupe"
+      },
+      {
+        "titre": "DEAL Guadeloupe",
+        "url": "https://www.guadeloupe.developpement-durable.gouv.fr/IMG/pdf/2-volets-7-idees-recues-seisme-hd-2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "abolition-1848",
+    "quoi": "L’esclavage est aboli en Guadeloupe",
+    "date": "27/05/1848",
+    "le": "27/05/1848",
+    "lieux": [
+      "La Désirade",
+      "Les Abymes",
+      "Pointe-à-Pitre",
+      "Marie-Galante",
+      "Grand-Bourg",
+      "Saint-François",
+      "Capesterre-Belle-Eau",
+      "Trois-Rivières",
+      "Petit-Bourg",
+      "Anse-Bertrand",
+      "Terre-de-Haut",
+      "Terre-de-Bas",
+      "Les Saintes"
+    ],
+    "poids": 10,
+    "sources": [
+      {
+        "titre": "RCI",
+        "url": "https://rci.fm/guadeloupe/infos/Societe/Le-27-mai-1848-lesclavage-est-aboli-en-Guadeloupe"
+      }
+    ]
+  },
+  {
+    "id": "cholera-1865-desirade",
+    "quoi": "Le choléra tue 298 personnes à La Désirade",
+    "date": "1865-1866",
+    "le": "01/12/1865",
+    "lieux": [
+      "La Désirade"
+    ],
+    "poids": 9,
+    "sources": [
+      {
+        "titre": "RCI",
+        "url": "https://rci.fm/guadeloupe/infos/Culture/Histoire-quand-la-Guadeloupe-affrontait-lepidemie-de-cholera"
+      }
+    ]
+  },
+  {
+    "id": "cholera-1865",
+    "quoi": "Le choléra tue plus de 12 000 personnes en Guadeloupe",
+    "date": "1865-1866",
+    "le": "01/12/1865",
+    "lieux": [
+      "Les Abymes",
+      "Pointe-à-Pitre",
+      "Marie-Galante",
+      "Grand-Bourg",
+      "Saint-François",
+      "Capesterre-Belle-Eau",
+      "Trois-Rivières",
+      "Petit-Bourg",
+      "Anse-Bertrand",
+      "Terre-de-Haut",
+      "Terre-de-Bas",
+      "Les Saintes"
+    ],
+    "poids": 9,
+    "sources": [
+      {
+        "titre": "RCI",
+        "url": "https://rci.fm/guadeloupe/infos/Culture/Histoire-quand-la-Guadeloupe-affrontait-lepidemie-de-cholera"
+      }
+    ]
+  },
+  {
+    "id": "cyclone-1899",
+    "quoi": "Un cyclone majeur frappe la Guadeloupe : 69 morts",
+    "date": "07/08/1899",
+    "le": "07/08/1899",
+    "lieux": [
+      "La Désirade",
+      "Les Abymes",
+      "Pointe-à-Pitre",
+      "Marie-Galante",
+      "Grand-Bourg",
+      "Saint-François",
+      "Capesterre-Belle-Eau",
+      "Trois-Rivières",
+      "Petit-Bourg",
+      "Anse-Bertrand",
+      "Terre-de-Haut",
+      "Terre-de-Bas",
+      "Les Saintes"
+    ],
+    "poids": 8,
+    "sources": [
+      {
+        "titre": "DEAL Guadeloupe",
+        "url": "https://www.guadeloupe.developpement-durable.gouv.fr/IMG/pdf/rexcyclone_aux_antilles_-charge_sur_lesb_otiments_vind1-mars18.pdf"
+      }
+    ]
+  },
+  {
+    "id": "cyclone-1928",
+    "quoi": "Un cyclone dévaste la Guadeloupe : près de 1 200 morts",
+    "date": "12/09/1928",
+    "le": "12/09/1928",
+    "lieux": [
+      "La Désirade",
+      "Les Abymes",
+      "Pointe-à-Pitre",
+      "Marie-Galante",
+      "Grand-Bourg",
+      "Saint-François",
+      "Capesterre-Belle-Eau",
+      "Trois-Rivières",
+      "Petit-Bourg",
+      "Anse-Bertrand",
+      "Terre-de-Haut",
+      "Terre-de-Bas",
+      "Les Saintes"
+    ],
+    "poids": 9,
+    "sources": [
+      {
+        "titre": "Livre d’or de 1928",
+        "url": "https://beta-omk.manioc.org/files/original/13112/MMC16031.pdf"
+      },
+      {
+        "titre": "DEAL Guadeloupe",
+        "url": "https://www.guadeloupe.developpement-durable.gouv.fr/IMG/pdf/rexcyclone_aux_antilles_-charge_sur_lesb_otiments_vind1-mars18.pdf"
+      }
+    ]
+  },
+  {
+    "id": "departement-1946",
+    "quoi": "La Guadeloupe devient un département français",
+    "date": "19/03/1946",
+    "le": "19/03/1946",
+    "lieux": [
+      "La Désirade",
+      "Les Abymes",
+      "Pointe-à-Pitre",
+      "Marie-Galante",
+      "Grand-Bourg",
+      "Saint-François",
+      "Capesterre-Belle-Eau",
+      "Trois-Rivières",
+      "Petit-Bourg",
+      "Anse-Bertrand",
+      "Terre-de-Haut",
+      "Terre-de-Bas",
+      "Les Saintes"
+    ],
+    "poids": 7,
+    "sources": [
+      {
+        "titre": "Vie publique",
+        "url": "https://www.vie-publique.fr/eclairage/19621-evolution-institutionnelle-et-statutaire-outre-mer-chronologie"
+      }
+    ]
+  },
+  {
+    "id": "crue-1856",
+    "quoi": "Une grande crue inonde Savigny",
+    "date": "04/06/1856",
+    "le": "04/06/1856",
+    "lieux": [
+      "Savigny"
+    ],
+    "poids": 8,
+    "sources": [
+      {
+        "titre": "repère de crue",
+        "url": "https://www.reperesdecrues.developpement-durable.gouv.fr/export/407851/site"
+      }
+    ]
+  },
+  {
+    "id": "train-1856",
+    "quoi": "La ligne de train de Bordeaux à Toulouse ouvre, tout près de Bessens",
+    "date": "1856",
+    "le": "01/07/1856",
+    "lieux": [
+      "Bessens"
+    ],
+    "poids": 6,
+    "sources": [
+      {
+        "titre": "Wikipédia",
+        "url": "https://en.wikipedia.org/wiki/Bordeaux%E2%80%93S%C3%A8te_railway"
+      }
+    ]
+  },
+  {
+    "id": "bordeaux-1871",
+    "quoi": "L’Assemblée nationale se réunit à Bordeaux",
+    "date": "12/02/1871",
+    "le": "12/02/1871",
+    "lieux": [
+      "Bordeaux"
+    ],
+    "poids": 7,
+    "guerre": true,
+    "sources": [
+      {
+        "titre": "Herodote.net",
+        "url": "https://www.herodote.net/almanach-ID-3804.php"
+      }
+    ]
+  },
+  {
+    "id": "bordeaux-1914",
+    "quoi": "Le gouvernement quitte Paris pour Bordeaux",
+    "date": "septembre 1914",
+    "le": "03/09/1914",
+    "lieux": [
+      "Bordeaux"
+    ],
+    "poids": 7,
+    "guerre": true,
+    "sources": [
+      {
+        "titre": "Wikipédia",
+        "url": "https://en.wikipedia.org/wiki/List_of_capitals_of_France"
+      }
+    ]
+  },
+  {
+    "id": "bordeaux-1940",
+    "quoi": "Le gouvernement se réfugie à Bordeaux",
+    "date": "juin 1940",
+    "le": "15/06/1940",
+    "lieux": [
+      "Bordeaux"
+    ],
+    "poids": 8,
+    "guerre": true,
+    "sources": [
+      {
+        "titre": "Wikipédia",
+        "url": "https://en.wikipedia.org/wiki/List_of_capitals_of_France"
+      }
+    ]
+  },
+  {
+    "id": "centrale-1963",
+    "quoi": "La première centrale nucléaire d’EDF démarre à Avoine, le village voisin",
+    "date": "14/06/1963",
+    "le": "14/06/1963",
+    "lieux": [
+      "Savigny"
+    ],
+    "poids": 6,
+    "sources": [
+      {
+        "titre": "EDF",
+        "url": "https://www.edf.fr/sites/groupe/files/2023-07/Lettre%20Contact_Juin%202023.pdf"
+      }
+    ]
+  }
+]

@@ -8,6 +8,7 @@ import {
   chargerArbre,
   chargerComplet,
   chargerFratries,
+  epoque,
   histoires,
   joindreHistoires,
   remplacer,
@@ -60,6 +61,19 @@ async function completer() {
   }
 }
 
+/** La grande histoire vient en dernier. Sans elle, la fiche marche. */
+async function ajouterEpoque() {
+  try {
+    const { chargerEpoque, vecus } = await import('./epoque.js');
+    await chargerEpoque();
+    epoque.vecus = vecus;
+    rafraichirFiche();
+    document.documentElement.dataset.epoque = 'oui'; // lu par les tests
+  } catch {
+    // Connexion coupée : la frise s'affiche sans les événements
+  }
+}
+
 async function demarrer() {
   // Arrivée directe sur la carte : son code arrive en même temps que l'arbre
   if (location.hash.endsWith('-carte')) prechargerCarte().catch(() => {}); // échec traité à l'ouverture
@@ -77,6 +91,7 @@ async function demarrer() {
   initialiserLecture();
   initialiserNavigation();
   await Promise.all([histoires.enAttente && completer(), ajouterFratries()]);
+  await ajouterEpoque();
   prechargerLeReste();
 }
 

@@ -41,7 +41,7 @@ export function etiquettePreuve(niveau, avertissement = '') {
 const estLienWeb = (/** @type {string} */ url = '') => /^https?:/.test(url);
 
 /** @param {{ titre: string, url?: string }} lien */
-const lienWeb = ({ titre, url }) =>
+export const lienWeb = ({ titre, url }) =>
   `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(titre)}</a>`;
 
 /** @param {import('./donnees.js').Fiche['histoire'][number]} histoire */
