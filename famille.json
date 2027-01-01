@@ -7930,11 +7930,17 @@
                   ]
                 },
                 {
+                  "id": "marie-narcilie-robin-1884",
                   "nom": "Marie Narcilie ROBIN",
                   "sexe": "F",
                   "naissance": "29/10/1884",
                   "lieuNaissance": "La Désirade",
                   "sources": [
+                    {
+                      "type": "acte",
+                      "titre": "Acte de naissance n° 30 de Marie Narcilie, 6 novembre 1884, La Désirade",
+                      "url": "https://www.geneanet.org/registres/view/360986/9"
+                    },
                     {
                       "type": "acte",
                       "titre": "Table annuelle des naissances de 1884, La Désirade : acte n° 30 du 6 novembre (Archives nationales d’outre-mer)",
@@ -7958,25 +7964,119 @@
                   ],
                   "histoire": [
                     {
-                      "titre": "Née Robin, mais d’où ?",
-                      "texte": "Marie Narcilie naît à La Désirade le 29 octobre 1884, se marie en 1907 et meurt en 1963. Dans la table des naissances, elle est inscrite sans le nom Robin. Ses parents ne sont pas encore retrouvés.",
+                      "titre": "Deux branches qui se rejoignent",
+                      "texte": "Dans la table des naissances, Marie Narcilie est inscrite sans nom de famille. Son acte donne la clé : sa mère est Marie Joseph Robin, 27 ans, fille de Médard Robin et de Soulange Tuder. Michel Archange Robin, ancêtre d’une autre branche, est donc son oncle, et Hervéline sa cousine germaine.",
                       "liens": [
                         {
-                          "titre": "Table des naissances de 1884",
-                          "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0297.jpg/full/1500,/0/default.jpg"
+                          "titre": "Naissance de Marie Narcilie, 1884",
+                          "url": "https://www.geneanet.org/registres/view/360986/9"
                         },
                         {
-                          "titre": "Arbre de D. Quénéhervé",
-                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=rupert+adolphe"
+                          "titre": "Naissance de Marie Joseph, 1857",
+                          "url": "https://www.geneanet.org/registres/view/362935/17"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "Déclarée par un garçon de 19 ans",
+                      "texte": "Elle naît à une heure du matin, chez sa grand-mère, au quartier du Souffleur. C’est François Robin, marin de 19 ans, présent à l’accouchement, qui va la déclarer à la mairie. Son âge et son prénom sont ceux de François Olympe, le petit frère de sa mère.",
+                      "liens": [
+                        {
+                          "titre": "Naissance de Marie Narcilie, 1884",
+                          "url": "https://www.geneanet.org/registres/view/360986/9"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "Reconnue avant ses noces",
+                      "texte": "D’après les notes en marge de son acte, sa mère la reconnaît officiellement en janvier 1907, à La Désirade. Elle a 22 ans. Le 19 du même mois, elle épouse Rupert Adolphe Saint-Auret. Les mêmes marges donnent la date de sa mort, le 14 septembre 1963.",
+                      "liens": [
+                        {
+                          "titre": "Naissance de Marie Narcilie, 1884",
+                          "url": "https://www.geneanet.org/registres/view/360986/9"
                         }
                       ]
                     }
                   ],
-                  "deces": "1963",
+                  "deces": "14/09/1963",
                   "mariages": [
                     {
                       "date": "19/01/1907",
-                      "avec": "Rupert Adolphe SAINT-AURET"
+                      "avec": "Rupert Adolphe SAINT-AURET",
+                      "lieu": "La Désirade"
+                    }
+                  ],
+                  "lieuDeces": "La Désirade",
+                  "fratrie": "marie-joseph-robin",
+                  "parents": [
+                    {
+                      "nom": "Père de Marie Narcilie",
+                      "inconnu": true
+                    },
+                    {
+                      "id": "marie-joseph-robin-1857",
+                      "nom": "Marie Joseph ROBIN",
+                      "sexe": "F",
+                      "naissance": "26/12/1857",
+                      "lieuNaissance": "La Désirade",
+                      "metier": "cultivatrice",
+                      "sources": [
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 60 de Marie Joseph, 31 décembre 1857, La Désirade",
+                          "url": "https://www.geneanet.org/registres/view/362935/17"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 30 de Marie Narcilie, 6 novembre 1884, La Désirade",
+                          "url": "https://www.geneanet.org/registres/view/360986/9"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 5 d’Amélie, sa fille, 14 février 1894, La Désirade",
+                          "url": "https://www.geneanet.org/registres/view/361951/3"
+                        },
+                        {
+                          "type": "arbre",
+                          "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+                          "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=marie+joseph"
+                        }
+                      ],
+                      "histoire": [
+                        {
+                          "titre": "Née au Souffleur, chez les Tuder",
+                          "texte": "Marie Joseph naît le 26 décembre 1857 à dix heures du soir, dans la maison du « sieur Tuder », son grand-père, au Souffleur. Son père Médard a 21 ans, sa mère Soulange 22 ans. Elle perd son père quelques jours avant ses 8 ans.",
+                          "liens": [
+                            {
+                              "titre": "Naissance de Marie Joseph, 1857",
+                              "url": "https://www.geneanet.org/registres/view/362935/17"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Trois filles, sans mariage connu",
+                          "texte": "Cultivatrice, Marie Joseph a trois filles : Marie Narcilie en 1884, Joséphine Anastase en 1890 et Amélie en 1894. Les actes de Marie Narcilie et d’Amélie ne nomment pas le père. Toutes deux naissent chez leur grand-mère Soulange, au Souffleur.",
+                          "liens": [
+                            {
+                              "titre": "Naissance de Marie Narcilie, 1884",
+                              "url": "https://www.geneanet.org/registres/view/360986/9"
+                            },
+                            {
+                              "titre": "Naissance d’Amélie, 1894",
+                              "url": "https://www.geneanet.org/registres/view/361951/3"
+                            }
+                          ]
+                        }
+                      ],
+                      "fratrie": "medard-robin-marie-joseph-soulange-tuder",
+                      "parents": [
+                        {
+                          "voir": "medard-robin-1836"
+                        },
+                        {
+                          "voir": "marie-joseph-soulange-tuder-1835"
+                        }
+                      ]
                     }
                   ]
                 }
@@ -8057,6 +8157,16 @@
                       "sources": [
                         {
                           "type": "acte",
+                          "titre": "Acte de mariage n° 1 de Justin et Stéphanie, 27 juin 1876, La Désirade",
+                          "url": "https://www.geneanet.org/registres/view/362978/11"
+                        },
+                        {
+                          "type": "registre",
+                          "titre": "Table des naissances de 1851, La Désirade : acte n° 19",
+                          "url": "https://www.geneanet.org/registres/view/361078/28"
+                        },
+                        {
+                          "type": "acte",
                           "titre": "Mariage Devarieux et Lezeau, 27 juin 1876",
                           "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0089.jpg/full/1500,/0/default.jpg"
                         },
@@ -8075,9 +8185,11 @@
                       "mariages": [
                         {
                           "date": "27/06/1876",
-                          "avec": "Stéphanie LEZEAU"
+                          "avec": "Stéphanie LEZEAU",
+                          "lieu": "La Désirade"
                         }
                       ],
+                      "fratrie": "lucien-devarieux-julienne-robin",
                       "parents": [
                         {
                           "id": "devL10",
@@ -8110,6 +8222,11 @@
                             }
                           ],
                           "sources": [
+                            {
+                              "type": "registre",
+                              "titre": "Acte de naissance, registre de 1810, La Désirade",
+                              "url": "https://www.geneanet.org/registres/view/360214/3"
+                            },
                             {
                               "type": "acte",
                               "titre": "Mariage Devarieux et Robin, 14 septembre 1836, La Désirade",
@@ -8144,6 +8261,7 @@
                               "avec": "Julienne ROBIN"
                             }
                           ],
+                          "fratrie": "pierre-etienne-devarieux-marie-julie-favreau",
                           "parents": [
                             {
                               "id": "devPE",
@@ -8800,6 +8918,11 @@
                           "sources": [
                             {
                               "type": "acte",
+                              "titre": "Acte de naissance de Julienne, 21 octobre 1811, La Désirade",
+                              "url": "https://www.geneanet.org/registres/view/361840/2"
+                            },
+                            {
+                              "type": "acte",
                               "titre": "Mariage Devarieux et Robin, 14 septembre 1836, La Désirade",
                               "url": "https://www.geneanet.org/registres/view/361505/15"
                             },
@@ -8821,6 +8944,45 @@
                               "avec": "Lucien DEVARIEUX"
                             }
                           ],
+                          "histoire": [
+                            {
+                              "titre": "Trois sœurs pour trois frères",
+                              "texte": "Les trois sœurs Robin épousent trois frères Devarieux : Marie Julienne se marie avec Antoine Frédéric en 1834, Julienne avec Lucien en 1836, Rose Lise avec Pierre Firmin en 1837. Et en 1834, leur frère Michel Julien épouse Marie Clémentine, demi-sœur des trois Devarieux.",
+                              "liens": [
+                                {
+                                  "titre": "Table de 1834",
+                                  "url": "https://www.geneanet.org/registres/view/363669/23"
+                                },
+                                {
+                                  "titre": "Table de 1836",
+                                  "url": "https://www.geneanet.org/registres/view/361505/22"
+                                },
+                                {
+                                  "titre": "Table de 1837",
+                                  "url": "https://www.geneanet.org/registres/view/361520/24"
+                                },
+                                {
+                                  "titre": "Les enfants Devarieux, arbre de D. Quénéhervé",
+                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=pierre+etienne"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Son frère, maire de l’île",
+                              "texte": "Marin à son mariage en 1834, son frère Michel Julien Robin signe les registres comme adjoint en janvier 1851, puis comme maire de La Désirade en janvier 1852.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1834",
+                                  "url": "https://www.geneanet.org/registres/view/363669/10"
+                                },
+                                {
+                                  "titre": "Registre de 1851, clos par le maire",
+                                  "url": "https://www.geneanet.org/registres/view/361078/28"
+                                }
+                              ]
+                            }
+                          ],
+                          "fratrie": "jean-baptiste-julien-robin-anne-theotiste-poullin",
                           "parents": [
                             {
                               "id": "robinJBJ",
@@ -9419,6 +9581,11 @@
                       "sources": [
                         {
                           "type": "acte",
+                          "titre": "Acte de mariage n° 1 de Justin et Stéphanie, 27 juin 1876, La Désirade",
+                          "url": "https://www.geneanet.org/registres/view/362978/11"
+                        },
+                        {
+                          "type": "acte",
                           "titre": "Mariage Devarieux et Lezeau, 27 juin 1876",
                           "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/852066/DAFCAOM04_DPPCEC_852066_0089.jpg/full/1500,/0/default.jpg"
                         },
@@ -9431,7 +9598,21 @@
                       "mariages": [
                         {
                           "date": "27/06/1876",
-                          "avec": "Justin DEVARIEUX"
+                          "avec": "Justin DEVARIEUX",
+                          "lieu": "La Désirade"
+                        }
+                      ],
+                      "fratrie": "jean-zephir-lezeau-adelaide-robert",
+                      "histoire": [
+                        {
+                          "titre": "Orpheline, mariée avec l’accord de la famille",
+                          "texte": "Stéphanie perd sa mère à 5 ans, en 1862, puis son père à 9 ans, en décembre 1865. Quand elle se marie, à 19 ans, elle est encore mineure. Un conseil de famille, réuni devant le juge de paix de l’île le 14 juin 1876, doit donner son accord.",
+                          "liens": [
+                            {
+                              "titre": "Mariage de 1876",
+                              "url": "https://www.geneanet.org/registres/view/362978/11"
+                            }
+                          ]
                         }
                       ],
                       "parents": [
@@ -9493,6 +9674,7 @@
                               "avec": "Adélaïde ROBERT"
                             }
                           ],
+                          "fratrie": "charles-lezeau-marie-rose-martineau",
                           "parents": [
                             {
                               "id": "lezeauC",
@@ -9909,6 +10091,7 @@
                               "avec": "Jean Zéphir LEZEAU"
                             }
                           ],
+                          "fratrie": "pierre-louis-robert-marie-francoise-devarieux",
                           "parents": [
                             {
                               "id": "robertPL",
@@ -10238,6 +10421,7 @@
                                   "avec": "Pierre Louis ROBERT"
                                 }
                               ],
+                              "fratrie": "pierre-etienne-devarieux-marie-francoise-poullin",
                               "parents": [
                                 {
                                   "voir": "devPE"
@@ -10281,6 +10465,7 @@
                   ]
                 },
                 {
+                  "id": "herveline-robin-1893",
                   "nom": "Hervéline ROBIN",
                   "sexe": "F",
                   "naissance": "13/05/1893",
@@ -10309,12 +10494,24 @@
                       ]
                     }
                   ],
+                  "fratrie": "michel-archange-robin-aimee-saint-auret",
                   "parents": [
                     {
+                      "id": "michel-archange-robin-1863",
                       "nom": "Michel Archange ROBIN",
                       "sexe": "M",
                       "naissance": "29/03/1863",
                       "sources": [
+                        {
+                          "type": "registre",
+                          "titre": "Table des naissances de 1863, La Désirade : acte n° 8",
+                          "url": "https://www.geneanet.org/registres/view/362398/17"
+                        },
+                        {
+                          "type": "registre",
+                          "titre": "Table des décès de 1899, La Désirade",
+                          "url": "https://www.geneanet.org/registres/view/361767/33"
+                        },
                         {
                           "type": "acte",
                           "titre": "Acte de mariage n° 3 de Michel Archange et Aimée, 31 août 1889, La Désirade (fin de l’acte) (Archives nationales d’outre-mer)",
@@ -10372,13 +10569,25 @@
                           "avec": "Aimée SAINT-AURET"
                         }
                       ],
+                      "fratrie": "medard-robin-marie-joseph-soulange-tuder",
                       "parents": [
                         {
+                          "id": "medard-robin-1836",
                           "nom": "Médard ROBIN",
                           "sexe": "M",
                           "naissance": "08/06/1836",
                           "deces": "14/12/1865",
                           "sources": [
+                            {
+                              "type": "registre",
+                              "titre": "Table des naissances de 1836, La Désirade : acte n° 21",
+                              "url": "https://www.geneanet.org/registres/view/361505/23"
+                            },
+                            {
+                              "type": "registre",
+                              "titre": "Table des décès de 1865, La Désirade : acte n° 130",
+                              "url": "https://www.geneanet.org/registres/view/363781/110"
+                            },
                             {
                               "type": "arbre",
                               "titre": "Fiche Geneanet, arbre de Marie-Andrée S.",
@@ -10412,6 +10621,10 @@
                               "piste": true,
                               "liens": [
                                 {
+                                  "titre": "Table des décès, décembre 1865",
+                                  "url": "https://www.geneanet.org/registres/view/363781/110"
+                                },
+                                {
                                   "titre": "Ancêtres de Michel Archange (D. Quénéhervé)",
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                 },
@@ -10434,6 +10647,7 @@
                               "avec": "Marie-Joseph Soulange TUDER"
                             }
                           ],
+                          "fratrie": "michel-robin-marie-joseph-fayette",
                           "parents": [
                             {
                               "id": "robinMi08",
@@ -10444,6 +10658,11 @@
                               "deces": "09/12/1884",
                               "lieuDeces": "La Désirade",
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance de Michel, mai 1810, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/360214/4"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Mariage Robin et Fayette, 5 août 1835, La Désirade",
@@ -10467,6 +10686,37 @@
                                   "avec": "Marie Joseph FAYETTE"
                                 }
                               ],
+                              "histoire": [
+                                {
+                                  "titre": "Déclaré à deux ans",
+                                  "texte": "Michel naît le 12 mai 1808, mais sa naissance n’est inscrite au registre qu’en mai 1810. Son parrain est son oncle Jean Louis Robin. Ce retard est courant à La Désirade à l’époque : le même mois, les deux premiers enfants Tuder sont inscrits ensemble.",
+                                  "liens": [
+                                    {
+                                      "titre": "Naissance de Michel, 1810",
+                                      "url": "https://www.geneanet.org/registres/view/360214/4"
+                                    },
+                                    {
+                                      "titre": "Naissances Tuder, 1810",
+                                      "url": "https://www.geneanet.org/registres/view/360214/6"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Onze enfants, cinq morts jeunes",
+                                  "texte": "Michel et Marie Joseph Fayette ont onze enfants entre 1836 et 1855. Cinq meurent avant 8 ans : Marie Cécile, Jules, Étienne Théodore, Marie Anna et Guillaume Benjamin. En 1847, ils en perdent deux en moins d’un mois.",
+                                  "liens": [
+                                    {
+                                      "titre": "Table des décès de 1847",
+                                      "url": "https://www.geneanet.org/registres/view/360836/59"
+                                    },
+                                    {
+                                      "titre": "Décès de Jules, 1845",
+                                      "url": "https://www.geneanet.org/registres/view/360969/45"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "fratrie": "benjamin-robin-marie-dieudonnee-bernard",
                               "parents": [
                                 {
                                   "id": "robinBe",
@@ -11742,11 +11992,22 @@
                           "fratrie": "michel-archange-tuder-osone-poullin",
                           "parents": [
                             {
+                              "id": "michel-archange-tuder-1810",
                               "nom": "Michel Archange TUDER",
                               "sexe": "M",
-                              "naissance": "1810",
+                              "naissance": "01/02/1810",
                               "lieuNaissance": "La Désirade",
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance de Rose Elie et Michel Archange, 13 mai 1810, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/360214/6"
+                                },
+                                {
+                                  "type": "registre",
+                                  "titre": "Table des décès de 1859, La Désirade : acte n° 7",
+                                  "url": "https://www.geneanet.org/registres/view/361940/49"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 16 de Michel Archange Tuder et Osone Poullin, 14/05/1834, La Désirade (Archives nationales d’outre-mer)",
@@ -11794,7 +12055,7 @@
                                   ]
                                 }
                               ],
-                              "deces": "1859",
+                              "deces": "27/02/1859",
                               "metier": "économe d’habitation, puis propriétaire",
                               "mariages": [
                                 {
@@ -11803,6 +12064,8 @@
                                   "avec": "Osone POULLIN"
                                 }
                               ],
+                              "lieuDeces": "La Désirade",
+                              "fratrie": "john-ouen-tuder-marie-catherine-poullin",
                               "parents": [
                                 {
                                   "nom": "John Ouen TUDER",
@@ -12030,7 +12293,7 @@
                                   ]
                                 }
                               ],
-                              "deces": "1878",
+                              "deces": "26/09/1878",
                               "mariages": [
                                 {
                                   "date": "14/05/1834",
@@ -12039,6 +12302,7 @@
                                 }
                               ],
                               "fratrie": "jean-joseph-poullin-marie-joseph-solange-saint-auret",
+                              "lieuDeces": "La Désirade",
                               "parents": [
                                 {
                                   "id": "jean-joseph-poullin-1789",
@@ -12359,6 +12623,7 @@
                           ]
                         },
                         {
+                          "id": "isabelle-lorvelie-poullin-1831",
                           "nom": "Isabelle Lorvélie POULLIN",
                           "sexe": "F",
                           "sources": [
@@ -12438,6 +12703,7 @@
                               "avec": "Willeb SAINT-AURET"
                             }
                           ],
+                          "fratrie": "jean-baptiste-poullin-marie-anne-francillette-robert",
                           "parents": [
                             {
                               "id": "jpou86",

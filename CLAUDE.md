@@ -35,7 +35,7 @@ Pièges connus :
 
 Le site liste lui-même ce qui manque : vue Liste, « Ce qu'il reste à trouver » et « Sans acte pour l'instant ».
 
-Fait : Bretagne relue ; Angers ; une grande partie de Beautiran ; Portets (1702, 1715, 1718).
+Fait : La Désirade de 1804 à 1878 et de 1889 à 1900 (frères et sœurs) ; Bretagne relue ; Angers ; une grande partie de Beautiran ; Portets (1702, 1715, 1718).
 
 ### Actes à chercher
 
@@ -66,5 +66,5 @@ Il veut être prévenu pour passer sur un modèle plus puissant quand un acte re
 
 ## Prochaines étapes
 
-1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade (méthode et registres dans `recherches/desirade.md`), puis Saint-François et le reste de la Guadeloupe, puis côté Line Savigny, Bordeaux, le Tarn-et-Garonne et Castres, enfin Angers et Beautiran. Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
+1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade (19e siècle fait ; restent 1879 à 1888 et 1754 à 1803, méthode et relevé dans `recherches/desirade.md`), puis Saint-François et le reste de la Guadeloupe, puis côté Line Savigny, Bordeaux, le Tarn-et-Garonne et Castres, enfin Angers et Beautiran. Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
 2. Actes de la liste ci-dessus.
