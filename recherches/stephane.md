@@ -13,9 +13,13 @@ Quand un père a deux épouses, la page ne dit pas clairement de qui est chaque 
 
 Devarieux (Etienne 1630 et ses descendants), Revestre, Roussel × Revestre, Bernard de Beautiran, Gauder, Siminiaty, Fortin, Foy, Dufleau, Favreau, Seveaux, Duval, Ricou, Robineau, Trigory.
 
+Ajoutés ensuite : Poullin de Mesquer, Requin, Savicq, Grégoire, Desamis, Fayette, Baillancourt, Devarieux × Teneau, Lezeau, Martineau, Léanville, Tuder, Fauchon, Bourgeois, Robert. Tout l'arbre `bretoncreole` est fait, sauf Revestre ci-dessous.
+
+Homonyme : dans la liste des Léanville, « Jacques × Anne Le Blanc » est le fils d'Elisabeth Normandie, et « Jacques × Marie Anne Baillancourt » son petit-fils.
+
 ## Reste
 
-Descendances à ouvrir (nom/prénom/oc) : poullin/jean/0, requin/gregoire/0, savicq/francois/0, gregoire/pierre/0, desamis/francois/1, fayette/jean baptiste/0, siminiaty/lange/0, baillancourt/pierre/0, devarieux/charles/2 (× Marie Teneau), lezeau/louis/0, martineau/jean/0, leanville/inconnu/0, tuder/john ouen/1, fauchon/jean/1, bourgeois/jean/0, robert/francois/4, robin/marie/0.
+Jacques Revestre × Jeanne Roussel (Marie Reveste) : descendance de Jacques Revestre pas encore ouverte dans `bretoncreole`.
 
 Dans l'arbre `m658` : Jean Foy × Jousseaume, Jousseaume × Poullin, L'Eau × Lemire, Lemire × Hébert, Robin × Léchelle, Millard × Romain, Millard × Renou, Renou × Perronnet.
 

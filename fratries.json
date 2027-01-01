@@ -2609,8 +2609,172 @@
       },
       {
         "voir": "leanvilleMD"
+      },
+      {
+        "nom": "Jacques LÉANVILLE",
+        "sexe": "M",
+        "naissance": "vers 1717",
+        "note": "sa veuve, ancêtre de Stéphane, se remarie en 1746 avec Louis Gollin",
+        "mariages": [
+          {
+            "date": "25/02/1743",
+            "lieu": "Le Moule",
+            "avec": "Marie Anne BAILLANCOURT"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance des Léanville, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=inconnu&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Anne Françoise LÉANVILLE",
+        "sexe": "F",
+        "naissance": "vers 1724",
+        "mariages": [
+          {
+            "date": "16/08/1740",
+            "lieu": "Saint-François",
+            "avec": "Jacques LARMONY"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance des Léanville, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=inconnu&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "François Nicolas LÉANVILLE",
+        "sexe": "M",
+        "naissance": "vers 1726",
+        "lieuNaissance": "Saint-François",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance des Léanville, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=inconnu&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Toussaint LÉANVILLE",
+        "sexe": "M",
+        "naissance": "30/12/1727",
+        "lieuNaissance": "Saint-François",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance des Léanville, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=inconnu&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Baptiste LÉANVILLE",
+        "sexe": "M",
+        "naissance": "24/02/1730",
+        "lieuNaissance": "Saint-François",
+        "note": "marié à Anne Petitbon, dite Nanette",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance des Léanville, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=inconnu&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Louis LÉANVILLE",
+        "sexe": "M",
+        "naissance": "14/10/1731",
+        "lieuNaissance": "Saint-François",
+        "deces": "09/02/1773",
+        "lieuDeces": "Sinnamary (Guyane)",
+        "mariages": [
+          {
+            "date": "15/04/1760",
+            "lieu": "La Désirade",
+            "avec": "Marie Jeanne MARTINEAU"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance des Léanville, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=inconnu&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ],
+        "histoire": [
+          {
+            "titre": "Morts en Guyane à dix-sept jours d’écart",
+            "texte": "Louis et sa femme, Marie Jeanne Martineau, quittent La Désirade pour Sinnamary, en Guyane. Marie Jeanne y meurt le 23 janvier 1773, à 30 ans. Louis meurt le 9 février, à 41 ans. Son frère François, ancêtre de Stéphane, part lui aussi en Guyane, à Approuague.",
+            "liens": [
+              {
+                "titre": "Descendance des Léanville",
+                "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=inconnu&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nom": "Marie Magdeleine LÉANVILLE",
+        "sexe": "F",
+        "naissance": "22/12/1733",
+        "lieuNaissance": "Saint-François",
+        "note": "mariée à Jean Baptiste Favreau",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance des Léanville, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=inconnu&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Elisabeth LÉANVILLE",
+        "sexe": "F",
+        "naissance": "07/12/1736",
+        "lieuNaissance": "Saint-François",
+        "mariages": [
+          {
+            "date": "05/11/1754",
+            "lieu": "Petit-Canal",
+            "avec": "Pierre Henry BOYER"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance des Léanville, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=inconnu&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie LÉANVILLE",
+        "sexe": "F",
+        "naissance": "16/07/1740",
+        "lieuNaissance": "Saint-François",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance des Léanville, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=inconnu&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
       }
-    ]
+    ],
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier."
+    }
   },
   "pierre-martineau-jeanne-roussel": {
     "pere": "Pierre MARTINEAU",
@@ -12857,5 +13021,791 @@
       "complete": false,
       "texte": "L’acte de 1848 nomme quatre enfants."
     }
+  },
+  "jean-poullin-mere-de-francois": {
+    "pere": "Jean POULLIN",
+    "mere": "Mère de François",
+    "recherche": {
+      "complete": false,
+      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé."
+    },
+    "enfants": [
+      {
+        "voir": "pouF63"
+      }
+    ]
+  },
+  "francois-poullin-perrine-requin": {
+    "pere": "François POULLIN",
+    "mere": "Perrine REQUIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier. Le père s’était marié une première fois en 1690, à Assérac."
+    },
+    "enfants": [
+      {
+        "voir": "pouL02"
+      },
+      {
+        "nom": "Jeanne POULLIN",
+        "sexe": "F",
+        "naissance": "1692",
+        "lieuNaissance": "Assérac",
+        "demi": {
+          "par": "pere",
+          "avec": "Marguerite CADIEL"
+        },
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Poullin, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Joseph POULLIN",
+        "sexe": "M",
+        "naissance": "1695",
+        "lieuNaissance": "Assérac",
+        "demi": {
+          "par": "pere",
+          "avec": "Marguerite CADIEL"
+        },
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Poullin, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Allain POULLIN",
+        "sexe": "M",
+        "naissance": "1699",
+        "lieuNaissance": "Mesquer",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Poullin, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre POULLIN",
+        "sexe": "M",
+        "naissance": "1700",
+        "lieuNaissance": "Mesquer",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Poullin, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Charlotte POULLIN",
+        "sexe": "F",
+        "naissance": "1703",
+        "lieuNaissance": "Mesquer",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Poullin, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Claude POULLIN",
+        "sexe": "M",
+        "naissance": "1706",
+        "lieuNaissance": "Mesquer",
+        "deces": "1706",
+        "lieuDeces": "Mesquer",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Poullin, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Renée POULLIN",
+        "sexe": "F",
+        "naissance": "1708",
+        "lieuNaissance": "Mesquer",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Poullin, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre POULLIN",
+        "sexe": "M",
+        "naissance": "1713",
+        "lieuNaissance": "Mesquer",
+        "deces": "1713",
+        "lieuDeces": "Mesquer",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Poullin, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
+  },
+  "gregoire-requin-jeanne-tiphon": {
+    "pere": "Grégoire REQUIN",
+    "mere": "Jeanne TIPHON",
+    "recherche": {
+      "complete": false,
+      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé."
+    },
+    "enfants": [
+      {
+        "voir": "requin"
+      }
+    ]
+  },
+  "francois-savicq-francoise-gueirin": {
+    "pere": "François SAVICQ",
+    "mere": "Françoise GUEIRIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier. Jeanne a épousé Antoine Plumeau."
+    },
+    "enfants": [
+      {
+        "voir": "savicq"
+      },
+      {
+        "nom": "Jeanne SAVICQ",
+        "sexe": "F",
+        "naissance": "vers 1693",
+        "deces": "25/04/1749",
+        "lieuDeces": "Beautiran",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de François Savicq, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=savicq&p=francois&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
+  },
+  "pierre-gregoire-catherine-tramasset": {
+    "pere": "Pierre GRÉGOIRE",
+    "mere": "Catherine TRAMASSET",
+    "recherche": {
+      "complete": false,
+      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé."
+    },
+    "enfants": [
+      {
+        "voir": "marie-gregoire"
+      }
+    ]
+  },
+  "francois-desamis-marie-mornait": {
+    "pere": "François DESAMIS",
+    "mere": "Marie MORNAIT",
+    "recherche": {
+      "complete": false,
+      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé."
+    },
+    "enfants": [
+      {
+        "voir": "desamisR"
+      }
+    ]
+  },
+  "rene-joachim-desamis-magdeleine-robin": {
+    "pere": "René Joachim DESAMIS",
+    "mere": "Magdeleine ROBIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier. La première femme du père, née à Nantes, meurt en 1730."
+    },
+    "enfants": [
+      {
+        "voir": "desamisM"
+      },
+      {
+        "nom": "René Nicolas DESAMIS",
+        "sexe": "M",
+        "naissance": "15/06/1727",
+        "lieuNaissance": "Capesterre-Belle-Eau",
+        "deces": "1771",
+        "lieuDeces": "Capesterre-Belle-Eau",
+        "demi": {
+          "par": "pere",
+          "avec": "Jacquette PENTECOUTEAU"
+        },
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=desamis&p=francois&oc=1&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre Louis DESAMIS",
+        "sexe": "M",
+        "naissance": "29/06/1729",
+        "lieuNaissance": "Capesterre-Belle-Eau",
+        "deces": "17/04/1761",
+        "lieuDeces": "Le Moule",
+        "demi": {
+          "par": "pere",
+          "avec": "Jacquette PENTECOUTEAU"
+        },
+        "mariages": [
+          {
+            "date": "02/11/1756",
+            "lieu": "Le Moule",
+            "avec": "Marie Louise DAUBE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=desamis&p=francois&oc=1&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Thérèse DESAMIS",
+        "sexe": "F",
+        "naissance": "11/09/1736",
+        "lieuNaissance": "Trois-Rivières",
+        "deces": "30/06/1783",
+        "lieuDeces": "Capesterre-Belle-Eau",
+        "mariages": [
+          {
+            "date": "24/11/1761",
+            "lieu": "Capesterre-Belle-Eau",
+            "avec": "Laurent HOUËLCHE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=desamis&p=francois&oc=1&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Anne DESAMIS",
+        "sexe": "F",
+        "naissance": "20/08/1741",
+        "lieuNaissance": "Trois-Rivières",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=desamis&p=francois&oc=1&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Rose Gertrude DESAMIS",
+        "sexe": "F",
+        "naissance": "04/02/1744",
+        "lieuNaissance": "Trois-Rivières",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=desamis&p=francois&oc=1&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Gertrude DESAMIS",
+        "sexe": "F",
+        "naissance": "29/07/1746",
+        "lieuNaissance": "Trois-Rivières",
+        "note": "son mari est négociant",
+        "mariages": [
+          {
+            "date": "février 1782",
+            "lieu": "Capesterre-Belle-Eau",
+            "avec": "Benoit ROUSSEAU"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=desamis&p=francois&oc=1&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Joachim DESAMIS",
+        "sexe": "M",
+        "naissance": "19/06/1748",
+        "lieuNaissance": "Trois-Rivières",
+        "deces": "22/11/1825",
+        "lieuDeces": "La Désirade",
+        "note": "sa femme est la fille de Louis Poullin, autre ancêtre de Stéphane",
+        "mariages": [
+          {
+            "date": "05/11/1776",
+            "lieu": "La Désirade",
+            "avec": "Marie Jeanne Marguerite POULLIN"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=desamis&p=francois&oc=1&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-baptiste-fayette-marie-cheze": {
+    "pere": "Jean Baptiste FAYETTE",
+    "mere": "Marie CHEZE",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier."
+    },
+    "enfants": [
+      {
+        "voir": "fayetteA"
+      },
+      {
+        "nom": "Guillaume FAYETTE",
+        "sexe": "M",
+        "naissance": "vers 1732",
+        "deces": "08/12/1807",
+        "lieuDeces": "Courpière",
+        "note": "marié à Benoite Montader",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Baptiste Fayette, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fayette&p=jean+baptiste&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Louise FAYETTE",
+        "sexe": "F",
+        "naissance": "vers 1747",
+        "deces": "10/08/1810",
+        "lieuDeces": "Courpière",
+        "note": "mariée à Gabriel Rodde",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Baptiste Fayette, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fayette&p=jean+baptiste&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
+  },
+  "antoine-fayette-louise-beal": {
+    "pere": "Antoine FAYETTE",
+    "mere": "Louise BÉAL",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier."
+    },
+    "enfants": [
+      {
+        "voir": "fayetteG"
+      },
+      {
+        "nom": "Benoit Annet FAYETTE",
+        "sexe": "M",
+        "naissance": "24/01/1769",
+        "lieuNaissance": "Courpière",
+        "deces": "10/04/1816",
+        "lieuDeces": "Courpière",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Baptiste Fayette, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fayette&p=jean+baptiste&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Geneviève FAYETTE",
+        "sexe": "F",
+        "naissance": "13/06/1771",
+        "lieuNaissance": "Courpière",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Baptiste Fayette, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fayette&p=jean+baptiste&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Claire FAYETTE",
+        "sexe": "F",
+        "naissance": "19/09/1772",
+        "lieuNaissance": "Courpière",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Baptiste Fayette, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fayette&p=jean+baptiste&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Benoite FAYETTE",
+        "sexe": "F",
+        "naissance": "07/07/1775",
+        "lieuNaissance": "Courpière",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Baptiste Fayette, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fayette&p=jean+baptiste&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
+  },
+  "lange-siminiaty-francoise-barbe": {
+    "pere": "Lange SIMINIATY",
+    "mere": "Françoise BARBE",
+    "recherche": {
+      "complete": false,
+      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé."
+    },
+    "enfants": [
+      {
+        "voir": "siminiatyF"
+      }
+    ]
+  },
+  "pierre-baillancourt-catherine-larmony": {
+    "pere": "Pierre BAILLANCOURT",
+    "mere": "Catherine LARMONY",
+    "recherche": {
+      "complete": false,
+      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé."
+    },
+    "enfants": [
+      {
+        "voir": "baillancourt"
+      }
+    ]
+  },
+  "charles-devarieux-marie-teneau": {
+    "pere": "Charles DEVARIEUX",
+    "mere": "Marie TENEAU",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier."
+    },
+    "enfants": [
+      {
+        "voir": "devP24"
+      },
+      {
+        "nom": "Jeanne Elisabeth DEVARIEUX",
+        "sexe": "F",
+        "naissance": "1726",
+        "lieuNaissance": "Saint-François",
+        "mariages": [
+          {
+            "date": "11/06/1743",
+            "lieu": "Anse-Bertrand",
+            "avec": "Joseph Michel AUFFRAY"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Charles Devarieux, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=charles&oc=2&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Elisabeth DEVARIEUX",
+        "sexe": "F",
+        "mariages": [
+          {
+            "date": "10/02/1750",
+            "lieu": "Anse-Bertrand",
+            "avec": "Louis RIVET"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Charles Devarieux, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=charles&oc=2&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Magdelaine DEVARIEUX",
+        "sexe": "F",
+        "mariages": [
+          {
+            "date": "19/01/1739",
+            "lieu": "Anse-Bertrand",
+            "avec": "Jean Baptiste PRAT"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Charles Devarieux, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=charles&oc=2&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Antoine DEVARIEUX",
+        "sexe": "M",
+        "naissance": "1733",
+        "lieuNaissance": "Port-Louis",
+        "mariages": [
+          {
+            "date": "20/09/1763",
+            "lieu": "Le Moule",
+            "avec": "Victoire BRIANT"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Charles Devarieux, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=charles&oc=2&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
+  },
+  "louis-lezeau-madelaine-bodin": {
+    "pere": "Louis LEZEAU",
+    "mere": "Madelaine BODIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé."
+    },
+    "enfants": [
+      {
+        "voir": "lezeauC"
+      }
+    ]
+  },
+  "jean-martineau-marie-anne-procheux": {
+    "pere": "Jean MARTINEAU",
+    "mere": "Marie Anne PROCHEUX",
+    "recherche": {
+      "complete": false,
+      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé."
+    },
+    "enfants": [
+      {
+        "voir": "martineauP"
+      }
+    ]
+  },
+  "john-ouen-tuder-marie-hesketh": {
+    "pere": "John Ouen TUDER",
+    "mere": "Marie HESKETH",
+    "recherche": {
+      "complete": false,
+      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé."
+    },
+    "enfants": [
+      {
+        "voir": "john-ouen-tuder-1762"
+      }
+    ]
+  },
+  "jean-fauchon-marie-magdelaine-gaulin": {
+    "pere": "Jean FAUCHON",
+    "mere": "Marie Magdelaine GAULIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier."
+    },
+    "enfants": [
+      {
+        "voir": "fauchon"
+      },
+      {
+        "nom": "François FAUCHON",
+        "sexe": "M",
+        "mariages": [
+          {
+            "date": "26/11/1759",
+            "lieu": "Saint-François",
+            "avec": "Marie Françoise LANGLOIS"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Fauchon, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fauchon&p=jean&oc=1&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-bourgeois-marguerite-rodriguez": {
+    "pere": "Jean BOURGEOIS",
+    "mere": "Marguerite RODRIGUEZ",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier."
+    },
+    "enfants": [
+      {
+        "voir": "bourgeois"
+      },
+      {
+        "nom": "Marie BOURGEOIS",
+        "sexe": "F",
+        "mariages": [
+          {
+            "date": "18/01/1684",
+            "lieu": "Capesterre-Belle-Eau",
+            "avec": "Richard ROUANNÉ"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Bourgeois, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bourgeois&p=jean&oc=0&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
+  },
+  "francois-robert-mere-inconnue": {
+    "pere": "François ROBERT",
+    "mere": "Mère inconnue",
+    "recherche": {
+      "complete": false,
+      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé."
+    },
+    "enfants": [
+      {
+        "voir": "robertJB05"
+      }
+    ]
+  },
+  "jean-baptiste-robert-marie-catherine-desbonnes": {
+    "pere": "Jean Baptiste ROBERT",
+    "mere": "Marie Catherine DESBONNES",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier. Le père se remarie en 1739 avec Marie Anne Rose Gollin. Leurs enfants sont dans la fratrie de Mathieu Robert, autre ancêtre."
+    },
+    "enfants": [
+      {
+        "voir": "robertPD"
+      },
+      {
+        "nom": "Catherine ROBERT",
+        "sexe": "F",
+        "naissance": "1727",
+        "lieuNaissance": "Capesterre-de-Marie-Galante",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de François Robert, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=francois&oc=4&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Catherine ROBERT",
+        "sexe": "F",
+        "naissance": "31/01/1733",
+        "lieuNaissance": "Saint-François",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de François Robert, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=francois&oc=4&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Catherine ROBERT",
+        "sexe": "F",
+        "naissance": "28/05/1735",
+        "lieuNaissance": "Saint-François",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de François Robert, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robert&p=francois&oc=4&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
+  },
+  "pere-de-jacques-elisabeth-normandie": {
+    "pere": "Père de Jacques",
+    "mere": "Elisabeth NORMANDIE",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier."
+    },
+    "enfants": [
+      {
+        "voir": "leanvilleJ"
+      },
+      {
+        "nom": "François LÉANVILLE",
+        "sexe": "M",
+        "note": "marié à Anne Simon",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance des Léanville, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=inconnu&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Jean LÉANVILLE",
+        "sexe": "M",
+        "note": "marié à Marie Anne Teneau",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance des Léanville, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=inconnu&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
   }
 }

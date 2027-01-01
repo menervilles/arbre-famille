@@ -8573,6 +8573,7 @@
                                               "avec": "Jean Baptiste SEVEAUX"
                                             }
                                           ],
+                                          "fratrie": "jean-fauchon-marie-magdelaine-gaulin",
                                           "parents": [
                                             {
                                               "nom": "Jean FAUCHON",
@@ -9586,6 +9587,7 @@
                                               "avec": "Charles FORTIN"
                                             }
                                           ],
+                                          "fratrie": "jean-bourgeois-marguerite-rodriguez",
                                           "parents": [
                                             {
                                               "nom": "Jean BOURGEOIS",
@@ -10522,6 +10524,7 @@
                                       "avec": "Marie Anne ROBIN"
                                     }
                                   ],
+                                  "fratrie": "charles-devarieux-marie-teneau",
                                   "parents": [
                                     {
                                       "id": "devCh89",
@@ -11482,6 +11485,7 @@
                                           "avec": "Louis GOLLIN"
                                         }
                                       ],
+                                      "fratrie": "pierre-baillancourt-catherine-larmony",
                                       "parents": [
                                         {
                                           "id": "baillP",
@@ -11711,6 +11715,7 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
+                                          "fratrie": "pere-de-jacques-elisabeth-normandie",
                                           "parents": [
                                             {
                                               "nom": "Père de Jacques",
@@ -12044,6 +12049,7 @@
                                   "avec": "Marie Rose MARTINEAU"
                                 }
                               ],
+                              "fratrie": "louis-lezeau-madelaine-bodin",
                               "parents": [
                                 {
                                   "id": "lezeauL",
@@ -12224,6 +12230,7 @@
                                           "avec": "Jeanne ROUSSEL"
                                         }
                                       ],
+                                      "fratrie": "jean-martineau-marie-anne-procheux",
                                       "parents": [
                                         {
                                           "id": "martineauJ",
@@ -12542,6 +12549,7 @@
                                       ],
                                       "deces": "août 1781",
                                       "lieuDeces": "La Désirade",
+                                      "fratrie": "jean-baptiste-robert-marie-catherine-desbonnes",
                                       "parents": [
                                         {
                                           "voir": "robertJB05"
@@ -13559,6 +13567,7 @@
                                               ]
                                             },
                                             {
+                                              "id": "marie-gregoire",
                                               "nom": "Marie GRÉGOIRE",
                                               "sexe": "F",
                                               "sources": [
@@ -13584,6 +13593,7 @@
                                                   "avec": "Bernard BERNARD"
                                                 }
                                               ],
+                                              "fratrie": "pierre-gregoire-catherine-tramasset",
                                               "parents": [
                                                 {
                                                   "nom": "Pierre GRÉGOIRE",
@@ -13658,6 +13668,7 @@
                                               "avec": "François BERNARD"
                                             }
                                           ],
+                                          "fratrie": "francois-savicq-francoise-gueirin",
                                           "parents": [
                                             {
                                               "nom": "François SAVICQ",
@@ -13750,6 +13761,7 @@
                                           "avec": "Pierre BERNARD"
                                         }
                                       ],
+                                      "fratrie": "rene-joachim-desamis-magdeleine-robin",
                                       "parents": [
                                         {
                                           "id": "desamisR",
@@ -13776,6 +13788,7 @@
                                               "avec": "Magdeleine ROBIN"
                                             }
                                           ],
+                                          "fratrie": "francois-desamis-marie-mornait",
                                           "parents": [
                                             {
                                               "nom": "François DESAMIS",
@@ -13968,6 +13981,7 @@
                                     }
                                   ],
                                   "metier": "maître chirurgien",
+                                  "fratrie": "antoine-fayette-louise-beal",
                                   "parents": [
                                     {
                                       "id": "fayetteA",
@@ -14011,6 +14025,7 @@
                                           "avec": "Louise BÉAL"
                                         }
                                       ],
+                                      "fratrie": "jean-baptiste-fayette-marie-cheze",
                                       "parents": [
                                         {
                                           "id": "fayetteJB",
@@ -14191,6 +14206,7 @@
                                           "avec": "Gertrude GAUDER"
                                         }
                                       ],
+                                      "fratrie": "lange-siminiaty-francoise-barbe",
                                       "parents": [
                                         {
                                           "id": "siminiatyL",
@@ -14526,6 +14542,7 @@
                               "fratrie": "john-ouen-tuder-marie-catherine-poullin",
                               "parents": [
                                 {
+                                  "id": "john-ouen-tuder-1762",
                                   "nom": "John Ouen TUDER",
                                   "sexe": "M",
                                   "lieuDeces": "Petit-Bourg",
@@ -14601,6 +14618,7 @@
                                       "avec": "Marie Catherine POULLIN"
                                     }
                                   ],
+                                  "fratrie": "john-ouen-tuder-marie-hesketh",
                                   "parents": [
                                     {
                                       "id": "tuderP",
@@ -15359,6 +15377,7 @@
                                         }
                                       ],
                                       "metier": "maître d’école",
+                                      "fratrie": "francois-poullin-perrine-requin",
                                       "parents": [
                                         {
                                           "id": "pouF63",
@@ -15439,6 +15458,7 @@
                                               "avec": "Perrine REQUIN"
                                             }
                                           ],
+                                          "fratrie": "jean-poullin-mere-de-francois",
                                           "parents": [
                                             {
                                               "nom": "Jean POULLIN",
@@ -15529,6 +15549,7 @@
                                               "avec": "François POULLIN"
                                             }
                                           ],
+                                          "fratrie": "gregoire-requin-jeanne-tiphon",
                                           "parents": [
                                             {
                                               "nom": "Grégoire REQUIN",
@@ -16143,6 +16164,7 @@
                                           "avec": "Marie Anne Rose GOLLIN"
                                         }
                                       ],
+                                      "fratrie": "francois-robert-mere-inconnue",
                                       "parents": [
                                         {
                                           "id": "robertFr",
