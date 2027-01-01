@@ -2,7 +2,7 @@
 import { dessinerArbre } from './arbre.js';
 import { prechargerCarte } from './carte-acces.js';
 import { initialiserDecor } from './decor.js';
-import { initialiserFenetres, prechargerLeReste } from './differe.js';
+import { apresAffichage, initialiserFenetres, prechargerLeReste } from './differe.js';
 import { $ } from './dom.js';
 import {
   chargerArbre,
@@ -92,6 +92,7 @@ async function demarrer() {
   initialiserNavigation();
   document.addEventListener('recit-pret', rafraichirFiche);
   await Promise.all([histoires.enAttente && completer(), ajouterFratries()]);
+  await new Promise((pret) => apresAffichage(() => pret(undefined)));
   await ajouterEpoque();
   prechargerLeReste();
 }

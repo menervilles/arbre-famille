@@ -55,6 +55,11 @@ with site() as (nav, url), tempfile.TemporaryDirectory() as tmp:
     g.close()
 
     for l, h in ((1400, 900), (360, 740)):
+        g = page(nav, f'{url}#line', l, h)
+        g.wait_for_function('document.querySelector("#ver").textContent')
+        ver = g.inner_text('#ver')
+        b(re.fullmatch(r'v\d+\.\d+\.\d+ · MAJ \d\d/\d\d/\d{4}', ver) and g.is_visible('#ver'), f'{l} : version et date sous le titre', ver)
+        g.close()
         g = page(nav, f'{url}#line-liste', l, h)
         g.wait_for_selector('#imprimer:not([disabled])')
         with g.expect_download() as d:

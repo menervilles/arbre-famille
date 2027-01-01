@@ -49,7 +49,7 @@ export function initialiserFenetres() {
 }
 
 /** Attend que le navigateur annonce le premier affichage de la page. @param {() => void} suite */
-function apresAffichage(suite) {
+export function apresAffichage(suite) {
   if (!window.PerformanceObserver?.supportedEntryTypes?.includes('paint')) {
     requestAnimationFrame(() => requestAnimationFrame(suite));
     return;
