@@ -30,9 +30,21 @@ Tables décennales : 1833-42 `7gn1x0brkmch`, 1843-52 `97w8l0s6f1hb`, 1853-62 `71
 
 Tables : 1833-42 `6qwl0s2z5ch9`, 1843-52 `5f7bj2n80ld6`, 1853-62 `b1qnwltm249k`. Naissances 1834-64 `x35mhnvjg6wq`. Rien de lu.
 
+## Verdun-sur-Garonne, Savenès, Aucamville, Montbartier, Campsas (Tarn-et-Garonne)
+
+Savenès était une section de Verdun-sur-Garonne à l'état civil, mais une paroisse à part avant 1792 : c'est là que vivent les Castera, Lateule et Salamon.
+
+- Images : `…/show/full/001_etat_civil_bms/bms_ac/178/REGISTRE/REGISTRE_001.jpg` (Savenès) et `…/bms_ac/190/…` (Verdun). Campsas : `bms_3e/027`, numéros à 4 chiffres (`_0001`).
+- Savenès : **table alphabétique 1771-1792** `178_042_10_ac190_gg` ; registres `178_042_01` à `_09` (1771-1791) et `178_001_01_ac190_e` (1792). Avant 1771 : `178_040_04` à `_12`, sans table.
+- Verdun, paroisse : tables `190_031_01` (1769-1776), `190_024_09` (1777-1784), `190_025_08` (1785-1791).
+- Verdun, naissances : `190_017` (an X et après), `190_021`, `190_025`, `190_029`, `190_033`, puis `190_037_03` (1843), `_04` (1837), `_07` (1840), `190_041_03` (1846), `190_045_01` (1850), `_05` (1854). Table à la fin de chaque année.
+- Aucamville : mariages 1808 `005_006_02_6e005`. Montbartier : naissances `123_004_02` à `_04`. Campsas : `027_010_01_3e027` (1785-1792, et 1760 à la fin).
+- **Homonymes** : Gabriel Salamon, boulanger × Jeanne Marie Bonheur ; Bernard Lateule × Marguerite Gardes ; Blaise Toulouse × Laurence Benech ; plusieurs couples Gendre à Campsas.
+
+Reste : Jeanne Salamon, morte en août 1792 ; Savenès après 1792 et avant 1771 ; baptêmes d'Aucamville (Lagrange × Claret) ; baptêmes et sépultures Toulouse (Marguerite Jeanne, 02/09/1783) ; Campsas avant 1785 ; mariage Bedel × Gendre ; décès Castera × Salamon ; prénom de Victor Lateule, à relire (`178_042_04`, vue 39).
+
 ## Rien de commencé
 
-- Verdun-sur-Garonne : Castera × Lateule, Castera × Salamon, Salamon × Lagrange. Montbartier : Bedel × Gendre.
 - Gers et Lot-et-Garonne : Grateloup × Cadeillan, Grateloup × Dubezy, Cadeillan × Castera.
 - Tarn : Marc × Alby, Marc × Combes, Alby × Brenac, Combes × Vareilles, Marc × Cavaillès, Brenac × Huc.
 - Indre-et-Loire : Avoine, Cravant, Braye-sous-Faye, Vallères.

@@ -92,9 +92,9 @@ function calculerDimensions() {
 /** Part de l'arc d'une personne qui revient à un de ses parents. @param {Personne} parent @param {Personne} p */
 function partDe(parent, p) {
   const part = parent.largeur / p.largeur;
-  if (p.generation >= 4 || p.parents.length !== 2) return part;
+  if (p.generation >= 5 || p.parents.length !== 2) return part;
   // Près du centre, une petite branche garde assez de place pour son nom
-  const mini = p.generation < 3 ? 0.15 : 0.12;
+  const mini = p.generation < 3 ? 0.15 : p.generation < 4 ? 0.12 : 0.45;
   return Math.min(1 - mini, Math.max(mini, part));
 }
 

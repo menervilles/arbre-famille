@@ -11468,5 +11468,487 @@
         "voir": "trigory"
       }
     ]
+  },
+  "mathieu-castera-marie-ramondis": {
+    "pere": "Mathieu CASTERA",
+    "mere": "Marie RAMONDIS",
+    "recherche": {
+      "complete": false,
+      "texte": "Table alphabétique de Savenès lue de 1771 à 1792 : aucun autre baptême Castera. Les actes d’après 1792 restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "antoine-castera-1779"
+      },
+      {
+        "nom": "Pierre CASTERA",
+        "sexe": "M",
+        "naissance": "13/02/1782",
+        "lieuNaissance": "Savenès",
+        "note": "sa marraine est sa grand-mère Gertrude Fraissé",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême, 13/02/1782, Savenès, vue 7 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_05_ac190_gg"
+          }
+        ]
+      },
+      {
+        "nom": "Marie CASTERA",
+        "sexe": "F",
+        "naissance": "08/03/1784",
+        "lieuNaissance": "Savenès",
+        "deces": "08/03/1784",
+        "lieuDeces": "Savenès",
+        "note": "baptisée à la maison par une voisine, car elle était en danger de mort",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême et sépulture, 08 et 09/03/1784, Savenès, vues 6-7 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_06_ac190_gg"
+          }
+        ]
+      }
+    ]
+  },
+  "pierre-lateule-antoinette-boue": {
+    "pere": "Pierre LATEULE",
+    "mere": "Antoinette BOUÉ",
+    "recherche": {
+      "complete": false,
+      "texte": "Table alphabétique de Savenès lue de 1771 à 1792, et actes Lateule ouverts : les autres enfants Lateule ont d’autres parents. Les actes d’après 1792 restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "jeanne-lateule-1783"
+      },
+      {
+        "nom": "Louis LATEULE",
+        "sexe": "M",
+        "naissance": "15/11/1781",
+        "lieuNaissance": "Savenès",
+        "deces": "22/12/1782",
+        "lieuDeces": "Savenès",
+        "note": "son parrain est son grand-père Louis Boué",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Louis Lateule, 16/11/1781, Savenès, vue 52 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture, 23/12/1782, Savenès, vue 20 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_05_ac190_gg"
+          }
+        ]
+      },
+      {
+        "nom": "Bernard LATEULE",
+        "sexe": "M",
+        "naissance": "septembre 1786",
+        "lieuNaissance": "Savenès",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême, septembre 1786, Savenès, vue 15 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_07_ac190_gg"
+          }
+        ]
+      },
+      {
+        "nom": "Marc LATEULE",
+        "sexe": "M",
+        "naissance": "03/08/1789",
+        "lieuNaissance": "Savenès",
+        "deces": "28/10/1789",
+        "lieuDeces": "Savenès",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême, 03/08/1789, et sépulture, 29/10/1789, Savenès, vues 33 et 36 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_08_ac190_gg"
+          }
+        ]
+      }
+    ]
+  },
+  "modeste-salamon-anne-terrene": {
+    "pere": "Vite Modeste SALAMON",
+    "mere": "Anne TERRÈNE",
+    "recherche": {
+      "complete": false,
+      "texte": "Table alphabétique de Savenès lue de 1771 à 1792, et actes ouverts. Elle cite aussi la mort d’une Jeanne Salamon en août 1792, à ouvrir. Les actes d’après 1792 restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "pierre-salamon-1783"
+      },
+      {
+        "nom": "Marie SALAMON",
+        "sexe": "F",
+        "naissance": "12/04/1780",
+        "lieuNaissance": "Savenès",
+        "deces": "29/04/1784",
+        "lieuDeces": "Savenès",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Marie Salamon, 13/04/1780, Savenès, vue 24 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture, 30/04/1784, Savenès, vue 11 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_06_ac190_gg"
+          }
+        ]
+      },
+      {
+        "nom": "Catherine SALAMON",
+        "sexe": "F",
+        "naissance": "26/11/1781",
+        "lieuNaissance": "Savenès",
+        "deces": "19/07/1783",
+        "lieuDeces": "Savenès",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême, 27/11/1781, Savenès, vue 52 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture, 20/07/1783, Savenès, vue 36 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_05_ac190_gg"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Pierre SALAMON",
+        "sexe": "M",
+        "naissance": "14/08/1785",
+        "lieuNaissance": "Savenès",
+        "deces": "16/09/1787",
+        "lieuDeces": "Savenès",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême, 15/08/1785, Savenès, vue 34 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_06_ac190_gg"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture, septembre 1787, Savenès, vue 37 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_07_ac190_gg"
+          }
+        ]
+      },
+      {
+        "nom": "Antoine SALAMON",
+        "sexe": "M",
+        "naissance": "septembre 1787",
+        "lieuNaissance": "Savenès",
+        "note": "né quelques jours après la mort de son frère Jean Pierre",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême, septembre 1787, Savenès, vue 37 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_07_ac190_gg"
+          }
+        ]
+      },
+      {
+        "nom": "Jeanne SALAMON",
+        "sexe": "F",
+        "naissance": "14/06/1791",
+        "lieuNaissance": "Savenès",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême, 14/06/1791, Savenès, vue 33 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_09_ac190_gg"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-lagrange-jeanne-claret": {
+    "pere": "Jean LAGRANGE",
+    "mere": "Jeanne CLARET",
+    "recherche": {
+      "complete": false,
+      "texte": "Deux frères connus par l’acte de mariage de 1808. Les baptêmes d’Aucamville restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "jeanne-marie-lagrange-1781"
+      },
+      {
+        "nom": "Jean LAGRANGE, dit l’aîné",
+        "sexe": "M",
+        "metier": "tisserand",
+        "note": "témoin au mariage de sa sœur en 1808 ; l’acte lui donne 42 ans, ce qui ne va pas avec l’âge de son père",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de mariage n° 4 de Pierre Salamon et Jeanne Marie Lagrange, 20/06/1808, Aucamville, vue 4 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/005/005_006_02_6e005"
+          }
+        ]
+      },
+      {
+        "nom": "Jean LAGRANGE",
+        "sexe": "M",
+        "naissance": "vers 1780",
+        "lieuNaissance": "Aucamville",
+        "metier": "tisserand",
+        "note": "témoin au mariage de sa sœur en 1808, à 28 ans ; il sait signer",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de mariage n° 4 de Pierre Salamon et Jeanne Marie Lagrange, 20/06/1808, Aucamville, vue 4 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/005/005_006_02_6e005"
+          }
+        ]
+      }
+    ]
+  },
+  "pierre-salamon-jeanne-marie-lagrange": {
+    "pere": "Pierre SALAMON",
+    "mere": "Jeanne Marie LAGRANGE",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables des naissances de Verdun-sur-Garonne parcourues après le mariage de 1808. Les autres enfants Salamon de ces années ont un autre père, Gabriel, boulanger. Une deuxième lecture reste à faire."
+    },
+    "enfants": [
+      {
+        "voir": "jeanne-anne-salamon-1814"
+      },
+      {
+        "nom": "Marguerite SALAMON",
+        "sexe": "F",
+        "naissance": "01/04/1810",
+        "lieuNaissance": "Verdun-sur-Garonne",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 42, 01/04/1810, Verdun-sur-Garonne, vue 19 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_021_03_6e190"
+          }
+        ]
+      },
+      {
+        "nom": "François SALAMON",
+        "sexe": "M",
+        "naissance": "14/12/1817",
+        "lieuNaissance": "Verdun-sur-Garonne",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 101, 14/12/1817, Verdun-sur-Garonne, vue 59 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_025_02_6e190"
+          }
+        ]
+      }
+    ]
+  },
+  "antoine-castera-jeanne-lateule": {
+    "pere": "Antoine CASTERA",
+    "mere": "Jeanne LATEULE",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables des naissances de Verdun-sur-Garonne lues du mariage de 1802 à la mort du père, fin 1806. Une deuxième lecture reste à faire."
+    },
+    "enfants": [
+      {
+        "voir": "francois-castera-1805"
+      },
+      {
+        "nom": "Pierre CASTERA",
+        "sexe": "M",
+        "naissance": "06/06/1803",
+        "lieuNaissance": "Verdun-sur-Garonne",
+        "note": "né moins de onze mois après le mariage, dans le village de Savenès",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 42, 18 prairial an XI (07/06/1803), Verdun-sur-Garonne, vue 42 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_017_03_6e190"
+          }
+        ]
+      }
+    ]
+  },
+  "francois-castera-jeanne-anne-salamon": {
+    "pere": "François CASTERA",
+    "mere": "Jeanne Anne SALAMON",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables annuelles des naissances de Verdun-sur-Garonne parcourues de 1836 à 1861. Les décès restent à chercher."
+    },
+    "enfants": [
+      {
+        "voir": "pierre-castera-1840"
+      },
+      {
+        "nom": "Pierre CASTERA",
+        "sexe": "M",
+        "naissance": "28/04/1837",
+        "lieuNaissance": "Verdun-sur-Garonne",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 41, 28/04/1837, Verdun-sur-Garonne, vue 19 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_037_04_6e190"
+          }
+        ]
+      },
+      {
+        "nom": "Jeanne CASTERA",
+        "sexe": "F",
+        "naissance": "21/07/1843",
+        "lieuNaissance": "Verdun-sur-Garonne",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 77, 21/07/1843, Verdun-sur-Garonne, vues 35-36 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_037_03_6e190"
+          }
+        ]
+      },
+      {
+        "nom": "Marie CASTERA",
+        "sexe": "F",
+        "naissance": "20/08/1846",
+        "lieuNaissance": "Verdun-sur-Garonne",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 81, 21/08/1846, Verdun-sur-Garonne, vue 44 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_041_03_6e190"
+          }
+        ]
+      },
+      {
+        "nom": "Bertrande CASTERA",
+        "sexe": "F",
+        "naissance": "17/11/1850",
+        "lieuNaissance": "Verdun-sur-Garonne",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 97, 18/11/1850, Verdun-sur-Garonne, vues 46-47 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_045_01_6e190"
+          }
+        ]
+      },
+      {
+        "nom": "Jeanne CASTERA",
+        "sexe": "F",
+        "naissance": "10/01/1854",
+        "lieuNaissance": "Verdun-sur-Garonne",
+        "note": "l’acte appelle sa mère Marie Salamon, 33 ans, mais son père est bien François Castera, brassier à Savenès",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 6, 11/01/1854, Verdun-sur-Garonne, vue 3 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_045_05_6e190"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-pierre-toulouse-jeanne-marie-maubisson": {
+    "pere": "Jean Pierre TOULOUSE",
+    "mere": "Jeanne Marie MAUBISSON",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables de Verdun-sur-Garonne lues de 1777 à 1791. Plusieurs baptêmes et sépultures Toulouse restent à ouvrir, dont celui de Marguerite Jeanne, le 2 septembre 1783. Blaise Toulouse, mari de Laurence Benech, a ses propres enfants."
+    },
+    "enfants": [
+      {
+        "voir": "honoree-toulouse-1785"
+      },
+      {
+        "nom": "Sébastienne TOULOUSE",
+        "sexe": "F",
+        "naissance": "décembre 1787",
+        "lieuNaissance": "Verdun-sur-Garonne",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême, 17/12/1787, Verdun-sur-Garonne, vue 85 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/190/190_025_03_ac190_gg"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Bernard TOULOUSE",
+        "sexe": "M",
+        "naissance": "08/07/1790",
+        "lieuNaissance": "Verdun-sur-Garonne",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême, 08/07/1790, Verdun-sur-Garonne, vue 32 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/190/190_025_06_ac190_gg"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-bedel-magdeleine-gendre": {
+    "pere": "Jean BEDEL",
+    "mere": "Magdeleine GENDRE",
+    "recherche": {
+      "complete": false,
+      "texte": "Naissances de Montbartier parcourues de 1807 à 1819. Il manque le mariage, et les naissances de Campsas et de Fronton."
+    },
+    "enfants": [
+      {
+        "voir": "marie-bedel-1815"
+      },
+      {
+        "nom": "Antoinette BEDEL",
+        "sexe": "F",
+        "naissance": "16/06/1812",
+        "lieuNaissance": "Montbartier",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 11, 16/06/1812, Montbartier, vues 25-26 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/123/123_004_03_6e123"
+          }
+        ]
+      }
+    ]
+  },
+  "guillaume-gendre-guillaumette-demons": {
+    "pere": "Guillaume GENDRE",
+    "mere": "Guillaumette DEMONS",
+    "recherche": {
+      "complete": false,
+      "texte": "Registre de Campsas parcouru de 1785 à 1792. Les autres enfants Gendre de ces années ont d’autres parents. Les années d’avant 1785 restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "magdeleine-gendre-1785"
+      },
+      {
+        "nom": "Marie GENDRE",
+        "sexe": "F",
+        "naissance": "12/07/1789",
+        "lieuNaissance": "Campsas",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême, 12/07/1789, Campsas, vue 57 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_3e/027/027_010_01_3e027"
+          }
+        ]
+      }
+    ]
   }
 }

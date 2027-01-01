@@ -250,6 +250,7 @@
                       ],
                       "parents": [
                         {
+                          "id": "pierre-castera-1840",
                           "nom": "Pierre CASTERA",
                           "sexe": "M",
                           "naissance": "29/01/1840",
@@ -314,8 +315,10 @@
                               "avec": "Magdelaine LABELLE"
                             }
                           ],
+                          "fratrie": "francois-castera-jeanne-anne-salamon",
                           "parents": [
                             {
+                              "id": "francois-castera-1805",
                               "nom": "François CASTERA",
                               "sexe": "M",
                               "naissance": "12/03/1805",
@@ -367,8 +370,10 @@
                                   "avec": "Jeanne Anne SALAMON"
                                 }
                               ],
+                              "fratrie": "antoine-castera-jeanne-lateule",
                               "parents": [
                                 {
+                                  "id": "antoine-castera-1779",
                                   "nom": "Antoine CASTERA",
                                   "sexe": "M",
                                   "deces": "12/12/1806",
@@ -398,6 +403,11 @@
                                       "type": "etude",
                                       "titre": "Paul Arvers, Historique du 82e régiment de ligne et du 7e régiment d’infanterie légère, 1876, p. 183 et 190",
                                       "url": "https://books.google.fr/books?id=f2RGAAAAYAAJ&q=Huningue"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême d’Antoine Castera, 04/11/1779, Savenès, vue 14 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
                                     }
                                   ],
                                   "histoire": [
@@ -459,16 +469,93 @@
                                       "avec": "Jeanne LATEULE"
                                     }
                                   ],
+                                  "fratrie": "mathieu-castera-marie-ramondis",
                                   "parents": [
                                     {
                                       "nom": "Mathieu CASTERA",
                                       "sexe": "M",
-                                      "note": "Mort avant juillet 1802. Il vivait à Verdun-sur-Garonne.",
+                                      "note": "Encore en vie en mars 1791, mort avant juillet 1802.",
                                       "sources": [
                                         {
                                           "type": "acte",
                                           "titre": "Acte de mariage n° 25 d’Antoine Castera et Jeanne Lateule, 27 messidor an X (16/07/1802), Verdun-sur-Garonne, vue 25 (AD82)",
                                           "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_019_01_6e190"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Mathieu Castera et Marie Ramondis, 24/11/1778, Savenès, vue 48 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_03_ac190_gg"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême d’Antoine Castera, 04/11/1779, Savenès, vue 14 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Guillaume Merle, 02/03/1791, Savenès, avec Mathieu Castera comme témoin, vue 25 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_09_ac190_gg"
+                                        }
+                                      ],
+                                      "metier": "charpentier",
+                                      "mariages": [
+                                        {
+                                          "date": "24/11/1778",
+                                          "lieu": "Savenès",
+                                          "avec": "Marie RAMONDIS"
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Antoine CASTERA",
+                                          "sexe": "M",
+                                          "metier": "ménager",
+                                          "note": "Il cultive son propre bien à Notre-Dame de la Croix, paroisse de Verdun-sur-Garonne. Encore en vie en novembre 1779.",
+                                          "histoire": [
+                                            {
+                                              "titre": "Un grand-père qui signe",
+                                              "texte": "En 1778, Antoine est « ménager de son bien » : il cultive sa propre terre. Il signe au mariage de son fils, alors que les mariés ne savent pas écrire. Un an plus tard, il est le parrain du petit Antoine, et signe encore.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Mariage de 1778",
+                                                  "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_03_ac190_gg"
+                                                },
+                                                {
+                                                  "titre": "Baptême de 1779",
+                                                  "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Mathieu Castera et Marie Ramondis, 24/11/1778, Savenès, vue 48 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_03_ac190_gg"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême d’Antoine Castera, 04/11/1779, Savenès, vue 14 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Gertrude FRAISSÉ",
+                                          "sexe": "F",
+                                          "note": "Encore en vie en février 1782 : elle est la marraine de son petit-fils Pierre.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Mathieu Castera et Marie Ramondis, 24/11/1778, Savenès, vue 48 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_03_ac190_gg"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Pierre Castera, 13/02/1782, Savenès, vue 7 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_05_ac190_gg"
+                                            }
+                                          ]
                                         }
                                       ]
                                     },
@@ -481,12 +568,50 @@
                                           "type": "acte",
                                           "titre": "Acte de mariage n° 25 d’Antoine Castera et Jeanne Lateule, 27 messidor an X (16/07/1802), Verdun-sur-Garonne, vue 25 (AD82)",
                                           "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_019_01_6e190"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Mathieu Castera et Marie Ramondis, 24/11/1778, Savenès, vue 48 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_03_ac190_gg"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême d’Antoine Castera, 04/11/1779, Savenès, vue 14 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Jean RAMONDIS",
+                                          "sexe": "M",
+                                          "metier": "charpentier",
+                                          "note": "Habitant de Savenès, présent au mariage de sa fille en 1778.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Mathieu Castera et Marie Ramondis, 24/11/1778, Savenès, vue 48 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_03_ac190_gg"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Magdelaine BAYSSADE",
+                                          "sexe": "F",
+                                          "note": "Habitante de Savenès en 1778.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Mathieu Castera et Marie Ramondis, 24/11/1778, Savenès, vue 48 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_03_ac190_gg"
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
                                   ]
                                 },
                                 {
+                                  "id": "jeanne-lateule-1783",
                                   "nom": "Jeanne LATEULE",
                                   "sexe": "F",
                                   "note": "Encore en vie en novembre 1835.",
@@ -505,6 +630,11 @@
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 39 de François Castera et Jeanne Anne Salamon, 20/11/1835, Verdun-sur-Garonne, vues 44-45 (AD82)",
                                       "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Jeanne Lateule, 24/12/1783, Savenès, vue 1 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_06_ac190_gg"
                                     }
                                   ],
                                   "naissance": "23/12/1783",
@@ -532,6 +662,7 @@
                                       "avec": "Antoine CASTERA"
                                     }
                                   ],
+                                  "fratrie": "pierre-lateule-antoinette-boue",
                                   "parents": [
                                     {
                                       "nom": "Pierre LATEULE",
@@ -548,6 +679,16 @@
                                           "type": "acte",
                                           "titre": "Acte de naissance n° 91 de François Castera, 21 ventôse an XIII (12/03/1805), Verdun-sur-Garonne, vue 46 (AD82)",
                                           "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_017_05_6e190"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Pierre Lateule et Antoinette Boué, 13/02/1781, Savenès, vue 39 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Jeanne Lateule, 24/12/1783, Savenès, vue 1 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_06_ac190_gg"
                                         }
                                       ],
                                       "histoire": [
@@ -566,7 +707,45 @@
                                           ]
                                         }
                                       ],
-                                      "metier": "laboureur"
+                                      "metier": "laboureur",
+                                      "mariages": [
+                                        {
+                                          "date": "13/02/1781",
+                                          "lieu": "Savenès",
+                                          "avec": "Antoinette BOUÉ"
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Victor LATEULE",
+                                          "sexe": "M",
+                                          "note": "Mort avant février 1781. Son prénom est difficile à lire dans l’acte.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Pierre Lateule et Antoinette Boué, 13/02/1781, Savenès, vue 39 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Jeanne SERRES",
+                                          "sexe": "F",
+                                          "note": "Encore en vie en novembre 1781 : elle est la marraine de son petit-fils Louis.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Pierre Lateule et Antoinette Boué, 13/02/1781, Savenès, vue 39 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Louis Lateule, 16/11/1781, Savenès, vue 52 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            }
+                                          ]
+                                        }
+                                      ]
                                     },
                                     {
                                       "nom": "Antoinette BOUÉ",
@@ -576,6 +755,65 @@
                                           "type": "acte",
                                           "titre": "Acte de mariage n° 25 d’Antoine Castera et Jeanne Lateule, 27 messidor an X (16/07/1802), Verdun-sur-Garonne, vue 25 (AD82)",
                                           "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_019_01_6e190"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Pierre Lateule et Antoinette Boué, 13/02/1781, Savenès, vue 39 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Jeanne Lateule, 24/12/1783, Savenès, vue 1 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_06_ac190_gg"
+                                        }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "13/02/1781",
+                                          "lieu": "Savenès",
+                                          "avec": "Pierre LATEULE"
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Louis BOUÉ",
+                                          "sexe": "M",
+                                          "metier": "brassier",
+                                          "note": "Il vit à Notre-Dame de la Croix, paroisse de Verdun-sur-Garonne. Mort entre novembre 1781 et décembre 1783.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Pierre Lateule et Antoinette Boué, 13/02/1781, Savenès, vue 39 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Louis Lateule, 16/11/1781, Savenès, vue 52 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Jeanne Lateule, 24/12/1783, Savenès, vue 1 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_06_ac190_gg"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Jeanne CHARRASSE",
+                                          "sexe": "F",
+                                          "note": "Veuve en décembre 1783, quand elle est la marraine de sa petite-fille Jeanne.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Pierre Lateule et Antoinette Boué, 13/02/1781, Savenès, vue 39 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Jeanne Lateule, 24/12/1783, Savenès, vue 1 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_06_ac190_gg"
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
@@ -584,6 +822,7 @@
                               ]
                             },
                             {
+                              "id": "jeanne-anne-salamon-1814",
                               "nom": "Jeanne Anne SALAMON",
                               "sexe": "F",
                               "naissance": "05/08/1814",
@@ -619,11 +858,13 @@
                                   "avec": "François CASTERA"
                                 }
                               ],
+                              "fratrie": "pierre-salamon-jeanne-marie-lagrange",
                               "parents": [
                                 {
+                                  "id": "pierre-salamon-1783",
                                   "nom": "Pierre SALAMON",
                                   "sexe": "M",
-                                  "naissance": "vers 1783",
+                                  "naissance": "15/10/1783",
                                   "note": "Tailleur d’habits à Verdun-sur-Garonne. Encore en vie en novembre 1835.",
                                   "sources": [
                                     {
@@ -635,12 +876,210 @@
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 39 de François Castera et Jeanne Anne Salamon, 20/11/1835, Verdun-sur-Garonne, vues 44-45 (AD82)",
                                       "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Pierre Salamon, 16/10/1783, Savenès, vue 44 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_05_ac190_gg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Publication du mariage de Pierre Salamon et Jeanne Marie Lagrange, 12/06/1808, Verdun-sur-Garonne, vue 36 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_018_04_6e190"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 4 de Pierre Salamon et Jeanne Marie Lagrange, 20/06/1808, Aucamville, vue 4 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/005/005_006_02_6e005"
                                     }
                                   ],
-                                  "metier": "tailleur d’habits"
+                                  "metier": "tailleur d’habits",
+                                  "lieuNaissance": "Savenès",
+                                  "mariages": [
+                                    {
+                                      "date": "20/06/1808",
+                                      "lieu": "Aucamville",
+                                      "avec": "Jeanne Marie LAGRANGE"
+                                    }
+                                  ],
+                                  "fratrie": "modeste-salamon-anne-terrene",
+                                  "parents": [
+                                    {
+                                      "nom": "Vite Modeste SALAMON",
+                                      "sexe": "M",
+                                      "metier": "brassier",
+                                      "mariages": [
+                                        {
+                                          "date": "09/02/1779",
+                                          "lieu": "Savenès",
+                                          "avec": "Anne TERRÈNE"
+                                        }
+                                      ],
+                                      "note": "Veuf d’Antoinette Gouze quand il épouse Anne en 1779. Il sait signer. Mort avant juin 1808.",
+                                      "histoire": [
+                                        {
+                                          "titre": "Fils de tailleur, père de tailleur",
+                                          "texte": "Le père de Modeste est tailleur d’habits à Savenès. Lui est brassier : il loue ses bras à la journée. Son fils Pierre reprend le métier du grand-père.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1779",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            },
+                                            {
+                                              "titre": "Sépulture de Bernard, 1782",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_05_ac190_gg"
+                                            },
+                                            {
+                                              "titre": "Mariage de Pierre, 1808",
+                                              "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/005/005_006_02_6e005"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Bernard SALAMON",
+                                          "sexe": "M",
+                                          "naissance": "vers 1705",
+                                          "deces": "08/06/1782",
+                                          "lieuDeces": "Savenès",
+                                          "metier": "tailleur d’habits",
+                                          "note": "Son acte de sépulture lui donne environ 77 ans. Il est le parrain de sa petite-fille Marie en 1780.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Vite Modeste Salamon et Anne Terrène, 09/02/1779, Savenès, vues 3 à 5 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Marie Salamon, 13/04/1780, Savenès, vue 24 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture de Bernard Salamon, 09/06/1782, Savenès, vue 12 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_05_ac190_gg"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Catherine BAYSSADE",
+                                          "sexe": "F",
+                                          "note": "Morte avant février 1779.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Vite Modeste Salamon et Anne Terrène, 09/02/1779, Savenès, vues 3 à 5 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture de Bernard Salamon, 09/06/1782, Savenès, vue 12 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_05_ac190_gg"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Vite Modeste Salamon et Anne Terrène, 09/02/1779, Savenès, vues 3 à 5 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Marie Salamon, 13/04/1780, Savenès, vue 24 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Pierre Salamon, 16/10/1783, Savenès, vue 44 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_05_ac190_gg"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Publication du mariage de Pierre Salamon et Jeanne Marie Lagrange, 12/06/1808, Verdun-sur-Garonne, vue 36 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_018_04_6e190"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Anne TERRÈNE",
+                                      "sexe": "F",
+                                      "note": "Sa famille vit à Saint-Sardos. Morte avant juin 1808.",
+                                      "mariages": [
+                                        {
+                                          "date": "09/02/1779",
+                                          "lieu": "Savenès",
+                                          "avec": "Vite Modeste SALAMON"
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Barthélemy TERRÈNE",
+                                          "sexe": "M",
+                                          "metier": "sergeur",
+                                          "note": "Il vit à Saint-Sardos. Un sergeur tisse la serge, une étoffe de laine.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Vite Modeste Salamon et Anne Terrène, 09/02/1779, Savenès, vues 3 à 5 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Marie Salamon, 13/04/1780, Savenès, vue 24 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Marie BECQUIÉ",
+                                          "sexe": "F",
+                                          "note": "Elle vit à Saint-Sardos. En 1780, elle est la marraine de sa petite-fille Marie.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Vite Modeste Salamon et Anne Terrène, 09/02/1779, Savenès, vues 3 à 5 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Marie Salamon, 13/04/1780, Savenès, vue 24 (AD82)",
+                                              "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Vite Modeste Salamon et Anne Terrène, 09/02/1779, Savenès, vues 3 à 5 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Marie Salamon, 13/04/1780, Savenès, vue 24 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_04_ac190_gg"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Pierre Salamon, 16/10/1783, Savenès, vue 44 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/bms_ac/178/178_042_05_ac190_gg"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Publication du mariage de Pierre Salamon et Jeanne Marie Lagrange, 12/06/1808, Verdun-sur-Garonne, vue 36 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_018_04_6e190"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 },
                                 {
-                                  "nom": "Marie LAGRANGE",
+                                  "id": "jeanne-marie-lagrange-1781",
+                                  "nom": "Jeanne Marie LAGRANGE",
                                   "sexe": "F",
                                   "sources": [
                                     {
@@ -652,9 +1091,68 @@
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 39 de François Castera et Jeanne Anne Salamon, 20/11/1835, Verdun-sur-Garonne, vues 44-45 (AD82)",
                                       "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Publication du mariage de Pierre Salamon et Jeanne Marie Lagrange, 12/06/1808, Verdun-sur-Garonne, vue 36 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_018_04_6e190"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 4 de Pierre Salamon et Jeanne Marie Lagrange, 20/06/1808, Aucamville, vue 4 (AD82)",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/005/005_006_02_6e005"
                                     }
                                   ],
-                                  "note": "Encore en vie en novembre 1835."
+                                  "note": "Encore en vie en novembre 1835.",
+                                  "naissance": "12/08/1781",
+                                  "lieuNaissance": "Aucamville",
+                                  "mariages": [
+                                    {
+                                      "date": "20/06/1808",
+                                      "lieu": "Aucamville",
+                                      "avec": "Pierre SALAMON"
+                                    }
+                                  ],
+                                  "fratrie": "jean-lagrange-jeanne-claret",
+                                  "parents": [
+                                    {
+                                      "nom": "Jean LAGRANGE",
+                                      "sexe": "M",
+                                      "naissance": "vers 1753",
+                                      "metier": "tisserand",
+                                      "note": "Il vit à Aucamville. En 1808, la publication du mariage de sa fille lui donne 55 ans.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Publication du mariage de Pierre Salamon et Jeanne Marie Lagrange, 12/06/1808, Verdun-sur-Garonne, vue 36 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_018_04_6e190"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage n° 4 de Pierre Salamon et Jeanne Marie Lagrange, 20/06/1808, Aucamville, vue 4 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/005/005_006_02_6e005"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Jeanne CLARET",
+                                      "sexe": "F",
+                                      "naissance": "vers 1758",
+                                      "note": "Elle vit à Aucamville en 1808. La publication du mariage de sa fille lui donne 50 ans.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Publication du mariage de Pierre Salamon et Jeanne Marie Lagrange, 12/06/1808, Verdun-sur-Garonne, vue 36 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_018_04_6e190"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage n° 4 de Pierre Salamon et Jeanne Marie Lagrange, 20/06/1808, Aucamville, vue 4 (AD82)",
+                                          "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/005/005_006_02_6e005"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -979,6 +1477,7 @@
                                   ]
                                 },
                                 {
+                                  "id": "honoree-toulouse-1785",
                                   "nom": "Honorée TOULOUSE",
                                   "sexe": "F",
                                   "naissance": "22/09/1785",
@@ -1008,6 +1507,7 @@
                                     }
                                   ],
                                   "note": "Appelée Norée dans son acte de décès. Sa marraine s’appelait aussi Honorée Toulouse.",
+                                  "fratrie": "jean-pierre-toulouse-jeanne-marie-maubisson",
                                   "parents": [
                                     {
                                       "nom": "Jean Pierre TOULOUSE",
@@ -1065,6 +1565,7 @@
                               ]
                             },
                             {
+                              "id": "marie-bedel-1815",
                               "nom": "Marie BEDEL",
                               "sexe": "F",
                               "naissance": "23/04/1815",
@@ -1096,6 +1597,7 @@
                                   "avec": "Jean LABELLE"
                                 }
                               ],
+                              "fratrie": "jean-bedel-magdeleine-gendre",
                               "parents": [
                                 {
                                   "nom": "Jean BEDEL",
@@ -1124,6 +1626,7 @@
                                   "metier": "maître-valet, puis laboureur et manouvrier"
                                 },
                                 {
+                                  "id": "magdeleine-gendre-1785",
                                   "nom": "Magdeleine GENDRE",
                                   "sexe": "F",
                                   "naissance": "11/11/1785",
@@ -1147,6 +1650,7 @@
                                       "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_007_04_6e017"
                                     }
                                   ],
+                                  "fratrie": "guillaume-gendre-guillaumette-demons",
                                   "parents": [
                                     {
                                       "nom": "Guillaume GENDRE",

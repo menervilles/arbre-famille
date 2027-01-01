@@ -36,6 +36,8 @@
   "Verdun-sur-Garonne": {"nom": "Verdun-sur-Garonne", "carte": "france", "lon": 1.2279, "lat": 43.8493, "commune": "82190"},
   "Bessens": {"nom": "Bessens", "carte": "france", "lon": 1.27, "lat": 43.8878, "commune": "82017"},
   "Montbartier": {"nom": "Montbartier", "carte": "france", "lon": 1.2862, "lat": 43.9147, "commune": "82123"},
+  "Savenès": {"nom": "Savenès", "carte": "france", "lon": 1.1853, "lat": 43.8306, "commune": "82178"},
+  "Aucamville": {"nom": "Aucamville", "carte": "france", "lon": 1.2278, "lat": 43.7932, "commune": "82005"},
   "Campsas": {"nom": "Campsas", "carte": "france", "lon": 1.3287, "lat": 43.8874, "commune": "82027"},
   "Fronton": {"nom": "Fronton", "carte": "france", "lon": 1.3792, "lat": 43.8521, "commune": "31202"},
   "Huningue": {"nom": "Huningue", "carte": "france", "lon": 7.581, "lat": 47.5893, "commune": "68149"},

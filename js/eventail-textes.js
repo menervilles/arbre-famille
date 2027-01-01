@@ -421,7 +421,9 @@ function essayer(p, c, lignes, enRayon, tailleEtoile) {
   }
   if (!tailleEtoile) return { taille, recul: 0 };
   const coin = tailleEtoile + 3.5 + c.coin * 0.3;
-  const auDessus = placeHauteur / 2 - (hauteur * taille) / 2;
+  // En rayon, l'étoile suit le bord visible de la case, mais le nom reste au milieu de la case entière
+  const coupe = enRayon ? radians(p.secteur.t0 - c.v0) * rayon : 0;
+  const auDessus = placeHauteur / 2 - coupe - (hauteur * taille) / 2;
   const auBout = (placeLargeur + 6 - largeur * taille) / 2;
   if (auDessus >= coin || auBout >= coin + 1) return { taille, recul: 0 };
   taille = Math.min(taille, (placeLargeur - coin) / largeur);
