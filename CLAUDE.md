@@ -46,16 +46,15 @@ Fait : Bretagne relue ; Angers ; une grande partie de Beautiran ; Portets (1702,
 | Baptême Marie Françoise Devarieux, 1755 à 1766 | La Désirade ou Saint-François (ANOM) | mariée en 1778, naissance « vers 1766 » douteuse |
 | Baptêmes Marie Madelaine Fauchon (1705-1715) et Anne Roussel (1700-1708) | paroisses inconnues | peu de chances |
 
-Déjà cherchés sans succès : sépulture de François Ricou (27/08/1768, Angers) ; mariage Jean Sentourens × Marguerite Videau, vers 1714.
+Déjà cherchés sans succès : sépulture de François Ricou (27/08/1768, Angers) ; mariage Jean Sentourens × Marguerite Videau, vers 1714 ; mariage Bernard Bernard × Marie Grégoire, Beautiran, 1690 (l'année manque dans le registre en ligne, la date vient d'un arbre).
 
 Autres pistes : listes de passagers de Bordeaux, pour comprendre les départs vers la Guadeloupe (Bernard Saint-Auret, Pierre Bernard, Pierre Martineau, Jean Baptiste Robert). Aucun document n'explique encore ces départs.
 
 ### Cas difficiles : prévenir Stéphane
 
-Il veut être prévenu pour passer sur un modèle plus puissant quand un acte reste illisible ou que des indices se contredisent. S'arrêter, décrire le point qui bloque, donner la cote et la vue. Cas connus :
+Il veut être prévenu pour passer sur un modèle plus puissant quand un acte reste illisible ou que des indices se contredisent. S'arrêter, décrire le point qui bloque, donner la cote et la vue. Cas connu :
 
 - **Filiation de Bernard Saint-Auret.** Son acte de mariage nomme une autre mère, Jeanne Daman. Jean « St Orens », baptisé à Portets le 09/02/1702, aurait eu 13 ans en 1715, à la naissance d'Élisabeth Sentourens.
-- **Mariage Bernard Bernard × Marie Grégoire, 1690.** L'année n'est pas lisible sur l'acte.
 
 ## Prochaines étapes
 
