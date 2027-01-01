@@ -93,9 +93,4 @@ Fait en partie : Marc × Combes, Alby × Brenac, Marc × Cavaillès, Combes × V
 
 Reste : actes Marc de Castres de 1825, 1833 à 1835, 1869, 1875 à 1880 et 1892 à 1901 (les derniers, enfants de Daniel Emile, dans les tables 3581 et 3582) ; mariage Combes × Vareilles, vers 1830 ; Brenac × Huc ; Alby × Alby (Montredon) ; baptême de Daniel Marc (Mazamet, septembre 1789, peut-être protestant) et ses frères et sœurs.
 
-## Rien de commencé
-
-
-- Indre-et-Loire : Avoine.
-
 Geneanet n'a aucun arbre repéré pour Bessens ni Pergain-Taillac. Sa recherche par nom du conjoint est payante.

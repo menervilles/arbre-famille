@@ -8807,7 +8807,7 @@
     "mere": "Madeleine MUREAU",
     "recherche": {
       "complete": false,
-      "texte": "Liste de l’arbre de Valerie M. Les registres d’Avoine, où le couple s’est marié en 1820, restent à lire."
+      "texte": "Naissances d’Avoine lues du mariage de 1820 à 1842, et table de Savigny de 1833 à 1842. Trois actes Boucher de Savigny, en 1840, 1843 et 1844, restent à ouvrir. Décès : arbre de Valerie M."
     },
     "enfants": [
       {
@@ -8816,93 +8816,142 @@
       {
         "nom": "Pierre BOUCHER",
         "sexe": "M",
-        "naissance": "1821",
-        "deces": "1822",
+        "naissance": "28/09/1821",
+        "deces": "13/10/1822",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Pierre Boucher, 29/09/1821, Avoine, vue 301 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/a71b46d3-fa14-4b5c-b82d-d2d45d7928b6"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 45 de Pierre Boucher, 14/10/1822, Avoine, vue 321 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/3dc12fc5-38d1-414b-b56d-77a7613e4a04"
+          },
           {
             "type": "arbre",
             "titre": "Fiche Geneanet, arbre de Valerie M.",
             "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=boucher&p=jean"
           }
-        ]
+        ],
+        "lieuNaissance": "Avoine",
+        "lieuDeces": "Avoine",
+        "note": "mort à un an et seize jours"
       },
       {
         "nom": "François BOUCHER",
         "sexe": "M",
-        "naissance": "1823",
+        "naissance": "03/08/1823",
         "deces": "1907",
         "note": "témoin au mariage de son frère Jean, en 1854",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Acte de naissance n° 38 de François Boucher, 03/08/1823, Avoine, vue 14 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/5wgnbx3f8m1s/fb01f339-3201-4ce4-b488-a66bd5715b00"
+          },
+          {
             "type": "arbre",
             "titre": "Fiche Geneanet, arbre de Valerie M.",
             "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=boucher&p=jean"
           }
-        ]
+        ],
+        "lieuNaissance": "Avoine"
       },
       {
         "nom": "Anne BOUCHER",
         "sexe": "F",
-        "naissance": "1828",
+        "naissance": "29/04/1828",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 15 d’Anne Boucher, 29/04/1828, Avoine, vue 112-113 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/5wgnbx3f8m1s/69d2936e-0e18-406a-b16a-951bd342cb7d"
+          },
           {
             "type": "arbre",
             "titre": "Fiche Geneanet, arbre de Valerie M.",
             "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=boucher&p=jean"
           }
-        ]
+        ],
+        "lieuNaissance": "Avoine"
       },
       {
         "nom": "Louis BOUCHER",
         "sexe": "M",
-        "naissance": "1831",
+        "naissance": "17/10/1831",
         "deces": "1904",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 44 de Louis Bouché, 17/10/1831, Avoine, vue 189-190 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/5wgnbx3f8m1s/83ebe5d5-70e1-4d72-960b-2b8b482d56cd"
+          },
           {
             "type": "arbre",
             "titre": "Fiche Geneanet, arbre de Valerie M.",
             "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=boucher&p=jean"
           }
-        ]
+        ],
+        "lieuNaissance": "Avoine"
       },
       {
         "nom": "Pierre BOUCHER",
         "sexe": "M",
-        "naissance": "1835",
+        "naissance": "15/05/1835",
         "deces": "1914",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 37 de Pierre Boucher, 15/05/1835, Avoine, vue 46 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/6pd8z3w2mlqh/c2bdb2c9-e018-4f79-93f3-2ea3db1e81e2"
+          },
           {
             "type": "arbre",
             "titre": "Fiche Geneanet, arbre de Valerie M.",
             "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=boucher&p=jean"
           }
-        ]
+        ],
+        "lieuNaissance": "Avoine"
       },
       {
         "nom": "Louise BOUCHER",
         "sexe": "F",
-        "naissance": "1838",
+        "naissance": "21/08/1838",
         "deces": "1911",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 16 de Louise Bouché, 22/08/1838, Avoine, vue 115 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/6pd8z3w2mlqh/60b999e7-79dd-4fb4-a04f-11f7362145d1"
+          },
           {
             "type": "arbre",
             "titre": "Fiche Geneanet, arbre de Valerie M.",
             "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=boucher&p=jean"
           }
-        ]
+        ],
+        "lieuNaissance": "Avoine"
       },
       {
         "nom": "Marie BOUCHER",
         "sexe": "F",
-        "naissance": "1842",
+        "naissance": "13/01/1842",
         "deces": "1909",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 2 de Marie Boucher, 13/01/1842, Savigny-en-Véron, vue 91-92 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/8gwnl56j49cf/e4819ab0-8708-4e6c-95af-e1ef2d39e584"
+          },
           {
             "type": "arbre",
             "titre": "Fiche Geneanet, arbre de Valerie M.",
             "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=boucher&p=jean"
           }
-        ]
+        ],
+        "lieuNaissance": "Savigny"
       }
     ]
   },
@@ -16021,6 +16070,337 @@
             "type": "arbre",
             "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
             "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=dausset&p=marie"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-mureau-marie-dupuy": {
+    "pere": "Jean MUREAU",
+    "mere": "Marie DUPUY",
+    "recherche": {
+      "complete": true,
+      "texte": "Naissances Mureau d’Avoine lues du mariage de 1806 à la mort du père, en août 1829. Un autre couple Jean Mureau et Marie Dupuy vit à Roguinet à la même époque : ses enfants Jean (1814), Michel (1815), François (1817), Marie (1821) et Pierre (1824) ne sont pas repris ici."
+    },
+    "enfants": [
+      {
+        "voir": "jean-mureau-1810"
+      },
+      {
+        "nom": "Charles MUREAU",
+        "sexe": "M",
+        "naissance": "01/01/1808",
+        "lieuNaissance": "Avoine",
+        "note": "né à onze heures du matin, le jour de l’an",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Charles Mureau, 02/01/1808, Avoine, vue 18 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/e3f0f970-68d4-4041-9559-ab2ebfc155e5"
+          }
+        ]
+      },
+      {
+        "nom": "Marie MUREAU",
+        "sexe": "F",
+        "naissance": "13/02/1812",
+        "lieuNaissance": "Avoine",
+        "mariages": [
+          {
+            "date": "06/07/1832",
+            "lieu": "Avoine",
+            "avec": "François PRAY"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Marie Mureau, 13/02/1812, Avoine, vue 98 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/4060f6d6-43ee-4d0d-8598-2f6000a804ae"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de mariage n° 38 de François Pray et Marie Mureau, 06/07/1832, Avoine, vue 211 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/5wgnbx3f8m1s/8c361431-8b9a-4d60-ad11-4d7a01e2b35f"
+          }
+        ]
+      },
+      {
+        "nom": "Elisabeth MUREAU",
+        "sexe": "F",
+        "naissance": "04/02/1814",
+        "lieuNaissance": "Avoine",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance d’Elisabeth Mureau, 04/02/1814, Avoine, vue 149-150 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/a1db3ea7-29ad-49b4-8ccf-869373c234a6"
+          }
+        ]
+      },
+      {
+        "nom": "Louise MUREAU",
+        "sexe": "F",
+        "naissance": "10/12/1815",
+        "lieuNaissance": "Avoine",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Louise Mureau, 10/12/1815, Avoine, vue 189 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/9cff0cf1-e495-452e-b1b0-3d03594d8712"
+          }
+        ]
+      },
+      {
+        "nom": "Anne MUREAU",
+        "sexe": "F",
+        "naissance": "19/09/1817",
+        "lieuNaissance": "Avoine",
+        "note": "ses deux grands-pères sont témoins de sa naissance, et son frère Jean de son mariage",
+        "mariages": [
+          {
+            "date": "26/12/1838",
+            "lieu": "Avoine",
+            "avec": "Antoine SUARD"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance d’Anne Mureau, 20/09/1817, Avoine, vue 225 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/d57b1987-96fe-439c-bda4-9e55af553ad0"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de mariage n° 14 d’Antoine Suard et Anne Mureau, 26/12/1838, Avoine, vue 126 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/6pd8z3w2mlqh/a7244382-c860-4be4-a473-eef0b0506964"
+          }
+        ]
+      },
+      {
+        "nom": "François MUREAU",
+        "sexe": "M",
+        "naissance": "30/08/1819",
+        "lieuNaissance": "Avoine",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de François Mureau, 31/08/1819, Avoine, vue 261 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/4f4abf05-6a34-4429-a654-eef82703c9b5"
+          }
+        ]
+      },
+      {
+        "nom": "Jeanne MUREAU",
+        "sexe": "F",
+        "naissance": "14/09/1825",
+        "lieuNaissance": "Avoine",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 39 de Jeanne Mureau, 15/09/1825, Avoine, vue 53 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/5wgnbx3f8m1s/e6542029-c566-4762-8bac-42cdb92d3d00"
+          }
+        ]
+      },
+      {
+        "nom": "Sophie MUREAU",
+        "sexe": "F",
+        "naissance": "28/11/1828",
+        "lieuNaissance": "Avoine",
+        "note": "née neuf mois avant la mort de son père",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 67 de Sophie Mureau, 28/11/1828, Avoine, vue 132 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/5wgnbx3f8m1s/78a536ca-21a1-45e9-9a9a-e33c72faf3b7"
+          }
+        ]
+      }
+    ]
+  },
+  "silvain-boucher-marie-couriveau": {
+    "pere": "Silvain BOUCHER",
+    "mere": "Marie COURIVEAU",
+    "recherche": {
+      "complete": false,
+      "texte": "Table d’Avoine lue de 1792 à 1802. Les registres paroissiaux de Savigny et d’Avoine d’avant 1792 restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "pierre-boucher-1798"
+      },
+      {
+        "nom": "Marie BOUCHER",
+        "sexe": "F",
+        "naissance": "09/01/1785",
+        "lieuNaissance": "Savigny",
+        "mariages": [
+          {
+            "date": "30/05/1808",
+            "lieu": "Avoine",
+            "avec": "Pierre MUREAU"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de mariage de Pierre Mureau et Marie Bouché, 30/05/1808, Avoine, vue 25-26 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/3203dfbb-3d3e-45f0-a7fc-4815f6146b9e"
+          }
+        ]
+      },
+      {
+        "nom": "Jeanne BOUCHER",
+        "sexe": "F",
+        "naissance": "06/08/1787",
+        "lieuNaissance": "Savigny",
+        "note": "veuve de Charles Mesmin, mort à la Gilberdière en novembre 1814",
+        "mariages": [
+          {
+            "date": "05/05/1820",
+            "lieu": "Avoine",
+            "avec": "François GARNIER"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de mariage de François Garnier et Jeanne Boucher, 05/05/1820, Avoine, vue 277-278 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/9a56f65d-a16d-4785-aa74-f0a8db17bec8"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès de Charles Mesmin, 28/11/1814, Avoine, vue 164 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/e53c424e-f85a-492c-996e-cfb0d3269511"
+          }
+        ]
+      },
+      {
+        "nom": "Silvain BOUCHER",
+        "sexe": "M",
+        "naissance": "16/01/1795",
+        "lieuNaissance": "Avoine",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Silvain Bouché, 28 nivôse an III (17/01/1795), Avoine, vue 95 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/6xz5dl2gkrj9/57b31219-d6e2-4d82-8a93-b04b7f1c640c"
+          }
+        ]
+      }
+    ]
+  },
+  "pierre-mureau-marie-beugnet": {
+    "pere": "Pierre MUREAU",
+    "mere": "Marie BEUGNET",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste tirée des actes de mariage. Les Mureau sont très nombreux : les naissances de Savigny et d’Avoine de 1788 à 1800 restent à ouvrir."
+    },
+    "enfants": [
+      {
+        "voir": "madeleine-mureau-1797"
+      },
+      {
+        "nom": "Jeanne MUREAU",
+        "sexe": "F",
+        "naissance": "07/06/1797",
+        "lieuNaissance": "Savigny",
+        "note": "jumelle de Madeleine",
+        "mariages": [
+          {
+            "date": "09/04/1823",
+            "lieu": "Avoine",
+            "avec": "Charles DUFRESNE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Actes de naissance de Jeanne et de Magdelaine Mureau, 19 prairial an V (07/06/1797), Savigny-en-Véron, vue 135 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/f77f015b-9f5a-45ac-af61-02ab666a74f5"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de mariage n° 23 de Charles Dufresne et Jeanne Mureau, 09/04/1823, Avoine, vue 10 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/5wgnbx3f8m1s/b7ef473b-039a-4bef-9388-62cb55aa71a1"
+          }
+        ]
+      },
+      {
+        "nom": "Anne MUREAU",
+        "sexe": "F",
+        "naissance": "20/03/1801",
+        "lieuNaissance": "Avoine",
+        "mariages": [
+          {
+            "date": "14/09/1825",
+            "lieu": "Avoine",
+            "avec": "François SUARD"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance d’Anne Mureau, 30 ventôse an IX (21/03/1801), Avoine, vue 263 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/6xz5dl2gkrj9/74bb9d28-004d-46af-b056-1540c661ede0"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de mariage n° 38 de François Suard et Anne Mureau, 14/09/1825, Avoine, vue 52 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/5wgnbx3f8m1s/f0f60b4a-875d-4f91-b801-cd7b14f0c5a4"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-beugnet-marie-galle": {
+    "pere": "Jean BEUGNET",
+    "mere": "Marie GALLÉ",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste tirée des actes de mariage et de décès. Les registres paroissiaux de Savigny restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "marie-beugnet-1764"
+      },
+      {
+        "nom": "Jean BEUGNET",
+        "sexe": "M",
+        "naissance": "23/01/1768",
+        "lieuNaissance": "Savigny",
+        "note": "témoin au mariage de ses nièces Madeleine et Jeanne",
+        "mariages": [
+          {
+            "date": "28/09/1808",
+            "lieu": "Avoine",
+            "avec": "Louise PETIT"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de mariage de Jean Beugnet et Louise Petit, 28/09/1808, Avoine, vue 33 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/1a447c07-9fc3-42af-9c7c-0f7db412c8be"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de mariage de Pierre Boucher et Magdelaine Mureau, 16/06/1820, Avoine, vue 279-280 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/dcec4bbc-3e99-4150-b3eb-004bcb123ed6"
+          }
+        ]
+      },
+      {
+        "nom": "Charles BEUGNET",
+        "sexe": "M",
+        "note": "cultivateur à Avoine, il déclare la mort de sa sœur Marie",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de décès de Marie Beugnet, 28 floréal an IX (18/05/1801), Avoine, vue 287 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/6xz5dl2gkrj9/d266106b-8648-494a-8e26-d797a3f5082c"
           }
         ]
       }

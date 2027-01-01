@@ -11,7 +11,6 @@
   "Petit-Bourg": {"nom": "Petit-Bourg", "carte": "guadeloupe", "lon": -61.6574, "lat": 16.1717, "commune": "97118"},
   "Savigny": {"nom": "Savigny-en-Véron", "carte": "france", "lon": 0.1307, "lat": 47.2109, "commune": "37242"},
   "Avoine": {"nom": "Avoine", "carte": "france", "lon": 0.1872, "lat": 47.224, "commune": "37011"},
-  "Avoine (ou Savigny ?)": {"nom": "Avoine", "carte": "france", "lon": 0.1872, "lat": 47.224, "commune": "37011"},
   "Beaumont": {"nom": "Beaumont-en-Véron", "carte": "france", "lon": 0.1865, "lat": 47.1942, "commune": "37022"},
   "Cravant": {"nom": "Cravant-les-Côteaux", "carte": "france", "lon": 0.342, "lat": 47.1686, "commune": "37089"},
   "Braye-sous-Faye": {"nom": "Braye-sous-Faye", "carte": "france", "lon": 0.329, "lat": 46.9823, "commune": "37035"},

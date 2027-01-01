@@ -23,10 +23,18 @@ Registres gratuits, sans compte : archives.touraine.fr (AD37). Adresse d'une pag
 - **Anché** : tables 1883-92 `q2wt6l0mgvdp`, 1893-1902 `fp50mgwdrkqx`.
 - Trouver un registre : `/search/results?q=COMMUNE&facet_titleProper=Registres d'état civil numérisés`, avec `&page=2`. Aller lentement.
 
+## Avoine (fait le 01/01/2027)
+
+- **Tables décennales** : 1792-1802 `q2ptm9n3xrgk`, 1802-12 `jkwpfdn8t935`, 1813-22 `3hmcdz57vjpl`, 1823-32 `1rn27fzx3g90`, 1833-42 `65kgf0p1nwmh`, 1843-52 `xzf0t8v9l2kg`, 1853-62 `q2nmcls8ft1r`, 1863-72 `0m3xzcrfvk1l`, 1873-82 `5gpvhn7q48rb`, 1883-92 `mdqj0crlng9s`, 1893-1902 `hdf50vxr82nb`.
+- **Registres mêlés** : 1793-an IX `6xz5dl2gkrj9`, an X-1806 `08crzd1qvx6s`, 1807-22 `25rhs1mdfn7x`, 1823-32 `5wgnbx3f8m1s`, 1833-42 `6pd8z3w2mlqh`, 1843-52 `hcg2rd163wbs`. Naissances 1853-96 `z7c1pjsr2kn9`, mariages 1853-87 `td0r6sbcf48w`.
+- **Piège : deux couples Jean Mureau et Marie Dupuy.** Le nôtre, « dit Levert », marié le 16/12/1806, vit à la Picaudière. L’autre vit à Roguinet et a pour enfants Jean (03/06/1814), Michel (12/09/1815), François (26/05/1817), Marie (10/02/1821) et Pierre (13/01/1824). Il y a aussi Charles Mureau × Marie Dupuy (mariés le 13/06/1808), et Jean Mureau, garde champêtre, × Marie Aubert. En 1838, le mariage d’Anne cite par erreur le décès d’un autre Jean (07/03/1825).
+- Erreur d’acte : le mariage Boucher × Mureau (1820) date la mort de Silvain Boucher du 28/11/1814. C’est celle de son gendre Charles Mesmin. Silvain est mort le 08/12/1812.
+- Méthode : les noms sont dans la marge. Afficher côte à côte les marges de neuf vues suffit à trouver un acte, sans ouvrir chaque page.
+
 ## Arbres qui servent de guide
 
 - `mexmain` (Dominique Mexmain, Geneanet) : cote et numéro de chaque acte, témoins, notes. Très sûr sur ce qui a été vérifié. Il remonte au 18e siècle pour Mesmin, Plouzeau, Dupuy et Fouquet : **une ou deux générations à ajouter à l'arbre**, après lecture des actes de mariage de 1841 et 1850.
-- `valeriemagnin` (Valerie M., Geneanet) : Taveau, Boucher, Moreau, Plouzeau. Parents de Pierre Boucher et de Madeleine Mureau à vérifier à Avoine.
+- `valeriemagnin` (Valerie M., Geneanet) : Taveau, Boucher, Moreau, Plouzeau.
 - Ouvrir peu de pages à la fois, espacées.
 
 ## Relevé
@@ -44,7 +52,8 @@ Actes ouverts et écartés (autres parents) : Anne Page 1858, Louis François Pa
 - Sourdais × Devant : rien à Anché de 1883 à 1902. Restent 1890-1892 à Champigny et autour.
 - Auguste Léon Sourdais : la marge de l'acte de naissance de Berthe Bourguignon (16/03/1895) la dit mariée à Savigny « le 28 avril 1894 » avec « Sourdais Léon Auguste ». L'année est impossible, et ce mariage n'est ni dans la table de 1913-1922, ni parmi les actes n° 1, 2, 3, 5, 7 et 9 de 1924. À chercher après 1924. Rien ne prouve encore que ce soit lui.
 - Registres matricules : Emile Plouzeau (classe 1915), Auguste Léon Sourdais (classe 1918).
-- Avoine : Boucher × Mureau, et les frères et sœurs de Jean Mureau (1810).
+- Boucher × Mureau : actes Boucher de Savigny du 02/06/1840, de fin 1843 et de 1844 à ouvrir.
+- Registres paroissiaux de Savigny et d’Avoine d’avant 1792 : Boucher × Couriveau, Mureau × Beugnet (naissances de 1788 à 1800 aussi), Mureau × Mesmin, Dupuy × Harreault, Beugnet × Gallé.
 
 ## Presse et études
 
