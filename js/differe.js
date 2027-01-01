@@ -37,7 +37,8 @@ export function initialiserFenetres() {
 /** Charge le reste du code quand le navigateur n'a rien de mieux à faire. Un échec ici est sans effet. */
 export function prechargerLeReste() {
   const auCalme = window.requestIdleCallback ?? ((suite) => setTimeout(suite, 200)); // absent de Safari
-  auCalme(() =>
-    Promise.allSettled([recherche.charger(), aide.charger(), prechargerCarte(), prechargerRecit()]),
-  );
+  const charger = () =>
+    Promise.allSettled([recherche.charger(), aide.charger(), prechargerCarte(), prechargerRecit()]);
+  // Deux images de suite : la première est alors vraiment à l'écran, même sur un appareil lent
+  requestAnimationFrame(() => requestAnimationFrame(() => auCalme(charger)));
 }
