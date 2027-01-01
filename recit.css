@@ -6,6 +6,28 @@
   container-type: inline-size;
   overflow: clip;
 }
+/* Sommaire : défile de côté sur téléphone */
+.som {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 12px clamp(14px, 4cqi, 40px);
+  scrollbar-width: none;
+}
+.som button {
+  flex: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  text-align: left;
+  line-height: 1.25;
+  background: var(--bg);
+}
+.som b {
+  display: block;
+  font-size: 19px;
+  font-weight: 800;
+  font-stretch: 125%;
+}
 .chap {
   font-size: 18px;
   line-height: 1.6;
@@ -216,6 +238,169 @@
 .prix td:last-child {
   text-align: right;
   padding-right: 18px;
+}
+
+/* Noces : l'année, puis les deux prénoms */
+.noc {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 520px;
+}
+.noc table {
+  border-radius: 24px;
+}
+.noc thead th {
+  padding: 12px 8px 4px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--dim);
+}
+.noc tbody td {
+  white-space: normal;
+  font-size: inherit;
+}
+.noc tbody td:first-child {
+  text-decoration: none;
+  color: var(--ink);
+}
+
+/* Deux frères et deux sœurs : une couleur par famille */
+.tis {
+  --s: light-dark(#007fa6, #1f9db5);
+  --r: light-dark(#b8430f, #e0703a);
+  max-width: 620px;
+  margin: 24px 0;
+}
+.tis .r2,
+.tis .r2 > div {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+.tis .r2 > div {
+  gap: 3px;
+  margin: 0 clamp(2px, 1cqi, 8px);
+}
+.tis .r2 > div:has(> :only-child) {
+  justify-self: center;
+  width: min(100%, 150px);
+}
+.tis .r1 {
+  width: 150px;
+  margin: 0 auto;
+}
+.tis button {
+  width: 100%;
+  min-height: 52px;
+  padding: 6px clamp(3px, 1.4cqi, 12px);
+  border: 0 solid var(--s);
+  border-bottom-width: 5px;
+  border-radius: 14px;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: clamp(12.5px, 3.5cqi, 16px);
+  font-stretch: 88%;
+  line-height: 1.15;
+  text-align: center;
+}
+.tis .r {
+  border-color: var(--r);
+}
+.tis small {
+  display: block;
+  font-size: max(12px, 0.85em);
+  color: var(--dim);
+}
+.tis .sel {
+  background: var(--sun);
+  color: #2b0d1a;
+}
+.tis .sel small {
+  color: inherit;
+}
+.tis svg {
+  display: block;
+  width: 100%;
+  height: 40px;
+}
+.tis path {
+  fill: none;
+  stroke: var(--s);
+  stroke-width: 2.5px;
+  vector-effect: non-scaling-stroke;
+}
+.tis path.r {
+  stroke: var(--r);
+}
+.tis figcaption {
+  margin-top: 14px;
+  line-height: 1.45;
+}
+
+/* Places de l'arbre et personnes différentes */
+.cou {
+  margin: 20px 0 16px;
+  padding: 16px clamp(14px, 3cqi, 24px);
+  max-width: 860px;
+  border-radius: 24px;
+  background: var(--bg);
+}
+.cou figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  font-size: 15px;
+}
+.cou figcaption i {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 7px;
+  border-radius: 5px;
+  vertical-align: -2px;
+  background: var(--pro);
+}
+.cou figcaption span + span i {
+  background: var(--aut);
+}
+.cou ol {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+}
+.cou li {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  align-items: center;
+  gap: 0 6px;
+  padding: 7px 0;
+  font-size: 15px;
+  line-height: 1.3;
+}
+.cou .bar {
+  position: relative;
+  height: 16px;
+}
+.cou .bar i {
+  position: absolute;
+  height: 100%;
+  border-radius: 0 5px 5px 0;
+  background: var(--aut);
+}
+.cou .bar i + i {
+  background: var(--pro);
+}
+.cou .val {
+  grid-column: 2;
+}
+.suite {
+  display: inline;
+  min-height: 0;
+  padding: 2px 0;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
 }
 
 /* Vies en parallèle */
@@ -430,6 +615,12 @@
   font-size: 18px;
 }
 @container (min-width: 700px) {
+  .cou li {
+    grid-template-columns: 34px minmax(0, 1fr) 240px;
+  }
+  .cou .val {
+    grid-column: 3;
+  }
   .vies {
     --g: 330px;
     --d: 92px;
@@ -481,6 +672,14 @@
   }
 }
 @container (max-width: 330px) {
+  .tis {
+    margin-inline: -8px;
+  }
+  .tis button {
+    padding-inline: 2px;
+    font-size: 12px;
+    font-stretch: 75%;
+  }
   .reg td,
   .reg tbody th {
     padding-inline: 5px;

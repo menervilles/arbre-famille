@@ -90,6 +90,7 @@ async function demarrer() {
   initialiserEventail();
   initialiserLecture();
   initialiserNavigation();
+  document.addEventListener('recit-pret', rafraichirFiche);
   await Promise.all([histoires.enAttente && completer(), ajouterFratries()]);
   await ajouterEpoque();
   prechargerLeReste();

@@ -166,9 +166,9 @@ function vies() {
   };
 }
 
-export function chapitre1848() {
+function ecrire() {
   const { nombre, graphique } = vies();
-  return insecables(`<article class="chap">
+  return insecables(`
 <div class="ouv">
   <p class="an1" aria-hidden="true">1848</p>
   <h2><span class="lu">1848 : </span>Dix personnes reçoivent un nom</h2>
@@ -221,6 +221,8 @@ export function chapitre1848() {
   <p>Reine vit libre cinq ans et demi. Elle meurt le 17 novembre 1853 au hameau Monrepos, aux Abymes. L’acte la dit née « de parents inconnus ».</p>
   <p>Le 17 avril 1858, Ambroise va à la mairie déclarer la naissance de son fils ${nom('François MENERVILLE', 'François')}. L’enfant est né libre, et il a un nom dès sa naissance : Ménerville.</p>
   ${sources(S.deces, S.francois)}
-</section>
-</article>`);
+</section>`);
 }
+
+/** @type {import('./recit.js').Chapitre} */
+export const chapitre1848 = { annee: '1848', titre: 'Dix personnes reçoivent un nom', ecrire };

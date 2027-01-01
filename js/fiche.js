@@ -1,7 +1,7 @@
 // Fiche de la personne choisie : vie, parents, histoires et sources.
 import { cartePersonne, etoile, forme, prenomUsage } from './composants.js';
 import { $, esc } from './dom.js';
-import { epoque, histoires, personnesAffichees, racine } from './donnees.js';
+import { epoque, histoires, personnesAffichees, racine, recitDe } from './donnees.js';
 import { etat } from './etat.js';
 import { freresEtSoeurs, autresEnfants } from './fratrie.js';
 import { actualiserPanneau } from './panneau.js';
@@ -32,6 +32,7 @@ export function afficherFiche() {
   $('ini').textContent = initiales(p);
   $('blob').setAttribute('d', forme(p.generation));
   $('info').innerHTML = prenomUsage(p) + resume(p) + sceau(p);
+  $('dr').innerHTML = dansLeRecit(p);
   $('path').innerHTML = chemin(p);
   $('back').hidden = !p.generation;
   $('back').textContent = etat.vue === 'carte' ? '← Tous les lieux' : `← Revenir à ${racine().nom}`;
@@ -66,6 +67,18 @@ const resume = (p) =>
     : friseVie(p.fiche, estFemme(p), p.enfant, epoque.vecus(p))) ||
   p.lignes.map(esc).join('<br>') ||
   (p.generation ? 'Dates non affichées.' : 'Touchez un ancêtre pour voir sa fiche et sa lignée.');
+
+/** Renvois vers les chapitres du récit qui parlent de la personne. @param {Personne} p */
+const dansLeRecit = (p) =>
+  p.fiche.masque
+    ? ''
+    : recitDe
+        .chapitres(p)
+        .map(
+          ({ annee, titre }) =>
+            `<button data-chap="${annee}" data-vers="${p.id}"><small>Dans le récit, ${annee}</small>${esc(titre)}</button>`,
+        )
+        .join('');
 
 /** Niveau de preuve, avec un avertissement si la branche passe par une piste. @param {Personne} p */
 function sceau(p) {
