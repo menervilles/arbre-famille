@@ -14,8 +14,10 @@ export function trouver(cle) {
 }
 
 /** Prénom qui ouvre la fiche. Souligné en pointillés si l'ancêtre est une piste. @param {string} cle @param {string} [texte] */
-export function nom(cle, texte) {
-  const p = trouver(cle);
+export const nom = (cle, texte) => nomDe(trouver(cle), texte);
+
+/** Même lien, pour une personne déjà trouvée. @param {Personne} p @param {string} [texte] */
+export function nomDe(p, texte) {
   const ecrit = texte ?? separerNom(p)[0];
   return `<a class="nm${p.incertaine ? ' u' : ''}" href="#" data-id="${p.id}">${esc(ecrit)}</a>`;
 }

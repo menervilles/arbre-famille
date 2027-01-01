@@ -106,12 +106,29 @@ with site() as (nav, url):
         x = g.evaluate("[...document.querySelectorAll('.tis button,.cou li,.sem li,.noc td,.noc th')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.textContent)")
         b(not x, f'{l} : aucun texte coupé dans les schémas', x)
         g.close()
+    # Chapitre « 1856 », famille de Line : un tracé par signature, et les comptes du texte
     g = page(nav, f'{url}#stephane-recit')
     g.wait_for_selector('#v-recit .chap')
     g.click('[data-f="line"]')
+    g.wait_for_selector('#chap-1856')
     g.wait_for_timeout(700)
-    b('pas encore écrit' in g.inner_text('#v-recit') and not g.erreurs, 'Line : message en attendant le récit', g.erreurs)
+    s = g.evaluate('''()=>({t:document.querySelector('#v-recit').innerText,
+      noces:[...document.querySelectorAll('.sig li:not(.tete)')].map(l=>{const[m,p]=[...l.querySelectorAll('.pl > span')].map(x=>[...x.children].map(i=>i.className));
+        return{an:l.querySelector('b').textContent,noms:l.querySelectorAll('.nm').length,m,p,dit:l.querySelector('.lu').textContent.replace(/\u00a0/g,' ')}})})''')
+    n = s['noces']
+    b(len(n) == 14 and all(x['noms'] == 2 and len(x['m']) == 2 and len(x['p']) == 4 for x in n), 'quatorze noces, deux mariés, quatre places pour les parents', n)
+    avant = [x for x in n if x['an'] <= '1853']
+    b(len(avant) == 6 and not [c for x in avant for c in x['m'] if c], 'de 1813 à 1853, aucun des douze mariés ne signe', avant)
+    b([x['dit'] for x in n][-2:] == ['Signent : 2 sur 2 chez les mariés, 3 sur 4 chez leurs parents.', 'Signent : 2 sur 2 chez les mariés, 4 sur 4 chez leurs parents.'], 'une signature manque en 1894, aucune en 1916')
+    b(not any(m in s['t'] for m in ('undefined', 'null', "'")) and not g.erreurs, 'texte propre, aucune erreur', g.erreurs)
     g.close()
+    for l in (1400, 390, 320):
+        g = page(nav, f'{url}#line-recit', l, 800)
+        g.wait_for_selector('.sig')
+        g.wait_for_timeout(600)
+        x = g.evaluate("[document.documentElement.scrollWidth-innerWidth,[...document.querySelectorAll('.sig li > span:not(.lu)')].filter(e=>e.scrollWidth>e.clientWidth+1).length]")
+        b(x[0] <= 0 and not x[1], f'{l} : Savigny tient dans la page', x)
+        g.close()
     g = nav.new_page()
     g.route('**/recit.js', lambda r: r.abort())
     g.goto(f'{url}#stephane-recit')
