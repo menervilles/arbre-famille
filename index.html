@@ -423,8 +423,10 @@ const an4=x=>{const m=/\d{4}/.exec(x||'');return m?+m[0]:0};
 // Année de naissance, ou à défaut une estimation : 30 ans avant son enfant. Sert seulement au curseur d'époque.
 const annee=n=>n.an??=an4(n.o.naissance)||(n.k?annee(n.k)-30:1980),fin=n=>an4(n.o.deces)||annee(n)+60;
 const REG={stephane:['tout','guadeloupe','france'],line:['tout','france']},NREG={tout:'Tout',guadeloupe:'Guadeloupe',france:'France',martinique:'Martinique',monde:'Ailleurs dans le monde'};
-async function carte(){clearInterval(carte.jeu);carte.jeu=0;$('tj').hidden=true;
- if(!CX){$('cl').innerHTML='<p>Chargement de la carte…</p>';try{[LX,CX]=await Promise.all(['lieux.json','carte.json'].map(u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()})))}catch(e){$('cl').innerHTML='<p>La carte n’a pas pu se charger. Rechargez la page pour réessayer.</p>';return}}
+// La liste des lieux (#cl) est rangée avant la mesure : restée sous la carte, elle lui prendrait toute la hauteur sur grand écran.
+async function carte(){clearInterval(carte.jeu);carte.jeu=0;$('tj').hidden=true;panneau();
+ if(!CX){$('cl').innerHTML='<p>Chargement de la carte…</p>';try{[LX,CX]=await Promise.all(['lieux.json','carte.json'].map(u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()})))}catch(e){$('cl').innerHTML='<p>La carte n’a pas pu se charger. Rechargez la page pour réessayer.</p>';return}
+  if(mode!=='carte')return} // vue quittée pendant le chargement : rien à mesurer
  const naiss=kind==='lieuNaissance',G=new Map,sans=new Map,A=all[fam].filter(n=>!n.dbl&&!miss(n)&&!n.o.masque);let inc=0;
  const cach=all[fam].filter(n=>!n.dbl&&n.o.masque).length,s=n=>n>1?'s':'';
  const pt=(n,k)=>{const l=n.o[k],x=l&&LX[l];return x&&x.lon!=null?{nom:x.nom,court:x.court||x.nom,reg:x.carte,commune:x.commune,x:x.lon*100,y:MY(x.lat)}:null};
