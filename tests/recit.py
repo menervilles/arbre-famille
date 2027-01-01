@@ -62,7 +62,14 @@ with site() as (nav, url):
     lu = g.evaluate("[...document.querySelectorAll('.cou .val')].map(e=>e.textContent)")
     b(lu == voulu, 'cousins : les comptes sont justes', (lu, voulu))
     b(g.locator('.noc tbody tr').count() == 3 and g.locator('.noc .nm').count() == 6, 'trois noces, six liens')
-    b(g.evaluate("[...document.querySelectorAll('.som button b')].map(e=>e.textContent).join()") == '1754,1848', 'sommaire dans l’ordre')
+    b(g.evaluate("[...document.querySelectorAll('.som button b')].map(e=>e.textContent).join()") == '1754,1848,1865', 'sommaire dans l’ordre')
+    # Chapitre « 1865 » : le calendrier doit retrouver le total du texte, et nommer les onze proches
+    c = g.evaluate('''()=>({n:[...document.querySelectorAll('.sem .val b')].map(e=>Number(e.textContent)),
+      gens:document.querySelectorAll('.sem ul li').length,liens:document.querySelectorAll('.sem ul .nm').length,
+      texte:document.querySelector('#chap-1865').innerText})''')
+    # Registre : 302 numéros en 1865 (51 + 251), dont 26 avant le 18 novembre
+    b(sum(c['n']) == 51 + 251 and c['n'][0] == 26 and f"en inscrit {sum(c['n'][1:])}" in c['texte'], 'calendrier : le compte est bon', c['n'])
+    b(c['gens'] == c['liens'] == 11, 'calendrier : onze proches, onze liens', c)
     haut = "document.querySelector('#chap-1848').getBoundingClientRect().top - document.querySelector('#v-recit').getBoundingClientRect().top"
     g.click('.som [data-chap="1848"]')
     g.wait_for_timeout(1200)
@@ -86,7 +93,7 @@ with site() as (nav, url):
         g = page(nav, f'{url}#stephane-recit', l, 800)
         g.wait_for_selector('.tis')
         g.wait_for_timeout(600)
-        x = g.evaluate("[...document.querySelectorAll('.tis button,.cou li,.noc td,.noc th')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.textContent)")
+        x = g.evaluate("[...document.querySelectorAll('.tis button,.cou li,.sem li,.noc td,.noc th')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.textContent)")
         b(not x, f'{l} : aucun texte coupé dans les schémas', x)
         g.close()
     g = page(nav, f'{url}#stephane-recit')

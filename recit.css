@@ -393,6 +393,59 @@
 .cou .val {
   grid-column: 2;
 }
+/* Calendrier de l'épidémie : une barre par semaine, puis les proches */
+.sem {
+  margin: 20px 0 16px;
+  padding: 12px clamp(14px, 3cqi, 24px) 16px;
+  max-width: 860px;
+  border-radius: 24px;
+  background: var(--bg);
+}
+.sem ol,
+.sem ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.sem ol > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 12px;
+  padding: 10px 0;
+  font-size: 16px;
+  line-height: 1.35;
+}
+.sem .bar {
+  grid-area: 2 / 1 / auto / -1;
+  height: 16px;
+}
+.sem .bar i {
+  display: block;
+  height: 100%;
+  border-radius: 0 5px 5px 0;
+  background: var(--lib);
+}
+.sem ol > li:first-child .bar i {
+  background: var(--aut);
+}
+.sem ul {
+  grid-column: 1/-1;
+}
+.sem ul li {
+  padding: 4px 0;
+}
+@container (min-width: 700px) {
+  .sem ol > li {
+    grid-template-columns: 170px minmax(0, 1fr) 190px;
+    align-items: center;
+  }
+  .sem .bar {
+    grid-area: auto;
+  }
+  .sem ul {
+    grid-column: 2/-1;
+  }
+}
 .suite {
   display: inline;
   min-height: 0;

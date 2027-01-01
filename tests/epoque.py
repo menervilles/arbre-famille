@@ -54,9 +54,10 @@ with site() as (nav, url):
     ):
         t = R[f].get(qui, '')
         b(oui in t and non not in t, f'{qui} : {oui}', t)
-    # Mort le 20/11/1865 : le choléra n'est attesté sur l'île qu'en décembre. Et un homme en âge d'être soldat n'est pas placé chez lui.
-    x = [(n, t) for n, t in R['stephane'].items() if n == 'Jean Baptiste POULLIN' and 'choléra' in t]
-    b(not x, 'mort avant le choléra attesté : rien', x)
+    # Le choléra arrive à La Désirade le 17/11/1865 (Cuzent, 1867). Mort le 17/07/1865 : rien.
+    x = R['stephane']['Pierre Louis ROBERT']
+    b('choléra' not in x, 'mort avant le choléra : rien', x)
+    # Un homme en âge d'être soldat n'est pas placé chez lui
     b('1914' not in R['line']['Julien André BOCHERON'], 'soldat possible en 1914 : rien', R['line']['Julien André BOCHERON'])
     g = page(nav, f'{url}#stephane')
     g.wait_for_timeout(2500)

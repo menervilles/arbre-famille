@@ -156,7 +156,7 @@ Une absence ne prouve rien : nom mal lu, départ comme matelot ou par un autre p
 
 Un ou deux par personne au maximum, discrets dans la frise de vie, avec l'âge. Seulement si l'événement a touché la personne ou son lieu de vie, avec une source. Rien pour les personnes vivantes.
 
-Cherché sans source assez précise, donc absent : La Désirade prise par les Anglais en 1759 ; les Vendéens à Chinon en juin 1793 et la guerre de 1914-1918 à Savigny ; rien cherché pour Castres, Brest, Astaffort, Pergain-Taillac ni Verdun-sur-Garonne. Le choléra n'est attesté à La Désirade qu'à partir de décembre 1865 : il ne s'affiche pas pour un décès plus tôt.
+Cherché sans source assez précise, donc absent : La Désirade prise par les Anglais en 1759 ; les Vendéens à Chinon en juin 1793 et la guerre de 1914-1918 à Savigny ; rien cherché pour Castres, Brest, Astaffort, Pergain-Taillac ni Verdun-sur-Garonne. Le choléra arrive à La Désirade le 17 novembre 1865 (Cuzent, 1867, page 75) : il ne s'affiche pas pour un décès plus tôt.
 
 ### Étape 4 : le récit complet
 
@@ -169,7 +169,7 @@ Famille de Stéphane :
 - [x] 1754, une île de cousins (`recit-1754.js`) : ton et longueur validés par Stéphane, publié le 01/01/2027
 - [ ] 1794-1802, la liberté reprise
 - [x] 1848. Reste à y raconter Julie Natendal et ses enfants, en piste
-- [ ] 1865, le choléra, et après
+- [ ] 1865, la barque du 17 novembre (`recit-1865.js`) : écrit, pas encore validé ni publié. Voir « Décès de 1865 »
 - [ ] Jusqu'aux grands-parents de Stéphane
 
 Famille de Line :
@@ -180,6 +180,20 @@ Famille de Line :
 - [ ] Bordeaux, ville d'arrivée (carte des trajets)
 - [ ] 1914-1918 (graphique : leurs guerres, mois par mois)
 - [ ] 1944-1953 : **demander l'accord de Line avant d'écrire**
+
+#### Décès de 1865 à La Désirade
+
+Lu le 01/01/2027, registre Geneanet 363781 : vues 8, 9, 14, 74, 77, 78, 83, 108 à 111. Deux cahiers : n° 1 à 51, puis n° 1 à 251 à partir du 24 novembre. Aucun acte lu ne dit la cause de la mort.
+
+Source nouvelle : Gilbert Cuzent, *Épidémie de la Guadeloupe (1865-1866)*, 1867, pages 75 à 79 (https://wellcomecollection.org/works/w5wv5bed/items?canvas=87). Son texte date le début du 17 novembre, son tableau du 18.
+
+À reporter dans `famille.json` et `fratries.json` par l'autre conversation :
+
+- Jean Baptiste Poullin (`jpou86`) : acte n° 27, vue 8, mort à midi dans sa maison du Souffleur.
+- Jean Baptiste dit Léo Poullin : acte n° 32, vue 9, marin, mort à dix heures du soir au Souffleur. Sa fille Philomène, 5 ans, est morte le même jour à trois heures (n° 28, vue 8).
+- Médard Robin : acte n° 130, vue 74, mort chez la veuve Archange Tuder, au Souffleur.
+- Jean Zéphir Lezeau : acte n° 146, vue 78, « Jean Lezeau dit Zéphir », marin et propriétaire.
+- Marie Joseph Fayette : acte n° 164, vue 83, morte dans sa maison de Baie-Mahault. L'acte nomme son père **Gabriel** Fayette, officier de santé, alors que l'arbre dit Guillaume. Le métier et la mère (Madelaine Siminiaty) concordent : sans doute un prénom mal déclaré, ou un prénom d'usage.
 
 Enfants morts jeunes : pas de graphique pour l'instant, trop peu de fratries complètes (20 sur 104, et 8 sur 58 côté Line). Pas de durée de vie moyenne des ancêtres : elle serait trompeuse, car tous ont vécu assez longtemps pour avoir un enfant.
 

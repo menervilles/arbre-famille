@@ -83,7 +83,7 @@ Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie,
 | `eventail.js`, `eventail-repere.js`, `eventail-textes.js`, `remonter-temps.js`, `decor.js` | Vue éventail |
 | `arbre.js`, `liste.js` | Vues arbre et liste |
 | `carte-acces.js`, `carte.js`, `carte-donnees.js`, `carte-dessin.js`, `carte-liste.js` | Vue carte |
-| `recit-acces.js`, `recit.js`, `recit-outils.js`, `recit-vies.js`, `recit-cousins.js`, puis un module par chapitre (`recit-1754.js`, `recit-1848.js`), à ajouter à la liste `CHAPITRES` de `recit.js` | Vue récit, avec son style dans `recit.css`, chargé à la demande |
+| `recit-acces.js`, `recit.js`, `recit-outils.js`, `recit-vies.js`, `recit-cousins.js`, puis un module par chapitre (`recit-1754.js`, `recit-1848.js`, `recit-1865.js`), à ajouter à la liste `CHAPITRES` de `recit.js` | Vue récit, avec son style dans `recit.css`, chargé à la demande |
 | `fiche.js`, `panneau.js` | Fiche d'une personne, et panneau qui la porte |
 | `vie.js`, `sources.js`, `fratrie.js` | Morceaux de la fiche : frise, preuves et sources, frères et sœurs |
 | `epoque.js` | Événements historiques de la frise, chargés après l’arbre |

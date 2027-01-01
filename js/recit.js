@@ -5,12 +5,13 @@ import { etat } from './etat.js';
 import { ouvrirFeuille } from './panneau.js';
 import { chapitre1754 } from './recit-1754.js';
 import { chapitre1848 } from './recit-1848.js';
+import { chapitre1865 } from './recit-1865.js';
 
 /** @typedef {import('./donnees.js').Personne} Personne */
 /** @typedef {{ annee: string, titre: string, ecrire: () => string }} Chapitre l'année sert aussi d'identifiant */
 
 /** Chapitres de chaque famille, dans l'ordre du temps. @type {Record<string, Chapitre[]>} */
-const CHAPITRES = { line: [], stephane: [chapitre1754, chapitre1848] };
+const CHAPITRES = { line: [], stephane: [chapitre1754, chapitre1848, chapitre1865] };
 
 /** Famille et nombre de fratries au moment de l'écriture : les frères et sœurs arrivent après l'arbre. */
 let ecrit = '';

@@ -180,15 +180,15 @@
     "id": "cholera-1865-desirade",
     "quoi": "Le choléra tue 298 personnes à La Désirade",
     "date": "1865-1866",
-    "le": "01/12/1865",
+    "le": "17/11/1865",
     "lieux": [
       "La Désirade"
     ],
     "poids": 9,
     "sources": [
       {
-        "titre": "RCI",
-        "url": "https://rci.fm/guadeloupe/infos/Culture/Histoire-quand-la-Guadeloupe-affrontait-lepidemie-de-cholera"
+        "titre": "G. Cuzent, 1867",
+        "url": "https://wellcomecollection.org/works/w5wv5bed/items?canvas=87"
       }
     ]
   },
