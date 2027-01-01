@@ -51,7 +51,7 @@ Fait : La Désirade de 1754 à 1900 (frères et sœurs) ; Bretagne relue ; Anger
 
 Déjà cherchés sans succès : sépulture de François Ricou (27/08/1768, Angers) ; mariage Jean Sentourens × Marguerite Videau, vers 1714 ; mariage Bernard Bernard × Marie Grégoire, Beautiran, 1690 (l'année manque dans le registre en ligne, la date vient d'un arbre).
 
-Autres pistes : listes de passagers de Bordeaux, pour comprendre les départs vers la Guadeloupe (Bernard Saint-Auret, Pierre Bernard, Pierre Martineau, Jean Baptiste Robert). Aucun document n'explique encore ces départs.
+Autres pistes : listes de passagers, pour comprendre les départs vers la Guadeloupe (voir l'étape 2 du plan « Récit »). Aucun document n'explique encore ces départs.
 
 ### Cas difficiles : prévenir Stéphane
 
@@ -67,3 +67,82 @@ Il veut être prévenu pour passer sur un modèle plus puissant quand un acte re
 
 1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade est faite (méthode, relevé et sources de presse dans `recherches/desirade.md`). Ensuite côté Line Savigny, Bordeaux, le Tarn-et-Garonne et Castres, puis Saint-François avant 1754, Angers et Beautiran. Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
 2. Actes de la liste ci-dessus.
+3. Plan « Récit », ci-dessous.
+
+## Plan « Récit » (demandé par Stéphane le 01/01/2027)
+
+Faire les étapes dans l'ordre. **S'arrêter après chacune et attendre son accord.**
+
+Une autre conversation cherche les frères et sœurs et modifie `famille.json` et `fratries.json` : `git pull` avant chaque modification et avant chaque publication, et ne pas toucher à ses données.
+
+Avancement :
+
+- [x] 0. Noter le plan ici
+- [ ] 1. Maquette du chapitre « 1848 »
+- [ ] 2. Voyages vers la Guadeloupe
+- [ ] 3. Événements historiques dans les fiches
+- [ ] 4. Le récit complet
+- [ ] 5. Version à imprimer
+
+À chaque publication : tests du dépôt « ok », nouveaux tests pour les nouvelles vues, déploiement vérifié. Mesurer que le premier affichage ne ralentit pas : la nouvelle vue se charge à la demande (`js/differe.js`).
+
+### Étape 1 : maquette du chapitre « 1848 »
+
+Une nouvelle vue « Récit » raconte l'histoire de chaque famille, en chapitres courts à faire défiler. D'abord la maquette d'un seul chapitre, **sans rien publier** : 1848, quand Reine et Ambroise Ménerville deviennent libres et reçoivent un nom.
+
+- Même style que le site, clair et sombre, ordinateur et téléphone.
+- Chaque prénom est un lien vers sa fiche.
+- Graphique « les vies en parallèle » : une barre par ancêtre, traversée par les grands événements. Les dates approximatives se voient comme telles.
+- Textes courts et simples. Uniquement des faits sourcés. Les pistes restent marquées comme pistes.
+- L'arbre compte des personnes esclaves et des propriétaires d'esclaves : dire les deux, avec les actes.
+- Proposer comment placer un 5e bouton de vue sur téléphone.
+- Montrer des captures ordinateur et téléphone.
+
+### Étape 2 : voyages vers la Guadeloupe
+
+Chercher les dates de traversée, d'abord dans les sources gratuites :
+
+- Archives de la Gironde, Amirauté de Guyenne, passagers 1713-1787, série 6B (registres 6B45 à 6B58). La visionneuse était en panne fin décembre 2026.
+- Archives nationales d'outre-mer, listes de passagers, COL F5B.
+- Relevé de Jean-Marie Lore, Nantes vers les Antilles, 1694-1743.
+
+| Ordre | Personne | Origine | Traversée | Remarque |
+|---|---|---|---|---|
+| 1 | Bernard Saint-Auret | Beautiran | avant février 1757 | aussi Sentourens, Sentorens, St Orens, Cinturau |
+| 2 | Pierre Bernard | Beautiran | avant juin 1757 | a-t-il voyagé avec Bernard Saint-Auret ? |
+| 3 | Pierre Martineau | Bordeaux | avant octobre 1738 | |
+| 4 | Jean Baptiste Robert | Bordeaux | avant juin 1739 | |
+| 5 | Louis Poullin | Mesquer | avant 1739 | peut-être par Nantes |
+| 6 | René Joachim Desamis | Grand'Landes | avant 1733 | |
+| 7 | André François Ricou | Angers | avant 1771 | |
+| 8 | Guillaume Fayette | Courpière | entre 1785 et 1811 | |
+| 9 | Charles Lezeau | Laleu, près de La Rochelle | avant 1801 | |
+
+- Attention aux homonymes : sans village ou âge concordant, c'est une piste.
+- Filae a un relevé payant : ne rien payer, dire seulement si cela vaut le coup.
+- Noter ci-dessous ce qui a été lu, même sans résultat.
+
+Registres lus : aucun pour l'instant.
+
+### Étape 3 : événements historiques dans les fiches
+
+Un ou deux par personne au maximum, discrets dans la frise de vie, avec l'âge. Seulement si l'événement a touché la personne ou son lieu de vie, avec une source. Rien pour les personnes vivantes.
+
+### Étape 4 : le récit complet
+
+Proposer d'abord le plan des chapitres, pour la famille de Stéphane et celle de Line. Idée pour celle de Stéphane :
+
+1. Partis de Bordeaux, d'Angers et de Bretagne
+2. Les premiers colons de Guadeloupe
+3. La Désirade, une île de cousins
+4. 1848
+5. Marins, cultivateurs et couturières
+6. Jusqu'aux grands-parents de Stéphane
+
+Graphiques possibles : les trajets, les cousins (ancêtres différents par rapport au nombre théorique), les enfants morts jeunes si assez de fratries sont complètes. Pas de durée de vie moyenne des ancêtres : elle serait trompeuse, car tous ont vécu assez longtemps pour avoir un enfant.
+
+Les fiches renvoient au chapitre qui parle de la personne.
+
+### Étape 5 : version à imprimer
+
+Un livret par famille : l'arbre, le récit, puis une page par ancêtre qui a une histoire. Lisible en noir et blanc.
