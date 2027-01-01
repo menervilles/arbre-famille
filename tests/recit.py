@@ -22,6 +22,14 @@ with site() as (nav, url):
       vide:/undefined|null|NaN/.test(t),droite:t.includes("'")}}''')
     b(r['pressee'] == 'true' and r['registre'] == 10, 'bouton actif, dix personnes dans le registre', r)
     b(not (r['sansLien'] or r['sources'] or r['vide'] or r['droite']), 'liens, sources et apostrophes', r)
+    v = g.evaluate('''()=>({
+      ages:[...document.querySelectorAll('.vies .age')].map(e=>e.textContent),
+      libres:[...document.querySelectorAll('.vies ol.lib .qui')].map(e=>e.textContent),
+      tous:[...document.querySelectorAll('.vies .qui')].map(e=>e.textContent)})''')
+    b(v['ages'] and not [x for x in v['ages'] if '-' in x], 'personne n’est né après le 27 mai 1848', v['ages'])
+    # Julie et Mélanie Natendal : nouveaux libres de Pointe-à-Pitre, 27/09/1848, articles 1857 et 1859
+    b(not [x for x in v['tous'] if x not in v['libres'] and ('Julie NATENDAL' in x or 'Mélanie NATENDAL' in x)],
+      'les Natendal libérées en 1848 sont parmi les libres', v['libres'])
     for nom, attendu in (('Ambroise', 'Ambroise'), ('Reine', 'Reine')):
         g.locator('#v-recit .nm', has_text=nom).first.click()
         g.wait_for_timeout(500)

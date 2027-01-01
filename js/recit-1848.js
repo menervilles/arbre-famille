@@ -9,6 +9,8 @@ const DESIRADE = 'https://famillesdeladesirade.over-blog.com';
 
 const REINE = 'Reine MENERVILLE';
 const AMBROISE = 'ambroise-menerville-1827';
+/** Nouveaux libres de Pointe-à-Pitre, 27 septembre 1848, articles 1857 et 1859. */
+const NATENDAL = ['Julie NATENDAL', 'Mélanie NATENDAL'];
 
 const S = {
   acte: {
@@ -134,8 +136,10 @@ function contrat() {
 const ABOLITION = new Date(1848, 4, 27);
 
 function vies() {
-  const tous = enVie(personnesAffichees(), 1848);
-  const libres = [REINE, AMBROISE].map(trouver);
+  const tous = enVie(personnesAffichees(), ABOLITION);
+  // Branche encore en piste : elle peut changer, donc on prend ceux qui sont dans l'arbre.
+  const natendal = tous.filter(({ nom: n }) => NATENDAL.includes(n));
+  const libres = [...[REINE, AMBROISE].map(trouver), ...natendal];
   const maitres = ['robinMi08', 'fayetteMJ', 'michel-archange-tuder-1810'].map(trouver);
   const probables = ['devL10', 'jpou86', 'favreauMM'].map(trouver);
   const inconnus = [trouver('Christonne Bellon BRIGIT')];

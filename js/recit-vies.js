@@ -34,9 +34,18 @@ function age({ fiche: { naissance = '' } }, jour) {
   return ans ? `${ans} an${pluriel(ans)}` : `${mois} mois`;
 }
 
-/** Ancêtres en vie un jour donné, chacun une seule fois. @param {Personne[]} personnes @param {number} annee */
-export const enVie = (personnes, annee) =>
+/** Jour exact d'une date complète, sinon rien. @param {string} [date] */
+function jourDe(date = '') {
+  const [, j, m, a] = /(\d\d)\/(\d\d)\/(\d{4})/.exec(date) ?? [];
+  return a ? new Date(Number(a), Number(m) - 1, Number(j)) : undefined;
+}
+
+/** Ancêtres en vie un jour donné, chacun une seule fois. @param {Personne[]} personnes @param {Date} jour */
+export const enVie = (personnes, jour) =>
   personnes.filter((p) => {
+    const annee = jour.getFullYear();
+    if ((jourDe(p.fiche.naissance) ?? jour) > jour || (jourDe(p.fiche.deces) ?? jour) < jour)
+      return false;
     const ne = anneeDe(p.fiche.naissance);
     const mort = anneeDe(p.fiche.deces);
     return (
