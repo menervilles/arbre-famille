@@ -1,0 +1,491 @@
+/* Vue récit. Chargé avec js/recit.js, jamais au premier affichage. */
+#v-recit {
+  --lib: light-dark(#b8430f, #e0703a);
+  --pro: light-dark(#007fa6, #1f9db5);
+  --aut: light-dark(#9fb1b6, #56676c);
+  container-type: inline-size;
+  overflow: clip;
+}
+.chap {
+  font-size: 18px;
+  line-height: 1.6;
+  padding-bottom: 40px;
+}
+.ouv {
+  position: relative;
+  overflow: hidden;
+  padding: 0 clamp(20px, 6cqi, 64px) clamp(24px, 5cqi, 48px);
+  background: var(--ground);
+  color: #fff;
+}
+/* Le chiffre occupe toute la largeur : la police s'étire au lieu de grossir */
+.chap .an1 {
+  margin: 0 -0.04em;
+  font-size: clamp(100px, 28cqi, 250px);
+  font-weight: 1000;
+  font-stretch: 151%;
+  line-height: 0.95;
+  letter-spacing: 0.012em;
+  color: #6bc3cc;
+  padding-top: 0.12em;
+}
+.chap h2 {
+  font-size: clamp(27px, 5.4cqi, 46px);
+  margin: 6px 0 14px;
+}
+.ouv p:last-child {
+  margin: 0;
+  max-width: 56ch;
+  font-size: clamp(18px, 2.4cqi, 21px);
+  line-height: 1.5;
+}
+.chap section {
+  padding: 0 clamp(20px, 6cqi, 64px);
+  max-width: calc(64ch + 128px);
+}
+.chap section.large {
+  max-width: none;
+}
+.chap section > p {
+  max-width: 64ch;
+  margin: 0 0 14px;
+}
+.ouv + section {
+  padding-top: 20px;
+}
+.chap h3 {
+  font-size: clamp(25px, 4cqi, 34px);
+  font-weight: 800;
+  font-stretch: 125%;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+  margin: 48px 0 12px;
+}
+.chap h4 {
+  margin: 30px 0 6px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.nm {
+  padding: 2px 0;
+  font-weight: 700;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  border-radius: 6px;
+}
+.nm.u {
+  text-decoration-style: dashed;
+}
+.nm:hover {
+  text-decoration-color: currentColor;
+}
+.nm.sel {
+  background: var(--sun);
+  color: #2b0d1a;
+  padding-inline: 4px;
+  margin-inline: -4px;
+}
+.chap .so {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--dim);
+  margin: -4px 0 20px;
+}
+.chap .so a {
+  color: inherit;
+  text-underline-offset: 3px;
+  padding-block: 5px;
+}
+.pi {
+  max-width: 64ch;
+  margin: 20px 0;
+  padding: 16px 20px;
+  border-radius: 24px;
+  background: var(--ter);
+  color: var(--onter);
+}
+.pi p {
+  margin: 0;
+}
+.pi .so {
+  color: inherit;
+  margin: 10px 0 0;
+}
+.pi em {
+  display: inline-block;
+  font-style: normal;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  padding: 3px 9px;
+  border-radius: 9px;
+  margin-bottom: 8px;
+  background: color-mix(in srgb, var(--onter) 16%, transparent);
+}
+
+/* Registre : dix lignes, et un seul nom pour toutes */
+.reg {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  margin: 24px 0;
+  max-width: 620px;
+}
+.reg table {
+  border-collapse: collapse;
+  background: var(--bg);
+  border-radius: 24px 0 0 24px;
+  overflow: hidden;
+}
+.reg td,
+.reg tbody th {
+  height: 50px;
+  padding: 4px 8px;
+  text-align: left;
+  line-height: 1.2;
+  border-top: 1px solid color-mix(in srgb, var(--dim) 22%, transparent);
+}
+.reg tr:first-child > * {
+  border-top: 0;
+}
+.reg tbody th {
+  font-weight: 700;
+}
+.reg small {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--dim);
+}
+.reg td {
+  font-size: 15.5px;
+  white-space: nowrap;
+}
+.reg td:first-child {
+  width: 1px;
+  padding-left: 18px;
+  font-variant-numeric: tabular-nums;
+  color: var(--dim);
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+}
+.don {
+  display: grid;
+  place-items: center;
+  width: clamp(74px, 17cqi, 104px);
+  border-radius: 0 24px 24px 0;
+  background: var(--lib);
+  color: light-dark(#fff, #2b0d00);
+  overflow: hidden;
+}
+.don span {
+  writing-mode: vertical-rl;
+  rotate: 180deg;
+  font-size: clamp(50px, 13cqi, 76px);
+  font-weight: 900;
+  font-stretch: 110%;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.reg figcaption {
+  grid-column: 1/-1;
+  margin-top: 12px;
+  line-height: 1.45;
+}
+.prix {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 420px;
+}
+.prix table {
+  border-radius: 24px;
+}
+.prix td,
+.prix tbody th {
+  height: 40px;
+}
+.prix td:first-child {
+  text-decoration: none;
+  text-align: right;
+  color: var(--ink);
+  padding-right: 16px;
+}
+.prix td:last-child {
+  text-align: right;
+  padding-right: 18px;
+}
+
+/* Vies en parallèle */
+.vies {
+  --g: 0px;
+  --d: 0px;
+  position: relative;
+  margin: 20px 0 16px;
+  padding: 0 14px 14px;
+  border-radius: 24px;
+  background: var(--bg);
+  line-height: 1.25;
+}
+.vies .rail {
+  position: relative;
+  margin: 0 var(--d) 0 var(--g);
+}
+.evs {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  margin: 0 -14px;
+  padding: 12px 14px 8px;
+  border-radius: 24px 24px 0 0;
+  background: var(--bg);
+}
+.evs .col {
+  display: none;
+}
+.evs .rail {
+  height: 38px;
+}
+.evs .rail span {
+  position: absolute;
+  bottom: 0;
+  font-size: 13px;
+  color: var(--dim);
+  white-space: nowrap;
+  padding: 0 5px;
+}
+.evs .rail b {
+  display: block;
+  font-size: 14px;
+  color: var(--ink);
+}
+.evs .gau {
+  translate: -100%;
+  text-align: right;
+}
+.evs .mil {
+  translate: -50%;
+  text-align: center;
+}
+.evs .fort {
+  color: var(--ink);
+  font-weight: 700;
+}
+.evs .fort b {
+  font-size: 16px;
+  font-weight: 800;
+}
+.lgn {
+  position: absolute;
+  inset: 50px 14px 14px;
+  pointer-events: none;
+}
+.lgn .rail {
+  height: 100%;
+}
+.lgn i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-left: 1.5px solid color-mix(in srgb, var(--dim) 45%, transparent);
+}
+.lgn .fort {
+  border-left: 2.5px solid var(--ink);
+  margin-left: -0.5px;
+}
+.chap .vies h4 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  padding-right: 8px;
+  margin: 18px 0 4px;
+  font-size: 16px;
+  background: var(--bg);
+}
+.vies h4::before {
+  content: '';
+  width: 14px;
+  height: 14px;
+  border-radius: 5px;
+  background: var(--t);
+}
+.vies .lib {
+  --t: var(--lib);
+}
+.vies .pro {
+  --t: var(--pro);
+}
+.vies .aut {
+  --t: var(--aut);
+}
+.vies ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.vies button {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 3px 10px;
+  width: 100%;
+  min-height: 42px;
+  padding: 5px 0;
+  font-size: 14px;
+  border-radius: 8px;
+}
+.vies button .rail {
+  grid-column: 1/-1;
+  height: 9px;
+}
+.vies .rail i {
+  position: absolute;
+  height: 100%;
+}
+.vies button i {
+  background: var(--t);
+  border-radius: 5px;
+}
+.vies .prob i,
+.vies h4.prob::before {
+  background: repeating-linear-gradient(
+    135deg,
+    var(--t) 0 3px,
+    color-mix(in srgb, var(--t) 25%, var(--bg)) 3px 6px
+  );
+}
+.vies i.fd {
+  border-radius: 0 5px 5px 0;
+  mask: linear-gradient(90deg, transparent, #000 22px);
+}
+.vies i.ff {
+  border-radius: 5px 0 0 5px;
+  mask: linear-gradient(270deg, transparent, #000 22px);
+}
+.vies i.fd.ff {
+  border-radius: 0;
+  mask: linear-gradient(90deg, transparent, #000 35% 65%, transparent);
+}
+/* Le fond derrière les textes coupe les traits des événements */
+.qui,
+.dat,
+.age {
+  position: relative;
+  background: var(--bg);
+}
+.qui {
+  justify-self: start;
+  max-width: 100%;
+  padding-right: 6px;
+}
+.vies .u .qui {
+  text-decoration: underline dashed;
+  text-underline-offset: 3px;
+}
+/* Sur téléphone, les dates restent lues à voix haute et dans la fiche */
+.dat {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  color: var(--dim);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.age {
+  text-align: right;
+  font-weight: 700;
+}
+.vies button:hover b {
+  text-decoration: underline;
+}
+.vies .sel .qui {
+  background: var(--sun);
+  color: #2b0d1a;
+  border-radius: 6px;
+  padding-inline: 6px;
+}
+.chap .cle {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--dim);
+}
+.cle i {
+  display: inline-block;
+  width: 44px;
+  height: 9px;
+  margin-right: 8px;
+  background: linear-gradient(90deg, transparent, var(--dim) 60%);
+  border-radius: 0 5px 5px 0;
+}
+.attente {
+  margin: 0;
+  padding: 32px clamp(20px, 6cqi, 64px);
+  font-size: 18px;
+}
+@container (min-width: 700px) {
+  .vies {
+    --g: 330px;
+    --d: 92px;
+    padding-inline: 20px;
+  }
+  .evs {
+    margin-inline: -20px;
+    padding-inline: 20px;
+  }
+  .evs .col {
+    display: block;
+    position: absolute;
+    right: 20px;
+    bottom: 8px;
+    font-size: 13px;
+    color: var(--dim);
+  }
+  .lgn {
+    inset-inline: 20px;
+  }
+  .vies button {
+    grid-template-columns: 200px 120px minmax(0, 1fr) 82px;
+    min-height: 32px;
+    padding: 0;
+    align-items: center;
+    font-size: 15px;
+  }
+  .dat {
+    position: relative;
+    width: auto;
+    height: auto;
+    clip-path: none;
+  }
+  .vies button .rail {
+    grid-column: 3;
+    grid-row: 1;
+    margin: 0;
+    height: 12px;
+  }
+  .vies button .age {
+    grid-column: 4;
+  }
+}
+@media (min-width: 1100px) and (min-height: 560px) {
+  #v-recit {
+    overflow: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+  }
+}
+@container (max-width: 330px) {
+  .reg td,
+  .reg tbody th {
+    padding-inline: 5px;
+  }
+  .reg td:first-child {
+    padding-left: 12px;
+  }
+}

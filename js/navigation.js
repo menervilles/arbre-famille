@@ -1,5 +1,5 @@
 // Passer d'une famille, d'une vue ou d'une personne à l'autre, et garder l'adresse de la page à jour.
-// Adresses : #line, #stephane, puis -arbre, -carte ou -liste. Sans suite, c'est l'éventail.
+// Adresses : #line, #stephane, puis -arbre, -carte, -recit ou -liste. Sans suite, c'est l'éventail.
 import {
   LARGEUR_COLONNES,
   basculer,
@@ -16,12 +16,13 @@ import { afficherLegende, basDeLaCase, dessinerEventail, oublierZoom, viser } fr
 import { afficherFiche, animerFiche } from './fiche.js';
 import { afficherListe, viderListe } from './liste.js';
 import { actualiserPanneau, hauteurApercu, ouvrirFeuille } from './panneau.js';
+import { afficherRecit, oublierRecit } from './recit-acces.js';
 import { arreterLecture } from './remonter-temps.js';
 
 /** @typedef {import('./donnees.js').Personne} Personne */
 
 /** @type {import('./etat.js').Vue[]} */
-const VUES = ['arbre', 'fan', 'carte', 'liste'];
+const VUES = ['arbre', 'fan', 'carte', 'recit', 'liste'];
 
 /** Village d'où vient une grande partie de chaque famille. @type {Record<string, { nom: string, complet: string }>} */
 const BERCEAUX = {
@@ -58,6 +59,7 @@ export function afficherFamille(famille) {
   etat.choisie = racine();
   replierAuDepart();
   viderListe();
+  oublierRecit();
 
   const page = document.documentElement;
   page.dataset.fam = famille;
@@ -92,6 +94,7 @@ function afficherVue() {
   cocher('[data-v]', (bouton) => bouton.dataset.v === etat.vue);
   if (etat.vue === 'arbre') dessinerArbre();
   if (etat.vue === 'carte') afficherCarte();
+  if (etat.vue === 'recit') afficherRecit();
   if (etat.vue === 'liste') afficherListe();
 }
 
@@ -164,6 +167,7 @@ function montrer(p, vite = false) {
       ? personnesAffichees().find((a) => a.fiche === p.fiche && !a.doublon)
       : p;
   const element = caseDe(affichee);
+  if (etat.vue === 'recit') return; // on garde la place dans la lecture
   if (!element) {
     if ($('vue').getBoundingClientRect().top < -40) {
       scrollTo({ top: 0, behavior: defilementDoux() });

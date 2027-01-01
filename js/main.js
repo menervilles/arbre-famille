@@ -17,6 +17,7 @@ import { initialiserEventail } from './eventail.js';
 import { afficherFiche } from './fiche.js';
 import { initialiserNavigation, reprendreApres } from './navigation.js';
 import { initialiserPanneau } from './panneau.js';
+import { afficherRecit } from './recit-acces.js';
 import { initialiserLecture } from './remonter-temps.js';
 import { initialiserTheme } from './theme.js';
 
@@ -42,6 +43,7 @@ async function ajouterFratries() {
   await chargerFratries();
   rafraichirFiche();
   if (etat.vue === 'arbre') dessinerArbre();
+  if (etat.vue === 'recit') afficherRecit();
 }
 
 /** Les histoires et les sources arrivent après l'arbre, qui est déjà lisible. */

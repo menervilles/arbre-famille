@@ -1,6 +1,6 @@
 // État de l'affichage, partagé par toutes les vues. Aucun autre module ne garde ces informations.
 
-/** @typedef {'arbre' | 'fan' | 'carte' | 'liste'} Vue */
+/** @typedef {'arbre' | 'fan' | 'carte' | 'recit' | 'liste'} Vue */
 
 /** @typedef {'' | 'peek' | 'plein'} Feuille */
 

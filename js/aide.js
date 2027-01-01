@@ -132,6 +132,12 @@ const AIDES = {
       ],
     };
   },
+  recit: () => ({
+    titre: 'Lire le récit',
+    intro:
+      '<b>L’histoire de la famille, en chapitres courts.</b> Touchez un prénom souligné pour voir sa fiche.',
+    points: [POINTILLES],
+  }),
   liste: () => ({
     titre: 'Lire la liste',
     intro:

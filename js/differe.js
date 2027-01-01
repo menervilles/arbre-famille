@@ -1,6 +1,7 @@
 // Modules inutiles au premier affichage : chargés au premier usage, ou dès que la page est au calme.
 import { prechargerCarte } from './carte-acces.js';
 import { $, differer } from './dom.js';
+import { prechargerRecit } from './recit-acces.js';
 
 const recherche = differer(async () => {
   const module = await import('./recherche.js');
@@ -36,5 +37,7 @@ export function initialiserFenetres() {
 /** Charge le reste du code quand le navigateur n'a rien de mieux à faire. Un échec ici est sans effet. */
 export function prechargerLeReste() {
   const auCalme = window.requestIdleCallback ?? ((suite) => setTimeout(suite, 200)); // absent de Safari
-  auCalme(() => Promise.allSettled([recherche.charger(), aide.charger(), prechargerCarte()]));
+  auCalme(() =>
+    Promise.allSettled([recherche.charger(), aide.charger(), prechargerCarte(), prechargerRecit()]),
+  );
 }
