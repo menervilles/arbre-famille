@@ -5324,8 +5324,7 @@
                                           "id": "saJ02",
                                           "nom": "Jean SAINT-AURET ou SENTOURENS",
                                           "sexe": "M",
-                                          "naissance": "1702",
-                                          "lieuNaissance": "Portets",
+                                          "naissance": "avant 1700",
                                           "deces": "11/06/1763",
                                           "lieuDeces": "Beautiran",
                                           "hypothese": "filiation probable, non prouvée",
@@ -5358,7 +5357,7 @@
                                             },
                                             {
                                               "titre": "Le bon Jean ?",
-                                              "texte": "Un Jean « St Orens » est baptisé à Portets le 9 février 1702. Mais Jean et Marguerite Videau ont déjà une fille en décembre 1715 : il aurait eu 13 ans. Le mari de Marguerite est donc sans doute un autre Jean de la même famille. Leur acte de mariage n’a pas été trouvé.",
+                                              "texte": "Un Jean « St Orens » est baptisé à Portets le 9 février 1702. Mais Jean et Marguerite Videau ont déjà une fille en décembre 1715 : il aurait eu 13 ans. Le mari de Marguerite est donc sans doute un autre Jean de la même famille. Pourtant, le Jean qui meurt à Beautiran en 1763 a environ 60 ans, ce qui le ferait naître vers 1703 : son âge est faux, ou c’est un autre Jean. L’acte de mariage de Jean et Marguerite n’a pas été trouvé.",
                                               "liens": [
                                                 {
                                                   "titre": "Baptême de 1702",
@@ -5367,9 +5366,28 @@
                                                 {
                                                   "titre": "Baptême de 1715",
                                                   "url": "https://www.geneanet.org/registres/view/2402785/126"
+                                                },
+                                                {
+                                                  "titre": "Étude sur Bernard Saint-Auret",
+                                                  "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
                                                 }
                                               ],
                                               "piste": true
+                                            },
+                                            {
+                                              "titre": "Un petit Antoine en 1721",
+                                              "texte": "Le 4 décembre 1721, Antoine, fils de Jean Sentorens, est baptisé à Beautiran. Son parrain est son grand-père, Jean Sentorens, tailleur d’habits à Portets. L’enfant est enterré le 31 décembre. L’acte dit son père vigneron et nomme sa mère Marguerite Baillargeau, pas Videau. Erreur du vicaire, ou autre couple ? On ne sait pas.",
+                                              "piste": true,
+                                              "liens": [
+                                                {
+                                                  "titre": "Baptême de 1721",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/83"
+                                                },
+                                                {
+                                                  "titre": "Sépulture de 1721",
+                                                  "url": "https://www.geneanet.org/registres/view/2287925/85"
+                                                }
+                                              ]
                                             }
                                           ],
                                           "sources": [
@@ -5387,6 +5405,16 @@
                                               "type": "acte",
                                               "titre": "Baptême de Jean « St Orens », 9 février 1702, Portets (1 Mi EC 72-R1, vue 128)",
                                               "url": "https://www.geneanet.org/registres/view/2402784/128"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême d’Antoine Sentorens, 4 décembre 1721, Beautiran (1 Mi EC 211-R3, vue 83)",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/83"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture d’Antoine Sentorens, 31 décembre 1721, Beautiran (1 Mi EC 211-R3, vue 85)",
+                                              "url": "https://www.geneanet.org/registres/view/2287925/85"
                                             },
                                             {
                                               "type": "arbre",
@@ -5423,7 +5451,7 @@
                                             {
                                               "nom": "Jean SAINT-AURET",
                                               "sexe": "M",
-                                              "hypothese": "filiation probable, non prouvée",
+                                              "hypothese": "filiation incertaine : le Jean baptisé en 1702 est trop jeune pour être le père de Bernard",
                                               "sources": [
                                                 {
                                                   "type": "acte",
@@ -5446,7 +5474,7 @@
                                             {
                                               "nom": "Jeanne MORA",
                                               "sexe": "F",
-                                              "hypothese": "filiation probable, non prouvée",
+                                              "hypothese": "filiation incertaine : le Jean baptisé en 1702 est trop jeune pour être le père de Bernard",
                                               "sources": [
                                                 {
                                                   "type": "acte",
