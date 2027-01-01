@@ -66,7 +66,7 @@
                   "lieuNaissance": "Toulouse",
                   "deces": "01/11/1966",
                   "lieuDeces": "Agen",
-                  "note": "Négociant. La date de décès vient d’un arbre Geneanet.",
+                  "note": "La date de décès vient d’un arbre Geneanet.",
                   "sources": [
                     {
                       "type": "acte",
@@ -189,7 +189,7 @@
                           "sexe": "M",
                           "naissance": "29/01/1840",
                           "lieuNaissance": "Verdun-sur-Garonne",
-                          "note": "Cultivateur à son mariage, employé au chemin de fer en 1868. Marié à Bessens le 1er mai 1864.",
+                          "note": "Cultivateur à son mariage, employé au chemin de fer en 1868.",
                           "sources": [
                             {
                               "type": "acte",
@@ -247,7 +247,7 @@
                               "sexe": "M",
                               "naissance": "12/03/1805",
                               "lieuNaissance": "Verdun-sur-Garonne",
-                              "note": "Cultivateur. Marié à Verdun-sur-Garonne le 20 novembre 1835. Encore en vie en mai 1864.",
+                              "note": "Encore en vie en mai 1864.",
                               "sources": [
                                 {
                                   "type": "acte",
@@ -353,7 +353,7 @@
                                   ],
                                   "naissance": "04/11/1779",
                                   "lieuNaissance": "Verdun-sur-Garonne",
-                                  "note": "Tailleur, puis chasseur au 7e régiment d’infanterie légère. Marié à Verdun-sur-Garonne le 16 juillet 1802.",
+                                  "note": "Tailleur, puis chasseur au 7e régiment d’infanterie légère.",
                                   "parents": [
                                     {
                                       "nom": "Mathieu CASTERA",
@@ -378,6 +378,14 @@
                                           "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_019_01_6e190"
                                         }
                                       ]
+                                    }
+                                  ],
+                                  "metier": "tailleur, puis soldat",
+                                  "mariages": [
+                                    {
+                                      "date": "16/07/1802",
+                                      "lieu": "Verdun-sur-Garonne",
+                                      "avec": "Jeanne LATEULE"
                                     }
                                   ]
                                 },
@@ -453,7 +461,8 @@
                                             }
                                           ]
                                         }
-                                      ]
+                                      ],
+                                      "metier": "laboureur"
                                     },
                                     {
                                       "nom": "Antoinette BOUÉ",
@@ -465,6 +474,13 @@
                                           "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_019_01_6e190"
                                         }
                                       ]
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "16/07/1802",
+                                      "lieu": "Verdun-sur-Garonne",
+                                      "avec": "Antoine CASTERA"
                                     }
                                   ]
                                 }
@@ -483,6 +499,14 @@
                                       "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
                                     }
                                   ]
+                                }
+                              ],
+                              "metier": "cultivateur",
+                              "mariages": [
+                                {
+                                  "date": "20/11/1835",
+                                  "lieu": "Verdun-sur-Garonne",
+                                  "avec": "Jeanne Anne SALAMON"
                                 }
                               ]
                             },
@@ -530,7 +554,8 @@
                                       "titre": "Acte de mariage n° 39 de François Castera et Jeanne Anne Salamon, 20/11/1835, Verdun-sur-Garonne, vues 44-45 (AD82)",
                                       "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/190/190_035_04_6e190"
                                     }
-                                  ]
+                                  ],
+                                  "metier": "tailleur d’habits"
                                 },
                                 {
                                   "nom": "Marie LAGRANGE",
@@ -550,7 +575,23 @@
                                   "note": "Encore en vie en novembre 1835."
                                 }
                               ],
-                              "note": "Ménagère. Encore en vie en mai 1864."
+                              "note": "Encore en vie en mai 1864.",
+                              "metier": "ménagère",
+                              "mariages": [
+                                {
+                                  "date": "20/11/1835",
+                                  "lieu": "Verdun-sur-Garonne",
+                                  "avec": "François CASTERA"
+                                }
+                              ]
+                            }
+                          ],
+                          "metier": "cultivateur, puis employé au chemin de fer",
+                          "mariages": [
+                            {
+                              "date": "01/05/1864",
+                              "lieu": "Bessens",
+                              "avec": "Magdelaine LABELLE"
                             }
                           ]
                         },
@@ -559,7 +600,7 @@
                           "sexe": "F",
                           "naissance": "31/07/1843",
                           "lieuNaissance": "Bessens",
-                          "note": "Appelée Madeleine dans l’acte de naissance de son fils. Mariée à Bessens le 1er mai 1864.",
+                          "note": "Appelée Madeleine dans l’acte de naissance de son fils.",
                           "sources": [
                             {
                               "type": "acte",
@@ -660,7 +701,7 @@
                                     {
                                       "nom": "Jean LABELLE",
                                       "sexe": "M",
-                                      "note": "Brassier (ouvrier agricole) en 1777, voiturier à partir de 1779. Marié à Bessens le 11 février 1777. Mort avant février 1850.",
+                                      "note": "Brassier (ouvrier agricole) en 1777, voiturier à partir de 1779. Mort avant février 1850.",
                                       "sources": [
                                         {
                                           "type": "acte",
@@ -715,7 +756,8 @@
                                               "titre": "Baptême de Marguerite Labelle, 05/04/1779, et sépulture, 22/05/1779, Bessens, vues 7-8 (AD82)",
                                               "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_17_6e017"
                                             }
-                                          ]
+                                          ],
+                                          "metier": "brassier (ouvrier agricole)"
                                         },
                                         {
                                           "nom": "Anne PIMBERT",
@@ -734,12 +776,20 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "metier": "brassier (ouvrier agricole), puis voiturier",
+                                      "mariages": [
+                                        {
+                                          "date": "11/02/1777",
+                                          "lieu": "Bessens",
+                                          "avec": "Marie CAZALS"
+                                        }
                                       ]
                                     },
                                     {
                                       "nom": "Marie CAZALS",
                                       "sexe": "F",
-                                      "note": "Fille d’un tailleur d’habits. Son nom est aussi écrit Casals. Mariée à Bessens le 11 février 1777. Morte avant février 1850.",
+                                      "note": "Fille d’un tailleur d’habits. Son nom est aussi écrit Casals. Morte avant février 1850.",
                                       "sources": [
                                         {
                                           "type": "acte",
@@ -794,7 +844,8 @@
                                               "titre": "Baptême de Jean Labelle, 30/01/1781, Bessens, vue 3 (AD82)",
                                               "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_18_6e017"
                                             }
-                                          ]
+                                          ],
+                                          "metier": "tailleur d’habits"
                                         },
                                         {
                                           "nom": "Marguerite MAYNADIER",
@@ -808,9 +859,17 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "11/02/1777",
+                                          "lieu": "Bessens",
+                                          "avec": "Jean LABELLE"
+                                        }
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "metier": "voiturier, puis manouvrier et jardinier"
                                 },
                                 {
                                   "nom": "Honorée TOULOUSE",
@@ -858,7 +917,8 @@
                                           "titre": "Acte de décès n° 5 de Norée (Honorée) Toulouse, 03/05/1862, Bessens, vues 43-44 (AD82)",
                                           "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_011_02_6e017"
                                         }
-                                      ]
+                                      ],
+                                      "metier": "laboureur"
                                     },
                                     {
                                       "nom": "Jeanne Marie MAUBISSON",
@@ -880,7 +940,15 @@
                                   ]
                                 }
                               ],
-                              "note": "Tisserand. Marié à Bessens le 24 juin 1839. Encore en vie en mai 1864."
+                              "note": "Encore en vie en mai 1864.",
+                              "metier": "tisserand",
+                              "mariages": [
+                                {
+                                  "date": "24/06/1839",
+                                  "lieu": "Bessens",
+                                  "avec": "Marie BEDEL"
+                                }
+                              ]
                             },
                             {
                               "nom": "Marie BEDEL",
@@ -930,7 +998,8 @@
                                       "url": "https://gw.geneanet.org/boaver?lang=fr&n=bedel&oc=13&p=jean"
                                     }
                                   ],
-                                  "suite": true
+                                  "suite": true,
+                                  "metier": "maître-valet, puis laboureur et manouvrier"
                                 },
                                 {
                                   "nom": "Magdeleine GENDRE",
@@ -972,7 +1041,8 @@
                                           "titre": "Acte de décès n° 6 de Magdelaine Gendre, 15/03/1820, Bessens, vue 15 (AD82)",
                                           "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_007_04_6e017"
                                         }
-                                      ]
+                                      ],
+                                      "metier": "laboureur"
                                     },
                                     {
                                       "nom": "Guillaumette DEMONS",
@@ -993,7 +1063,14 @@
                                   ]
                                 }
                               ],
-                              "note": "Mariée à Bessens le 24 juin 1839. Son acte de décès la dit née à Campsas, mais son acte de naissance est à Montbartier."
+                              "note": "Son acte de décès la dit née à Campsas, mais son acte de naissance est à Montbartier.",
+                              "mariages": [
+                                {
+                                  "date": "24/06/1839",
+                                  "lieu": "Bessens",
+                                  "avec": "Jean LABELLE"
+                                }
+                              ]
                             }
                           ],
                           "histoire": [
@@ -1015,6 +1092,13 @@
                                 }
                               ]
                             }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "01/05/1864",
+                              "lieu": "Bessens",
+                              "avec": "Pierre CASTERA"
+                            }
                           ]
                         }
                       ]
@@ -1023,7 +1107,7 @@
                       "nom": "Marie Gabrielle GRATELOUP",
                       "sexe": "F",
                       "naissance": "08/01/1875",
-                      "note": "Tailleuse, puis négociante. Veuve en 1931, elle vit toujours rue Nationale à Lectoure.",
+                      "note": "Veuve en 1931, elle vit toujours rue Nationale à Lectoure.",
                       "sources": [
                         {
                           "type": "acte",
@@ -1083,7 +1167,8 @@
                                   "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
                                   "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
                                 }
-                              ]
+                              ],
+                              "metier": "cultivateur"
                             },
                             {
                               "nom": "Marie DUBEZY",
@@ -1097,6 +1182,14 @@
                                   "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
                                 }
                               ]
+                            }
+                          ],
+                          "metier": "maçon",
+                          "mariages": [
+                            {
+                              "date": "23/10/1873",
+                              "lieu": "Pergain-Taillac",
+                              "avec": "Marie CADEILLAN"
                             }
                           ]
                         },
@@ -1135,14 +1228,14 @@
                               "sexe": "M",
                               "deces": "03/06/1868",
                               "lieuDeces": "Bordeaux",
-                              "note": "Boulanger.",
                               "sources": [
                                 {
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
                                   "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
                                 }
-                              ]
+                              ],
+                              "metier": "boulanger"
                             },
                             {
                               "nom": "Marie CASTERA",
@@ -1175,6 +1268,13 @@
                                 }
                               ]
                             }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "23/10/1873",
+                              "lieu": "Pergain-Taillac",
+                              "avec": "Philippe Thomas GRATELOUP"
+                            }
                           ]
                         }
                       ],
@@ -1197,7 +1297,16 @@
                             }
                           ]
                         }
-                      ]
+                      ],
+                      "metier": "tailleuse, puis négociante"
+                    }
+                  ],
+                  "metier": "négociant",
+                  "mariages": [
+                    {
+                      "date": "25/09/1922",
+                      "lieu": "Castres",
+                      "avec": "Lucie Gabrielle MARC"
                     }
                   ]
                 },
@@ -1317,7 +1426,8 @@
                                   "titre": "Acte de mariage n° 1 de Jean David Marc et Marie Combes, 10/02/1855, Roquecourbe (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1392436/21"
                                 }
-                              ]
+                              ],
+                              "metier": "cordonnier"
                             },
                             {
                               "nom": "Antoinette Marie CAVAILLES",
@@ -1331,6 +1441,14 @@
                                   "url": "https://www.geneanet.org/registres/view/1392436/21"
                                 }
                               ]
+                            }
+                          ],
+                          "metier": "cordonnier",
+                          "mariages": [
+                            {
+                              "date": "10/02/1855",
+                              "lieu": "Roquecourbe",
+                              "avec": "Marie COMBES"
                             }
                           ]
                         },
@@ -1363,7 +1481,8 @@
                                   "titre": "Acte de mariage n° 1 de Jean David Marc et Marie Combes, 10/02/1855, Roquecourbe (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1392436/21"
                                 }
-                              ]
+                              ],
+                              "metier": "tisserand"
                             },
                             {
                               "nom": "Elisabeth VAREILLES",
@@ -1377,6 +1496,13 @@
                                   "url": "https://www.geneanet.org/registres/view/1392436/21"
                                 }
                               ]
+                            }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "10/02/1855",
+                              "lieu": "Roquecourbe",
+                              "avec": "Jean David MARC"
                             }
                           ]
                         }
@@ -1395,6 +1521,14 @@
                               "url": "https://mjp.univ-perp.fr/france/1882enseignement.htm"
                             }
                           ]
+                        }
+                      ],
+                      "metier": "instituteur, puis comptable",
+                      "mariages": [
+                        {
+                          "date": "17/08/1882",
+                          "lieu": "Castres",
+                          "avec": "Marie Valérie ALBY"
                         }
                       ]
                     },
@@ -1462,7 +1596,8 @@
                                   "titre": "Acte de mariage n° 48 de Jean Louis Alby et Suzanne Brenac, 07/03/1850, Castres (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1354044/40"
                                 }
-                              ]
+                              ],
+                              "metier": "tisserand"
                             },
                             {
                               "nom": "Jeanne ALBY",
@@ -1474,6 +1609,14 @@
                                   "url": "https://www.geneanet.org/registres/view/1354044/40"
                                 }
                               ]
+                            }
+                          ],
+                          "metier": "domestique, puis loueur de voitures à cheval",
+                          "mariages": [
+                            {
+                              "date": "07/03/1850",
+                              "lieu": "Castres",
+                              "avec": "Suzanne Perpétue BRENAC"
                             }
                           ]
                         },
@@ -1523,7 +1666,8 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "metier": "accordeur de pianos"
                             },
                             {
                               "nom": "Marie Marthe HUC",
@@ -1537,9 +1681,31 @@
                                 }
                               ]
                             }
+                          ],
+                          "metier": "blanchisseuse de dentelles",
+                          "mariages": [
+                            {
+                              "date": "07/03/1850",
+                              "lieu": "Castres",
+                              "avec": "Jean Louis ALBY"
+                            }
                           ]
                         }
+                      ],
+                      "mariages": [
+                        {
+                          "date": "17/08/1882",
+                          "lieu": "Castres",
+                          "avec": "Daniel Emile MARC"
+                        }
                       ]
+                    }
+                  ],
+                  "mariages": [
+                    {
+                      "date": "25/09/1922",
+                      "lieu": "Castres",
+                      "avec": "Jean Pierre CASTERA"
                     }
                   ]
                 }
@@ -1597,7 +1763,8 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "metier": "sergent mécanicien dans l’armée de l’air"
             },
             {
               "nom": "Christiane Marthe RIMONT",
@@ -1779,7 +1946,8 @@
                             }
                           ]
                         }
-                      ]
+                      ],
+                      "metier": "maçon"
                     },
                     {
                       "nom": "Pilar Juana Margarita CASTANETA",
@@ -1792,7 +1960,15 @@
                           "titre": "Acte de naissance n° 1047 d’Henri Rimont, 23/09/1903, Bordeaux, avec mentions de mariage et de décès",
                           "url": "https://www.geneanet.org/registres/view/1442852/180"
                         }
-                      ]
+                      ],
+                      "metier": "tailleuse"
+                    }
+                  ],
+                  "mariages": [
+                    {
+                      "date": "12/11/1931",
+                      "lieu": "Bordeaux",
+                      "avec": "Renée Henriette Jeanne BOCHERON"
                     }
                   ]
                 },
@@ -1866,7 +2042,7 @@
                       "lieuNaissance": "Bordeaux",
                       "deces": "26/05/1950",
                       "lieuDeces": "Bordeaux",
-                      "note": "Mécanicien et serrurier. Soldat au 20e régiment d’infanterie en 1917.",
+                      "note": "Soldat au 20e régiment d’infanterie en 1917.",
                       "sources": [
                         {
                           "type": "acte",
@@ -1897,7 +2073,6 @@
                           "lieuNaissance": "Brest",
                           "deces": "17/01/1897",
                           "lieuDeces": "Bordeaux",
-                          "note": "Cordonnier.",
                           "sources": [
                             {
                               "type": "acte",
@@ -1961,7 +2136,8 @@
                                   "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=francois+auguste"
                                 }
                               ],
-                              "suite": true
+                              "suite": true,
+                              "metier": "maître cordonnier"
                             },
                             {
                               "nom": "Léocadie Laurence HEBERT",
@@ -1980,7 +2156,8 @@
                               ],
                               "suite": true
                             }
-                          ]
+                          ],
+                          "metier": "cordonnier"
                         },
                         {
                           "nom": "Jeanne Marguerite ESTEYRIES",
@@ -2020,7 +2197,6 @@
                               "lieuNaissance": "Laroquebrou",
                               "deces": "09/08/1884",
                               "lieuDeces": "Bordeaux",
-                              "note": "Cordonnier.",
                               "sources": [
                                 {
                                   "type": "acte",
@@ -2038,14 +2214,14 @@
                                   "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=esteyries&p=pierre"
                                 }
                               ],
-                              "suite": true
+                              "suite": true,
+                              "metier": "cordonnier"
                             },
                             {
                               "nom": "Jeanne THIBAUD",
                               "sexe": "F",
                               "naissance": "15/10/1838",
                               "lieuNaissance": "Libourne",
-                              "note": "Blanchisseuse, puis couturière.",
                               "sources": [
                                 {
                                   "type": "acte",
@@ -2058,9 +2234,18 @@
                                   "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=thibaud&p=jeanne"
                                 }
                               ],
-                              "suite": true
+                              "suite": true,
+                              "metier": "blanchisseuse, puis couturière"
                             }
                           ]
+                        }
+                      ],
+                      "metier": "mécanicien et serrurier",
+                      "mariages": [
+                        {
+                          "date": "12/05/1917",
+                          "lieu": "Bordeaux",
+                          "avec": "Louise Elisabeth LESOUPLE"
                         }
                       ]
                     },
@@ -2071,7 +2256,6 @@
                       "lieuNaissance": "Bordeaux",
                       "deces": "22/04/1947",
                       "lieuDeces": "Bordeaux",
-                      "note": "Couturière.",
                       "sources": [
                         {
                           "type": "acte",
@@ -2165,7 +2349,6 @@
                               "lieuNaissance": "Laroquebrou",
                               "deces": "09/11/1904",
                               "lieuDeces": "Bordeaux",
-                              "note": "Lingère.",
                               "sources": [
                                 {
                                   "type": "acte",
@@ -2203,7 +2386,8 @@
                                   ]
                                 }
                               ],
-                              "suite": true
+                              "suite": true,
+                              "metier": "lingère"
                             }
                           ]
                         },
@@ -2250,7 +2434,6 @@
                               "lieuNaissance": "Gagnac-sur-Cère",
                               "deces": "02/11/1890",
                               "lieuDeces": "Bordeaux",
-                              "note": "Tailleur de pierres et maçon.",
                               "sources": [
                                 {
                                   "type": "acte",
@@ -2268,7 +2451,8 @@
                                   "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=audubert&p=francois"
                                 }
                               ],
-                              "suite": true
+                              "suite": true,
+                              "metier": "tailleur de pierres et maçon"
                             },
                             {
                               "nom": "Jeanne Irma TREMOULET",
@@ -2301,9 +2485,25 @@
                               ],
                               "suite": true
                             }
-                          ]
+                          ],
+                          "metier": "couturière"
+                        }
+                      ],
+                      "metier": "couturière",
+                      "mariages": [
+                        {
+                          "date": "12/05/1917",
+                          "lieu": "Bordeaux",
+                          "avec": "Julien André BOCHERON"
                         }
                       ]
+                    }
+                  ],
+                  "mariages": [
+                    {
+                      "date": "12/11/1931",
+                      "lieu": "Bordeaux",
+                      "avec": "Henri Antoine RIMONT"
                     }
                   ]
                 }
@@ -2482,7 +2682,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "metier": "cultivatrice"
                         }
                       ],
                       "histoire": [
@@ -2510,7 +2711,8 @@
                             }
                           ]
                         }
-                      ]
+                      ],
+                      "metier": "employé à gages"
                     },
                     {
                       "nom": "Rose DEVANT",
@@ -2528,7 +2730,7 @@
                         {
                           "nom": "René DEVANT",
                           "sexe": "M",
-                          "note": "journalier, à Champigny en 1890",
+                          "note": "vivait à Champigny en 1890",
                           "sources": [
                             {
                               "type": "acte",
@@ -2547,7 +2749,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "metier": "journalier"
                         },
                         {
                           "nom": "Françoise BOIRY",
@@ -2600,7 +2803,8 @@
                             }
                           ]
                         }
-                      ]
+                      ],
+                      "metier": "employée à gages"
                     }
                   ],
                   "histoire": [
@@ -2656,6 +2860,12 @@
                         }
                       ]
                     }
+                  ],
+                  "mariages": [
+                    {
+                      "date": "17/04/1926",
+                      "avec": "Désirée MARTIN"
+                    }
                   ]
                 },
                 {
@@ -2665,7 +2875,6 @@
                   "deces": "1999",
                   "hypothese": "mère de Romé : très probable, à confirmer",
                   "lieuNaissance": "Vallères",
-                  "note": "mariée à Adrien le 17/04/1926",
                   "sources": [
                     {
                       "type": "acte",
@@ -2705,7 +2914,8 @@
                             }
                           ]
                         }
-                      ]
+                      ],
+                      "metier": "cultivateur"
                     },
                     {
                       "nom": "Henriette BOUGARS",
@@ -2729,7 +2939,8 @@
                             }
                           ]
                         }
-                      ]
+                      ],
+                      "metier": "cultivatrice"
                     }
                   ],
                   "histoire": [
@@ -2742,6 +2953,12 @@
                           "url": "https://archives.touraine.fr/ark:/37621/r51s38wdnzlx/16915c6e-73b4-4eed-94c9-d8e609c7c79d"
                         }
                       ]
+                    }
+                  ],
+                  "mariages": [
+                    {
+                      "date": "17/04/1926",
+                      "avec": "Adrien Auguste SOURDAIS"
                     }
                   ]
                 }
@@ -2854,7 +3071,6 @@
                           "sexe": "M",
                           "naissance": "20/03/1829",
                           "lieuNaissance": "Savigny",
-                          "note": "cultivateur, marié le 3 octobre 1853",
                           "sources": [
                             {
                               "type": "acte",
@@ -2947,6 +3163,14 @@
                                 }
                               ]
                             }
+                          ],
+                          "metier": "cultivateur",
+                          "mariages": [
+                            {
+                              "date": "03/10/1853",
+                              "lieu": "Savigny-en-Véron",
+                              "avec": "Marie BABOUARD"
+                            }
                           ]
                         },
                         {
@@ -2954,7 +3178,6 @@
                           "sexe": "F",
                           "naissance": "03/12/1827",
                           "lieuNaissance": "Savigny",
-                          "note": "cultivatrice",
                           "sources": [
                             {
                               "type": "acte",
@@ -2990,7 +3213,8 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "metier": "cultivateur"
                             },
                             {
                               "nom": "Jeanne GALLÉ",
@@ -3033,6 +3257,14 @@
                                 }
                               ]
                             }
+                          ],
+                          "metier": "cultivatrice",
+                          "mariages": [
+                            {
+                              "date": "03/10/1853",
+                              "lieu": "Savigny-en-Véron",
+                              "avec": "François PAGE"
+                            }
                           ]
                         }
                       ],
@@ -3046,6 +3278,13 @@
                               "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
                             }
                           ]
+                        }
+                      ],
+                      "mariages": [
+                        {
+                          "date": "24/10/1893",
+                          "lieu": "Savigny-en-Véron",
+                          "avec": "Marie Louise MEXMAIN"
                         }
                       ]
                     },
@@ -3077,7 +3316,6 @@
                           "sexe": "M",
                           "naissance": "07/11/1844",
                           "lieuNaissance": "Savigny",
-                          "note": "cultivateur, marié le 31 juillet 1870",
                           "sources": [
                             {
                               "type": "acte",
@@ -3117,7 +3355,8 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "metier": "cultivateur"
                             },
                             {
                               "nom": "Marie PLOUZEAU",
@@ -3146,7 +3385,8 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "metier": "cultivatrice"
                             }
                           ],
                           "histoire": [
@@ -3159,6 +3399,14 @@
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
                                 }
                               ]
+                            }
+                          ],
+                          "metier": "cultivateur",
+                          "mariages": [
+                            {
+                              "date": "31/07/1870",
+                              "lieu": "Savigny-en-Véron",
+                              "avec": "Marie Louise DUPUY"
                             }
                           ]
                         },
@@ -3204,7 +3452,8 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "metier": "cultivateur"
                             },
                             {
                               "nom": "Marie FOUQUET",
@@ -3232,7 +3481,8 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "metier": "cultivatrice"
                             }
                           ],
                           "histoire": [
@@ -3256,6 +3506,13 @@
                                 }
                               ]
                             }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "31/07/1870",
+                              "lieu": "Savigny-en-Véron",
+                              "avec": "Jean MEXMAIN"
+                            }
                           ]
                         }
                       ],
@@ -3269,6 +3526,13 @@
                               "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
                             }
                           ]
+                        }
+                      ],
+                      "mariages": [
+                        {
+                          "date": "24/10/1893",
+                          "lieu": "Savigny-en-Véron",
+                          "avec": "François Louis PAGE"
                         }
                       ]
                     }
@@ -3329,6 +3593,13 @@
                           "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
                         }
                       ]
+                    }
+                  ],
+                  "mariages": [
+                    {
+                      "date": "20/06/1916",
+                      "lieu": "Savigny-en-Véron",
+                      "avec": "Emilienne Marie Louise PLOUZEAU"
                     }
                   ]
                 },
@@ -3425,7 +3696,8 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "metier": "cultivateur"
                             },
                             {
                               "nom": "Jeanne ROUZIER",
@@ -3450,7 +3722,8 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "metier": "cultivatrice"
                             }
                           ],
                           "lieuNaissance": "Beaumont",
@@ -3469,6 +3742,13 @@
                                   "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/3a288b46-b568-43f9-9483-b327a90765c3"
                                 }
                               ]
+                            }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "19/08/1867",
+                              "lieu": "Savigny-en-Véron",
+                              "avec": "Marie LÉON"
                             }
                           ]
                         },
@@ -3522,7 +3802,8 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "metier": "marchand de vaches"
                             },
                             {
                               "nom": "Marie ROUZIER",
@@ -3547,7 +3828,8 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "metier": "cultivatrice"
                             }
                           ],
                           "lieuNaissance": "Huismes",
@@ -3566,6 +3848,13 @@
                                 }
                               ]
                             }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "19/08/1867",
+                              "lieu": "Savigny-en-Véron",
+                              "avec": "Louis PLOUZEAU"
+                            }
                           ]
                         }
                       ],
@@ -3583,6 +3872,13 @@
                               "url": "https://archives.touraine.fr/ark:/37621/k4fbph7g8rz1/f5acb642-f394-4070-b138-7afa6aecc7c1"
                             }
                           ]
+                        }
+                      ],
+                      "mariages": [
+                        {
+                          "date": "02/04/1894",
+                          "lieu": "Savigny-en-Véron",
+                          "avec": "Emilie TAVEAU"
                         }
                       ]
                     },
@@ -3686,7 +3982,8 @@
                                         }
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "metier": "cultivateur"
                                 },
                                 {
                                   "nom": "Marie MORAIS",
@@ -3714,7 +4011,8 @@
                                         }
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "metier": "cultivatrice"
                                 }
                               ],
                               "histoire": [
@@ -3731,6 +4029,13 @@
                                       "url": "https://fr.geneawiki.com/wiki/37242_-_Savigny-en-Véron"
                                     }
                                   ]
+                                }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "14/11/1854",
+                                  "lieu": "Savigny-en-Véron",
+                                  "avec": "Anne Emilie MUREAU"
                                 }
                               ]
                             },
@@ -3790,7 +4095,8 @@
                                         }
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "metier": "cultivateur"
                                 },
                                 {
                                   "nom": "Anne Emilie BLANDIN",
@@ -3818,7 +4124,8 @@
                                         }
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "metier": "cultivatrice"
                                 }
                               ],
                               "histoire": [
@@ -3831,6 +4138,13 @@
                                       "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
                                     }
                                   ]
+                                }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "14/11/1854",
+                                  "lieu": "Savigny-en-Véron",
+                                  "avec": "Louis TAVEAU"
                                 }
                               ]
                             }
@@ -3845,6 +4159,13 @@
                                   "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
                                 }
                               ]
+                            }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "06/11/1876",
+                              "lieu": "Savigny-en-Véron",
+                              "avec": "Emilie BOUCHER"
                             }
                           ]
                         },
@@ -3985,6 +4306,13 @@
                                     }
                                   ]
                                 }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "1854",
+                                  "lieu": "Savigny-en-Véron",
+                                  "avec": "Jeanne MOREAU"
+                                }
                               ]
                             },
                             {
@@ -4044,7 +4372,8 @@
                                         }
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "metier": "maçon"
                                 },
                                 {
                                   "nom": "Jeanne DUPUY",
@@ -4097,6 +4426,13 @@
                                     }
                                   ]
                                 }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "1854",
+                                  "lieu": "Savigny-en-Véron",
+                                  "avec": "Jean BOUCHER"
+                                }
                               ]
                             }
                           ],
@@ -4131,6 +4467,13 @@
                                 }
                               ]
                             }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "06/11/1876",
+                              "lieu": "Savigny-en-Véron",
+                              "avec": "Louis TAVEAU"
+                            }
                           ]
                         }
                       ],
@@ -4144,6 +4487,13 @@
                               "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/3a288b46-b568-43f9-9483-b327a90765c3"
                             }
                           ]
+                        }
+                      ],
+                      "mariages": [
+                        {
+                          "date": "02/04/1894",
+                          "lieu": "Savigny-en-Véron",
+                          "avec": "Louis PLOUZEAU"
                         }
                       ]
                     }
@@ -4162,6 +4512,13 @@
                           "url": "https://archives.touraine.fr/ark:/37621/k4fbph7g8rz1/f5acb642-f394-4070-b138-7afa6aecc7c1"
                         }
                       ]
+                    }
+                  ],
+                  "mariages": [
+                    {
+                      "date": "20/06/1916",
+                      "lieu": "Savigny-en-Véron",
+                      "avec": "Louis Emile Marcel PAGE"
                     }
                   ]
                 }
@@ -4279,7 +4636,6 @@
                       "sexe": "M",
                       "naissance": "12/04/1858",
                       "lieuNaissance": "Les Abymes",
-                      "note": "cultivateur",
                       "hypothese": "lignée probable, à confirmer par l’acte de naissance d’Annoncia",
                       "histoire": [
                         {
@@ -4345,7 +4701,6 @@
                           "naissance": "vers 1827",
                           "deces": "31/08/1892",
                           "lieuDeces": "Les Abymes",
-                          "note": "cultivateur",
                           "hypothese": "lignée probable, à confirmer par l’acte de naissance d’Annoncia",
                           "histoire": [
                             {
@@ -4413,7 +4768,6 @@
                               "lieuNaissance": "Morne-à-l’Eau",
                               "deces": "17/11/1853",
                               "lieuDeces": "Les Abymes",
-                              "note": "cultivatrice",
                               "hypothese": "lignée probable, à confirmer par l’acte de naissance d’Annoncia",
                               "histoire": [
                                 {
@@ -4525,16 +4879,17 @@
                                   "titre": "Acte de décès n° 170 de Reine, 18 novembre 1853, Les Abymes (Archives de la Guadeloupe)",
                                   "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_058/FRAD971_1E1_058_101_061_C.jpg"
                                 }
-                              ]
+                              ],
+                              "metier": "cultivatrice"
                             }
-                          ]
+                          ],
+                          "metier": "cultivateur"
                         },
                         {
                           "nom": "Christonne Bellon BRIGIT",
                           "sexe": "F",
                           "naissance": "vers 1835",
                           "deces": "vers 1861",
-                          "note": "cultivatrice",
                           "hypothese": "lignée probable, à confirmer par l’acte de naissance d’Annoncia",
                           "histoire": [
                             {
@@ -4559,7 +4914,15 @@
                               "titre": "Fiche Geneanet de François, arbre de histoires1680 (décès de Christonne)",
                               "url": "https://gw.geneanet.org/histoires1680?lang=fr&n=menerville&p=francois"
                             }
-                          ]
+                          ],
+                          "metier": "cultivatrice"
+                        }
+                      ],
+                      "metier": "cultivateur",
+                      "mariages": [
+                        {
+                          "date": "09/08/1881",
+                          "avec": "Françoise IGNAN"
                         }
                       ]
                     },
@@ -4567,7 +4930,6 @@
                       "nom": "Françoise IGNAN",
                       "sexe": "F",
                       "naissance": "vers 1853",
-                      "note": "cultivatrice, mariée le 9 août 1881",
                       "hypothese": "lignée probable, à confirmer par l’acte de naissance d’Annoncia",
                       "histoire": [
                         {
@@ -4605,6 +4967,13 @@
                           "type": "arbre",
                           "titre": "Fiche Geneanet de Charles, arbre de histoires1680",
                           "url": "https://gw.geneanet.org/histoires1680?lang=fr&n=menerville&p=charles"
+                        }
+                      ],
+                      "metier": "cultivatrice",
+                      "mariages": [
+                        {
+                          "date": "09/08/1881",
+                          "avec": "François MENERVILLE"
                         }
                       ]
                     }
@@ -4658,7 +5027,6 @@
               "naissance": "07/11/1921",
               "lieuNaissance": "La Désirade",
               "deces": "29/10/2011",
-              "note": "marin-pêcheur",
               "usage": "Jeannot",
               "lieuDeces": "La Désirade",
               "sources": [
@@ -4738,7 +5106,6 @@
                           "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
                         }
                       ],
-                      "note": "marié le 25 octobre 1877",
                       "lieuDeces": "La Désirade",
                       "histoire": [
                         {
@@ -4777,7 +5144,6 @@
                           "lieuNaissance": "La Désirade",
                           "deces": "01/09/1864",
                           "lieuDeces": "La Désirade",
-                          "note": "marié le 1er avril 1834",
                           "histoire": [
                             {
                               "titre": "Une grande famille",
@@ -4811,7 +5177,6 @@
                               "lieuNaissance": "La Désirade",
                               "deces": "13/02/1830",
                               "lieuDeces": "La Désirade",
-                              "note": "marié le 14 juin 1803",
                               "histoire": [
                                 {
                                   "titre": "Deux fils, deux sœurs",
@@ -4854,7 +5219,6 @@
                                   "lieuNaissance": "La Désirade",
                                   "deces": "vers 1798",
                                   "lieuDeces": "La Désirade",
-                                  "note": "marié le 17 mai 1784",
                                   "sources": [
                                     {
                                       "type": "acte",
@@ -4876,7 +5240,6 @@
                                       "lieuNaissance": "Beautiran",
                                       "deces": "06/07/1782",
                                       "lieuDeces": "La Désirade",
-                                      "note": "marié le 8 février 1757",
                                       "histoire": [
                                         {
                                           "titre": "« Européen »",
@@ -4965,7 +5328,6 @@
                                           "lieuNaissance": "Portets",
                                           "deces": "11/06/1763",
                                           "lieuDeces": "Beautiran",
-                                          "note": "vigneron",
                                           "hypothese": "filiation probable, non prouvée",
                                           "histoire": [
                                             {
@@ -5121,7 +5483,8 @@
                                                 }
                                               ]
                                             }
-                                          ]
+                                          ],
+                                          "metier": "vigneron"
                                         },
                                         {
                                           "id": "videau",
@@ -5158,6 +5521,12 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ]
+                                        }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "08/02/1757",
+                                          "avec": "Marie Jeanne FOY"
                                         }
                                       ]
                                     },
@@ -5224,7 +5593,7 @@
                                           "lieuNaissance": "Terre-de-Bas",
                                           "deces": "28/03/1751",
                                           "lieuDeces": "Terre-de-Haut",
-                                          "note": "habitant de Terre-de-Haut, marié le 13 novembre 1710",
+                                          "note": "habitant de Terre-de-Haut",
                                           "histoire": [
                                             {
                                               "titre": "Une croix en guise de signature",
@@ -5242,7 +5611,7 @@
                                               "nom": "Jean FOY",
                                               "sexe": "M",
                                               "naissance": "vers 1650",
-                                              "note": "scieur de long, puis habitant des Saintes. Un arbre le dit né à Caudéran, près de Bordeaux.",
+                                              "note": "Habitant des Saintes. Un arbre le dit né à Caudéran, près de Bordeaux.",
                                               "sources": [
                                                 {
                                                   "type": "acte",
@@ -5280,7 +5649,8 @@
                                                     }
                                                   ]
                                                 }
-                                              ]
+                                              ],
+                                              "metier": "scieur de long"
                                             },
                                             {
                                               "nom": "Marie Cécile JOUSSEAUME",
@@ -5376,6 +5746,13 @@
                                                 }
                                               ]
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "13/11/1710",
+                                              "lieu": "Terre-de-Bas",
+                                              "avec": "Marguerite L’EAU"
+                                            }
                                           ]
                                         },
                                         {
@@ -5402,7 +5779,6 @@
                                           "naissance": "1694",
                                           "deces": "02/1756",
                                           "lieuDeces": "Terre-de-Haut",
-                                          "note": "mariée le 13 novembre 1710",
                                           "parents": [
                                             {
                                               "nom": "Jean L’EAU",
@@ -5457,7 +5833,7 @@
                                                   "sexe": "M",
                                                   "deces": "27/06/1684",
                                                   "lieuDeces": "Trois-Rivières",
-                                                  "note": "habitant de Terre-de-Haut, marié vers 1671",
+                                                  "note": "habitant de Terre-de-Haut",
                                                   "sources": [
                                                     {
                                                       "type": "etude",
@@ -5485,6 +5861,12 @@
                                                         }
                                                       ]
                                                     }
+                                                  ],
+                                                  "mariages": [
+                                                    {
+                                                      "date": "vers 1671",
+                                                      "avec": "Anne HEBERT"
+                                                    }
                                                   ]
                                                 },
                                                 {
@@ -5502,13 +5884,38 @@
                                                       "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
                                                       "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
                                                     }
+                                                  ],
+                                                  "mariages": [
+                                                    {
+                                                      "date": "vers 1671",
+                                                      "avec": "François LEMIRE"
+                                                    }
                                                   ]
                                                 }
                                               ]
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "13/11/1710",
+                                              "lieu": "Terre-de-Bas",
+                                              "avec": "Etienne FOY"
+                                            }
                                           ]
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "08/02/1757",
+                                          "avec": "Bernard SAINT-AURET"
+                                        }
                                       ]
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "17/05/1784",
+                                      "avec": "Victoire POULLIN"
                                     }
                                   ]
                                 },
@@ -5544,7 +5951,20 @@
                                     {
                                       "voir": "gollinMJ"
                                     }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "17/05/1784",
+                                      "avec": "Jean-de-Dieu Etienne SAINT-AURET"
+                                    }
                                   ]
+                                }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "14/06/1803",
+                                  "lieu": "La Désirade",
+                                  "avec": "Marie Madeleine FAVREAU"
                                 }
                               ]
                             },
@@ -5614,7 +6034,6 @@
                                       "id": "favreauA",
                                       "nom": "Antoine FAVREAU",
                                       "sexe": "M",
-                                      "note": "marié le 11 février 1732",
                                       "sources": [
                                         {
                                           "type": "releve",
@@ -5632,7 +6051,14 @@
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
                                       ],
-                                      "lieuNaissance": "Fort-Royal (Martinique)"
+                                      "lieuNaissance": "Fort-Royal (Martinique)",
+                                      "mariages": [
+                                        {
+                                          "date": "11/02/1732",
+                                          "lieu": "Saint-François",
+                                          "avec": "Marie Jeanne DUFLEAU"
+                                        }
+                                      ]
                                     },
                                     {
                                       "id": "dufleau",
@@ -5714,6 +6140,13 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "11/02/1732",
+                                          "lieu": "Saint-François",
+                                          "avec": "Antoine FAVREAU"
+                                        }
                                       ]
                                     }
                                   ],
@@ -5727,6 +6160,12 @@
                                           "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_081.jpg/full/1500,/0/default.jpg"
                                         }
                                       ]
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "29/04/1766",
+                                      "avec": "Marie Madeleine ROBIN"
                                     }
                                   ]
                                 },
@@ -5767,7 +6206,6 @@
                                       "lieuNaissance": "Saint-François",
                                       "deces": "24/02/1763",
                                       "lieuDeces": "La Désirade",
-                                      "note": "mariée le 4 octobre 1750",
                                       "sources": [
                                         {
                                           "type": "acte",
@@ -5792,7 +6230,6 @@
                                           "sexe": "M",
                                           "deces": "1767",
                                           "lieuDeces": "La Désirade",
-                                          "note": "marié le 13 mai 1727 à Saint-François",
                                           "sources": [
                                             {
                                               "type": "releve",
@@ -5803,6 +6240,13 @@
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "13/05/1727",
+                                              "lieu": "Saint-François",
+                                              "avec": "Marie Madelaine FAUCHON"
                                             }
                                           ]
                                         },
@@ -5848,7 +6292,21 @@
                                                 }
                                               ]
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "13/05/1727",
+                                              "lieu": "Saint-François",
+                                              "avec": "Jean Baptiste SEVEAUX"
+                                            }
                                           ]
+                                        }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "04/10/1750",
+                                          "lieu": "Saint-François",
+                                          "avec": "Jean Baptiste ROBIN"
                                         }
                                       ]
                                     }
@@ -5864,9 +6322,29 @@
                                         }
                                       ]
                                     }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "29/04/1766",
+                                      "avec": "Louis FAVREAU"
+                                    }
                                   ]
                                 }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "14/06/1803",
+                                  "lieu": "La Désirade",
+                                  "avec": "Jean Baptiste Gédéon SAINT-AURET"
+                                }
                               ]
+                            }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "01/04/1834",
+                              "lieu": "La Désirade",
+                              "avec": "Marie Françoise Stéphanie RICOU"
                             }
                           ]
                         },
@@ -5920,7 +6398,7 @@
                               "lieuNaissance": "Saint-François",
                               "deces": "31/10/1830",
                               "lieuDeces": "La Désirade",
-                              "note": "habitant propriétaire au Souffleur, marié le 7 juillet 1812",
+                              "note": "habitant propriétaire au Souffleur",
                               "histoire": [
                                 {
                                   "titre": "Il épouse la veuve du commandant",
@@ -5973,7 +6451,6 @@
                                   "lieuNaissance": "Angers",
                                   "deces": "16/12/1785",
                                   "lieuDeces": "Saint-François",
-                                  "note": "marié le 15 janvier 1771",
                                   "histoire": [
                                     {
                                       "titre": "Un Angevin aux Antilles",
@@ -6032,7 +6509,7 @@
                                       "lieuNaissance": "Angers",
                                       "deces": "27/08/1768",
                                       "lieuDeces": "Angers",
-                                      "note": "tonnelier, marié le 26 juillet 1740 ; acte de décès non trouvé, mort avant janvier 1770",
+                                      "note": "acte de décès non trouvé, mort avant janvier 1770",
                                       "histoire": [
                                         {
                                           "titre": "Tonnelier de père en fils",
@@ -6100,7 +6577,6 @@
                                           "lieuNaissance": "Angers",
                                           "deces": "22/12/1713",
                                           "lieuDeces": "Angers",
-                                          "note": "tonnelier",
                                           "histoire": [
                                             {
                                               "titre": "Le tonnelier d’Angers",
@@ -6182,7 +6658,8 @@
                                                     }
                                                   ]
                                                 }
-                                              ]
+                                              ],
+                                              "metier": "compagnon batelier"
                                             },
                                             {
                                               "nom": "Marie GIRARD",
@@ -6209,7 +6686,8 @@
                                               ],
                                               "note": "veuve, enterrée le 18 avril 1697"
                                             }
-                                          ]
+                                          ],
+                                          "metier": "tonnelier"
                                         },
                                         {
                                           "id": "crasnier",
@@ -6382,6 +6860,14 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "metier": "tonnelier",
+                                      "mariages": [
+                                        {
+                                          "date": "26/07/1740",
+                                          "lieu": "Angers",
+                                          "avec": "Marguerite Louise ROBINEAU"
+                                        }
                                       ]
                                     },
                                     {
@@ -6424,7 +6910,7 @@
                                           "id": "robineauJ",
                                           "nom": "Jacques ROBINEAU",
                                           "sexe": "M",
-                                          "note": "gagne-denier (journalier) en 1717, marié le 3 février 1713 à Angers, mort avant 1740",
+                                          "note": "gagne-denier (journalier) en 1717, mort avant 1740",
                                           "sources": [
                                             {
                                               "type": "acte",
@@ -6469,7 +6955,8 @@
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
                                               ],
-                                              "note": "vivant en 1713, mort avant juillet 1740"
+                                              "note": "vivant en 1713, mort avant juillet 1740",
+                                              "metier": "gagne-denier (journalier)"
                                             },
                                             {
                                               "nom": "Marie TOURNERY",
@@ -6505,6 +6992,14 @@
                                                   "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
                                                 }
                                               ]
+                                            }
+                                          ],
+                                          "metier": "gagne-denier (journalier)",
+                                          "mariages": [
+                                            {
+                                              "date": "03/02/1713",
+                                              "lieu": "Angers",
+                                              "avec": "Louise TRIGORY"
                                             }
                                           ]
                                         },
@@ -6558,7 +7053,8 @@
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
                                               ],
-                                              "note": "marchand tailleur à Angers, vivant en 1713"
+                                              "note": "marchand tailleur à Angers, vivant en 1713",
+                                              "metier": "marchand tailleur"
                                             },
                                             {
                                               "nom": "Louise MESQUIN",
@@ -6578,7 +7074,7 @@
                                               "note": "vivante en 1713"
                                             }
                                           ],
-                                          "note": "mariée le 3 février 1713, puis à Nicolas Girard, maître terrasseur",
+                                          "note": "remariée à Nicolas Girard, maître terrasseur",
                                           "histoire": [
                                             {
                                               "titre": "Deux fois veuve",
@@ -6590,10 +7086,16 @@
                                                 }
                                               ]
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "03/02/1713",
+                                              "lieu": "Angers",
+                                              "avec": "Jacques ROBINEAU"
+                                            }
                                           ]
                                         }
                                       ],
-                                      "note": "mariée le 26 juillet 1740",
                                       "histoire": [
                                         {
                                           "titre": "Trois générations à la noce",
@@ -6609,7 +7111,21 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "26/07/1740",
+                                          "lieu": "Angers",
+                                          "avec": "François RICOU"
+                                        }
                                       ]
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "15/01/1771",
+                                      "lieu": "Saint-François",
+                                      "avec": "Victoire FORTIN"
                                     }
                                   ]
                                 },
@@ -6671,7 +7187,6 @@
                                           "sexe": "M",
                                           "naissance": "vers 1667",
                                           "lieuNaissance": "Capesterre-Belle-Eau",
-                                          "note": "marié le 6 octobre 1689",
                                           "sources": [
                                             {
                                               "type": "releve",
@@ -6739,6 +7254,12 @@
                                                   "url": "https://www.ghcaraibe.org/articles/2022-art22.pdf"
                                                 }
                                               ]
+                                            }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "06/10/1689",
+                                              "avec": "Elizabeth BOURGEOIS"
                                             }
                                           ]
                                         },
@@ -6814,7 +7335,20 @@
                                                 }
                                               ]
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "06/10/1689",
+                                              "avec": "Charles FORTIN"
+                                            }
                                           ]
+                                        }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "30/11/1752",
+                                          "lieu": "Saint-François",
+                                          "avec": "Catherine DUVAL"
                                         }
                                       ]
                                     },
@@ -6848,7 +7382,6 @@
                                           "nom": "Louis DUVAL",
                                           "sexe": "M",
                                           "lieuNaissance": "Montmorency",
-                                          "note": "marié le 14 juin 1700 à Saint-François",
                                           "sources": [
                                             {
                                               "type": "releve",
@@ -6859,6 +7392,13 @@
                                               "type": "arbre",
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "14/06/1700",
+                                              "lieu": "Saint-François",
+                                              "avec": "Anne GUENON"
                                             }
                                           ]
                                         },
@@ -6897,11 +7437,40 @@
                                               "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "14/06/1700",
+                                              "lieu": "Saint-François",
+                                              "avec": "Louis DUVAL"
+                                            }
                                           ]
+                                        }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "30/11/1752",
+                                          "lieu": "Saint-François",
+                                          "avec": "Pierre FORTIN"
                                         }
                                       ]
                                     }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "15/01/1771",
+                                      "lieu": "Saint-François",
+                                      "avec": "André François RICOU"
+                                    }
                                   ]
+                                }
+                              ],
+                              "metier": "habitant propriétaire",
+                              "mariages": [
+                                {
+                                  "date": "07/07/1812",
+                                  "lieu": "La Désirade",
+                                  "avec": "Marie Thérèse Elisabeth POULLIN"
                                 }
                               ]
                             },
@@ -7001,7 +7570,8 @@
                                         }
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "metier": "maître de goélette"
                                 },
                                 {
                                   "id": "bernMT",
@@ -7032,16 +7602,36 @@
                                     }
                                   ]
                                 }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "07/07/1812",
+                                  "lieu": "La Désirade",
+                                  "avec": "François RICOU"
+                                }
                               ]
                             }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "01/04/1834",
+                              "lieu": "La Désirade",
+                              "avec": "Sébastien SAINT-AURET"
+                            }
                           ]
+                        }
+                      ],
+                      "mariages": [
+                        {
+                          "date": "25/10/1877",
+                          "avec": "Louise SAINT-AURET"
                         }
                       ]
                     },
                     {
                       "nom": "Louise SAINT-AURET",
                       "sexe": "F",
-                      "note": "veuve Sablon, mariée à Firmin le 25 octobre 1877",
+                      "note": "veuve Sablon",
                       "sources": [
                         {
                           "type": "acte",
@@ -7100,7 +7690,6 @@
                           "lieuNaissance": "La Désirade",
                           "deces": "30/12/1850",
                           "lieuDeces": "La Désirade",
-                          "note": "marié le 8 août 1838",
                           "sources": [
                             {
                               "type": "acte",
@@ -7124,6 +7713,13 @@
                             },
                             {
                               "voir": "favreauMM"
+                            }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "08/08/1838",
+                              "lieu": "La Désirade",
+                              "avec": "Louise Etienne Armand RICOU"
                             }
                           ]
                         },
@@ -7154,7 +7750,20 @@
                             {
                               "voir": "pouMTE"
                             }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "08/08/1838",
+                              "lieu": "La Désirade",
+                              "avec": "Saint-Charles SAINT-AURET"
+                            }
                           ]
+                        }
+                      ],
+                      "mariages": [
+                        {
+                          "date": "25/10/1877",
+                          "avec": "Firmin SAINT-AURET"
                         }
                       ]
                     }
@@ -7185,7 +7794,13 @@
                       ]
                     }
                   ],
-                  "lieuDeces": "La Désirade"
+                  "lieuDeces": "La Désirade",
+                  "mariages": [
+                    {
+                      "date": "19/01/1907",
+                      "avec": "Marie Narcilie ROBIN"
+                    }
+                  ]
                 },
                 {
                   "nom": "Marie Narcilie ROBIN",
@@ -7231,7 +7846,12 @@
                     }
                   ],
                   "deces": "1963",
-                  "note": "mariée le 19 janvier 1907"
+                  "mariages": [
+                    {
+                      "date": "19/01/1907",
+                      "avec": "Rupert Adolphe SAINT-AURET"
+                    }
+                  ]
                 }
               ],
               "histoire": [
@@ -7259,7 +7879,8 @@
                     }
                   ]
                 }
-              ]
+              ],
+              "metier": "marin-pêcheur"
             },
             {
               "nom": "Andoche Renée Mina D.",
@@ -7317,7 +7938,6 @@
                       "sexe": "M",
                       "naissance": "28/04/1851",
                       "lieuNaissance": "La Désirade",
-                      "note": "marin, marié le 27 juin 1876",
                       "histoire": [
                         {
                           "titre": "D’où vient le nom Devarieux ?",
@@ -7360,7 +7980,6 @@
                           "lieuNaissance": "La Désirade",
                           "deces": "16/08/1886",
                           "lieuDeces": "La Désirade",
-                          "note": "habitant cotonnier, marié le 14 septembre 1836",
                           "histoire": [
                             {
                               "titre": "Témoin du mariage des Tuder",
@@ -7419,7 +8038,6 @@
                               "lieuNaissance": "La Désirade",
                               "deces": "03/02/1818",
                               "lieuDeces": "La Désirade",
-                              "note": "marin, remarié le 15 avril 1805",
                               "histoire": [
                                 {
                                   "titre": "Marin à Grande-Anse",
@@ -7462,7 +8080,6 @@
                                   "lieuNaissance": "Saint-François",
                                   "deces": "11/11/1768",
                                   "lieuDeces": "La Désirade",
-                                  "note": "marié le 8 février 1741",
                                   "sources": [
                                     {
                                       "type": "releve",
@@ -7525,6 +8142,13 @@
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
                                       ]
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "08/02/1741",
+                                      "lieu": "Saint-François",
+                                      "avec": "Marie Anne ROBIN"
                                     }
                                   ]
                                 },
@@ -7790,7 +8414,7 @@
                                           "lieuNaissance": "Trois-Rivières",
                                           "deces": "02/03/1728",
                                           "lieuDeces": "Trois-Rivières",
-                                          "note": "marié le 8 avril 1687, installé à Terre-de-Haut vers 1702",
+                                          "note": "installé à Terre-de-Haut vers 1702",
                                           "hypothese": "lien donné par un arbre, acte à trouver",
                                           "sources": [
                                             {
@@ -7872,7 +8496,8 @@
                                                     }
                                                   ]
                                                 }
-                                              ]
+                                              ],
+                                              "metier": "habitant sucrier"
                                             },
                                             {
                                               "nom": "Marguerite ROMAIN",
@@ -7897,12 +8522,19 @@
                                                 }
                                               ]
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "08/04/1687",
+                                              "lieu": "Trois-Rivières",
+                                              "avec": "Gertrude RENOU LA TOUR"
+                                            }
                                           ]
                                         },
                                         {
                                           "nom": "Gertrude RENOU LA TOUR",
                                           "sexe": "F",
-                                          "note": "native de la Guadeloupe, mariée le 8 avril 1687",
+                                          "note": "native de la Guadeloupe",
                                           "hypothese": "lien donné par un arbre, acte à trouver",
                                           "sources": [
                                             {
@@ -7965,11 +8597,33 @@
                                                 }
                                               ]
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "08/04/1687",
+                                              "lieu": "Trois-Rivières",
+                                              "avec": "Jean MILLARD"
+                                            }
                                           ]
                                         }
                                       ]
                                     }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "08/02/1741",
+                                      "lieu": "Saint-François",
+                                      "avec": "Pierre DEVARIEUX"
+                                    }
                                   ]
+                                }
+                              ],
+                              "metier": "marin",
+                              "mariages": [
+                                {
+                                  "date": "15/04/1805",
+                                  "lieu": "La Désirade",
+                                  "avec": "Marie Julie FAVREAU"
                                 }
                               ]
                             },
@@ -8005,7 +8659,22 @@
                                 {
                                   "voir": "robinMM51"
                                 }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "15/04/1805",
+                                  "lieu": "La Désirade",
+                                  "avec": "Pierre Etienne DEVARIEUX"
+                                }
                               ]
+                            }
+                          ],
+                          "metier": "habitant cotonnier",
+                          "mariages": [
+                            {
+                              "date": "14/09/1836",
+                              "lieu": "La Désirade",
+                              "avec": "Julienne ROBIN"
                             }
                           ]
                         },
@@ -8043,7 +8712,6 @@
                               "lieuNaissance": "La Désirade",
                               "deces": "21/07/1845",
                               "lieuDeces": "La Désirade",
-                              "note": "marié le 12 décembre 1809",
                               "sources": [
                                 {
                                   "type": "acte",
@@ -8124,6 +8792,17 @@
                                     {
                                       "voir": "millard"
                                     }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "04/10/1750",
+                                      "lieu": "Saint-François",
+                                      "avec": "Marie Magdelaine Elisabeth SEVEAUX"
+                                    },
+                                    {
+                                      "date": "17/01/1769",
+                                      "avec": "Marie Magdeleine Elisabeth GOLLIN"
+                                    }
                                   ]
                                 },
                                 {
@@ -8134,7 +8813,6 @@
                                   "lieuNaissance": "La Désirade",
                                   "deces": "13/08/1828",
                                   "lieuDeces": "La Désirade",
-                                  "note": "mariée le 17 janvier 1769",
                                   "sources": [
                                     {
                                       "type": "acte",
@@ -8155,7 +8833,6 @@
                                       "naissance": "vers 1723",
                                       "deces": "02/09/1788",
                                       "lieuDeces": "La Désirade",
-                                      "note": "marié le 13 septembre 1746",
                                       "sources": [
                                         {
                                           "type": "releve",
@@ -8179,6 +8856,13 @@
                                         },
                                         {
                                           "voir": "maugin"
+                                        }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "13/09/1746",
+                                          "lieu": "Saint-François",
+                                          "avec": "Marie Anne BAILLANCOURT"
                                         }
                                       ]
                                     },
@@ -8240,9 +8924,29 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "13/09/1746",
+                                          "lieu": "Saint-François",
+                                          "avec": "Louis GOLLIN"
+                                        }
                                       ]
                                     }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "17/01/1769",
+                                      "avec": "Jean Baptiste ROBIN"
+                                    }
                                   ]
+                                }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "12/12/1809",
+                                  "lieu": "La Désirade",
+                                  "avec": "Anne Théotiste POULLIN"
                                 }
                               ]
                             },
@@ -8275,7 +8979,6 @@
                                   "lieuNaissance": "Saint-François",
                                   "deces": "1784",
                                   "lieuDeces": "La Désirade",
-                                  "note": "marié le 25 mai 1762",
                                   "sources": [
                                     {
                                       "type": "releve",
@@ -8299,6 +9002,12 @@
                                     },
                                     {
                                       "voir": "gollinMJ"
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "25/05/1762",
+                                      "avec": "Marie Françoise LÉANVILLE"
                                     }
                                   ]
                                 },
@@ -8329,7 +9038,6 @@
                                       "lieuNaissance": "Saint-François",
                                       "deces": "04/05/1786",
                                       "lieuDeces": "Approuague (Guyane)",
-                                      "note": "marié le 16 novembre 1745",
                                       "histoire": [
                                         {
                                           "titre": "Parti en Guyane",
@@ -8465,6 +9173,13 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "16/11/1745",
+                                          "lieu": "Saint-François",
+                                          "avec": "Marie REVESTE"
+                                        }
                                       ]
                                     },
                                     {
@@ -8518,7 +9233,6 @@
                                           "id": "revestreJ",
                                           "nom": "Jacques REVESTRE",
                                           "sexe": "M",
-                                          "note": "marié en 1729 à Saint-François",
                                           "sources": [
                                             {
                                               "type": "releve",
@@ -8530,18 +9244,59 @@
                                               "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "1729",
+                                              "lieu": "Saint-François",
+                                              "avec": "Jeanne ROUSSEL"
+                                            }
                                           ]
                                         },
                                         {
                                           "voir": "rousselJe"
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "16/11/1745",
+                                          "lieu": "Saint-François",
+                                          "avec": "François LÉANVILLE"
+                                        }
                                       ]
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "25/05/1762",
+                                      "avec": "Louis POULLIN"
                                     }
                                   ]
                                 }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "12/12/1809",
+                                  "lieu": "La Désirade",
+                                  "avec": "Jean Baptiste Julien ROBIN"
+                                }
                               ]
                             }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "14/09/1836",
+                              "lieu": "La Désirade",
+                              "avec": "Lucien DEVARIEUX"
+                            }
                           ]
+                        }
+                      ],
+                      "metier": "marin",
+                      "mariages": [
+                        {
+                          "date": "27/06/1876",
+                          "avec": "Stéphanie LEZEAU"
                         }
                       ]
                     },
@@ -8572,7 +9327,6 @@
                           "lieuNaissance": "La Désirade",
                           "deces": "16/12/1865",
                           "lieuDeces": "La Désirade",
-                          "note": "marié le 19 janvier 1842",
                           "histoire": [
                             {
                               "titre": "Décembre 1865",
@@ -8625,7 +9379,7 @@
                               "lieuNaissance": "Laleu, près de La Rochelle",
                               "deces": "20/06/1836",
                               "lieuDeces": "La Désirade",
-                              "note": "officier d’état civil, marié le 14 septembre 1801",
+                              "note": "officier d’état civil",
                               "histoire": [
                                 {
                                   "titre": "Sa signature est partout",
@@ -8707,6 +9461,12 @@
                                     }
                                   ]
                                 }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "14/09/1801",
+                                  "avec": "Marie Rose MARTINEAU"
+                                }
                               ]
                             },
                             {
@@ -8760,7 +9520,6 @@
                                   "lieuNaissance": "La Désirade",
                                   "deces": "17/10/1807",
                                   "lieuDeces": "La Désirade",
-                                  "note": "marié le 4 janvier 1776",
                                   "sources": [
                                     {
                                       "type": "arbre",
@@ -8776,7 +9535,6 @@
                                       "lieuNaissance": "Bordeaux",
                                       "deces": "1763",
                                       "lieuDeces": "La Désirade",
-                                      "note": "marié le 29 octobre 1738",
                                       "sources": [
                                         {
                                           "type": "acte",
@@ -8840,6 +9598,13 @@
                                               "url": "https://www.geneanet.org/registres/view/361272/8"
                                             }
                                           ]
+                                        }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "29/10/1738",
+                                          "lieu": "Saint-François",
+                                          "avec": "Jeanne ROUSSEL"
                                         }
                                       ]
                                     },
@@ -8924,7 +9689,25 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "1729",
+                                          "lieu": "Saint-François",
+                                          "avec": "Jacques REVESTRE"
+                                        },
+                                        {
+                                          "date": "29/10/1738",
+                                          "lieu": "Saint-François",
+                                          "avec": "Pierre MARTINEAU"
+                                        }
                                       ]
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "04/01/1776",
+                                      "avec": "Marie Rose ROBIN"
                                     }
                                   ]
                                 },
@@ -8950,9 +9733,28 @@
                                     {
                                       "voir": "seveaux"
                                     }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "04/01/1776",
+                                      "avec": "Jean Pierre MARTINEAU"
+                                    }
                                   ]
                                 }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "14/09/1801",
+                                  "avec": "Charles LEZEAU"
+                                }
                               ]
+                            }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "19/01/1842",
+                              "lieu": "La Désirade",
+                              "avec": "Adélaïde ROBERT"
                             }
                           ]
                         },
@@ -8990,7 +9792,6 @@
                               "lieuNaissance": "La Désirade",
                               "deces": "17/07/1865",
                               "lieuDeces": "La Désirade",
-                              "note": "marié le 10 janvier 1815",
                               "sources": [
                                 {
                                   "type": "acte",
@@ -9012,7 +9813,6 @@
                                   "lieuNaissance": "Saint-François",
                                   "deces": "20/03/1824",
                                   "lieuDeces": "La Désirade",
-                                  "note": "marié le 8 juillet 1783",
                                   "sources": [
                                     {
                                       "type": "acte",
@@ -9037,7 +9837,6 @@
                                       "sexe": "M",
                                       "naissance": "26/06/1729",
                                       "lieuNaissance": "Saint-François",
-                                      "note": "marié le 15 juillet 1755",
                                       "sources": [
                                         {
                                           "type": "acte",
@@ -9061,6 +9860,13 @@
                                         },
                                         {
                                           "voir": "desbonnes"
+                                        }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "15/07/1755",
+                                          "lieu": "Saint-François",
+                                          "avec": "Jeanne Louise ROUSSEL"
                                         }
                                       ]
                                     },
@@ -9092,7 +9898,6 @@
                                           "id": "rousselJ2",
                                           "nom": "Jacques ROUSSEL",
                                           "sexe": "M",
-                                          "note": "marié le 25 août 1734 à Saint-François",
                                           "sources": [
                                             {
                                               "type": "releve",
@@ -9103,6 +9908,13 @@
                                               "type": "arbre",
                                               "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "25/08/1734",
+                                              "lieu": "Saint-François",
+                                              "avec": "Anne REVESTRE"
                                             }
                                           ]
                                         },
@@ -9121,9 +9933,29 @@
                                               "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "25/08/1734",
+                                              "lieu": "Saint-François",
+                                              "avec": "Jacques ROUSSEL"
+                                            }
                                           ]
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "15/07/1755",
+                                          "lieu": "Saint-François",
+                                          "avec": "Pierre David ROBERT"
+                                        }
                                       ]
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "08/07/1783",
+                                      "avec": "Marie Marthe Désirée MARTINEAU"
                                     }
                                   ]
                                 },
@@ -9156,7 +9988,6 @@
                                       "lieuNaissance": "Saint-François",
                                       "deces": "21/03/1801",
                                       "lieuDeces": "La Désirade",
-                                      "note": "marié le 7 février 1764",
                                       "sources": [
                                         {
                                           "type": "acte",
@@ -9193,6 +10024,12 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "07/02/1764",
+                                          "avec": "Marie Dieudonnée LÉANVILLE"
+                                        }
                                       ]
                                     },
                                     {
@@ -9221,9 +10058,28 @@
                                         {
                                           "voir": "leblanc"
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "07/02/1764",
+                                          "avec": "Pierre Louis MARTINEAU"
+                                        }
                                       ]
                                     }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "08/07/1783",
+                                      "avec": "Pierre ROBERT"
+                                    }
                                   ]
+                                }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "10/01/1815",
+                                  "lieu": "La Désirade",
+                                  "avec": "Marie Françoise DEVARIEUX"
                                 }
                               ]
                             },
@@ -9280,9 +10136,29 @@
                                     }
                                   ]
                                 }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "10/01/1815",
+                                  "lieu": "La Désirade",
+                                  "avec": "Pierre Louis ROBERT"
+                                }
                               ]
                             }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "19/01/1842",
+                              "lieu": "La Désirade",
+                              "avec": "Jean Zéphir LEZEAU"
+                            }
                           ]
+                        }
+                      ],
+                      "mariages": [
+                        {
+                          "date": "27/06/1876",
+                          "avec": "Justin DEVARIEUX"
                         }
                       ]
                     }
@@ -9388,7 +10264,6 @@
                           ],
                           "lieuNaissance": "La Désirade",
                           "lieuDeces": "La Désirade",
-                          "note": "marié le 17 janvier 1855",
                           "parents": [
                             {
                               "id": "robinMi08",
@@ -9398,7 +10273,6 @@
                               "lieuNaissance": "La Désirade",
                               "deces": "09/12/1884",
                               "lieuDeces": "La Désirade",
-                              "note": "marié le 5 août 1835",
                               "sources": [
                                 {
                                   "type": "acte",
@@ -9425,7 +10299,6 @@
                                   "lieuNaissance": "La Désirade",
                                   "deces": "23/08/1820",
                                   "lieuDeces": "La Désirade",
-                                  "note": "marié le 29 août 1804",
                                   "sources": [
                                     {
                                       "type": "acte",
@@ -9444,6 +10317,13 @@
                                     },
                                     {
                                       "voir": "gollinME"
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "29/08/1804",
+                                      "lieu": "La Désirade",
+                                      "avec": "Marie Dieudonnée BERNARD"
                                     }
                                   ]
                                 },
@@ -9476,7 +10356,6 @@
                                       "lieuNaissance": "Beautiran",
                                       "deces": "29/01/1803",
                                       "lieuDeces": "La Désirade",
-                                      "note": "marié le 6 juin 1757",
                                       "histoire": [
                                         {
                                           "titre": "Deux hommes du même village",
@@ -9547,7 +10426,6 @@
                                           "lieuNaissance": "Beautiran",
                                           "deces": "12/04/1734",
                                           "lieuDeces": "Beautiran",
-                                          "note": "tailleur d’habits, marié le 8 février 1716",
                                           "histoire": [
                                             {
                                               "titre": "Tailleur d’habits",
@@ -9605,7 +10483,7 @@
                                               "nom": "Bernard BERNARD",
                                               "sexe": "M",
                                               "naissance": "25/06/1664",
-                                              "note": "vigneron, marié en 1690, mort avant février 1716",
+                                              "note": "mort avant février 1716",
                                               "sources": [
                                                 {
                                                   "type": "acte",
@@ -9771,7 +10649,14 @@
                                                   ]
                                                 }
                                               ],
-                                              "lieuNaissance": "Beautiran"
+                                              "lieuNaissance": "Beautiran",
+                                              "metier": "vigneron",
+                                              "mariages": [
+                                                {
+                                                  "date": "1690",
+                                                  "avec": "Marie GRÉGOIRE"
+                                                }
+                                              ]
                                             },
                                             {
                                               "nom": "Marie GRÉGOIRE",
@@ -9829,7 +10714,21 @@
                                                     }
                                                   ]
                                                 }
+                                              ],
+                                              "mariages": [
+                                                {
+                                                  "date": "1690",
+                                                  "avec": "Bernard BERNARD"
+                                                }
                                               ]
+                                            }
+                                          ],
+                                          "metier": "maître tailleur d’habits",
+                                          "mariages": [
+                                            {
+                                              "date": "08/02/1716",
+                                              "lieu": "Beautiran",
+                                              "avec": "Marie SAVICQ"
                                             }
                                           ]
                                         },
@@ -9859,7 +10758,7 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
-                                          "note": "mariée le 8 février 1716, prénommée Jeanne dans cet acte",
+                                          "note": "prénommée Jeanne dans cet acte",
                                           "parents": [
                                             {
                                               "nom": "François SAVICQ",
@@ -9884,7 +10783,8 @@
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
                                               ],
-                                              "note": "vigneron, enterré dans l’église de Beautiran"
+                                              "note": "enterré dans l’église de Beautiran",
+                                              "metier": "vigneron"
                                             },
                                             {
                                               "nom": "Françoise GUEIRIN",
@@ -9911,7 +10811,20 @@
                                               ],
                                               "note": "nommée Guérin dans les actes"
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "08/02/1716",
+                                              "lieu": "Beautiran",
+                                              "avec": "François BERNARD"
+                                            }
                                           ]
+                                        }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "06/06/1757",
+                                          "avec": "Magdeleine Elisabeth DESAMIS"
                                         }
                                       ]
                                     },
@@ -9948,7 +10861,6 @@
                                           "lieuNaissance": "Grand’Landes",
                                           "deces": "1754",
                                           "lieuDeces": "Trois-Rivières",
-                                          "note": "marié le 20 octobre 1733",
                                           "sources": [
                                             {
                                               "type": "releve",
@@ -9984,6 +10896,12 @@
                                                 }
                                               ]
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "20/10/1733",
+                                              "avec": "Magdeleine ROBIN"
+                                            }
                                           ]
                                         },
                                         {
@@ -10009,11 +10927,37 @@
                                             {
                                               "voir": "millard"
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "20/10/1733",
+                                              "avec": "René Joachim DESAMIS"
+                                            }
                                           ]
+                                        }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "06/06/1757",
+                                          "avec": "Pierre BERNARD"
                                         }
                                       ]
                                     }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "29/08/1804",
+                                      "lieu": "La Désirade",
+                                      "avec": "Benjamin ROBIN"
+                                    }
                                   ]
+                                }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "05/08/1835",
+                                  "lieu": "La Désirade",
+                                  "avec": "Marie Joseph FAYETTE"
                                 }
                               ]
                             },
@@ -10091,7 +11035,6 @@
                                   "lieuNaissance": "Courpière (Auvergne)",
                                   "deces": "03/02/1820",
                                   "lieuDeces": "Rivière-Salée (Martinique)",
-                                  "note": "chirurgien",
                                   "histoire": [
                                     {
                                       "titre": "Chirurgien des deux îles",
@@ -10147,7 +11090,6 @@
                                       "naissance": "vers 1732",
                                       "deces": "27/08/1791",
                                       "lieuDeces": "Courpière (Auvergne)",
-                                      "note": "chirurgien, marié le 17 janvier 1765",
                                       "histoire": [
                                         {
                                           "titre": "Une famille instruite",
@@ -10181,7 +11123,6 @@
                                           "id": "fayetteJB",
                                           "nom": "Jean Baptiste FAYETTE",
                                           "sexe": "M",
-                                          "note": "notaire royal, marié le 12 février 1731 à Vollore",
                                           "histoire": [
                                             {
                                               "titre": "Notaire du roi",
@@ -10200,6 +11141,14 @@
                                               "titre": "Ancêtres de Michel Archange Robin, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
+                                          ],
+                                          "metier": "notaire royal",
+                                          "mariages": [
+                                            {
+                                              "date": "12/02/1731",
+                                              "lieu": "Vollore",
+                                              "avec": "Marie CHEZE"
+                                            }
                                           ]
                                         },
                                         {
@@ -10212,7 +11161,21 @@
                                               "titre": "Ancêtres de Michel Archange Robin, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "12/02/1731",
+                                              "lieu": "Vollore",
+                                              "avec": "Jean Baptiste FAYETTE"
+                                            }
                                           ]
+                                        }
+                                      ],
+                                      "metier": "chirurgien",
+                                      "mariages": [
+                                        {
+                                          "date": "17/01/1765",
+                                          "avec": "Louise BÉAL"
                                         }
                                       ]
                                     },
@@ -10226,9 +11189,16 @@
                                           "titre": "Ancêtres de Michel Archange Robin, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "17/01/1765",
+                                          "avec": "Antoine FAYETTE"
+                                        }
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "metier": "maître chirurgien"
                                 },
                                 {
                                   "id": "siminiatyM",
@@ -10280,7 +11250,6 @@
                                       "lieuNaissance": "Venise (Italie)",
                                       "deces": "03/03/1786",
                                       "lieuDeces": "Capesterre-Belle-Eau",
-                                      "note": "négociant, marié le 31 janvier 1769",
                                       "histoire": [
                                         {
                                           "titre": "Un Vénitien en Guadeloupe",
@@ -10363,6 +11332,14 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "metier": "négociant",
+                                      "mariages": [
+                                        {
+                                          "date": "31/01/1769",
+                                          "lieu": "Capesterre",
+                                          "avec": "Gertrude GAUDER"
+                                        }
                                       ]
                                     },
                                     {
@@ -10390,7 +11367,6 @@
                                           "id": "gauderS",
                                           "nom": "Simon GAUDER",
                                           "sexe": "M",
-                                          "note": "marié le 9 septembre 1738 à Trois-Rivières",
                                           "sources": [
                                             {
                                               "type": "releve",
@@ -10441,6 +11417,13 @@
                                                 }
                                               ]
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "09/09/1738",
+                                              "lieu": "Trois-Rivières",
+                                              "avec": "Marie ROBIN"
+                                            }
                                           ]
                                         },
                                         {
@@ -10470,13 +11453,40 @@
                                             {
                                               "voir": "millard"
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "09/09/1738",
+                                              "lieu": "Trois-Rivières",
+                                              "avec": "Simon GAUDER"
+                                            }
                                           ]
+                                        }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "31/01/1769",
+                                          "lieu": "Capesterre",
+                                          "avec": "François SIMINIATY"
                                         }
                                       ]
                                     }
                                   ]
                                 }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "05/08/1835",
+                                  "lieu": "La Désirade",
+                                  "avec": "Michel ROBIN"
+                                }
                               ]
+                            }
+                          ],
+                          "mariages": [
+                            {
+                              "date": "17/01/1855",
+                              "avec": "Marie-Joseph Soulange TUDER"
                             }
                           ]
                         },
@@ -10518,7 +11528,6 @@
                               "sexe": "M",
                               "naissance": "1810",
                               "lieuNaissance": "La Désirade",
-                              "note": "économe d’habitation, marié le 14 mai 1834",
                               "sources": [
                                 {
                                   "type": "acte",
@@ -10546,7 +11555,6 @@
                                   "nom": "John Ouen TUDER",
                                   "sexe": "M",
                                   "lieuDeces": "Petit-Bourg",
-                                  "note": "cordonnier",
                                   "sources": [
                                     {
                                       "type": "acte",
@@ -10622,7 +11630,8 @@
                                           "titre": "Ancêtres de Michel Archange Robin, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
-                                      ]
+                                      ],
+                                      "metier": "cordonnier"
                                     },
                                     {
                                       "id": "hesketh",
@@ -10635,6 +11644,14 @@
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
                                       ]
+                                    }
+                                  ],
+                                  "metier": "cordonnier",
+                                  "mariages": [
+                                    {
+                                      "date": "09/10/1805",
+                                      "lieu": "La Désirade",
+                                      "avec": "Marie Catherine POULLIN"
                                     }
                                   ]
                                 },
@@ -10685,6 +11702,13 @@
                                     {
                                       "voir": "devMF66"
                                     }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "09/10/1805",
+                                      "lieu": "La Désirade",
+                                      "avec": "John Ouen TUDER"
+                                    }
                                   ]
                                 }
                               ],
@@ -10714,7 +11738,15 @@
                                   ]
                                 }
                               ],
-                              "deces": "1859"
+                              "deces": "1859",
+                              "metier": "économe d’habitation, puis propriétaire",
+                              "mariages": [
+                                {
+                                  "date": "14/05/1834",
+                                  "lieu": "La Désirade",
+                                  "avec": "Osone POULLIN"
+                                }
+                              ]
                             },
                             {
                               "nom": "Osone POULLIN",
@@ -10926,7 +11958,14 @@
                                   ]
                                 }
                               ],
-                              "deces": "1878"
+                              "deces": "1878",
+                              "mariages": [
+                                {
+                                  "date": "14/05/1834",
+                                  "lieu": "La Désirade",
+                                  "avec": "Michel Archange TUDER"
+                                }
+                              ]
                             }
                           ],
                           "histoire": [
@@ -10970,10 +12009,15 @@
                             }
                           ],
                           "deces": "04/09/1903",
-                          "lieuDeces": "La Désirade"
+                          "lieuDeces": "La Désirade",
+                          "mariages": [
+                            {
+                              "date": "17/01/1855",
+                              "avec": "Médard ROBIN"
+                            }
+                          ]
                         }
                       ],
-                      "note": "marin, marié le 31 août 1889",
                       "histoire": [
                         {
                           "titre": "Neveu du maire",
@@ -11002,7 +12046,14 @@
                       ],
                       "lieuNaissance": "La Désirade",
                       "deces": "08/10/1899",
-                      "lieuDeces": "La Désirade"
+                      "lieuDeces": "La Désirade",
+                      "metier": "marin",
+                      "mariages": [
+                        {
+                          "date": "31/08/1889",
+                          "avec": "Aimée SAINT-AURET"
+                        }
+                      ]
                     },
                     {
                       "nom": "Aimée SAINT-AURET",
@@ -11068,7 +12119,6 @@
                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=willeb"
                             }
                           ],
-                          "note": "marin",
                           "lieuNaissance": "La Désirade",
                           "histoire": [
                             {
@@ -11109,12 +12159,18 @@
                             {
                               "voir": "stephanie"
                             }
+                          ],
+                          "metier": "marin",
+                          "mariages": [
+                            {
+                              "date": "1863",
+                              "avec": "Isabelle Lorvélie POULLIN"
+                            }
                           ]
                         },
                         {
                           "nom": "Isabelle Lorvélie POULLIN",
                           "sexe": "F",
-                          "note": "propriétaire, mariée en 1863",
                           "sources": [
                             {
                               "type": "acte",
@@ -11194,7 +12250,6 @@
                               "lieuNaissance": "La Désirade",
                               "deces": "20/11/1865",
                               "lieuDeces": "La Désirade",
-                              "note": "marié le 27 janvier 1819",
                               "histoire": [
                                 {
                                   "titre": "Le premier enfant né libre",
@@ -11254,7 +12309,6 @@
                                   "lieuNaissance": "La Désirade",
                                   "deces": "07/05/1820",
                                   "lieuDeces": "La Désirade",
-                                  "note": "marié le 2 juin 1778",
                                   "sources": [
                                     {
                                       "type": "acte",
@@ -11276,7 +12330,6 @@
                                       "lieuNaissance": "Mesquer",
                                       "deces": "10/11/1789",
                                       "lieuDeces": "La Désirade",
-                                      "note": "maître d’école, marié le 3 novembre 1739",
                                       "histoire": [
                                         {
                                           "titre": "Du village breton aux Antilles",
@@ -11370,7 +12423,7 @@
                                           "naissance": "vers 1663",
                                           "deces": "janvier 1713",
                                           "lieuDeces": "Mesquer",
-                                          "note": "journalier, veuf puis remarié le 20 mai 1697 à Assérac",
+                                          "note": "veuf à son mariage en 1697",
                                           "histoire": [
                                             {
                                               "titre": "Journalier à Bréhéren",
@@ -11457,13 +12510,20 @@
                                               "sexe": "F",
                                               "inconnu": true
                                             }
+                                          ],
+                                          "metier": "journalier",
+                                          "mariages": [
+                                            {
+                                              "date": "20/05/1697",
+                                              "lieu": "Assérac",
+                                              "avec": "Perrine REQUIN"
+                                            }
                                           ]
                                         },
                                         {
                                           "id": "requin",
                                           "nom": "Perrine REQUIN",
                                           "sexe": "F",
-                                          "note": "mariée le 20 mai 1697 à Assérac",
                                           "sources": [
                                             {
                                               "type": "acte",
@@ -11560,9 +12620,24 @@
                                                 }
                                               ]
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "20/05/1697",
+                                              "lieu": "Assérac",
+                                              "avec": "François POULLIN"
+                                            }
                                           ]
                                         }
-                                      ]
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "03/11/1739",
+                                          "lieu": "Saint-François",
+                                          "avec": "Marie Jeanne GOLLIN"
+                                        }
+                                      ],
+                                      "metier": "maître d’école"
                                     },
                                     {
                                       "id": "gollinMJ",
@@ -11631,7 +12706,20 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "03/11/1739",
+                                          "lieu": "Saint-François",
+                                          "avec": "Louis POULLIN"
+                                        }
                                       ]
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "02/06/1778",
+                                      "avec": "Marie Françoise DEVARIEUX"
                                     }
                                   ]
                                 },
@@ -11676,7 +12764,6 @@
                                       "lieuNaissance": "Saint-François",
                                       "deces": "1795",
                                       "lieuDeces": "La Désirade",
-                                      "note": "marié le 6 novembre 1754",
                                       "sources": [
                                         {
                                           "type": "releve",
@@ -11842,6 +12929,13 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "06/11/1754",
+                                          "lieu": "Saint-François",
+                                          "avec": "Marie Elisabeth Louise REVESTRE"
+                                        }
                                       ]
                                     },
                                     {
@@ -11876,7 +12970,6 @@
                                           "naissance": "vers 1692",
                                           "deces": "1767",
                                           "lieuDeces": "Saint-François",
-                                          "note": "maître maçon, marié le 13 janvier 1722",
                                           "histoire": [
                                             {
                                               "titre": "Maître maçon",
@@ -11929,6 +13022,14 @@
                                                 }
                                               ]
                                             }
+                                          ],
+                                          "metier": "maître maçon",
+                                          "mariages": [
+                                            {
+                                              "date": "13/01/1722",
+                                              "lieu": "Saint-François",
+                                              "avec": "Anne ROUSSEL"
+                                            }
                                           ]
                                         },
                                         {
@@ -11962,11 +13063,38 @@
                                             {
                                               "voir": "copieux"
                                             }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "13/01/1722",
+                                              "lieu": "Saint-François",
+                                              "avec": "Louis REVESTRE"
+                                            }
                                           ]
+                                        }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "06/11/1754",
+                                          "lieu": "Saint-François",
+                                          "avec": "Pierre Charles DEVARIEUX"
                                         }
                                       ]
                                     }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "02/06/1778",
+                                      "avec": "Jean Baptiste POULLIN"
+                                    }
                                   ]
+                                }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "27/01/1819",
+                                  "lieu": "La Désirade",
+                                  "avec": "Marie Anne Francillette ROBERT"
                                 }
                               ]
                             },
@@ -12004,7 +13132,6 @@
                                   "lieuNaissance": "La Désirade",
                                   "deces": "12/06/1824",
                                   "lieuDeces": "La Désirade",
-                                  "note": "marié le 24 octobre 1774",
                                   "sources": [
                                     {
                                       "type": "acte",
@@ -12026,7 +13153,6 @@
                                       "lieuNaissance": "Bordeaux",
                                       "deces": "24/05/1760",
                                       "lieuDeces": "La Désirade",
-                                      "note": "marié le 2 juin 1739 à Saint-François",
                                       "sources": [
                                         {
                                           "type": "releve",
@@ -12057,6 +13183,13 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "02/06/1739",
+                                          "lieu": "Saint-François",
+                                          "avec": "Marie Anne Rose GOLLIN"
+                                        }
                                       ]
                                     },
                                     {
@@ -12082,7 +13215,20 @@
                                         {
                                           "voir": "maugin"
                                         }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "02/06/1739",
+                                          "lieu": "Saint-François",
+                                          "avec": "Jean Baptiste ROBERT"
+                                        }
                                       ]
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "24/10/1774",
+                                      "avec": "Marie Elisabeth DEVARIEUX"
                                     }
                                   ]
                                 },
@@ -12113,15 +13259,35 @@
                                     {
                                       "voir": "revestreML"
                                     }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "24/10/1774",
+                                      "avec": "Mathieu ROBERT"
+                                    }
                                   ]
                                 }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "27/01/1819",
+                                  "lieu": "La Désirade",
+                                  "avec": "Jean Baptiste POULLIN"
+                                }
                               ]
+                            }
+                          ],
+                          "metier": "propriétaire",
+                          "mariages": [
+                            {
+                              "date": "1863",
+                              "avec": "Willeb SAINT-AURET"
                             }
                           ]
                         }
                       ],
                       "lieuNaissance": "La Désirade",
-                      "note": "mariée le 31 août 1889, remariée le 29 juin 1912",
+                      "note": "remariée le 29 juin 1912",
                       "histoire": [
                         {
                           "titre": "Née au Souffleur",
@@ -12156,6 +13322,12 @@
                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange"
                             }
                           ]
+                        }
+                      ],
+                      "mariages": [
+                        {
+                          "date": "31/08/1889",
+                          "avec": "Michel Archange ROBIN"
                         }
                       ]
                     }

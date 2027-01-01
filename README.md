@@ -19,7 +19,7 @@ Chaque personne contient ses `parents`, le père puis la mère. Seul `nom` est o
   "lieuNaissance": "Avoine",
   "deces": "1912",
   "lieuDeces": "Savigny",
-  "note": "couturière",
+  "metier": "couturière",
   "parents": []
 }
 ```
@@ -31,7 +31,9 @@ Chaque personne contient ses `parents`, le père puis la mère. Seul `nom` est o
 | `sexe` | `"M"` ou `"F"`, pour écrire « Né » ou « Née ». `"?"` si l'on ignore si c'est le père ou la mère |
 | `naissance`, `deces` | Texte libre : `"12/03/1850"`, `"1850"`, `"vers 1850"` |
 | `lieuNaissance`, `lieuDeces` | Texte libre. Sans lieu de naissance, la page affiche « lieu ? » |
-| `note` | Une courte précision : métier, mariage |
+| `metier` | Le métier, en minuscules. Plusieurs métiers : « cultivateur, puis maçon » |
+| `mariages` | Liste de mariages : `{ "date": "…", "lieu": "…", "avec": "Prénom NOM" }`. Jamais avec une personne vivante |
+| `note` | Une courte précision qui n’entre pas dans les autres champs |
 | `sources` | Liste de `{ "type", "titre", "url" }`, affichée dans la fiche. Types : `acte`, `arbre`, `fichier`, `releve`, `memoire`, `avis`, `famille`, `registre`, `etude` |
 | `histoire` | Liste de `{ "titre", "texte", "liens": [{ "titre", "url" }] }`, affichée sous la fiche. Ajouter `"piste": true` si c'est une hypothèse. L'étoile s'affiche toute seule : vide pour une histoire, pleine à partir de deux |
 | `id` et `voir` | Un ancêtre présent dans plusieurs branches est écrit une seule fois, avec un `id`. Ailleurs, `{ "voir": "cet-id" }` suffit |
