@@ -62,5 +62,8 @@
   "New London (États-Unis)": {"nom": "New London, aux États-Unis", "carte": "monde", "lon": -72.1, "lat": 41.355, "court": "New London"},
   "Approuague (Guyane)": {"nom": "Approuague, en Guyane", "carte": "monde", "lon": -52.13, "lat": 4.31, "court": "Approuague"},
   "Setcases (Espagne)": {"nom": "Setcases, en Espagne", "carte": "monde", "lon": 2.339, "lat": 42.404, "court": "Setcases"},
-  "Espagne": {"nom": "Espagne (lieu précis inconnu)", "carte": "monde"}
+  "Espagne": {"nom": "Espagne (lieu précis inconnu)", "carte": "monde"},
+  "Tours": {"nom": "Tours", "carte": "france", "lon": 0.6949, "lat": 47.3943, "commune": "37261"},
+  "Bourgueil": {"nom": "Bourgueil", "carte": "france", "lon": 0.1712, "lat": 47.31, "commune": "37031"},
+  "Saint-Benoît-la-Forêt": {"nom": "Saint-Benoît-la-Forêt", "carte": "france", "lon": 0.3215, "lat": 47.209, "commune": "37210"}
 }

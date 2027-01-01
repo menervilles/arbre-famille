@@ -65,7 +65,7 @@ Il veut être prévenu pour passer sur un modèle plus puissant quand un acte re
 
 ## Prochaines étapes
 
-1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade est faite (méthode, relevé et sources de presse dans `recherches/desirade.md`). Ensuite côté Line Savigny, Bordeaux, le Tarn-et-Garonne et Castres, puis Saint-François avant 1754, Angers et Beautiran. Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
+1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade est faite (méthode, relevé et sources de presse dans `recherches/desirade.md`). Savigny est bien avancée (registres, relevé et reste à faire dans `recherches/savigny.md`). Ensuite côté Line les communes autour de Savigny, Bordeaux, le Tarn-et-Garonne et Castres, puis Saint-François avant 1754, Angers et Beautiran. Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
 2. Actes de la liste ci-dessus.
 3. Plan « Récit », ci-dessous.
 

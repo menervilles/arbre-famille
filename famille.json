@@ -2604,6 +2604,7 @@
               ],
               "parents": [
                 {
+                  "id": "adrien-auguste-sourdais-1895",
                   "nom": "Adrien Auguste SOURDAIS",
                   "sexe": "M",
                   "naissance": "29/04/1895",
@@ -2702,6 +2703,7 @@
                       "avec": "Désirée MARTIN"
                     }
                   ],
+                  "fratrie": "auguste-sourdais-rose-devant",
                   "parents": [
                     {
                       "nom": "Auguste SOURDAIS",
@@ -3037,11 +3039,12 @@
               ],
               "parents": [
                 {
+                  "id": "louis-emile-marcel-page-1896",
                   "nom": "Louis Emile Marcel PAGE",
                   "sexe": "M",
                   "naissance": "24/02/1896",
                   "lieuNaissance": "Savigny",
-                  "deces": "1981",
+                  "deces": "12/02/1981",
                   "sources": [
                     {
                       "type": "acte",
@@ -3062,6 +3065,11 @@
                       "type": "etude",
                       "titre": "Historique du 76e régiment d’infanterie, 1914-1918",
                       "url": "https://argonnaute.parisnanterre.fr/media/a85c5e61-ab3b-4700-b567-b99ebdc1994e.pdf"
+                    },
+                    {
+                      "type": "acte",
+                      "titre": "Acte de naissance n° 8, 1896, Savigny-en-Véron, avec son décès en marge (AD37)",
+                      "url": "https://archives.touraine.fr/ark:/37621/qb8sw7c6rlht/35337467-c14f-4b41-bdad-37dc75bde610"
                     }
                   ],
                   "histoire": [
@@ -3129,8 +3137,11 @@
                       "avec": "Emilienne Marie Louise PLOUZEAU"
                     }
                   ],
+                  "lieuDeces": "Saint-Benoît-la-Forêt",
+                  "fratrie": "francois-louis-page-marie-louise-mexmain",
                   "parents": [
                     {
+                      "id": "francois-louis-page-1862",
                       "nom": "François Louis PAGE",
                       "sexe": "M",
                       "naissance": "10/05/1862",
@@ -3171,6 +3182,7 @@
                           "avec": "Marie Louise MEXMAIN"
                         }
                       ],
+                      "fratrie": "francois-page-marie-babouard",
                       "parents": [
                         {
                           "nom": "François PAGE",
@@ -3308,6 +3320,20 @@
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
                                 }
                               ]
+                            },
+                            {
+                              "titre": "La grande crue de 1856",
+                              "texte": "Début juin 1856, la Loire inonde Savigny. Au château de Cheviré, un repère en garde la hauteur. Marie et François habitent Bertignolles, au bord du fleuve, et leur fils François a deux ans.",
+                              "liens": [
+                                {
+                                  "titre": "Repère du 4 juin 1856 à Cheviré",
+                                  "url": "https://www.reperesdecrues.developpement-durable.gouv.fr/export/407851/site"
+                                },
+                                {
+                                  "titre": "Naissance de leur fils à Bertignolles, 1854",
+                                  "url": "https://archives.touraine.fr/ark:/37621/8gwnl56j49cf/2dd475c2-9e46-4d0d-b7db-85fbccbb79d4"
+                                }
+                              ]
                             }
                           ],
                           "metier": "cultivatrice",
@@ -3378,6 +3404,7 @@
                       ]
                     },
                     {
+                      "id": "marie-louise-mexmain-1872",
                       "nom": "Marie Louise MEXMAIN",
                       "sexe": "F",
                       "naissance": "14/10/1872",
@@ -3418,8 +3445,10 @@
                           "avec": "François Louis PAGE"
                         }
                       ],
+                      "fratrie": "jean-mexmain-marie-louise-dupuy",
                       "parents": [
                         {
+                          "id": "jean-mexmain-1844",
                           "nom": "Jean MEXMAIN",
                           "sexe": "M",
                           "naissance": "07/11/1844",
@@ -3434,6 +3463,11 @@
                               "type": "acte",
                               "titre": "Acte de mariage n° 8 de François Louis Page et Marie Louise Mexmain, 24/10/1893, Savigny-en-Véron (AD37)",
                               "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
+                            },
+                            {
+                              "type": "arbre",
+                              "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                              "url": "https://gw.geneanet.org/mexmain?lang=fr&n=mexmain&p=jean"
                             }
                           ],
                           "histoire": [
@@ -3446,6 +3480,16 @@
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
                                 }
                               ]
+                            },
+                            {
+                              "titre": "Témoin de deux noces le même jour",
+                              "texte": "Le 27 juillet 1874, ses deux frères, Louis et François, se marient à Savigny. Jean est témoin des deux.",
+                              "liens": [
+                                {
+                                  "titre": "Arbre de Dominique Mexmain",
+                                  "url": "https://gw.geneanet.org/mexmain?lang=fr&n=mexmain&p=jean"
+                                }
+                              ]
                             }
                           ],
                           "metier": "cultivateur",
@@ -3456,8 +3500,12 @@
                               "avec": "Marie Louise DUPUY"
                             }
                           ],
+                          "deces": "29/01/1905",
+                          "lieuDeces": "Savigny",
+                          "fratrie": "jean-mexmain-marie-plouzeau",
                           "parents": [
                             {
+                              "id": "jean-mexmain-1817",
                               "nom": "Jean MEXMAIN",
                               "sexe": "M",
                               "note": "cultivateur en 1870",
@@ -3466,6 +3514,11 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 17 de Jean Mexmain et Marie Louise Dupuy, 31/07/1870, Savigny-en-Véron (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                },
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                  "url": "https://gw.geneanet.org/mexmain?lang=fr&n=mexmain&oc=1&p=jean"
                                 }
                               ],
                               "histoire": [
@@ -3482,9 +3535,31 @@
                                       "url": "https://fr.geneawiki.com/wiki/37242_-_Savigny-en-Véron"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Mesmin ou Mexmain ?",
+                                  "texte": "À son mariage, en 1841, le maire a ajouté un X au-dessus du nom. Son père, lui, signe « Mesmin ». L’arbre de la famille garde Mexmain pour lui, et Mesmin pour ses sœurs.",
+                                  "liens": [
+                                    {
+                                      "titre": "Arbre de Dominique Mexmain",
+                                      "url": "https://gw.geneanet.org/mexmain?lang=fr&n=mexmain&oc=1&p=jean"
+                                    }
+                                  ]
                                 }
                               ],
-                              "metier": "cultivateur"
+                              "metier": "cultivateur",
+                              "naissance": "07/04/1817",
+                              "lieuNaissance": "Savigny",
+                              "deces": "10/05/1892",
+                              "lieuDeces": "Savigny",
+                              "mariages": [
+                                {
+                                  "date": "17/11/1841",
+                                  "lieu": "Savigny-en-Véron",
+                                  "avec": "Marie PLOUZEAU"
+                                }
+                              ],
+                              "fratrie": "louis-mesmin-marie-dupuy"
                             },
                             {
                               "nom": "Marie PLOUZEAU",
@@ -3495,6 +3570,11 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 17 de Jean Mexmain et Marie Louise Dupuy, 31/07/1870, Savigny-en-Véron (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                },
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                  "url": "https://gw.geneanet.org/mexmain?lang=fr&n=plouzeau&p=marie"
                                 }
                               ],
                               "histoire": [
@@ -3514,7 +3594,18 @@
                                   ]
                                 }
                               ],
-                              "metier": "cultivatrice"
+                              "metier": "cultivatrice",
+                              "naissance": "28/03/1817",
+                              "lieuNaissance": "Savigny",
+                              "deces": "05/03/1890",
+                              "lieuDeces": "Savigny",
+                              "mariages": [
+                                {
+                                  "date": "17/11/1841",
+                                  "lieu": "Savigny-en-Véron",
+                                  "avec": "Jean MEXMAIN"
+                                }
+                              ]
                             }
                           ]
                         },
@@ -3568,6 +3659,7 @@
                           ],
                           "parents": [
                             {
+                              "id": "francois-dupuy-1818",
                               "nom": "François DUPUY",
                               "sexe": "M",
                               "note": "cultivateur en 1870",
@@ -3576,6 +3668,11 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 17 de Jean Mexmain et Marie Louise Dupuy, 31/07/1870, Savigny-en-Véron (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                },
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                  "url": "https://gw.geneanet.org/mexmain?lang=fr&n=dupuy&p=francois"
                                 }
                               ],
                               "histoire": [
@@ -3588,11 +3685,34 @@
                                       "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "D’abord marinier",
+                                  "texte": "En 1850, à son mariage, François est marinier et vit au Petit Chouzé. Son frère Louis y est passeur de bac. Vingt ans plus tard, François est cultivateur.",
+                                  "liens": [
+                                    {
+                                      "titre": "Arbre de Dominique Mexmain",
+                                      "url": "https://gw.geneanet.org/mexmain?lang=fr&n=dupuy&p=francois"
+                                    }
+                                  ]
                                 }
                               ],
-                              "metier": "cultivateur"
+                              "metier": "cultivateur",
+                              "naissance": "05/04/1818",
+                              "lieuNaissance": "Savigny",
+                              "deces": "30/09/1887",
+                              "lieuDeces": "Savigny",
+                              "mariages": [
+                                {
+                                  "date": "06/02/1850",
+                                  "lieu": "Savigny-en-Véron",
+                                  "avec": "Marie FOUQUET"
+                                }
+                              ],
+                              "fratrie": "louis-augustin-dupuy-anne-page"
                             },
                             {
+                              "id": "marie-fouquet-1824",
                               "nom": "Marie FOUQUET",
                               "sexe": "F",
                               "note": "cultivatrice en 1870",
@@ -3601,6 +3721,11 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 17 de Jean Mexmain et Marie Louise Dupuy, 31/07/1870, Savigny-en-Véron (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                },
+                                {
+                                  "type": "arbre",
+                                  "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                  "url": "https://gw.geneanet.org/mexmain?lang=fr&n=fouquet&p=marie"
                                 }
                               ],
                               "histoire": [
@@ -3619,7 +3744,19 @@
                                   ]
                                 }
                               ],
-                              "metier": "cultivatrice"
+                              "metier": "cultivatrice",
+                              "naissance": "13/04/1824",
+                              "lieuNaissance": "Savigny",
+                              "deces": "28/08/1894",
+                              "lieuDeces": "Savigny",
+                              "mariages": [
+                                {
+                                  "date": "06/02/1850",
+                                  "lieu": "Savigny-en-Véron",
+                                  "avec": "François DUPUY"
+                                }
+                              ],
+                              "fratrie": "pierre-fouquet-marie-menier"
                             }
                           ]
                         }
@@ -3628,11 +3765,12 @@
                   ]
                 },
                 {
+                  "id": "emilienne-plouzeau-1896",
                   "nom": "Emilienne Marie Louise PLOUZEAU",
                   "sexe": "F",
                   "naissance": "21/10/1896",
                   "lieuNaissance": "Savigny",
-                  "deces": "1976",
+                  "deces": "05/06/1976",
                   "sources": [
                     {
                       "type": "acte",
@@ -3643,6 +3781,11 @@
                       "type": "arbre",
                       "titre": "Fiche Geneanet, arbre de Valerie M.",
                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=plouzeau&p=emilienne+marie+louise"
+                    },
+                    {
+                      "type": "acte",
+                      "titre": "Acte de naissance, 1896, Savigny-en-Véron, avec son décès en marge (AD37)",
+                      "url": "https://archives.touraine.fr/ark:/37621/qb8sw7c6rlht/7e3807fa-2d6c-4348-b3ac-66857f5ee0f6"
                     }
                   ],
                   "histoire": [
@@ -3659,6 +3802,20 @@
                           "url": "https://archives.touraine.fr/ark:/37621/k4fbph7g8rz1/f5acb642-f394-4070-b138-7afa6aecc7c1"
                         }
                       ]
+                    },
+                    {
+                      "titre": "Un livre raconte son village",
+                      "texte": "Gilbert Plouzeau, né à Savigny en 1900, quatre ans après Emilienne, a écrit son enfance au village avant la guerre de 1914. Il porte le même nom qu’elle, mais leur parenté n’est pas établie.",
+                      "liens": [
+                        {
+                          "titre": "Le livre de Gilbert Plouzeau (Mollat)",
+                          "url": "https://www.mollat.com/livres/799661/gilbert-plouzeau-en-touraine-a-l-aube-du-xxe-siecle-un-enfant-du-veron-gilbert-plouzeau-1900-1975"
+                        },
+                        {
+                          "titre": "Le livre aux archives de Tours",
+                          "url": "https://archives-interne.tours.fr/printDoc/FRAC037261_IR000000208_de-257"
+                        }
+                      ]
                     }
                   ],
                   "mariages": [
@@ -3668,13 +3825,15 @@
                       "avec": "Louis Emile Marcel PAGE"
                     }
                   ],
+                  "lieuDeces": "Savigny",
+                  "fratrie": "louis-plouzeau-emilie-taveau",
                   "parents": [
                     {
                       "nom": "Louis PLOUZEAU",
                       "sexe": "M",
                       "naissance": "26/07/1868",
                       "lieuNaissance": "Beaumont",
-                      "deces": "1918",
+                      "deces": "09/09/1918",
                       "sources": [
                         {
                           "type": "acte",
@@ -3695,7 +3854,7 @@
                       "histoire": [
                         {
                           "titre": "Une année 1918 noire",
-                          "texte": "Louis meurt en 1918, vers 50 ans. La même année, en octobre, son gendre Louis Page est gazé dans les Ardennes.",
+                          "texte": "En juin, Louis marie son fils Emile. Il meurt au Puy-Rigault le 9 septembre, à 50 ans. En octobre, son gendre Louis Page est gazé dans les Ardennes.",
                           "liens": [
                             {
                               "titre": "Arbre de Valerie M.",
@@ -3715,6 +3874,7 @@
                           "avec": "Emilie TAVEAU"
                         }
                       ],
+                      "lieuDeces": "Savigny",
                       "parents": [
                         {
                           "nom": "Louis PLOUZEAU",
@@ -3932,11 +4092,12 @@
                       ]
                     },
                     {
+                      "id": "emilie-taveau-1878",
                       "nom": "Emilie TAVEAU",
                       "sexe": "F",
                       "naissance": "29/03/1878",
                       "lieuNaissance": "Savigny",
-                      "deces": "1945",
+                      "deces": "17/04/1945",
                       "sources": [
                         {
                           "type": "acte",
@@ -3952,6 +4113,11 @@
                           "type": "arbre",
                           "titre": "Fiche Geneanet, arbre de Valerie M.",
                           "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=taveau&p=emilie+louise+ernestine+eugenie"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Table des mariages de 1923, Savigny-en-Véron : 5 mai, acte 1 (AD37)",
+                          "url": "https://archives.touraine.fr/ark:/37621/r51s38wdnzlx"
                         }
                       ],
                       "histoire": [
@@ -3964,6 +4130,20 @@
                               "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/3a288b46-b568-43f9-9483-b327a90765c3"
                             }
                           ]
+                        },
+                        {
+                          "titre": "Remariée à 45 ans",
+                          "texte": "Louis meurt en septembre 1918, moins de trois mois après le mariage de leur fils Emile. Le 5 mai 1923, Emilie se remarie à Savigny avec René Gallé, moins d’un mois après la mort de son père.",
+                          "liens": [
+                            {
+                              "titre": "Arbre de Valerie M.",
+                              "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=taveau&p=emilie+louise+ernestine+eugenie"
+                            },
+                            {
+                              "titre": "Mariages de Savigny, 1923",
+                              "url": "https://archives.touraine.fr/ark:/37621/r51s38wdnzlx"
+                            }
+                          ]
                         }
                       ],
                       "mariages": [
@@ -3973,13 +4153,16 @@
                           "avec": "Louis PLOUZEAU"
                         }
                       ],
+                      "lieuDeces": "Tours",
+                      "fratrie": "louis-taveau-emilie-boucher",
                       "parents": [
                         {
+                          "id": "louis-taveau-1855",
                           "nom": "Louis TAVEAU",
                           "sexe": "M",
                           "naissance": "18/10/1855",
                           "lieuNaissance": "Savigny",
-                          "deces": "1923",
+                          "deces": "10/04/1923",
                           "sources": [
                             {
                               "type": "acte",
@@ -4016,6 +4199,7 @@
                               "avec": "Emilie BOUCHER"
                             }
                           ],
+                          "lieuDeces": "Bourgueil",
                           "parents": [
                             {
                               "id": "louis-taveau-1833",
@@ -4023,7 +4207,7 @@
                               "sexe": "M",
                               "naissance": "03/09/1833",
                               "lieuNaissance": "Savigny",
-                              "deces": "1908",
+                              "deces": "07/03/1908",
                               "sources": [
                                 {
                                   "type": "acte",
@@ -4065,6 +4249,7 @@
                                 }
                               ],
                               "fratrie": "francois-taveau-marie-morais",
+                              "lieuDeces": "Savigny",
                               "parents": [
                                 {
                                   "nom": "François TAVEAU",
@@ -4133,7 +4318,7 @@
                               "sexe": "F",
                               "naissance": "07/12/1833",
                               "lieuNaissance": "Savigny",
-                              "deces": "1914",
+                              "deces": "31/12/1914",
                               "sources": [
                                 {
                                   "type": "acte",
@@ -4170,6 +4355,7 @@
                                   "avec": "Louis TAVEAU"
                                 }
                               ],
+                              "lieuDeces": "Savigny",
                               "parents": [
                                 {
                                   "nom": "Jean MUREAU",
@@ -4240,11 +4426,12 @@
                           ]
                         },
                         {
+                          "id": "emilie-boucher-1859",
                           "nom": "Emilie BOUCHER",
                           "sexe": "F",
                           "naissance": "09/09/1859",
                           "lieuNaissance": "Savigny",
-                          "deces": "1926",
+                          "deces": "19/12/1926",
                           "sources": [
                             {
                               "type": "acte",
@@ -4270,11 +4457,19 @@
                           "histoire": [
                             {
                               "titre": "Le maire s’est trompé de mariée",
-                              "texte": "Le 6 novembre 1876, le maire inscrit « Marie Louise » à la place d’Emilie, avec une autre date de naissance. Il faut rayer seize mots et faire signer la correction dans la marge.",
+                              "texte": "Le 6 novembre 1876, le maire marie Louis à « Marie Louise Boucher, née le 9 août 1857 ». C’est la sœur aînée d’Emilie, morte bébé. Il faut rayer les mots et faire signer la correction dans la marge. Elle est encore fausse : Emilie y naît le 16 septembre 1859, alors que c’était le 9.",
                               "liens": [
                                 {
                                   "titre": "Mariage de 1876",
                                   "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                },
+                                {
+                                  "titre": "Naissance de Marie Louise, 1857",
+                                  "url": "https://archives.touraine.fr/ark:/37621/8gwnl56j49cf/6f74032f-d084-4934-9891-256ae1caf999"
+                                },
+                                {
+                                  "titre": "Naissance d’Emilie, 1859",
+                                  "url": "https://archives.touraine.fr/ark:/37621/8gwnl56j49cf/97849256-1bc2-429b-adc1-ed616c463314"
                                 }
                               ]
                             },
@@ -4306,8 +4501,11 @@
                               "avec": "Louis TAVEAU"
                             }
                           ],
+                          "lieuDeces": "Savigny",
+                          "fratrie": "jean-boucher-jeanne-moreau",
                           "parents": [
                             {
+                              "id": "jean-boucher-1825",
                               "nom": "Jean BOUCHER",
                               "sexe": "M",
                               "naissance": "04/07/1825",
@@ -4349,11 +4547,12 @@
                               ],
                               "mariages": [
                                 {
-                                  "date": "1854",
+                                  "date": "04/09/1854",
                                   "lieu": "Savigny-en-Véron",
                                   "avec": "Jeanne MOREAU"
                                 }
                               ],
+                              "fratrie": "pierre-boucher-madeleine-mureau",
                               "parents": [
                                 {
                                   "nom": "Pierre BOUCHER",
@@ -4392,7 +4591,7 @@
                                   "sexe": "F",
                                   "naissance": "vers 1797",
                                   "lieuNaissance": "Avoine (ou Savigny ?)",
-                                  "deces": "1871",
+                                  "deces": "10/06/1871",
                                   "sources": [
                                     {
                                       "type": "acte",
@@ -4420,16 +4619,18 @@
                                         }
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "lieuDeces": "Savigny"
                                 }
                               ]
                             },
                             {
+                              "id": "jeanne-moreau-1832",
                               "nom": "Jeanne MOREAU",
                               "sexe": "F",
                               "naissance": "18/07/1832",
                               "lieuNaissance": "Savigny",
-                              "deces": "1913",
+                              "deces": "05/06/1913",
                               "sources": [
                                 {
                                   "type": "acte",
@@ -4450,7 +4651,7 @@
                               "histoire": [
                                 {
                                   "titre": "Veuve à 31 ans",
-                                  "texte": "Jeanne a 22 ans à son mariage, en 1854. Son mari Jean meurt en 1863. Elle élève sa fille Emilie au Puy-Rigault et vit jusqu’en 1913.",
+                                  "texte": "Jeanne a 22 ans à son mariage, en 1854. Son mari Jean meurt en 1863. Le 8 février 1865, elle se remarie avec François Juet, dont elle a deux fils. Elle meurt à Savigny en 1913, à 80 ans.",
                                   "liens": [
                                     {
                                       "titre": "Mariage de septembre 1854",
@@ -4459,17 +4660,23 @@
                                     {
                                       "titre": "Mariage de 1876",
                                       "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                    },
+                                    {
+                                      "titre": "Arbre de Valerie M.",
+                                      "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=moreau&p=jeanne"
                                     }
                                   ]
                                 }
                               ],
                               "mariages": [
                                 {
-                                  "date": "1854",
+                                  "date": "04/09/1854",
                                   "lieu": "Savigny-en-Véron",
                                   "avec": "Jean BOUCHER"
                                 }
                               ],
+                              "lieuDeces": "Savigny",
+                              "fratrie": "antoine-jacques-moreau-jeanne-dupuy",
                               "parents": [
                                 {
                                   "nom": "Antoine Jacques MOREAU",
