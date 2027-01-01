@@ -80,9 +80,9 @@ Reste : Marie Grateloup (19/10/1811, naissances de 1811 reliées par erreur avec
 
 ## Tarn : Castres, Roquecourbe, Viane
 
-Fait en partie : Marc × Combes, Alby × Brenac, Marc × Cavaillès, Combes × Vareilles, Marc × Alby.
+Fait : Marc × Combes, Marc × Alby, Brenac × Huc, Combes × Vareilles. Fait en partie : Alby × Brenac, Marc × Cavaillès, Alby × Alby, Combes × Combes.
 
-- Registres sans compte sur `https://recherche-archives.tarn.fr/`. Inventaire d'une commune : `/document/FRAD081_Ec_Castres` (aussi `Viane`, `Roquecourbe`, `Mazamet` ; `Montredon-Labessonnie` répond 404, nom à trouver). Chaque registre a une page `/archives/show/FRAD081_Ec_Castres_de-NUMERO`, qui donne sa série (`/viewer/series/…`), puis les images `/viewer/show/full/…jpg`.
+- Registres sans compte sur `https://recherche-archives.tarn.fr/`. Inventaire d'une commune : `/document/FRAD081_Ec_Castres` (aussi `Viane`, `Roquecourbe`, `Mazamet` ; Montredon s’écrit `Montredon-Labessonie` ; `Vabre`, `Lautrec`, `Massaguel`, `Le_Rialet` et `Boissezon` existent aussi). Chaque registre a une page `/archives/show/FRAD081_Ec_Castres_de-NUMERO`, qui donne sa série (`/viewer/series/…`), puis les images `/viewer/show/full/…jpg`.
 - **Quelques images à la fois, espacées.** Le 01/01/2027, plusieurs centaines ont été ouvertes à la suite : ne pas recommencer.
 - Castres, tables des naissances, `de-` suivi de : 3514 et 3515 (1813-22), 3520 à 3523 (1823-32), 3527 à 3531 (1833-42), 3535 à 3540 (1843-52), 3546 à 3548 (1853-62), 3554 à 3556 (1863-72), 3561 et 3562 (1873-82), 3566 à 3570 (1883-92), 3579 à 3582 (1893-1902), 3602 (1903-12). Mariages : 3532 (1833-42), 3541 (1843-52). Décès : 3543 (1843-52, A à E), 3550 à 3553 (1853-62).
 - Dans une table, chaque année reprend l'alphabet. Lettre M : 1823-27 et après dans 3522 ; 1863-72 dans 3555, images 49 à 72 ; 1873-82 dans 3562, images 50 à 69.
@@ -91,6 +91,11 @@ Fait en partie : Marc × Combes, Alby × Brenac, Marc × Cavaillès, Combes × V
 
 - D'autres couples Marc, actes ouverts : Joseph × Anne Bertrand (1826), Jean Pierre × Marie Mariou (1828), Jean × Marie David (1830, 1836), François × Mélanie Ramond (1830), Louis × Véronique Viala (1874), Théophile Emile Auguste, photographe × Jeanne Séray (1876, 1883), Jean David, tourneur × Marie Fau (1887), Paul François × Suzanne Armengaud (1888, 1890), Louis Etienne × Marie Louise Viraben (1889), Emile Jean Louis, tailleur de pierres × Augustine Vergnes (1891). À la lecture, « Max » et « Mas » ressemblent à « Marc ».
 
-Reste : actes Marc de Castres de 1825, 1833 à 1835, 1869, 1875 à 1880 et 1892 à 1901 (les derniers, enfants de Daniel Emile, dans les tables 3581 et 3582) ; mariage Combes × Vareilles, vers 1830 ; Brenac × Huc ; Alby × Alby (Montredon) ; baptême de Daniel Marc (Mazamet, septembre 1789, peut-être protestant) et ses frères et sœurs.
+- Montredon : tables des naissances 830 (1802-12), 832 (1813-22), 834 (1823-32), mariages 831 et 833. Naissances 365 à 406 (1802-12), 409 (1813), 417 (1814), 420 (1815), 424 et 425 (1816), 429 (1817), 432 (1818), 436 (1819), 439 (1820), 444 (1821), 448 (1822), 452 (1823), 456 (1824), 468 (1827). Le hameau est écrit dans la marge.
+- Castres : tables 1883-92 (M) dans 3568 et 3569, 1893-1902 dans 3581, 1903-12 dans 3602 vues 55 à 60 ; mariages 1813-22 dans 3516. Autres couples Marc ouverts : Jean Pierre, plâtrier × Dauzats (1875), Pierre, forgeron × Delprat (1834-35), Philippe × Vincens (1897-99), Emile Auguste × Chabbal (1897), Théophile Vincent × Bernard (1897-1900), Emmanuel Léon, du chemin de fer × Vaissière (1901-06).
+- Daniel Marc, né le 17/09/1789 : pas dans les registres catholiques de Mazamet de septembre 1789 (Saint-Sauveur 343, Saint-Pierre des Plos 414, Saint-Julien de Roquerlan 376). Chercher un registre protestant.
+- Piste : une Antoinette Marie Marc, 25 ans, née à Castres, a un fils en mars 1893 (naissances, n° 102). Peut-être la fille de Jean David Marc née en mars 1868. Rien ne le prouve.
+
+Reste : Jeanne Alby (14/03/1803, Montredon) ; mariage Alby × Alby ; frères et sœurs de Jacques Combes (Montredon, 1793-1822) ; frères et sœurs de Jean Jacques Brenac (Vabre, 1788) et de Marie Marthe Huc (Castres, 1786) ; Elisabeth Vareilles (Mandoul, 1810) ; mariage Marc × Cavaillès, vers 1814.
 
 Geneanet n'a aucun arbre repéré pour Bessens ni Pergain-Taillac. Sa recherche par nom du conjoint est payante.

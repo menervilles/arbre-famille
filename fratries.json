@@ -14026,8 +14026,8 @@
     "pere": "Jean David MARC",
     "mere": "Marie COMBES",
     "recherche": {
-      "complete": false,
-      "texte": "Tables des naissances de Castres lues de 1853 à 1881, jusqu’aux 48 ans de la mère. Quelques actes Marc de 1869 et de 1875 à 1880 restent à ouvrir. Plusieurs autres familles Marc vivent en ville."
+      "complete": true,
+      "texte": "Tables des naissances de Castres lues de 1853 à 1881, du mariage (1855) aux 48 ans de la mère, actes Marc ouverts. Plusieurs autres familles Marc vivent en ville."
     },
     "enfants": [
       {
@@ -14190,7 +14190,7 @@
     "mere": "Antoinette Marie CAVAILLES",
     "recherche": {
       "complete": false,
-      "texte": "Tables des naissances de Viane lues de 1802 à 1832. À Castres, les actes Marc de 1826 à 1832 et de 1836 sont ouverts : tous ont d’autres parents. Ceux de 1825 et de 1833 à 1835 restent à ouvrir. Un autre couple Marc vit dans le même hameau, Mathieu et Anne Enjalbert."
+      "texte": "Tables des naissances de Viane lues de 1802 à 1832. À Castres, les actes Marc de 1826 à 1837, année où la mère meurt, sont ouverts : tous ont d’autres parents. Le mariage des parents reste à trouver. Un autre couple Marc vit dans le même hameau, Mathieu et Anne Enjalbert."
     },
     "enfants": [
       {
@@ -14796,8 +14796,8 @@
     "pere": "Daniel Emile MARC",
     "mere": "Marie Valérie ALBY",
     "recherche": {
-      "complete": false,
-      "texte": "Naissances Marc de Castres lues de 1883 à 1891. Celles de 1892 à 1901 restent à ouvrir."
+      "complete": true,
+      "texte": "Naissances Marc de Castres lues de 1883 à 1906, du mariage (1882) aux 48 ans de la mère, actes ouverts. Les autres enfants Marc ont d’autres parents."
     },
     "enfants": [
       {
@@ -14858,6 +14858,49 @@
             "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000365/4E06511902/810650032.jpg"
           }
         ]
+      },
+      {
+        "nom": "Gaston Henri MARC",
+        "sexe": "M",
+        "naissance": "26/04/1892",
+        "lieuNaissance": "Castres",
+        "deces": "25/09/1892",
+        "lieuDeces": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 145 de Gaston Henri Marc, 26/04/1892, Castres, avec le décès en marge (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000366/4E06511912/810650051.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Juliette MARC",
+        "sexe": "F",
+        "naissance": "01/12/1893",
+        "lieuNaissance": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 449 de Juliette Marc, 04/12/1893, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000369/4E06512604/810650031.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Paul Louis MARC",
+        "sexe": "M",
+        "naissance": "06/06/1897",
+        "lieuNaissance": "Castres",
+        "deces": "27/07/1897",
+        "lieuDeces": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 197 de Paul Louis Marc, 08/06/1897, Castres, avec le décès en marge (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000373/4E06512905/810650014.jpg"
+          }
+        ]
       }
     ]
   },
@@ -14865,8 +14908,8 @@
     "pere": "Jacques COMBES",
     "mere": "Elisabeth VAREILLES",
     "recherche": {
-      "complete": false,
-      "texte": "Tables des naissances de Roquecourbe lues de 1823 à 1842, année où la mère meurt. Les autres enfants Combes ouverts ont un autre père : Jean, Pierre ou un Jacques plus âgé. Mariage des parents à trouver."
+      "complete": true,
+      "texte": "Tables des naissances de Roquecourbe lues de 1823 à 1842, du mariage (1830) à la mort de la mère. Les autres enfants Combes ont un autre père : actes ouverts."
     },
     "enfants": [
       {
@@ -16470,6 +16513,214 @@
             "type": "acte",
             "titre": "Acte de naissance n° 44 de Louise Babouard, 21/06/1830, Savigny-en-Véron, vue 228 (AD37)",
             "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/28867f20-88d7-45f4-b54d-cf795ab36845"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-jacques-brenac-marie-marthe-huc": {
+    "pere": "Jean Jacques BRENAC",
+    "mere": "Marie Marthe HUC",
+    "recherche": {
+      "complete": true,
+      "texte": "Tables des naissances de Castres lues du mariage de 1813 aux 48 ans de la mère, en 1834, actes ouverts."
+    },
+    "enfants": [
+      {
+        "voir": "suzanne-perpetue-brenac-1818"
+      },
+      {
+        "nom": "Jeanne BRENAC",
+        "sexe": "F",
+        "naissance": "10/09/1814",
+        "lieuNaissance": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 329 de Jeanne Brenac, 10/09/1814, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000310/4E06501410/810650022.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Marguerite BRENAC",
+        "sexe": "F",
+        "naissance": "10/03/1816",
+        "lieuNaissance": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 83 de Marguerite Brenac, 12/03/1816, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000310/4E06501501/810650044.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "David Elie BRENAC",
+        "sexe": "M",
+        "naissance": "21/08/1820",
+        "lieuNaissance": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 319 de David Elie Brenac, 23/08/1820, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000311/4E06501616/810650010.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Jacques Elie BRENAC",
+        "sexe": "M",
+        "naissance": "15/03/1823",
+        "lieuNaissance": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 119 de Jacques Elie Brenac, 16/03/1823, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000312/4E06501802/810650007.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Augustin Gentil BRENAC",
+        "sexe": "M",
+        "naissance": "06/03/1825",
+        "lieuNaissance": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 109 d’Augustin Gentil Brenac, 07/03/1825, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000312/4E06501812/810650038.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Job Elie BRENAC",
+        "sexe": "M",
+        "naissance": "01/04/1828",
+        "lieuNaissance": "Castres",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 168 de Job Elie Brenac, 02/04/1828, Castres (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000313/4E06501912/810650015.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "louis-combes-marie-anne-combes": {
+    "pere": "Louis COMBES",
+    "mere": "Marie Anne COMBES",
+    "recherche": {
+      "complete": false,
+      "texte": "Actes Combes du hameau de Bellegarde repérés au passage. La famille Combes est très nombreuse à Montredon : les naissances de 1793 à 1822 restent à ouvrir."
+    },
+    "enfants": [
+      {
+        "voir": "jacques-combes-1801"
+      },
+      {
+        "nom": "Marie COMBES",
+        "sexe": "F",
+        "naissance": "22/12/1802",
+        "lieuNaissance": "Montredon-Labessonnié",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 27 de Marie Combes, 2 nivôse an XI (23/12/1802), Montredon (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000830/4E18200115/811820016.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Suzanne COMBES",
+        "sexe": "F",
+        "naissance": "04/01/1809",
+        "lieuNaissance": "Montredon-Labessonnié",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 1 de Suzanne Combes, 04/01/1809, Montredon (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000828/4E18200311/811820001.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre COMBES",
+        "sexe": "M",
+        "naissance": "25/04/1814",
+        "lieuNaissance": "Montredon-Labessonnié",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 72 de Pierre Combes, 26/04/1814, Montredon (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000829/4E18200502/811820036.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre COMBES",
+        "sexe": "M",
+        "naissance": "24/10/1816",
+        "lieuNaissance": "Montredon-Labessonnié",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 99 de Pierre Combes, 24/10/1816, Montredon (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000829/4E18200506/811820013.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "louis-alby-jeanne-alby": {
+    "pere": "Louis ALBY",
+    "mere": "Jeanne ALBY",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables des naissances de Montredon lues de 1802 à 1828, année où le père meurt. Tous les actes Alby sont ouverts, sauf celui de Jeanne, en mars 1803. Le mariage des parents reste à trouver. Un autre couple du même hameau, Jean Alby et Jeanne Baïsse, a au moins sept enfants de 1805 à 1819."
+    },
+    "enfants": [
+      {
+        "voir": "jean-louis-alby-1817"
+      },
+      {
+        "nom": "Marie ALBY",
+        "sexe": "F",
+        "naissance": "31/07/1819",
+        "lieuNaissance": "Montredon-Labessonnié",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 86 de Marie Alby, 02/08/1819, Montredon (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000829/4E18200509/811820045.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Jeanne ALBY",
+        "sexe": "F",
+        "naissance": "23/08/1821",
+        "lieuNaissance": "Montredon-Labessonnié",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 91 de Jeanne Alby, 26/08/1821, Montredon (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000830/4E18200511/811820052.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Pierre ALBY",
+        "sexe": "M",
+        "naissance": "26/11/1824",
+        "lieuNaissance": "Montredon-Labessonnié",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 124 de Jean Pierre Alby, 27/11/1824, Montredon (AD81)",
+            "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000830/4E18200702/811820047.jpg"
           }
         ]
       }

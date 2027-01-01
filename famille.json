@@ -2319,6 +2319,21 @@
                           "type": "etude",
                           "titre": "Mathieu Peter, « La vocation des orphelinats de garçons du Tarn » (Université Toulouse 1 Capitole)",
                           "url": "https://publications.ut-capitole.fr/id/eprint/24589/1/Foi%20et%20culture.Peter.pdf"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 145 de Gaston Henri Marc, 26/04/1892, Castres, avec le décès en marge (AD81)",
+                          "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000366/4E06511912/810650051.jpg"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 449 de Juliette Marc, 04/12/1893, Castres (AD81)",
+                          "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000369/4E06512604/810650031.jpg"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 197 de Paul Louis Marc, 08/06/1897, Castres, avec le décès en marge (AD81)",
+                          "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000373/4E06512905/810650014.jpg"
                         }
                       ],
                       "usage": "Emile",
@@ -2352,9 +2367,27 @@
                               "url": "https://publications.ut-capitole.fr/id/eprint/24589/1/Foi%20et%20culture.Peter.pdf"
                             }
                           ]
+                        },
+                        {
+                          "titre": "De l’école au café",
+                          "texte": "En avril 1892, Daniel Emile est professeur. Un an et demi plus tard, il est limonadier, c’est-à-dire cafetier, au 40 de la rue du Temple. En 1897, il tient toujours un café dans cette rue, au numéro 22. Trois de ses huit enfants meurent avant six mois.",
+                          "liens": [
+                            {
+                              "titre": "Naissance de Gaston, 1892",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000366/4E06511912/810650051.jpg"
+                            },
+                            {
+                              "titre": "Naissance de Juliette, 1893",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000369/4E06512604/810650031.jpg"
+                            },
+                            {
+                              "titre": "Naissance de Paul, 1897",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000373/4E06512905/810650014.jpg"
+                            }
+                          ]
                         }
                       ],
-                      "metier": "instituteur, puis comptable",
+                      "metier": "instituteur, puis limonadier et comptable",
                       "mariages": [
                         {
                           "date": "17/08/1882",
@@ -2603,10 +2636,11 @@
                           "fratrie": "jacques-combes-elisabeth-vareilles",
                           "parents": [
                             {
+                              "id": "jacques-combes-1801",
                               "nom": "Jacques COMBES",
                               "sexe": "M",
-                              "naissance": "vers 1807",
-                              "note": "Tisserand à Roquecourbe.",
+                              "naissance": "21/01/1801",
+                              "note": "Il vit à la Teillardié, à Roquecourbe, en 1830. Les actes de naissance de ses enfants le rajeunissent : 25 ans en 1830, alors qu’il en a 29.",
                               "sources": [
                                 {
                                   "type": "acte",
@@ -2622,9 +2656,92 @@
                                   "type": "acte",
                                   "titre": "Acte de naissance n° 41 de Pierre Paul Combes, 23/08/1841, Roquecourbe (AD81)",
                                   "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700705/812270015.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 2 de Jacques Combes et Elisabeth Vareilles, 04/02/1830, Roquecourbe (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700603/812270002.jpg"
                                 }
                               ],
-                              "metier": "tisserand"
+                              "metier": "tisserand",
+                              "lieuNaissance": "Montredon-Labessonnié",
+                              "mariages": [
+                                {
+                                  "date": "04/02/1830",
+                                  "lieu": "Roquecourbe",
+                                  "avec": "Elisabeth VAREILLES"
+                                }
+                              ],
+                              "fratrie": "louis-combes-marie-anne-combes",
+                              "parents": [
+                                {
+                                  "nom": "Louis COMBES",
+                                  "sexe": "M",
+                                  "deces": "02/07/1824",
+                                  "lieuDeces": "Montredon-Labessonnié",
+                                  "metier": "tisserand, puis travailleur de terre",
+                                  "note": "Il vit à Bellegarde, à Montredon. Un travailleur de terre est un ouvrier agricole.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 2 de Jacques Combes et Elisabeth Vareilles, 04/02/1830, Roquecourbe (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700603/812270002.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 27 de Marie Combes, 2 nivôse an XI (23/12/1802), Montredon (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000830/4E18200115/811820016.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 1 de Suzanne Combes, 04/01/1809, Montredon (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000828/4E18200311/811820001.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 72 de Pierre Combes, 26/04/1814, Montredon (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000829/4E18200502/811820036.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 99 de Pierre Combes, 24/10/1816, Montredon (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000829/4E18200506/811820013.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Marie Anne COMBES",
+                                  "sexe": "F",
+                                  "note": "En décembre 1829, elle donne son accord au mariage de son fils devant un notaire de Montredon.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 2 de Jacques Combes et Elisabeth Vareilles, 04/02/1830, Roquecourbe (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700603/812270002.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 27 de Marie Combes, 2 nivôse an XI (23/12/1802), Montredon (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000830/4E18200115/811820016.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 1 de Suzanne Combes, 04/01/1809, Montredon (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000828/4E18200311/811820001.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 72 de Pierre Combes, 26/04/1814, Montredon (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000829/4E18200502/811820036.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 99 de Pierre Combes, 24/10/1816, Montredon (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000829/4E18200506/811820013.jpg"
+                                    }
+                                  ]
+                                }
+                              ]
                             },
                             {
                               "nom": "Elisabeth VAREILLES",
@@ -2636,6 +2753,80 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 1 de Jean David Marc et Marie Combes, 10/02/1855, Roquecourbe (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1392436/21"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 2 de Jacques Combes et Elisabeth Vareilles, 04/02/1830, Roquecourbe (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700603/812270002.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 2, page suivante (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700603/812270003.jpg"
+                                }
+                              ],
+                              "naissance": "01/05/1810",
+                              "mariages": [
+                                {
+                                  "date": "04/02/1830",
+                                  "lieu": "Roquecourbe",
+                                  "avec": "Jacques COMBES"
+                                }
+                              ],
+                              "note": "Née dans la commune de Mandoul, près de Lautrec. Elle a 19 ans à son mariage.",
+                              "histoire": [
+                                {
+                                  "titre": "Un acte de naissance à corriger",
+                                  "texte": "Pour se marier, en 1830, Elisabeth présente son acte de naissance. Il y a une erreur : elle y est dite fille d’un « Barrail », un nom difficile à lire, et non de Simon Vareilles. Il faut quatre papiers pour prouver qui est son père, dont un certificat du maire : Simon n’a jamais eu d’autre femme que Jeanne Julien. C’est le procureur du roi qui les a demandés.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1830",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700603/812270002.jpg"
+                                    },
+                                    {
+                                      "titre": "La suite de l’acte",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700603/812270003.jpg"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Simon VAREILLES",
+                                  "sexe": "M",
+                                  "deces": "1825",
+                                  "lieuDeces": "Lautrec",
+                                  "metier": "métayer",
+                                  "note": "Mort en juillet 1825.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 2 de Jacques Combes et Elisabeth Vareilles, 04/02/1830, Roquecourbe (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700603/812270002.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 2, page suivante (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700603/812270003.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Jeanne JULIEN",
+                                  "sexe": "F",
+                                  "note": "Elle vit à Roquecourbe et assiste au mariage de sa fille en 1830.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 2 de Jacques Combes et Elisabeth Vareilles, 04/02/1830, Roquecourbe (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700603/812270002.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 2, page suivante (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700603/812270003.jpg"
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -2691,6 +2882,7 @@
                       "fratrie": "jean-louis-alby-suzanne-brenac",
                       "parents": [
                         {
+                          "id": "jean-louis-alby-1817",
                           "nom": "Jean Louis ALBY",
                           "sexe": "M",
                           "naissance": "12/03/1817",
@@ -2710,6 +2902,11 @@
                               "type": "acte",
                               "titre": "Acte de naissance n° 262 de Louis Auguste Alby, 25/06/1852, Castres, avec le décès en marge (AD81)",
                               "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000318/4E06503209/810650017.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance n° 27 de Jean Louis Alby, 12/03/1817, Montredon (AD81)",
+                              "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000829/4E18200507/811820015.jpg"
                             }
                           ],
                           "histoire": [
@@ -2740,6 +2937,7 @@
                               "avec": "Suzanne Perpétue BRENAC"
                             }
                           ],
+                          "fratrie": "louis-alby-jeanne-alby",
                           "parents": [
                             {
                               "nom": "Louis ALBY",
@@ -2752,9 +2950,30 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 48 de Jean Louis Alby et Suzanne Brenac, 07/03/1850, Castres (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1354044/40"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 27 de Jean Louis Alby, 12/03/1817, Montredon (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000829/4E18200507/811820015.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 86 de Marie Alby, 02/08/1819, Montredon (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000829/4E18200509/811820045.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 91 de Jeanne Alby, 26/08/1821, Montredon (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000830/4E18200511/811820052.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 124 de Jean Pierre Alby, 27/11/1824, Montredon (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000830/4E18200702/811820047.jpg"
                                 }
                               ],
-                              "metier": "tisserand"
+                              "metier": "tisserand",
+                              "naissance": "vers 1772"
                             },
                             {
                               "nom": "Jeanne ALBY",
@@ -2764,12 +2983,29 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 48 de Jean Louis Alby et Suzanne Brenac, 07/03/1850, Castres (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1354044/40"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 27 de Jean Louis Alby, 12/03/1817, Montredon (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000829/4E18200507/811820015.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 86 de Marie Alby, 02/08/1819, Montredon (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000829/4E18200509/811820045.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 91 de Jeanne Alby, 26/08/1821, Montredon (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000830/4E18200511/811820052.jpg"
                                 }
-                              ]
+                              ],
+                              "note": "Elle porte le même nom que son mari. Un autre couple Alby vit alors à La Fargue : rien ne dit encore s’ils sont parents."
                             }
                           ]
                         },
                         {
+                          "id": "suzanne-perpetue-brenac-1818",
                           "nom": "Suzanne Perpétue BRENAC",
                           "sexe": "F",
                           "naissance": "21/10/1818",
@@ -2800,6 +3036,7 @@
                               "avec": "Jean Louis ALBY"
                             }
                           ],
+                          "fratrie": "jean-jacques-brenac-marie-marthe-huc",
                           "parents": [
                             {
                               "nom": "Jean Jacques BRENAC",
@@ -2811,6 +3048,31 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 48 de Jean Louis Alby et Suzanne Brenac, 07/03/1850, Castres (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1354044/40"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 133 de Jean Jacques Brenac et Marie Marthe Huc, 11/11/1813, Castres (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000337/4E06506713/810650005.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 133, page suivante, avec les signatures (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000337/4E06506713/810650006.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 83 de Marguerite Brenac, 12/03/1816, Castres (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000310/4E06501501/810650044.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 319 de David Elie Brenac, 23/08/1820, Castres (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000311/4E06501616/810650010.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 168 de Job Elie Brenac, 02/04/1828, Castres (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000313/4E06501912/810650015.jpg"
                                 }
                               ],
                               "histoire": [
@@ -2827,19 +3089,150 @@
                                       "url": "https://fr.wikipedia.org/wiki/Claude_Montal"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Du bois au piano",
+                                  "texte": "Avant d’accorder des pianos, Jean Jacques travaille le bois. Il est menuisier à son mariage, en 1813, et ébéniste en 1816 et en 1820. En 1828, il est encore menuisier. Trois de ses fils portent le même second prénom : David Elie, Jacques Elie et Job Elie.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1813",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000337/4E06506713/810650005.jpg"
+                                    },
+                                    {
+                                      "titre": "Naissance de 1816",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000310/4E06501501/810650044.jpg"
+                                    },
+                                    {
+                                      "titre": "Naissance de 1820",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000311/4E06501616/810650010.jpg"
+                                    },
+                                    {
+                                      "titre": "Naissance de 1828",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000313/4E06501912/810650015.jpg"
+                                    }
+                                  ]
                                 }
                               ],
-                              "metier": "accordeur de pianos"
+                              "metier": "menuisier, ébéniste, puis accordeur de pianos",
+                              "naissance": "31/03/1788",
+                              "lieuNaissance": "Vabre",
+                              "mariages": [
+                                {
+                                  "date": "11/11/1813",
+                                  "lieu": "Castres",
+                                  "avec": "Marie Marthe HUC"
+                                }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Pierre BRENAC",
+                                  "sexe": "M",
+                                  "deces": "22/09/1807",
+                                  "lieuDeces": "Boissezon",
+                                  "metier": "tisserand",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 133 de Jean Jacques Brenac et Marie Marthe Huc, 11/11/1813, Castres (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000337/4E06506713/810650005.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Elisabeth BOSC",
+                                  "sexe": "F",
+                                  "note": "Veuve, elle vit au Rialet en 1813. Elle signe au mariage de son fils.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 133 de Jean Jacques Brenac et Marie Marthe Huc, 11/11/1813, Castres (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000337/4E06506713/810650005.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 133, page suivante, avec les signatures (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000337/4E06506713/810650006.jpg"
+                                    }
+                                  ]
+                                }
+                              ]
                             },
                             {
                               "nom": "Marie Marthe HUC",
                               "sexe": "F",
-                              "note": "Présente au mariage de sa fille en 1850, elle signe l’acte.",
+                              "note": "Veuve de Jean Abel Raynaud, mort à Castres le 19/09/1812. Présente au mariage de sa fille en 1850, elle signe l’acte.",
                               "sources": [
                                 {
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 48 de Jean Louis Alby et Suzanne Brenac, 07/03/1850, Castres (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1354044/40"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 133 de Jean Jacques Brenac et Marie Marthe Huc, 11/11/1813, Castres (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000337/4E06506713/810650005.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 133, page suivante, avec les signatures (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000337/4E06506713/810650006.jpg"
+                                }
+                              ],
+                              "naissance": "16/07/1786",
+                              "lieuNaissance": "Castres",
+                              "mariages": [
+                                {
+                                  "date": "11/11/1813",
+                                  "lieu": "Castres",
+                                  "avec": "Jean Jacques BRENAC"
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Quatre signatures",
+                                  "texte": "Marie Marthe se remarie le 11 novembre 1813, quatorze mois après la mort de son premier mari. Les deux mariés savent écrire. La mère du marié et le père de la mariée, un tisserand, signent aussi.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1813",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000337/4E06506713/810650005.jpg"
+                                    },
+                                    {
+                                      "titre": "Les signatures",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000337/4E06506713/810650006.jpg"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Jacques HUC",
+                                  "sexe": "M",
+                                  "metier": "tisserand",
+                                  "note": "Il vit à Castres en 1813 et signe au mariage de sa fille.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 133 de Jean Jacques Brenac et Marie Marthe Huc, 11/11/1813, Castres (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000337/4E06506713/810650005.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 133, page suivante, avec les signatures (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000337/4E06506713/810650006.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Marie Anne ESCALÉ",
+                                  "sexe": "F",
+                                  "note": "Morte avant novembre 1813.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 133 de Jean Jacques Brenac et Marie Marthe Huc, 11/11/1813, Castres (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000337/4E06506713/810650005.jpg"
+                                    }
+                                  ]
                                 }
                               ]
                             }
