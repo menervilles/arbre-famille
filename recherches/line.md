@@ -33,6 +33,8 @@ Lettre R lue : naissances de 1863 à 1882 et de 1893 à 1912 ; mariages de 1869 
 - Enfants morts jeunes : Esteyries et Thibaud (1864-1884), Lesouple et Dausset (1851-1875), Lesouple et Audubert (1874-1895), Bocheron et Esteyries (1885-1897). Aucun n'apparaît dans les index de Geneanet.
 - Audubert : l'arbre `aaraud` donne une Louise née en 1867, quand la mère aurait eu 52 ans. Non reprise.
 - Registres de Gagnac-sur-Cère (AD46), Laroquebrou et Montvert (AD15), Hure et Langon (AD33), La Rochelle, Saint-Sulpice-les-Champs : rien de lu, les listes viennent des arbres.
+- Registre des décrotteurs de Bordeaux, 1834-1839 (Archives de Bordeaux, 802 I 1 ; article de Monique Lambert, cahiersdarchives.fr, rubrique Migrations) : 1 298 noms, dont 428 du Cantal et 291 du Val d'Aran, de Catalogne ou d'Espagne. Y chercher Esteyries, Dausset, Castañeta, Boya : la base de noms annoncée par le site ne s'ouvre pas (erreur 404 le 01/01/2027).
+- Origines connues seulement par un arbre ou un index, acte à lire : Jean Pierre Trémoulet (Montégut-Lauragais), Antoinette Noël (Hure), Julien Guillaume Bocheron (Brest), Marie Ballarin (Benasque).
 - Auguste Yves Bocheron, mort à Gorée le 09/09/1883 : marin, soldat ou civil ?
 
 ## Castera, de Castelnaudary à Lectoure (lu le 01/01/2027 pour le récit, à reporter dans les fiches)

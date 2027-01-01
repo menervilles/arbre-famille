@@ -456,6 +456,88 @@
   text-underline-offset: 4px;
 }
 
+/* Carte des arrivées à Bordeaux, et la liste à côté */
+.arr {
+  margin: 20px 0 16px;
+  padding: clamp(10px, 2.5cqi, 24px);
+  border-radius: 24px;
+  background: var(--bg);
+}
+.arr svg {
+  display: block;
+  width: 100%;
+  border-radius: 16px;
+  background: light-dark(#dcecf2, #15262d);
+}
+.arr .fr {
+  fill: light-dark(#fff, #3b3034);
+}
+.arr .es {
+  fill: light-dark(#f1e9ea, #2b2326);
+}
+.arr .ga {
+  fill: none;
+  stroke: var(--pro);
+  stroke-width: 5;
+  stroke-linejoin: round;
+}
+.arr .tr {
+  fill: none;
+  stroke: var(--lib);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+.arr .ar {
+  stroke-dasharray: 1 13;
+  stroke-width: 7;
+}
+.arr circle {
+  fill: var(--lib);
+}
+.arr text {
+  fill: currentColor;
+  font-size: 29px;
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: light-dark(#fff, #2b2326);
+  stroke-width: 7px;
+  stroke-linejoin: round;
+}
+.arr text.bx {
+  font-size: 36px;
+  font-weight: 800;
+}
+.arr ol {
+  list-style: none;
+  margin: 16px 4px 0;
+  padding: 0;
+}
+.arr li {
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr);
+  gap: 10px;
+  padding: 7px 0;
+  font-size: 16px;
+  line-height: 1.45;
+}
+@container (min-width: 700px) {
+  .arr {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: 24px;
+    align-items: center;
+  }
+  .arr text {
+    font-size: 25px;
+  }
+  .arr text.bx {
+    font-size: 32px;
+  }
+  .arr ol {
+    margin: 0;
+  }
+}
+
 /* Ligne de train : un arrêt par acte, la voie prend la couleur du métier */
 .lig {
   --terre: light-dark(#5b7a1f, #9dbf5a);
