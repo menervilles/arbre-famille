@@ -84,7 +84,7 @@ Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie,
 | `eventail.js`, `eventail-repere.js`, `eventail-textes.js`, `remonter-temps.js`, `decor.js` | Vue éventail |
 | `arbre.js`, `liste.js` | Vues arbre et liste |
 | `carte-acces.js`, `carte.js`, `carte-donnees.js`, `carte-dessin.js`, `carte-liste.js` | Vue carte |
-| `recit-acces.js`, `recit.js`, `recit-outils.js`, `recit-vies.js`, `recit-cousins.js`, `recit-signatures.js`, puis un module par chapitre (`recit-1754.js`, `recit-1806.js`, `recit-1848.js`, `recit-1856.js`, `recit-1865.js`, `recit-1868.js`, `recit-1898.js` (sa carte est dans `recit-arrivees.js`)), à ajouter à la liste `CHAPITRES` de `recit.js` | Vue récit, avec son style dans `recit.css`, chargé à la demande |
+| `recit-acces.js`, `recit.js`, `recit-outils.js`, `recit-vies.js`, `recit-cousins.js`, `recit-signatures.js`, puis un module par chapitre (`recit-1754.js`, `recit-1806.js`, `recit-1848.js`, `recit-1856.js`, `recit-1865.js`, `recit-1868.js`, `recit-1898.js` (sa carte est dans `recit-arrivees.js`), `recit-1917.js` (son graphique est dans `recit-guerre.js`)), à ajouter à la liste `CHAPITRES` de `recit.js` | Vue récit, avec son style dans `recit.css`, chargé à la demande |
 | `fiche.js`, `panneau.js` | Fiche d'une personne, et panneau qui la porte |
 | `vie.js`, `sources.js`, `fratrie.js` | Morceaux de la fiche : frise, preuves et sources, frères et sœurs |
 | `epoque.js` | Événements historiques de la frise, chargés après l’arbre |

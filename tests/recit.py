@@ -115,7 +115,7 @@ with site() as (nav, url):
     par_mois = collections.Counter((a, m) for m, a in actes)
     g = page(nav, f'{url}#line-recit')
     g.wait_for_selector('#chap-1806 .mor')
-    b(g.evaluate("[...document.querySelectorAll('.som button b')].map(e=>e.textContent).join()") == '1806,1856,1868,1898', 'sommaire de Line')
+    b(g.evaluate("[...document.querySelectorAll('.som button b')].map(e=>e.textContent).join()") == '1806,1856,1868,1898,1917', 'sommaire de Line')
     m = g.evaluate("[...document.querySelectorAll('.mor ol > li')].map(l=>[l.querySelectorAll('i').length,l.querySelector('.an,.be')?.className||''])")
     attendu = [par_mois[(str(1806 + i // 12), f'{i % 12 + 1:02}')] for i in range(17)]
     b(len(actes) == 41 and [x[0] for x in m] == attendu, 'un point par soldat, comme dans le relevé', (len(actes), m, attendu))
@@ -129,6 +129,25 @@ with site() as (nav, url):
         g.wait_for_timeout(600)
         x = g.evaluate("[document.documentElement.scrollWidth-innerWidth,[...document.querySelectorAll('.mor ol > li')].filter(e=>e.scrollWidth>e.clientWidth+1).length]")
         b(x[0] <= 0 and not x[1], f'{l} : Huningue tient dans la page', x)
+        g.close()
+    # Chapitre « 1917 », famille de Line : une frise par soldat, et juillet 1917 au bon endroit
+    for l in (1400, 390, 320):
+        g = page(nav, f'{url}#line-recit', l, 800)
+        g.wait_for_selector('#chap-1917 .gue')
+        g.wait_for_timeout(600)
+        x = g.evaluate("""() => {
+          const jl = document.querySelector('.gue .jl').getBoundingClientRect();
+          const frises = [...document.querySelectorAll('.gue .fr')].map((f) => [f.getBoundingClientRect(), [...f.querySelectorAll('i:not(.tc)')].map((i) => [i.className, i.getBoundingClientRect()])]);
+          const dehors = frises.flatMap(([f, b]) => b.filter(([, r]) => r.left < f.left || r.right > f.right + 1 || r.width <= 0)).length;
+          const meles = frises.flatMap(([, b]) => b.slice(1).filter(([, r], i) => r.left < b[i][1].right - 1)).length;
+          const touches = [0, 2].map((n) => frises[n][1].some(([c, r]) => c === 'blesse' && r.left >= jl.left - 1 && r.left <= jl.right + 1));
+          return [document.documentElement.scrollWidth - innerWidth, frises.length, dehors, meles, touches];
+        }""")
+        b(x[0] <= 0 and x[1:4] == [6, 0, 0] and all(x[4]), f'{l} : six frises, Adrien et Émile blessés en juillet 1917', x)
+        if l == 1400:
+            b(g.evaluate("[...document.querySelectorAll('.gue li p .nm, .gue li p button')].length") >= 6, 'chaque soldat mène à sa fiche')
+            t = g.evaluate("document.querySelector('#chap-1917').innerText")
+            b(not any(m in t for m in ('undefined', 'null', "'", 'Invalid')) and not g.erreurs, 'texte propre, aucune erreur', g.erreurs)
         g.close()
     # Chapitre « 1898 », famille de Line : la carte des arrivées à Bordeaux
     for l in (1400, 390, 320):

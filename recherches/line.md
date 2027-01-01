@@ -109,3 +109,9 @@ Fait : Marc × Combes, Marc × Alby, Brenac × Huc, Combes × Vareilles. Fait en
 Reste : Jeanne Alby (14/03/1803, Montredon) ; mariage Alby × Alby ; frères et sœurs de Jacques Combes (Montredon, 1793-1822) ; frères et sœurs de Jean Jacques Brenac (Vabre, 1788) et de Marie Marthe Huc (Castres, 1786) ; Elisabeth Vareilles (Mandoul, 1810) ; mariage Marc × Cavaillès, vers 1814.
 
 Geneanet n'a aucun arbre repéré pour Bessens ni Pergain-Taillac. Sa recherche par nom du conjoint est payante.
+
+## Fiche militaire de Jean Pierre Castera (lue le 01/01/2027)
+
+Classe 1918, matricule 417, recrutement d’Agen (AD32, 1 R 649) : https://www.archives32.fr/archives_numerisees/portail/matricules_militaires/rm/visu/?image=FRAD032_1R_649_0417_0001.jpg&annee=1918&num=417
+
+Né le « 25 juin 1898 » à Toulouse (le mariage dit le 24), étudiant puis comptable, fils de François et de Gabrielle Grateloup. 3e groupe d’aviation le 04/05/1917, 2e groupe le 01/08/1917, service auxiliaire (commission de Bar-le-Duc, 22/09/1917), caporal secrétaire le 20/05/1919, 2e régiment d’aviation de bombardement le 01/01/1920, renvoyé chez lui le 28/05/1920. Rappelé au dépôt d’artillerie n° 17 le 25/10/1939, maréchal des logis le 01/01/1940. À Agen en 1939, avenue Michelet.

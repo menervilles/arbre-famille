@@ -456,6 +456,117 @@
   text-underline-offset: 4px;
 }
 
+.vis {
+  color: inherit;
+  font-weight: 700;
+}
+
+/* La guerre mois par mois : une frise par soldat, juillet 1917 en bande verticale */
+.gue {
+  margin: 20px 0 16px;
+  padding: 20px clamp(14px, 3cqi, 26px) 14px;
+  border-radius: 24px;
+  background: var(--bg);
+}
+.gue ul,
+.gue ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.gue .front {
+  background: var(--lib);
+}
+.gue .arriere {
+  background: color-mix(in srgb, var(--dim) 32%, var(--bg));
+}
+.gue .blesse {
+  background: repeating-linear-gradient(135deg, var(--pro) 0 3px, var(--bg) 3px 6px);
+  box-shadow: inset 0 0 0 1.5px var(--pro);
+}
+.gue .lg {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin-bottom: 18px;
+  font-size: 15px;
+}
+.gue .lg i {
+  display: inline-block;
+  width: 22px;
+  height: 14px;
+  margin-right: 7px;
+  border-radius: 4px;
+  vertical-align: -2px;
+}
+.gue .cor {
+  position: relative;
+}
+.gue .jl {
+  position: absolute;
+  inset-block: -6px 0;
+  min-width: 8px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--lib) 20%, transparent);
+}
+.gue .cor > ol > li {
+  position: relative;
+  padding-bottom: 16px;
+}
+.gue .cor p {
+  width: fit-content;
+  margin: 0 0 5px;
+  background: var(--bg);
+  font-size: 16px;
+  line-height: 1.35;
+}
+.gue .cor p span {
+  color: var(--dim);
+  font-size: 15px;
+}
+.gue .fr {
+  position: relative;
+  height: 18px;
+  border-bottom: 1px solid color-mix(in srgb, var(--dim) 35%, transparent);
+}
+.gue .fr i {
+  position: absolute;
+  inset-block: 0 2px;
+  border-radius: 3px;
+}
+.gue .fr .tc {
+  width: 12px;
+  height: 12px;
+  inset-block: 2px auto;
+  translate: -50%;
+  border: 3px solid var(--dim);
+  border-radius: 50%;
+}
+.gue .fr .mt {
+  position: absolute;
+  top: -3px;
+  margin-left: 4px;
+  font-size: 17px;
+  line-height: 1.2;
+}
+.gue .ans {
+  position: relative;
+  height: 22px;
+  margin: 0;
+  color: var(--dim);
+  font-size: 14px;
+}
+.gue .ans span {
+  position: absolute;
+}
+.gue .ans span::before {
+  content: '';
+  position: absolute;
+  top: -5px;
+  height: 5px;
+  border-left: 1px solid var(--dim);
+}
+
 /* Carte des arrivées à Bordeaux, et la liste à côté */
 .arr {
   margin: 20px 0 16px;
