@@ -79,8 +79,8 @@ Une autre conversation cherche les frères et sœurs et modifie `famille.json` e
 Avancement :
 
 - [x] 0. Noter le plan ici
-- [ ] 1. Maquette du chapitre « 1848 »
-- [ ] 2. Voyages vers la Guadeloupe
+- [x] 1. Maquette du chapitre « 1848 » : style et cinq boutons sur une ligne validés par Stéphane le 01/01/2027. Code pas encore envoyé ici (branche locale `maquette-recit` de la conversation du plan)
+- [ ] 2. Voyages vers la Guadeloupe : commencée, voir « Registres lus »
 - [ ] 3. Événements historiques dans les fiches
 - [ ] 4. Le récit complet
 - [ ] 5. Version à imprimer
@@ -123,7 +123,29 @@ Chercher les dates de traversée, d'abord dans les sources gratuites :
 - Filae a un relevé payant : ne rien payer, dire seulement si cela vaut le coup.
 - Noter ci-dessous ce qui a été lu, même sans résultat.
 
-Registres lus : aucun pour l'instant.
+#### Registres lus (01/01/2027)
+
+**Aucune traversée trouvée pour l'instant.**
+
+| Source | État |
+|---|---|
+| Gironde, 6B45 à 6B58 | Visionneuse toujours en panne (6B52, 1754-1763, essayé). Pas de registre entre 1784 et 1786 |
+| ANOM, COL F5B 39, embarquements de Bordeaux 1749-1758, 410 vues (`ark:/61561/666105.1748321`) | En ligne et bien lisible. Vues 1 et 5 seulement. Environ 15 noms par vue, dans l'ordre des départs : nom, navire, date, destination. Ni âge ni village |
+| ANOM, COL F5B 56 (1714-1829) et 57 (La Rochelle) | Pas ouverts. Le port du 56 est à vérifier, sans doute Nantes |
+| Loré, Nantes vers les Antilles 1694-1743 (1988, 1 218 passagers) | Imprimé, pas trouvé en ligne |
+| Filae, relevés de Bordeaux par les Amitiés généalogiques bordelaises | Recherche gratuite : nom, année de naissance, département d'origine et destination visibles. Date et commune payantes |
+
+Recherches dans Filae, « Embarquements 1713-1787 » (fait d'après les 6B45 à 6B58) :
+
+- Sentourens et variantes (`S*tor*ns`, `S*orens`) : rien. `S*tor*ns` : rien non plus dans « Passagers 1671-1756 ».
+- Pierre Bernard : 9 réponses, aucune ne convient. Le seul Girondin est né vers 1703. Trois fiches d'un Pierre né vers 1727 sont d'origine martiniquaise.
+- Martineau : 10 réponses, aucun Pierre. Jean Baptiste Robert : un Girondin, né vers 1741, trop jeune.
+- Louis Poul…, Desami…, L…zeau : rien. Ricou : une Marie. Fayet… : pas de Guillaume.
+- « Passagers 1671-1756 » : Pierre Bernard, Pierre Martineau et Jean Robert cherchés, rien qui convienne.
+
+Une absence ne prouve rien : nom mal lu, départ comme matelot ou par un autre port.
+
+À faire, dans l'ordre : lire F5B 39 de 1749 à 1756 (Saint-Auret, Bernard), puis les 6B quand la visionneuse remarche, puis F5B 56 et 57. Le site des ANOM bloque si on va trop vite (erreur 429) et chaque vue met plus de 6 secondes à venir : aller lentement.
 
 ### Étape 3 : événements historiques dans les fiches
 
