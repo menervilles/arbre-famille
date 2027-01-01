@@ -57,11 +57,20 @@ function annee(enfant) {
   return trouvee ? (/^vers/.test(naissance) ? 'v. ' : '') + trouvee : '?';
 }
 
-/** @param {EnfantFratrie} enfant */
-function details(enfant) {
+/** « Frère de Jean Zéphir LEZEAU » : rappelle dans quelle fiche on se trouve. @param {EnfantFratrie} enfant @param {Personne} lui */
+function parente(enfant, lui) {
+  const elle = enfant.sexe === 'F';
+  const lien = `${enfant.demi ? 'demi-' : ''}${elle ? 'sœur' : 'frère'}`;
+  const [prenomLui] = separerNom(lui);
+  return `<div class="de">${majuscule(lien)} ${/^[aeiouyéèêh]/i.test(prenomLui) ? 'd’' : 'de '}${esc(lui.nom)}</div>`;
+}
+
+/** @param {EnfantFratrie} enfant @param {Personne} [lui] */
+function details(enfant, lui) {
   const niveau = enfant.hypothese ? 'piste' : preuve(enfant.sources);
   return [
     `<h4>${esc(enfant.nom)}</h4>`,
+    lui && !estATrouver(lui) ? parente(enfant, lui) : '',
     friseVie(enfant, enfant.sexe === 'F'),
     niveau && etiquettePreuve(niveau),
     ...(enfant.histoire ?? []).map(articleHistoire),
@@ -79,7 +88,7 @@ function rangee({ enfant, rang }, lui) {
   if (aussi) {
     return `<li><button data-id="${aussi.id}">${nom}<small>aussi ancêtre, voir sa fiche</small></button></li>`;
   }
-  return `<li><details data-rang="${rang}"${enfant.hypothese ? ' class="u"' : ''}><summary>${nom}<small>${esc(enBref(enfant))}</small></summary><div>${details(enfant)}</div></details></li>`;
+  return `<li><details data-rang="${rang}"${enfant.hypothese ? ' class="u"' : ''}><summary>${nom}<small>${esc(enBref(enfant))}</small></summary><div>${details(enfant, lui)}</div></details></li>`;
 }
 
 /** @param {Ligne[]} lignes @param {Personne} [lui] */
@@ -109,11 +118,11 @@ function etatRecherche({ recherche }) {
   return `<p class="etatr"><b>${debut}</b> ${esc(suite)}</p>`;
 }
 
-/** Demi-frères et demi-sœurs, regroupés par autre parent. @param {Ligne[]} lignes @param {(lignes: Ligne[], avec: string) => string} nommer */
-function groupesDemi(lignes, nommer) {
+/** Demi-frères et demi-sœurs, regroupés par autre parent. @param {Ligne[]} lignes @param {(lignes: Ligne[], avec: string) => string} nommer @param {Personne} [lui] */
+function groupesDemi(lignes, nommer, lui) {
   const parParent = Map.groupBy(lignes, ({ enfant }) => enfant.demi.avec);
   return [...parParent]
-    .map(([avec, groupe]) => `<h3>${esc(nommer(groupe, avec))}</h3>${liste(groupe)}`)
+    .map(([avec, groupe]) => `<h3>${esc(nommer(groupe, avec))}</h3>${liste(groupe, lui)}`)
     .join('');
 }
 
@@ -132,6 +141,7 @@ export function freresEtSoeurs(p) {
     groupesDemi(
       autres.filter(({ enfant }) => enfant.demi),
       (groupe, avec) => `${titre(groupe, 'demi-')}, avec ${avec}`,
+      p,
     ),
     etatRecherche(fratrie),
   ].join('');

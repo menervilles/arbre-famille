@@ -2070,6 +2070,9 @@ main {
   margin: 0 0 4px;
   font-size: 16px;
 }
+.fra .de {
+  margin: 0 0 10px;
+}
 .fra details p,
 .fra .sources {
   color: var(--ink);

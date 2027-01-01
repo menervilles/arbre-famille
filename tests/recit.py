@@ -70,6 +70,16 @@ with site() as (nav, url):
     # Registre : 302 numéros en 1865 (51 + 251), dont 26 avant le 18 novembre
     b(sum(c['n']) == 51 + 251 and c['n'][0] == 26 and f"en inscrit {sum(c['n'][1:])}" in c['texte'], 'calendrier : le compte est bon', c['n'])
     b(c['gens'] == c['liens'] == 11, 'calendrier : onze proches, onze liens', c)
+    # Un frère touché : lui seul est surligné, et la fiche dit de qui il est le frère
+    g.locator('.sem .nm', has_text='Jean Charles').click()
+    g.wait_for_timeout(700)
+    s = g.evaluate("[...document.querySelectorAll('#v-recit .sel')].map(e=>e.textContent)")
+    b(s and all('Jean Charles' in x for x in s), 'frère touché : c’est lui qui est surligné', s)
+    b('Frère de Jean Zéphir' in g.locator('#lien details[open] .de').inner_text(), 'la fiche dit de qui il est le frère')
+    g.locator('.sem .nm', has_text='Jean Zéphir').click()
+    g.wait_for_timeout(500)
+    s = g.evaluate("[...document.querySelectorAll('#v-recit .sel')].map(e=>e.textContent)")
+    b(s and all('Jean Zéphir' in x for x in s), 'puis l’ancêtre : lui seul est surligné', s)
     haut = "document.querySelector('#chap-1848').getBoundingClientRect().top - document.querySelector('#v-recit').getBoundingClientRect().top"
     g.click('.som [data-chap="1848"]')
     g.wait_for_timeout(1200)

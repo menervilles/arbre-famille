@@ -23,15 +23,17 @@ export function nom(cle, texte) {
 /**
  * Prénom d'un frère ou d'une sœur : ouvre la fiche de l'ancêtre, à sa ligne.
  * Simple texte tant qu'il n'est pas dans fratries.json.
- * @param {string} cle ancêtre dont c'est le frère ou la sœur @param {string} prenom
+ * @param {string} cle ancêtre dont c'est le frère ou la sœur
+ * @param {string} prenom début de son nom dans fratries.json
+ * @param {string} [texte] texte du lien, le prénom par défaut
  */
-export function frere(cle, prenom) {
+export function frere(cle, prenom, texte = prenom) {
   const p = trouver(cle);
   const rang = (fratries[p.fiche.fratrie]?.enfants ?? []).findIndex((e) =>
     e.nom?.startsWith(`${prenom} `),
   );
-  if (rang < 0) return esc(prenom);
-  return `<a class="nm" href="#" data-id="${p.id}" data-frere="${rang}">${esc(prenom)}</a>`;
+  if (rang < 0) return esc(texte);
+  return `<a class="nm" href="#" data-id="${p.id}" data-frere="${rang}">${esc(texte)}</a>`;
 }
 
 /** Évite un guillemet, un deux-points ou « 1er » seul en bout de ligne. @param {string} html */

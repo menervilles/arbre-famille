@@ -58,23 +58,25 @@ const semaines = () => [
     34,
     [
       `${nom('jpou86', 'Jean Baptiste Poullin')}, le 20`,
-      `${frere('isabelle-lorvelie-poullin-1831', 'Jean Baptiste dit Léo')}, son fils, le 20`,
-      `${frere('gedeon', 'Marie Gabrielle')} Saint-Auret, le 23`,
+      `${frere('isabelle-lorvelie-poullin-1831', 'Jean Baptiste dit Léo', 'Léo Poullin')}, son fils, le 20`,
+      `${frere('gedeon', 'Marie Gabrielle', 'Marie Gabrielle Saint-Auret')}, sœur de Gédéon, le 23`,
     ],
   ],
   [
     '25 nov. au 1er déc.',
     38,
-    [`${frere('willeb-saint-auret-1837', 'Jean Athanase')} Saint-Auret, le 25`],
+    [
+      `${frere('willeb-saint-auret-1837', 'Jean Athanase', 'Jean Athanase Saint-Auret')}, frère de Willeb, le 25`,
+    ],
   ],
   ['2 au 8 déc.', 60, []],
   [
     '9 au 15 déc.',
     35,
     [
-      `${frere('sebastien', 'Michel Frédéric')} Saint-Auret, le 12`,
+      `${frere('sebastien', 'Michel Frédéric', 'Michel Frédéric Saint-Auret')}, frère de Sébastien, le 12`,
       `${nom('medard-robin-1836', 'Médard Robin')}, le 14`,
-      `${frere('devMF84', 'Etienne Monvillier')} Devarieux, le 14`,
+      `${frere('devMF84', 'Etienne Monvillier', 'Etienne Monvillier Devarieux')}, frère de Marie Françoise, le 14`,
     ],
   ],
   [
@@ -89,8 +91,8 @@ const semaines = () => [
     '23 au 29 déc.',
     49,
     [
-      `${frere('lezeauZ', 'Jean Charles')} Lezeau, le 25`,
-      `${frere('devMF84', 'Marie Elisabeth Geneviève')} Devarieux, le 29`,
+      `${frere('lezeauZ', 'Jean Charles', 'Jean Charles Lezeau')}, frère de Jean Zéphir, le 25`,
+      `${frere('devMF84', 'Marie Elisabeth Geneviève', 'Marie Elisabeth Geneviève Devarieux')}, sœur de Marie Françoise, le 29`,
     ],
   ],
   ['30 et 31 déc.', 11, []],
@@ -135,7 +137,7 @@ function ecrire() {
   <h3>Six semaines dans le registre</h3>
   <p>Du 1er janvier au 17 novembre, la mairie inscrit ${AVANT} décès. Du 18 novembre au 31 décembre, elle en inscrit ${total}. Dès le 24 novembre, il faut ouvrir un second cahier.</p>
   ${calendrier(liste)}
-  <p class="cle">Sous les barres : quatre ancêtres de Stéphane, et sept frères et sœurs d’ancêtres. Les décès sont comptés d’après les tables du registre, toutes causes confondues.</p>
+  <p class="cle">Sous les barres : quatre ancêtres de Stéphane, et sept frères et sœurs d’ancêtres. Touchez un nom : un frère ou une sœur s’ouvre dans la fiche de l’ancêtre. Les décès sont comptés d’après les tables du registre, toutes causes confondues.</p>
   ${sources(S.table1, S.table2)}
 </section>
 <section>

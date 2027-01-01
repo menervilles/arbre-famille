@@ -18,6 +18,9 @@ let ecrit = '';
 /** Chapitres écrits : leur texte, et les fiches qu'ils nomment. @type {{ chapitre: Chapitre, html: string, nommes: Set<object> }[]} */
 let pages = [];
 
+/** Frère ou sœur dont le lien vient d'être touché : c'est lui qui est surligné, pas l'ancêtre dont la fiche s'ouvre. @type {{ id: string, frere: string } | undefined} */
+let frereChoisi;
+
 /** Écrit les chapitres si la famille ou les fratries ont changé. @returns {boolean} true si le texte est nouveau */
 function preparer() {
   const etatVoulu = `${etat.famille} ${Object.keys(fratries).length}`;
@@ -87,8 +90,10 @@ export function afficherRecit() {
           .join('')
       : '<p class="attente">Le récit de cette famille n’est pas encore écrit.</p>';
   }
+  if (Number(frereChoisi?.id) !== etat.choisie.id) frereChoisi = undefined;
   for (const nom of $('v-recit').querySelectorAll('[data-id]')) {
-    const estChoisi = Number(nom.dataset.id) === etat.choisie.id && !nom.dataset.frere;
+    const { id, frere } = nom.dataset;
+    const estChoisi = Number(id) === etat.choisie.id && frere === frereChoisi?.frere;
     nom.classList.toggle('sel', estChoisi);
   }
 }
@@ -107,7 +112,8 @@ export function initialiserRecit() {
     const nom = /** @type {Element} */ (e.target).closest('.nm');
     if (!(nom instanceof HTMLElement)) return;
     e.preventDefault(); // le lien ouvre la fiche, sans changer l'adresse
-    const { frere } = nom.dataset;
+    const { id, frere } = nom.dataset;
+    frereChoisi = frere ? { id, frere } : undefined;
     // La fiche est écrite par l'écouteur général de la page, juste après celui-ci
     if (frere) setTimeout(() => ouvrirFrere(frere));
   });
