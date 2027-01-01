@@ -2,24 +2,501 @@
   "sebastien-saint-auret-marie-francoise-stephanie-ricou": {
     "pere": "Sébastien SAINT-AURET",
     "mere": "Marie Françoise Stéphanie RICOU",
+    "recherche": {
+      "complete": true,
+      "texte": "Tables des naissances de La Désirade lues de 1834 à 1861, sauf 1847, l’année de Firmin. Les douze enfants du couple y sont. Les deux enfants de Céline ne sont connus que par un arbre."
+    },
     "enfants": [
       {
         "voir": "firmin-saint-auret-1847"
       },
       {
         "voir": "willeb-saint-auret-1837"
+      },
+      {
+        "nom": "Clotilde SAINT-AURET",
+        "sexe": "F",
+        "naissance": "04/06/1835",
+        "lieuNaissance": "La Désirade",
+        "deces": "17/06/1860",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1835, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359361/20"
+          },
+          {
+            "type": "registre",
+            "titre": "Table des décès de 1860, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361722/45"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=clotilde"
+          }
+        ]
+      },
+      {
+        "nom": "Paul dit Juillet SAINT-AURET",
+        "sexe": "M",
+        "naissance": "30/06/1836",
+        "lieuNaissance": "La Désirade",
+        "mariages": [
+          {
+            "date": "01/04/1868",
+            "lieu": "La Désirade",
+            "avec": "Silvérine Fortunée SAINT-AURET"
+          }
+        ],
+        "note": "père de dix enfants",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1836, La Désirade : acte n° 24",
+            "url": "https://www.geneanet.org/registres/view/361505/23"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=paul+dit+juillet"
+          }
+        ]
+      },
+      {
+        "nom": "Eutrope SAINT-AURET",
+        "sexe": "M",
+        "naissance": "30/04/1839",
+        "lieuNaissance": "La Désirade",
+        "deces": "14/03/1857",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1839, La Désirade : acte n° 14",
+            "url": "https://www.geneanet.org/registres/view/359903/23"
+          },
+          {
+            "type": "registre",
+            "titre": "Table des décès de 1857, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362935/43"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=eutrope"
+          }
+        ]
+      },
+      {
+        "nom": "Françoise Eulalie SAINT-AURET",
+        "sexe": "F",
+        "naissance": "12/02/1841",
+        "lieuNaissance": "La Désirade",
+        "deces": "27/09/1871",
+        "lieuDeces": "La Désirade",
+        "note": "un arbre en ligne la dit née en 1840, mais son acte est de 1841",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 6, février 1841, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361466/4"
+          },
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1841, La Désirade : acte n° 6",
+            "url": "https://www.geneanet.org/registres/view/361466/13"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=francoise+eulalie"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Athanase SAINT-AURET",
+        "sexe": "M",
+        "naissance": "02/05/1843",
+        "lieuNaissance": "La Désirade",
+        "deces": "25/11/1865",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1843, La Désirade : acte n° 10",
+            "url": "https://www.geneanet.org/registres/view/362313/13"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=jean+athanase"
+          }
+        ]
+      },
+      {
+        "nom": "Brice SAINT-AURET",
+        "sexe": "M",
+        "naissance": "13/11/1845",
+        "lieuNaissance": "La Désirade",
+        "mariages": [
+          {
+            "date": "27/06/1870",
+            "lieu": "La Désirade",
+            "avec": "Louise Amélie POULLIN"
+          },
+          {
+            "date": "18/08/1896",
+            "lieu": "La Désirade",
+            "avec": "Emilie MIRRE"
+          }
+        ],
+        "note": "père d’un dernier enfant vers 60 ans, en 1905",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1845, La Désirade : acte n° 40",
+            "url": "https://www.geneanet.org/registres/view/360969/23"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=brice"
+          }
+        ]
+      },
+      {
+        "nom": "Sébastien dit Justin SAINT-AURET",
+        "sexe": "M",
+        "naissance": "1849",
+        "lieuNaissance": "La Désirade",
+        "note": "compagnon ou mari de Marie Anne Cécile Robin",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1849, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/362898/41"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=willeb"
+          }
+        ]
+      },
+      {
+        "nom": "Julienne SAINT-AURET",
+        "sexe": "F",
+        "naissance": "16/02/1852",
+        "lieuNaissance": "La Désirade",
+        "deces": "31/10/1887",
+        "lieuDeces": "La Désirade",
+        "note": "mère de deux enfants, Eulalie et Julien",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1852, La Désirade : acte n° 13",
+            "url": "https://www.geneanet.org/registres/view/362561/42"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=julienne"
+          }
+        ]
+      },
+      {
+        "nom": "Désirée SAINT-AURET",
+        "sexe": "F",
+        "naissance": "15/05/1854",
+        "lieuNaissance": "La Désirade",
+        "mariages": [
+          {
+            "date": "01/08/1894",
+            "lieu": "La Désirade",
+            "avec": "Benjamin ROBIN"
+          }
+        ],
+        "note": "au moins huit enfants, dont sept avant le mariage",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1854, La Désirade : acte n° 26",
+            "url": "https://www.geneanet.org/registres/view/360705/21"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=desiree&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Joseph SAINT-AURET",
+        "sexe": "M",
+        "naissance": "11/08/1858",
+        "lieuNaissance": "La Désirade",
+        "deces": "29/04/1895",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "14/08/1883",
+            "avec": "Elisabeth SAINT-AURET"
+          }
+        ],
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1858, La Désirade : acte n° 46",
+            "url": "https://www.geneanet.org/registres/view/360537/20"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=joseph&oc=1"
+          }
+        ]
+      },
+      {
+        "nom": "Sébastien SAINT-AURET",
+        "sexe": "M",
+        "naissance": "vers 1829",
+        "deces": "15/01/1852",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "03/12/1851",
+            "lieu": "La Désirade",
+            "avec": "Anne Julie MARTINEAU"
+          }
+        ],
+        "demi": {
+          "par": "pere",
+          "avec": "Céline"
+        },
+        "histoire": [
+          {
+            "titre": "Six semaines de mariage",
+            "texte": "Sébastien se marie le 3 décembre 1851 et meurt le 15 janvier suivant. Sa fille Marie Elisabeth est déclarée à la mairie en février 1852 : elle n’a jamais connu son père.",
+            "liens": [
+              {
+                "titre": "Arbre de D. Quénéhervé",
+                "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=sebastien&oc=2"
+              },
+              {
+                "titre": "Table des naissances de 1852",
+                "url": "https://www.geneanet.org/registres/view/362561/42"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=sebastien&oc=2"
+          }
+        ]
+      },
+      {
+        "nom": "Policène SAINT-AURET",
+        "sexe": "F",
+        "naissance": "vers 1832",
+        "mariages": [
+          {
+            "date": "14/06/1849",
+            "lieu": "La Désirade",
+            "avec": "Alexandre ALEXIS"
+          },
+          {
+            "date": "01/10/1880",
+            "lieu": "Pointe-à-Pitre",
+            "avec": "Louis Gustave NOBYN"
+          }
+        ],
+        "demi": {
+          "par": "pere",
+          "avec": "Céline"
+        },
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=policene"
+          }
+        ]
       }
     ]
   },
   "jean-baptiste-gedeon-saint-auret-marie-madeleine-favreau": {
     "pere": "Jean Baptiste Gédéon SAINT-AURET",
     "mere": "Marie Madeleine FAVREAU",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste donnée par un arbre. Les registres de 1803 à 1830 restent à lire."
+    },
     "enfants": [
       {
         "voir": "sebastien"
       },
       {
         "voir": "charlesSA"
+      },
+      {
+        "nom": "Mélanie SAINT-AURET",
+        "sexe": "F",
+        "naissance": "02/05/1804",
+        "lieuNaissance": "La Désirade",
+        "deces": "13/02/1872",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "12/12/1826",
+            "lieu": "La Désirade",
+            "avec": "Louis Michel Gédéon POULLIN"
+          },
+          {
+            "date": "20/03/1833",
+            "lieu": "La Désirade",
+            "avec": "Jean Charles DUPUIS"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=melanie"
+          }
+        ]
+      },
+      {
+        "nom": "Joseph SAINT-AURET",
+        "sexe": "M",
+        "naissance": "02/04/1805",
+        "lieuNaissance": "La Désirade",
+        "deces": "27/07/1843",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "02/07/1833",
+            "lieu": "La Désirade",
+            "avec": "Marie Madeleine Nancy ROUSSEAUX"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=joseph"
+          }
+        ]
+      },
+      {
+        "nom": "Gentil SAINT-AURET",
+        "sexe": "M",
+        "naissance": "14/04/1810",
+        "lieuNaissance": "La Désirade",
+        "deces": "25/05/1836",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "04/09/1833",
+            "lieu": "La Désirade",
+            "avec": "Marie Elisabeth POULLIN"
+          }
+        ],
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances, mariages et décès de 1836, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361505/23"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=gentil"
+          }
+        ]
+      },
+      {
+        "nom": "Alexandre SAINT-AURET",
+        "sexe": "M",
+        "naissance": "20/10/1815",
+        "lieuNaissance": "La Désirade",
+        "deces": "15/01/1905",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "11/06/1849",
+            "lieu": "La Désirade",
+            "avec": "Joséphine FIFINE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=alexandre"
+          }
+        ]
+      },
+      {
+        "nom": "Victoire SAINT-AURET",
+        "sexe": "F",
+        "naissance": "14/02/1818",
+        "lieuNaissance": "La Désirade",
+        "deces": "10/05/1823",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=victoire"
+          }
+        ]
+      },
+      {
+        "nom": "Henry SAINT-AURET",
+        "sexe": "M",
+        "naissance": "1820",
+        "lieuNaissance": "La Désirade",
+        "deces": "1836",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances, mariages et décès de 1836, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/361505/23"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=sebastien"
+          }
+        ]
+      },
+      {
+        "nom": "Michel Frédéric SAINT-AURET",
+        "sexe": "M",
+        "naissance": "24/12/1824",
+        "lieuNaissance": "La Désirade",
+        "deces": "12/12/1865",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "22/06/1847",
+            "lieu": "La Désirade",
+            "avec": "Anne Angèle ROBERT"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=michel+frederic"
+          }
+        ]
       }
     ]
   },
@@ -706,6 +1183,358 @@
             "type": "registre",
             "titre": "Les fils au registre militaire",
             "url": "https://earchives.archivesguadeloupe.fr/matricules/search/menerville"
+          }
+        ]
+      }
+    ]
+  },
+  "saint-charles-saint-auret-louise-etienne-armand-ricou": {
+    "pere": "Saint-Charles SAINT-AURET",
+    "mere": "Louise Etienne Armand RICOU",
+    "recherche": {
+      "complete": true,
+      "texte": "Tables des naissances de La Désirade lues de 1838, année du mariage, à la mort du père en 1850, sauf 1847. Jean François, né avant le mariage, n’est connu que par un arbre."
+    },
+    "enfants": [
+      {
+        "voir": "louise-saint-auret-1844"
+      },
+      {
+        "nom": "Jean François SAINT-AURET",
+        "sexe": "M",
+        "naissance": "06/05/1837",
+        "lieuNaissance": "La Désirade",
+        "note": "né avant le mariage de ses parents",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=jean+francois"
+          }
+        ]
+      },
+      {
+        "nom": "Euphrasie SAINT-AURET",
+        "sexe": "F",
+        "naissance": "13/03/1839",
+        "lieuNaissance": "La Désirade",
+        "deces": "02/04/1901",
+        "lieuDeces": "Le Moule",
+        "mariages": [
+          {
+            "date": "09/06/1857",
+            "lieu": "La Désirade",
+            "avec": "François Florent RICOU"
+          }
+        ],
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1839, La Désirade : acte n° 8",
+            "url": "https://www.geneanet.org/registres/view/359903/23"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=euphrasie"
+          }
+        ]
+      },
+      {
+        "nom": "Ange Etienne SAINT-AURET",
+        "sexe": "M",
+        "naissance": "02/10/1840",
+        "lieuNaissance": "La Désirade",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1840, La Désirade : acte n° 28",
+            "url": "https://www.geneanet.org/registres/view/360159/20"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=ange+etienne"
+          }
+        ]
+      },
+      {
+        "nom": "Saint-Plais SAINT-AURET",
+        "sexe": "M",
+        "naissance": "06/02/1842",
+        "lieuNaissance": "La Désirade",
+        "deces": "17/10/1872",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 4, février 1842, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363282/4"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=saint+plais"
+          }
+        ]
+      },
+      {
+        "nom": "Elisabeth SAINT-AURET",
+        "sexe": "F",
+        "naissance": "10/05/1845",
+        "lieuNaissance": "La Désirade",
+        "deces": "21/01/1904",
+        "lieuDeces": "La Désirade",
+        "mariages": [
+          {
+            "date": "14/08/1883",
+            "avec": "Joseph SAINT-AURET"
+          }
+        ],
+        "note": "se marie à 38 ans avec un cousin de 25 ans",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1845, La Désirade : acte n° 22",
+            "url": "https://www.geneanet.org/registres/view/360969/23"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=elisabeth"
+          }
+        ]
+      },
+      {
+        "nom": "Ursule SAINT-AURET",
+        "sexe": "F",
+        "naissance": "13/12/1846",
+        "lieuNaissance": "La Désirade",
+        "deces": "14/08/1863",
+        "lieuDeces": "La Désirade",
+        "metier": "couturière",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1846, La Désirade : acte n° 40",
+            "url": "https://www.geneanet.org/registres/view/361109/25"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=ursule"
+          }
+        ]
+      },
+      {
+        "nom": "Silvérine Fortunée SAINT-AURET",
+        "sexe": "F",
+        "naissance": "20/06/1848",
+        "lieuNaissance": "La Désirade",
+        "mariages": [
+          {
+            "date": "01/04/1868",
+            "lieu": "La Désirade",
+            "avec": "Paul dit Juillet SAINT-AURET"
+          }
+        ],
+        "note": "mère de dix enfants",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Table des naissances de 1848, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/359385/27"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=silverine+fortunee"
+          }
+        ]
+      }
+    ]
+  },
+  "firmin-saint-auret-louise-saint-auret": {
+    "pere": "Firmin SAINT-AURET",
+    "mere": "Louise SAINT-AURET",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste donnée par un arbre. Les registres de 1871 à 1890 restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "rupert-adolphe-saint-auret-1880"
+      },
+      {
+        "nom": "Célestine SAINT-AURET",
+        "sexe": "F",
+        "naissance": "15/05/1876",
+        "lieuNaissance": "La Désirade",
+        "mariages": [
+          {
+            "date": "26/12/1896",
+            "lieu": "La Désirade",
+            "avec": "Antonin SUÉDOIS"
+          }
+        ],
+        "note": "née avant le mariage de ses parents",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=celestine"
+          }
+        ]
+      },
+      {
+        "nom": "Philippe Sébastien SAINT-AURET",
+        "sexe": "M",
+        "naissance": "20/08/1878",
+        "lieuNaissance": "La Désirade",
+        "mariages": [
+          {
+            "date": "29/05/1905",
+            "lieu": "La Désirade",
+            "avec": "Jeanne MIRRE"
+          },
+          {
+            "date": "20/07/1937",
+            "lieu": "La Désirade",
+            "avec": "Eugénie SAINT-AURET"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=philippe+sebastien"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Françoise SAINT-AURET",
+        "sexe": "F",
+        "naissance": "21/02/1882",
+        "lieuNaissance": "La Désirade",
+        "deces": "23/11/1896",
+        "lieuDeces": "La Désirade",
+        "note": "morte six jours après son frère Jude",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=marie+francoise"
+          }
+        ]
+      },
+      {
+        "nom": "Virginie SAINT-AURET",
+        "sexe": "F",
+        "naissance": "09/06/1884",
+        "lieuNaissance": "La Désirade",
+        "deces": "12/05/1885",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=virginie"
+          }
+        ]
+      },
+      {
+        "nom": "Jude Saint-Charles SAINT-AURET",
+        "sexe": "M",
+        "naissance": "17/08/1886",
+        "lieuNaissance": "La Désirade",
+        "deces": "17/11/1896",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=jude+saint+charles"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Eugénie SABLON",
+        "sexe": "F",
+        "naissance": "1871",
+        "demi": {
+          "par": "mere",
+          "avec": "Sylvestre SABLON"
+        },
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=louise"
+          }
+        ]
+      },
+      {
+        "nom": "Louis Saint-Ange SABLON",
+        "sexe": "M",
+        "naissance": "1874",
+        "demi": {
+          "par": "mere",
+          "avec": "Sylvestre SABLON"
+        },
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=louise"
+          }
+        ]
+      }
+    ]
+  },
+  "willeb-saint-auret-isabelle-lorvelie-poullin": {
+    "pere": "Willeb SAINT-AURET",
+    "mere": "Isabelle Lorvélie POULLIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste donnée par un arbre. Les registres de 1863 à 1879 restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "aimee-saint-auret-1870"
+      },
+      {
+        "nom": "Estelle SAINT-AURET",
+        "sexe": "F",
+        "naissance": "07/10/1863",
+        "lieuNaissance": "La Désirade",
+        "mariages": [
+          {
+            "date": "19/08/1882",
+            "lieu": "La Désirade",
+            "avec": "Henry SAINT-AURET"
+          }
+        ],
+        "note": "mère d’au moins huit enfants",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=estelle"
+          }
+        ]
+      },
+      {
+        "nom": "Euphrasie SAINT-AURET",
+        "sexe": "F",
+        "naissance": "12/03/1867",
+        "lieuNaissance": "La Désirade",
+        "deces": "25/12/1868",
+        "lieuDeces": "La Désirade",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=euphrasie&oc=1"
           }
         ]
       }

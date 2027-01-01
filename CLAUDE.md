@@ -66,5 +66,5 @@ Il veut être prévenu pour passer sur un modèle plus puissant quand un acte re
 
 ## Prochaines étapes
 
-1. Frères et sœurs : dans la fiche, sous les parents, du plus âgé au plus jeune, avec l'ancêtre à sa place. Demi-frères et demi-sœurs à part. Un frère qui est aussi un ancêtre renvoie à sa fiche. Dans l'arbre, seulement une pastille « +4 ». Pas dans l'éventail. Rien pour les générations où il y a des vivants. Commencer par ceux déjà cités dans les histoires, puis les Saint-Auret.
+1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade (méthode et registres dans `recherches/desirade.md`), puis Saint-François et le reste de la Guadeloupe, puis côté Line Savigny, Bordeaux, le Tarn-et-Garonne et Castres, enfin Angers et Beautiran. Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
 2. Actes de la liste ci-dessus.
