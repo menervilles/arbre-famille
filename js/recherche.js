@@ -4,10 +4,13 @@ import { cartePersonne } from './composants.js';
 import { $, esc, pluriel } from './dom.js';
 import { personnes, racines } from './donnees.js';
 import { etat } from './etat.js';
+import { freres, ouvrirFrere } from './fratrie.js';
 import { afficherFamille, choisir, ecrireAdresse } from './navigation.js';
-import { de, estATrouver, prenom } from './personnes.js';
+import { de, estATrouver, majuscule, prenom, separerNom } from './personnes.js';
 
-/** @typedef {{ famille: string, personne: import('./donnees.js').Personne }} Resultat */
+/** @typedef {import('./donnees.js').Fiche} Fiche */
+
+/** `frere` : le résultat est un frère ou une sœur de `personne`. @typedef {{ famille: string, personne: import('./donnees.js').Personne, frere?: { enfant: import('./donnees.js').EnfantFratrie, rang: number } }} Resultat */
 
 const MAXIMUM = 60;
 
@@ -32,31 +35,57 @@ function trouver(demande) {
   if (!mots.length) return [];
   const sontDans = (/** @type {string} */ texte) => mots.every((mot) => texte.includes(` ${mot}`));
   const autres = Object.keys(personnes).filter((famille) => famille !== etat.famille);
+  /** @type {(Resultat & { parNom: boolean, ici: boolean })[]} */
   const trouvees = [];
+  const dejaVus = new Set(); // une fratrie peut compter plusieurs ancêtres
   for (const famille of [etat.famille, ...autres]) {
-    for (const personne of personnes[famille]) {
-      if (personne.doublon || estATrouver(personne)) continue;
-      const { lieuNaissance, lieuDeces, naissance, deces } = personne.fiche;
+    const essayer = (/** @type {Fiche} */ fiche, /** @type {Resultat} */ resultat) => {
+      const { nom: complet, usage = '', lieuNaissance, lieuDeces, naissance, deces } = fiche;
       const details = [lieuNaissance, lieuDeces, naissance, deces].filter(Boolean).join(' ');
-      const nom = ` ${simplifier(`${personne.nom} ${personne.usage}`)}`;
-      if (!sontDans(`${nom} ${simplifier(details)}`)) continue;
-      trouvees.push({ famille, personne, parNom: sontDans(nom), ici: famille === etat.famille });
+      const nom = ` ${simplifier(`${complet} ${usage}`)}`;
+      if (!sontDans(`${nom} ${simplifier(details)}`)) return;
+      trouvees.push({ ...resultat, parNom: sontDans(nom), ici: famille === etat.famille });
+    };
+    for (const personne of personnes[famille]) {
+      if (personne.doublon) continue;
+      if (!estATrouver(personne)) essayer(personne.fiche, { famille, personne });
+      for (const frere of freres(personne)) {
+        if (frere.enfant.voir || dejaVus.has(frere.enfant)) continue;
+        dejaVus.add(frere.enfant);
+        essayer(frere.enfant, { famille, personne, frere });
+      }
     }
   }
   return trouvees.sort(
     (a, b) =>
       Number(b.parNom) - Number(a.parNom) ||
       Number(b.ici) - Number(a.ici) ||
+      Number(Boolean(a.frere)) - Number(Boolean(b.frere)) ||
       a.personne.generation - b.personne.generation,
   );
+}
+
+/** @param {string} famille @param {Resultat['personne']} personne @param {Resultat['frere']} frere */
+function carteFrere(famille, personne, { enfant, rang }) {
+  const { nom, sexe, naissance, deces } = enfant;
+  const lien = `${enfant.demi ? 'demi-' : ''}${sexe === 'F' ? 'sœur' : 'frère'}`;
+  const proche = estATrouver(personne) ? personne.nom : prenom(personne);
+  const dates = [naissance && `${sexe === 'F' ? 'Née' : 'Né'} ${naissance}`, deces && `† ${deces}`];
+  const lignes = [`${majuscule(lien)} ${de(proche)}`, ...dates].filter(Boolean);
+  const initiales = separerNom(/** @type {any} */ ({ nom, usage: '' }))
+    .map((mot) => mot[0] ?? '')
+    .join('');
+  return `<button class="p frere" data-q="${famille}:${personne.id}:${rang}"><i>${initiales}</i><span><b>${esc(nom)}</b>${lignes.map(esc).join('<br>')}</span></button>`;
 }
 
 /** @param {Resultat[]} resultats */
 const boutons = (resultats) =>
   resultats
     .slice(0, MAXIMUM)
-    .map(({ famille, personne }) =>
-      cartePersonne(personne).replace('data-id="', `data-q="${famille}:`),
+    .map(({ famille, personne, frere }) =>
+      frere
+        ? carteFrere(famille, personne, frere)
+        : cartePersonne(personne).replace('data-id="', `data-q="${famille}:`),
     )
     .join('');
 
@@ -118,13 +147,14 @@ function cliquer(e) {
   }
   const bouton = /** @type {HTMLElement} */ (cible.closest('[data-q]'));
   if (!bouton) return;
-  const [famille, id] = bouton.dataset.q.split(':');
+  const [famille, id, rang] = bouton.dataset.q.split(':');
   fenetre.close();
   if (famille !== etat.famille) {
     ecrireAdresse(famille);
     afficherFamille(famille);
   }
   choisir(Number(id), { montrer: true });
+  if (rang) ouvrirFrere(Number(rang));
 }
 
 export function initialiserRecherche() {

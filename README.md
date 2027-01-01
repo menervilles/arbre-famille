@@ -39,10 +39,33 @@ Chaque personne contient ses `parents`, le père puis la mère. Seul `nom` est o
 | `sources` | Liste de `{ "type", "titre", "url" }`, affichée dans la fiche. Types : `acte`, `arbre`, `fichier`, `releve`, `memoire`, `avis`, `famille`, `registre`, `etude` |
 | `histoire` | Liste de `{ "titre", "texte", "liens": [{ "titre", "url" }] }`, affichée sous la fiche. Ajouter `"piste": true` si c'est une hypothèse. L'étoile s'affiche toute seule : vide pour une histoire, pleine à partir de deux |
 | `id` et `voir` | Un ancêtre présent dans plusieurs branches est écrit une seule fois, avec un `id`. Ailleurs, `{ "voir": "cet-id" }` suffit |
+| `fratrie` | Clé de ses frères et sœurs dans `fratries.json`. La personne doit avoir un `id` |
 | `suite: true` | Ses parents sont connus de la source, mais pas affichés (9 générations au maximum) |
 | `masque: true` | N'affiche que le nom. À mettre pour **toute personne vivante** |
 | `inconnu: true` | Case en pointillés « ? », ajoutée à « Ce qu'il reste à trouver » |
 | `hypothese` | `true`, ou un texte : case en pointillés, marquée comme à confirmer |
+
+## Les frères et sœurs
+
+`fratries.json` : une entrée par couple de parents, pour que deux frères qui sont tous les deux des ancêtres partagent la même liste. Les ancêtres concernés portent la même clé dans `fratrie`.
+
+```json
+"jean-exemple-anne-modele": {
+  "pere": "Jean EXEMPLE",
+  "mere": "Anne MODÈLE",
+  "recherche": { "complete": false, "texte": "Registres lus de 1830 à 1852. Manque 1841." },
+  "enfants": [
+    { "voir": "id-de-l-ancetre" },
+    { "nom": "Marie EXEMPLE", "sexe": "F", "naissance": "1831", "sources": [] },
+    { "nom": "Louis EXEMPLE", "sexe": "M", "demi": { "par": "pere", "avec": "Rose AUTRE" }, "sources": [] }
+  ]
+}
+```
+
+- Un enfant a les mêmes champs qu'une fiche, sans `parents`. `sexe` et au moins une source sont obligatoires. La page les range par date de naissance.
+- `demi` : `par` est le parent commun (`pere` ou `mere`), `avec` est l'autre parent.
+- `recherche` : ce qui a été lu et ce qui manque. `complete: true` seulement si les registres ont été lus du mariage aux 48 ans environ de la mère, sans lacune.
+- Vie privée : personne né il y a moins de 100 ans, sauf décès prouvé. Jamais de fratrie pour une personne vivante.
 
 ## Le code
 
@@ -60,6 +83,7 @@ Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie,
 | `arbre.js`, `liste.js` | Vues arbre et liste |
 | `carte-acces.js`, `carte.js`, `carte-donnees.js`, `carte-dessin.js`, `carte-liste.js` | Vue carte |
 | `fiche.js`, `panneau.js` | Fiche d'une personne, et panneau qui la porte |
+| `vie.js`, `sources.js`, `fratrie.js` | Morceaux de la fiche : frise, preuves et sources, frères et sœurs |
 | `recherche.js`, `aide.js`, `theme.js` | Recherche, aide, thème clair ou sombre |
 
 Les types sont décrits en commentaires (JSDoc). Facultatif, avec Node :

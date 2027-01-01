@@ -60,6 +60,7 @@
               ],
               "parents": [
                 {
+                  "id": "jean-pierre-castera-1898",
                   "nom": "Jean Pierre CASTERA",
                   "sexe": "M",
                   "naissance": "24/06/1898",
@@ -100,6 +101,15 @@
                       ]
                     }
                   ],
+                  "metier": "négociant",
+                  "mariages": [
+                    {
+                      "date": "25/09/1922",
+                      "lieu": "Castres",
+                      "avec": "Lucie Gabrielle MARC"
+                    }
+                  ],
+                  "fratrie": "francois-castera-marie-gabrielle-grateloup",
                   "parents": [
                     {
                       "nom": "François CASTERA",
@@ -1299,14 +1309,6 @@
                         }
                       ],
                       "metier": "tailleuse, puis négociante"
-                    }
-                  ],
-                  "metier": "négociant",
-                  "mariages": [
-                    {
-                      "date": "25/09/1922",
-                      "lieu": "Castres",
-                      "avec": "Lucie Gabrielle MARC"
                     }
                   ]
                 },
@@ -3085,6 +3087,7 @@
                           ],
                           "parents": [
                             {
+                              "id": "jean-page",
                               "nom": "Jean PAGE",
                               "sexe": "M",
                               "deces": "21/06/1851",
@@ -3107,7 +3110,8 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "fratrie": "fratrie-jean-page"
                             },
                             {
                               "nom": "Louise BABOUAN",
@@ -3775,6 +3779,7 @@
                           ],
                           "parents": [
                             {
+                              "id": "francois-leon-1815",
                               "nom": "François LÉON",
                               "sexe": "M",
                               "naissance": "vers 1815",
@@ -3803,7 +3808,8 @@
                                   ]
                                 }
                               ],
-                              "metier": "marchand de vaches"
+                              "metier": "marchand de vaches",
+                              "fratrie": "fratrie-francois-leon-1815"
                             },
                             {
                               "nom": "Marie ROUZIER",
@@ -3931,6 +3937,7 @@
                           ],
                           "parents": [
                             {
+                              "id": "louis-taveau-1833",
                               "nom": "Louis TAVEAU",
                               "sexe": "M",
                               "naissance": "03/09/1833",
@@ -3953,6 +3960,30 @@
                                   "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=taveau&p=louis&oc=1"
                                 }
                               ],
+                              "histoire": [
+                                {
+                                  "titre": "Du hameau du Puy-Rigault",
+                                  "texte": "Louis se marie un mardi matin de novembre 1854, à 21 ans, sans contrat. Il vit au Puy-Rigault, le point culminant de Savigny. Son frère François est maréchal à Loudun.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de novembre 1854",
+                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
+                                    },
+                                    {
+                                      "titre": "Savigny sur Geneawiki",
+                                      "url": "https://fr.geneawiki.com/wiki/37242_-_Savigny-en-Véron"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "mariages": [
+                                {
+                                  "date": "14/11/1854",
+                                  "lieu": "Savigny-en-Véron",
+                                  "avec": "Anne Emilie MUREAU"
+                                }
+                              ],
+                              "fratrie": "francois-taveau-marie-morais",
                               "parents": [
                                 {
                                   "nom": "François TAVEAU",
@@ -4013,29 +4044,6 @@
                                     }
                                   ],
                                   "metier": "cultivatrice"
-                                }
-                              ],
-                              "histoire": [
-                                {
-                                  "titre": "Du hameau du Puy-Rigault",
-                                  "texte": "Louis se marie un mardi matin de novembre 1854, à 21 ans, sans contrat. Il vit au Puy-Rigault, le point culminant de Savigny. Son frère François est maréchal à Loudun.",
-                                  "liens": [
-                                    {
-                                      "titre": "Mariage de novembre 1854",
-                                      "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
-                                    },
-                                    {
-                                      "titre": "Savigny sur Geneawiki",
-                                      "url": "https://fr.geneawiki.com/wiki/37242_-_Savigny-en-Véron"
-                                    }
-                                  ]
-                                }
-                              ],
-                              "mariages": [
-                                {
-                                  "date": "14/11/1854",
-                                  "lieu": "Savigny-en-Véron",
-                                  "avec": "Anne Emilie MUREAU"
                                 }
                               ]
                             },
@@ -4630,6 +4638,7 @@
                       ]
                     }
                   ],
+                  "fratrie": "francois-menerville-francoise-ignan",
                   "parents": [
                     {
                       "nom": "François MENERVILLE",
@@ -4696,6 +4705,7 @@
                       ],
                       "parents": [
                         {
+                          "id": "ambroise-menerville-1827",
                           "nom": "Ambroise MENERVILLE",
                           "sexe": "M",
                           "naissance": "vers 1827",
@@ -4760,6 +4770,8 @@
                               "url": "https://gw.geneanet.org/histoires1680?lang=fr&n=menerville&p=ambroise"
                             }
                           ],
+                          "metier": "cultivateur",
+                          "fratrie": "reine-menerville",
                           "parents": [
                             {
                               "nom": "Reine MENERVILLE",
@@ -4882,8 +4894,7 @@
                               ],
                               "metier": "cultivatrice"
                             }
-                          ],
-                          "metier": "cultivateur"
+                          ]
                         },
                         {
                           "nom": "Christonne Bellon BRIGIT",
@@ -5076,6 +5087,7 @@
                   ],
                   "parents": [
                     {
+                      "id": "firmin-saint-auret-1847",
                       "nom": "Firmin SAINT-AURET",
                       "sexe": "M",
                       "deces": "01/04/1898",
@@ -5135,6 +5147,13 @@
                       ],
                       "naissance": "24/09/1847",
                       "lieuNaissance": "La Désirade",
+                      "mariages": [
+                        {
+                          "date": "25/10/1877",
+                          "avec": "Louise SAINT-AURET"
+                        }
+                      ],
+                      "fratrie": "sebastien-saint-auret-marie-francoise-stephanie-ricou",
                       "parents": [
                         {
                           "id": "sebastien",
@@ -5168,6 +5187,14 @@
                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                             }
                           ],
+                          "mariages": [
+                            {
+                              "date": "01/04/1834",
+                              "lieu": "La Désirade",
+                              "avec": "Marie Françoise Stéphanie RICOU"
+                            }
+                          ],
+                          "fratrie": "jean-baptiste-gedeon-saint-auret-marie-madeleine-favreau",
                           "parents": [
                             {
                               "id": "gedeon",
@@ -5210,6 +5237,14 @@
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                 }
                               ],
+                              "mariages": [
+                                {
+                                  "date": "14/06/1803",
+                                  "lieu": "La Désirade",
+                                  "avec": "Marie Madeleine FAVREAU"
+                                }
+                              ],
+                              "fratrie": "jean-de-dieu-etienne-saint-auret-victoire-poullin",
                               "parents": [
                                 {
                                   "id": "jdd",
@@ -5319,6 +5354,13 @@
                                           "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
                                         }
                                       ],
+                                      "mariages": [
+                                        {
+                                          "date": "08/02/1757",
+                                          "avec": "Marie Jeanne FOY"
+                                        }
+                                      ],
+                                      "fratrie": "jean-saint-auret-ou-sentourens-marguerite-videau",
                                       "parents": [
                                         {
                                           "id": "saJ02",
@@ -5549,12 +5591,6 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ]
-                                        }
-                                      ],
-                                      "mariages": [
-                                        {
-                                          "date": "08/02/1757",
-                                          "avec": "Marie Jeanne FOY"
                                         }
                                       ]
                                     },
@@ -5972,6 +6008,13 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
+                                  "mariages": [
+                                    {
+                                      "date": "17/05/1784",
+                                      "avec": "Jean-de-Dieu Etienne SAINT-AURET"
+                                    }
+                                  ],
+                                  "fratrie": "louis-poullin-marie-jeanne-gollin",
                                   "parents": [
                                     {
                                       "voir": "pouL02"
@@ -5979,20 +6022,7 @@
                                     {
                                       "voir": "gollinMJ"
                                     }
-                                  ],
-                                  "mariages": [
-                                    {
-                                      "date": "17/05/1784",
-                                      "avec": "Jean-de-Dieu Etienne SAINT-AURET"
-                                    }
                                   ]
-                                }
-                              ],
-                              "mariages": [
-                                {
-                                  "date": "14/06/1803",
-                                  "lieu": "La Désirade",
-                                  "avec": "Marie Madeleine FAVREAU"
                                 }
                               ]
                             },
@@ -6039,6 +6069,14 @@
                                   "url": "https://famillesdeladesirade.over-blog.com/2022/11/rosette-boucousou-et-ses-enfants.html"
                                 }
                               ],
+                              "mariages": [
+                                {
+                                  "date": "14/06/1803",
+                                  "lieu": "La Désirade",
+                                  "avec": "Jean Baptiste Gédéon SAINT-AURET"
+                                }
+                              ],
+                              "fratrie": "louis-favreau-marie-madeleine-robin",
                               "parents": [
                                 {
                                   "id": "favreauL",
@@ -6222,6 +6260,25 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Baptisée à la chapelle",
+                                      "texte": "Marie Madeleine naît le 5 mars 1751. La Désirade n’a pas encore de paroisse : le curé de Saint-François la baptise deux mois plus tard, le 11 mai, à la chapelle de l’île.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de 1751",
+                                          "url": "https://www.geneanet.org/registres/view/359982/7"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "29/04/1766",
+                                      "avec": "Louis FAVREAU"
+                                    }
+                                  ],
+                                  "fratrie": "jean-baptiste-robin-marie-magdelaine-elisabeth-seveaux",
                                   "parents": [
                                     {
                                       "voir": "robinJB18"
@@ -6338,41 +6395,9 @@
                                         }
                                       ]
                                     }
-                                  ],
-                                  "histoire": [
-                                    {
-                                      "titre": "Baptisée à la chapelle",
-                                      "texte": "Marie Madeleine naît le 5 mars 1751. La Désirade n’a pas encore de paroisse : le curé de Saint-François la baptise deux mois plus tard, le 11 mai, à la chapelle de l’île.",
-                                      "liens": [
-                                        {
-                                          "titre": "Acte de 1751",
-                                          "url": "https://www.geneanet.org/registres/view/359982/7"
-                                        }
-                                      ]
-                                    }
-                                  ],
-                                  "mariages": [
-                                    {
-                                      "date": "29/04/1766",
-                                      "avec": "Louis FAVREAU"
-                                    }
                                   ]
                                 }
-                              ],
-                              "mariages": [
-                                {
-                                  "date": "14/06/1803",
-                                  "lieu": "La Désirade",
-                                  "avec": "Jean Baptiste Gédéon SAINT-AURET"
-                                }
                               ]
-                            }
-                          ],
-                          "mariages": [
-                            {
-                              "date": "01/04/1834",
-                              "lieu": "La Désirade",
-                              "avec": "Marie Françoise Stéphanie RICOU"
                             }
                           ]
                         },
@@ -6417,6 +6442,14 @@
                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                             }
                           ],
+                          "mariages": [
+                            {
+                              "date": "01/04/1834",
+                              "lieu": "La Désirade",
+                              "avec": "Sébastien SAINT-AURET"
+                            }
+                          ],
+                          "fratrie": "francois-ricou-marie-therese-elisabeth-poullin",
                           "parents": [
                             {
                               "id": "ricou83",
@@ -6596,6 +6629,15 @@
                                           "url": "https://famillesdeladesirade.over-blog.com/2015/10/origine-des-ricou-en-metropole.html"
                                         }
                                       ],
+                                      "metier": "tonnelier",
+                                      "mariages": [
+                                        {
+                                          "date": "26/07/1740",
+                                          "lieu": "Angers",
+                                          "avec": "Marguerite Louise ROBINEAU"
+                                        }
+                                      ],
+                                      "fratrie": "pierre-ricou-francoise-crasnier",
                                       "parents": [
                                         {
                                           "id": "ricouP",
@@ -6750,6 +6792,38 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
+                                          "note": "encore vivante en mai 1742",
+                                          "histoire": [
+                                            {
+                                              "titre": "Fille d’un homme de loi",
+                                              "texte": "Françoise a pour père un praticien, c’est-à-dire un petit homme de loi. Son parrain est praticien lui aussi. Sa marraine est sa sœur Catherine. Elle épouse un tonnelier et perd son mari en 1713 : leur fils François a 1 an.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Baptême de 1676",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1106b75/arko_default_6825fb982f56a/image/66502"
+                                                },
+                                                {
+                                                  "titre": "Sépulture de 1713",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "titre": "Grand-mère présente",
+                                              "texte": "En juillet 1740, Françoise assiste au mariage de François. En mai 1742, elle suit l’enterrement d’une petite-fille de 11 mois. Elle a 66 ans et déclare ne pas savoir signer.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Mariage de 1740",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
+                                                },
+                                                {
+                                                  "titre": "Sépulture de 1742",
+                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1116a6e/arko_default_6825fb982f56a/image/66511"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "fratrie": "jean-crasnier-magdelaine-constantin",
                                           "parents": [
                                             {
                                               "nom": "Jean CRASNIER",
@@ -6774,6 +6848,7 @@
                                               "note": "praticien (homme de loi) à Angers"
                                             },
                                             {
+                                              "id": "magdelaine-constantin-1641",
                                               "nom": "Magdelaine CONSTANTIN",
                                               "sexe": "F",
                                               "naissance": "mars 1641",
@@ -6801,6 +6876,25 @@
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint-auret&p=rupert+adolphe&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
                                               ],
+                                              "lieuDeces": "Angers",
+                                              "note": "enterrée le 25 novembre 1687",
+                                              "histoire": [
+                                                {
+                                                  "titre": "Une marraine de haut rang",
+                                                  "texte": "Magdelaine est baptisée le 10 mars 1641. Sa marraine est une « haute et puissante dame », Magdelaine Godefroy, dame de Champeaux, qui lui donne son prénom. En 1687, son fils Jean et son frère Charles suivent son enterrement et signent l’acte.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Baptême de 1641",
+                                                      "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea40133c0/arko_default_6825fb982f56a/image/67458"
+                                                    },
+                                                    {
+                                                      "titre": "Sépulture de 1687",
+                                                      "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110aa5e/arko_default_6825fb982f56a/image/66504"
+                                                    }
+                                                  ]
+                                                }
+                                              ],
+                                              "fratrie": "charles-constantin-francoise-huchet",
                                               "parents": [
                                                 {
                                                   "nom": "Charles CONSTANTIN",
@@ -6835,66 +6929,9 @@
                                                   ],
                                                   "note": "nommée Françoise au baptême de 1641, Magdelaine dans l’arbre de D. Quénéhervé"
                                                 }
-                                              ],
-                                              "lieuDeces": "Angers",
-                                              "note": "enterrée le 25 novembre 1687",
-                                              "histoire": [
-                                                {
-                                                  "titre": "Une marraine de haut rang",
-                                                  "texte": "Magdelaine est baptisée le 10 mars 1641. Sa marraine est une « haute et puissante dame », Magdelaine Godefroy, dame de Champeaux, qui lui donne son prénom. En 1687, son fils Jean et son frère Charles suivent son enterrement et signent l’acte.",
-                                                  "liens": [
-                                                    {
-                                                      "titre": "Baptême de 1641",
-                                                      "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea40133c0/arko_default_6825fb982f56a/image/67458"
-                                                    },
-                                                    {
-                                                      "titre": "Sépulture de 1687",
-                                                      "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110aa5e/arko_default_6825fb982f56a/image/66504"
-                                                    }
-                                                  ]
-                                                }
-                                              ]
-                                            }
-                                          ],
-                                          "note": "encore vivante en mai 1742",
-                                          "histoire": [
-                                            {
-                                              "titre": "Fille d’un homme de loi",
-                                              "texte": "Françoise a pour père un praticien, c’est-à-dire un petit homme de loi. Son parrain est praticien lui aussi. Sa marraine est sa sœur Catherine. Elle épouse un tonnelier et perd son mari en 1713 : leur fils François a 1 an.",
-                                              "liens": [
-                                                {
-                                                  "titre": "Baptême de 1676",
-                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1106b75/arko_default_6825fb982f56a/image/66502"
-                                                },
-                                                {
-                                                  "titre": "Sépulture de 1713",
-                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "titre": "Grand-mère présente",
-                                              "texte": "En juillet 1740, Françoise assiste au mariage de François. En mai 1742, elle suit l’enterrement d’une petite-fille de 11 mois. Elle a 66 ans et déclare ne pas savoir signer.",
-                                              "liens": [
-                                                {
-                                                  "titre": "Mariage de 1740",
-                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
-                                                },
-                                                {
-                                                  "titre": "Sépulture de 1742",
-                                                  "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1116a6e/arko_default_6825fb982f56a/image/66511"
-                                                }
                                               ]
                                             }
                                           ]
-                                        }
-                                      ],
-                                      "metier": "tonnelier",
-                                      "mariages": [
-                                        {
-                                          "date": "26/07/1740",
-                                          "lieu": "Angers",
-                                          "avec": "Marguerite Louise ROBINEAU"
                                         }
                                       ]
                                     },
@@ -6933,6 +6970,30 @@
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
                                       ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Trois générations à la noce",
+                                          "texte": "Le 26 juillet 1740, Marguerite se marie. Son père est mort, mais sa mère Louise et sa grand-mère Marie Tournery sont là, toutes deux veuves. Marguerite a 22 ans.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1740",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
+                                            },
+                                            {
+                                              "titre": "Baptême de 1717",
+                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "mariages": [
+                                        {
+                                          "date": "26/07/1740",
+                                          "lieu": "Angers",
+                                          "avec": "François RICOU"
+                                        }
+                                      ],
+                                      "fratrie": "jacques-robineau-louise-trigory",
                                       "parents": [
                                         {
                                           "id": "robineauJ",
@@ -7122,29 +7183,6 @@
                                               "avec": "Jacques ROBINEAU"
                                             }
                                           ]
-                                        }
-                                      ],
-                                      "histoire": [
-                                        {
-                                          "titre": "Trois générations à la noce",
-                                          "texte": "Le 26 juillet 1740, Marguerite se marie. Son père est mort, mais sa mère Louise et sa grand-mère Marie Tournery sont là, toutes deux veuves. Marguerite a 22 ans.",
-                                          "liens": [
-                                            {
-                                              "titre": "Mariage de 1740",
-                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1114d93/arko_default_6825fb982f56a/image/66510"
-                                            },
-                                            {
-                                              "titre": "Baptême de 1717",
-                                              "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea110f907/arko_default_6825fb982f56a/image/66507"
-                                            }
-                                          ]
-                                        }
-                                      ],
-                                      "mariages": [
-                                        {
-                                          "date": "26/07/1740",
-                                          "lieu": "Angers",
-                                          "avec": "François RICOU"
                                         }
                                       ]
                                     }
@@ -7557,6 +7595,14 @@
                                   "url": "https://famillesdeladesirade.over-blog.com/2015/10/origine-des-ricou-en-metropole.html"
                                 }
                               ],
+                              "mariages": [
+                                {
+                                  "date": "07/07/1812",
+                                  "lieu": "La Désirade",
+                                  "avec": "François RICOU"
+                                }
+                              ],
+                              "fratrie": "francois-poullin-marie-therese-bernard",
                               "parents": [
                                 {
                                   "id": "pouF44",
@@ -7579,14 +7625,6 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
-                                  "parents": [
-                                    {
-                                      "voir": "pouL02"
-                                    },
-                                    {
-                                      "voir": "gollinMJ"
-                                    }
-                                  ],
                                   "histoire": [
                                     {
                                       "titre": "Maître de goélette",
@@ -7599,7 +7637,16 @@
                                       ]
                                     }
                                   ],
-                                  "metier": "maître de goélette"
+                                  "metier": "maître de goélette",
+                                  "fratrie": "louis-poullin-marie-jeanne-gollin",
+                                  "parents": [
+                                    {
+                                      "voir": "pouL02"
+                                    },
+                                    {
+                                      "voir": "gollinMJ"
+                                    }
+                                  ]
                                 },
                                 {
                                   "id": "bernMT",
@@ -7621,6 +7668,7 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
+                                  "fratrie": "pierre-bernard-magdeleine-elisabeth-desamis",
                                   "parents": [
                                     {
                                       "voir": "bernP"
@@ -7630,29 +7678,9 @@
                                     }
                                   ]
                                 }
-                              ],
-                              "mariages": [
-                                {
-                                  "date": "07/07/1812",
-                                  "lieu": "La Désirade",
-                                  "avec": "François RICOU"
-                                }
                               ]
                             }
-                          ],
-                          "mariages": [
-                            {
-                              "date": "01/04/1834",
-                              "lieu": "La Désirade",
-                              "avec": "Sébastien SAINT-AURET"
-                            }
                           ]
-                        }
-                      ],
-                      "mariages": [
-                        {
-                          "date": "25/10/1877",
-                          "avec": "Louise SAINT-AURET"
                         }
                       ]
                     },
@@ -7735,19 +7763,20 @@
                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=louise&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                             }
                           ],
+                          "mariages": [
+                            {
+                              "date": "08/08/1838",
+                              "lieu": "La Désirade",
+                              "avec": "Louise Etienne Armand RICOU"
+                            }
+                          ],
+                          "fratrie": "jean-baptiste-gedeon-saint-auret-marie-madeleine-favreau",
                           "parents": [
                             {
                               "voir": "gedeon"
                             },
                             {
                               "voir": "favreauMM"
-                            }
-                          ],
-                          "mariages": [
-                            {
-                              "date": "08/08/1838",
-                              "lieu": "La Désirade",
-                              "avec": "Louise Etienne Armand RICOU"
                             }
                           ]
                         },
@@ -7771,19 +7800,20 @@
                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=louise&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                             }
                           ],
+                          "mariages": [
+                            {
+                              "date": "08/08/1838",
+                              "lieu": "La Désirade",
+                              "avec": "Saint-Charles SAINT-AURET"
+                            }
+                          ],
+                          "fratrie": "francois-ricou-marie-therese-elisabeth-poullin",
                           "parents": [
                             {
                               "voir": "ricou83"
                             },
                             {
                               "voir": "pouMTE"
-                            }
-                          ],
-                          "mariages": [
-                            {
-                              "date": "08/08/1838",
-                              "lieu": "La Désirade",
-                              "avec": "Saint-Charles SAINT-AURET"
                             }
                           ]
                         }
@@ -8200,6 +8230,14 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
+                                  "mariages": [
+                                    {
+                                      "date": "08/02/1741",
+                                      "lieu": "Saint-François",
+                                      "avec": "Pierre DEVARIEUX"
+                                    }
+                                  ],
+                                  "fratrie": "louis-robin-marie-anne-millard",
                                   "parents": [
                                     {
                                       "id": "robinL",
@@ -8319,6 +8357,7 @@
                                           ]
                                         },
                                         {
+                                          "id": "anne-lechelle-1663",
                                           "nom": "Anne LÉCHELLE",
                                           "sexe": "F",
                                           "naissance": "vers 1663",
@@ -8363,6 +8402,7 @@
                                               ]
                                             }
                                           ],
+                                          "fratrie": "pierre-lechelle-perrine-mousut",
                                           "parents": [
                                             {
                                               "nom": "Pierre LÉCHELLE",
@@ -8636,13 +8676,6 @@
                                         }
                                       ]
                                     }
-                                  ],
-                                  "mariages": [
-                                    {
-                                      "date": "08/02/1741",
-                                      "lieu": "Saint-François",
-                                      "avec": "Pierre DEVARIEUX"
-                                    }
                                   ]
                                 }
                               ],
@@ -8680,19 +8713,20 @@
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                 }
                               ],
+                              "mariages": [
+                                {
+                                  "date": "15/04/1805",
+                                  "lieu": "La Désirade",
+                                  "avec": "Pierre Etienne DEVARIEUX"
+                                }
+                              ],
+                              "fratrie": "louis-favreau-marie-madeleine-robin",
                               "parents": [
                                 {
                                   "voir": "favreauL"
                                 },
                                 {
                                   "voir": "robinMM51"
-                                }
-                              ],
-                              "mariages": [
-                                {
-                                  "date": "15/04/1805",
-                                  "lieu": "La Désirade",
-                                  "avec": "Pierre Etienne DEVARIEUX"
                                 }
                               ]
                             }
@@ -8752,6 +8786,14 @@
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                 }
                               ],
+                              "mariages": [
+                                {
+                                  "date": "12/12/1809",
+                                  "lieu": "La Désirade",
+                                  "avec": "Anne Théotiste POULLIN"
+                                }
+                              ],
+                              "fratrie": "jean-baptiste-robin-marie-magdeleine-elisabeth-gollin",
                               "parents": [
                                 {
                                   "id": "robinJB18",
@@ -8813,14 +8855,6 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
-                                  "parents": [
-                                    {
-                                      "voir": "robinL"
-                                    },
-                                    {
-                                      "voir": "millard"
-                                    }
-                                  ],
                                   "mariages": [
                                     {
                                       "date": "04/10/1750",
@@ -8830,6 +8864,15 @@
                                     {
                                       "date": "17/01/1769",
                                       "avec": "Marie Magdeleine Elisabeth GOLLIN"
+                                    }
+                                  ],
+                                  "fratrie": "louis-robin-marie-anne-millard",
+                                  "parents": [
+                                    {
+                                      "voir": "robinL"
+                                    },
+                                    {
+                                      "voir": "millard"
                                     }
                                   ]
                                 },
@@ -8878,19 +8921,20 @@
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
                                       ],
+                                      "mariages": [
+                                        {
+                                          "date": "13/09/1746",
+                                          "lieu": "Saint-François",
+                                          "avec": "Marie Anne BAILLANCOURT"
+                                        }
+                                      ],
+                                      "fratrie": "michel-gollin-marie-anne-maugin",
                                       "parents": [
                                         {
                                           "voir": "gollinM"
                                         },
                                         {
                                           "voir": "maugin"
-                                        }
-                                      ],
-                                      "mariages": [
-                                        {
-                                          "date": "13/09/1746",
-                                          "lieu": "Saint-François",
-                                          "avec": "Marie Anne BAILLANCOURT"
                                         }
                                       ]
                                     },
@@ -8969,13 +9013,6 @@
                                     }
                                   ]
                                 }
-                              ],
-                              "mariages": [
-                                {
-                                  "date": "12/12/1809",
-                                  "lieu": "La Désirade",
-                                  "avec": "Anne Théotiste POULLIN"
-                                }
                               ]
                             },
                             {
@@ -8998,6 +9035,14 @@
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                 }
                               ],
+                              "mariages": [
+                                {
+                                  "date": "12/12/1809",
+                                  "lieu": "La Désirade",
+                                  "avec": "Jean Baptiste Julien ROBIN"
+                                }
+                              ],
+                              "fratrie": "louis-poullin-marie-francoise-leanville",
                               "parents": [
                                 {
                                   "id": "pouL40",
@@ -9024,18 +9069,19 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
+                                  "mariages": [
+                                    {
+                                      "date": "25/05/1762",
+                                      "avec": "Marie Françoise LÉANVILLE"
+                                    }
+                                  ],
+                                  "fratrie": "louis-poullin-marie-jeanne-gollin",
                                   "parents": [
                                     {
                                       "voir": "pouL02"
                                     },
                                     {
                                       "voir": "gollinMJ"
-                                    }
-                                  ],
-                                  "mariages": [
-                                    {
-                                      "date": "25/05/1762",
-                                      "avec": "Marie Françoise LÉANVILLE"
                                     }
                                   ]
                                 },
@@ -9120,6 +9166,14 @@
                                           "url": "https://fr.wikipedia.org/wiki/Abolition_de_l%27esclavage_en_Guyane"
                                         }
                                       ],
+                                      "mariages": [
+                                        {
+                                          "date": "16/11/1745",
+                                          "lieu": "Saint-François",
+                                          "avec": "Marie REVESTE"
+                                        }
+                                      ],
+                                      "fratrie": "jacques-leanville-anne-leblanc",
                                       "parents": [
                                         {
                                           "id": "leanvilleJ",
@@ -9200,13 +9254,6 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ]
-                                        }
-                                      ],
-                                      "mariages": [
-                                        {
-                                          "date": "16/11/1745",
-                                          "lieu": "Saint-François",
-                                          "avec": "Marie REVESTE"
                                         }
                                       ]
                                     },
@@ -9300,13 +9347,6 @@
                                       "avec": "Louis POULLIN"
                                     }
                                   ]
-                                }
-                              ],
-                              "mariages": [
-                                {
-                                  "date": "12/12/1809",
-                                  "lieu": "La Désirade",
-                                  "avec": "Jean Baptiste Julien ROBIN"
                                 }
                               ]
                             }
@@ -9555,6 +9595,13 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
+                                  "mariages": [
+                                    {
+                                      "date": "04/01/1776",
+                                      "avec": "Marie Rose ROBIN"
+                                    }
+                                  ],
+                                  "fratrie": "pierre-martineau-jeanne-roussel",
                                   "parents": [
                                     {
                                       "id": "martineauP",
@@ -9681,6 +9728,19 @@
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
                                       ],
+                                      "mariages": [
+                                        {
+                                          "date": "1729",
+                                          "lieu": "Saint-François",
+                                          "avec": "Jacques REVESTRE"
+                                        },
+                                        {
+                                          "date": "29/10/1738",
+                                          "lieu": "Saint-François",
+                                          "avec": "Pierre MARTINEAU"
+                                        }
+                                      ],
+                                      "fratrie": "jacques-roussel-jeanne-copieux",
                                       "parents": [
                                         {
                                           "id": "rousselJ",
@@ -9717,25 +9777,7 @@
                                             }
                                           ]
                                         }
-                                      ],
-                                      "mariages": [
-                                        {
-                                          "date": "1729",
-                                          "lieu": "Saint-François",
-                                          "avec": "Jacques REVESTRE"
-                                        },
-                                        {
-                                          "date": "29/10/1738",
-                                          "lieu": "Saint-François",
-                                          "avec": "Pierre MARTINEAU"
-                                        }
                                       ]
-                                    }
-                                  ],
-                                  "mariages": [
-                                    {
-                                      "date": "04/01/1776",
-                                      "avec": "Marie Rose ROBIN"
                                     }
                                   ]
                                 },
@@ -9754,18 +9796,19 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
+                                  "mariages": [
+                                    {
+                                      "date": "04/01/1776",
+                                      "avec": "Jean Pierre MARTINEAU"
+                                    }
+                                  ],
+                                  "fratrie": "jean-baptiste-robin-marie-magdelaine-elisabeth-seveaux",
                                   "parents": [
                                     {
                                       "voir": "robinJB18"
                                     },
                                     {
                                       "voir": "seveaux"
-                                    }
-                                  ],
-                                  "mariages": [
-                                    {
-                                      "date": "04/01/1776",
-                                      "avec": "Jean Pierre MARTINEAU"
                                     }
                                   ]
                                 }
@@ -10033,14 +10076,6 @@
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
                                       ],
-                                      "parents": [
-                                        {
-                                          "voir": "martineauP"
-                                        },
-                                        {
-                                          "voir": "rousselJe"
-                                        }
-                                      ],
                                       "histoire": [
                                         {
                                           "titre": "Un parrain maître d’école",
@@ -10057,6 +10092,15 @@
                                         {
                                           "date": "07/02/1764",
                                           "avec": "Marie Dieudonnée LÉANVILLE"
+                                        }
+                                      ],
+                                      "fratrie": "pierre-martineau-jeanne-roussel",
+                                      "parents": [
+                                        {
+                                          "voir": "martineauP"
+                                        },
+                                        {
+                                          "voir": "rousselJe"
                                         }
                                       ]
                                     },
@@ -10079,18 +10123,19 @@
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
                                       ],
+                                      "mariages": [
+                                        {
+                                          "date": "07/02/1764",
+                                          "avec": "Pierre Louis MARTINEAU"
+                                        }
+                                      ],
+                                      "fratrie": "jacques-leanville-anne-leblanc",
                                       "parents": [
                                         {
                                           "voir": "leanvilleJ"
                                         },
                                         {
                                           "voir": "leblanc"
-                                        }
-                                      ],
-                                      "mariages": [
-                                        {
-                                          "date": "07/02/1764",
-                                          "avec": "Pierre Louis MARTINEAU"
                                         }
                                       ]
                                     }
@@ -10155,6 +10200,7 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
+                                  "fratrie": "louis-poullin-marie-francoise-leanville",
                                   "parents": [
                                     {
                                       "voir": "pouL40"
@@ -10339,19 +10385,20 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
+                                  "mariages": [
+                                    {
+                                      "date": "29/08/1804",
+                                      "lieu": "La Désirade",
+                                      "avec": "Marie Dieudonnée BERNARD"
+                                    }
+                                  ],
+                                  "fratrie": "jean-baptiste-robin-marie-magdeleine-elisabeth-gollin",
                                   "parents": [
                                     {
                                       "voir": "robinJB18"
                                     },
                                     {
                                       "voir": "gollinME"
-                                    }
-                                  ],
-                                  "mariages": [
-                                    {
-                                      "date": "29/08/1804",
-                                      "lieu": "La Désirade",
-                                      "avec": "Marie Dieudonnée BERNARD"
                                     }
                                   ]
                                 },
@@ -10375,6 +10422,14 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
+                                  "mariages": [
+                                    {
+                                      "date": "29/08/1804",
+                                      "lieu": "La Désirade",
+                                      "avec": "Benjamin ROBIN"
+                                    }
+                                  ],
+                                  "fratrie": "pierre-bernard-magdeleine-elisabeth-desamis",
                                   "parents": [
                                     {
                                       "id": "bernP",
@@ -10948,18 +11003,19 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
+                                          "mariages": [
+                                            {
+                                              "date": "20/10/1733",
+                                              "avec": "René Joachim DESAMIS"
+                                            }
+                                          ],
+                                          "fratrie": "louis-robin-marie-anne-millard",
                                           "parents": [
                                             {
                                               "voir": "robinL"
                                             },
                                             {
                                               "voir": "millard"
-                                            }
-                                          ],
-                                          "mariages": [
-                                            {
-                                              "date": "20/10/1733",
-                                              "avec": "René Joachim DESAMIS"
                                             }
                                           ]
                                         }
@@ -10970,13 +11026,6 @@
                                           "avec": "Pierre BERNARD"
                                         }
                                       ]
-                                    }
-                                  ],
-                                  "mariages": [
-                                    {
-                                      "date": "29/08/1804",
-                                      "lieu": "La Désirade",
-                                      "avec": "Benjamin ROBIN"
                                     }
                                   ]
                                 }
@@ -11474,19 +11523,20 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
+                                          "mariages": [
+                                            {
+                                              "date": "09/09/1738",
+                                              "lieu": "Trois-Rivières",
+                                              "avec": "Simon GAUDER"
+                                            }
+                                          ],
+                                          "fratrie": "louis-robin-marie-anne-millard",
                                           "parents": [
                                             {
                                               "voir": "robinL"
                                             },
                                             {
                                               "voir": "millard"
-                                            }
-                                          ],
-                                          "mariages": [
-                                            {
-                                              "date": "09/09/1738",
-                                              "lieu": "Trois-Rivières",
-                                              "avec": "Simon GAUDER"
                                             }
                                           ]
                                         }
@@ -11519,6 +11569,7 @@
                           ]
                         },
                         {
+                          "id": "marie-joseph-soulange-tuder-1835",
                           "nom": "Marie-Joseph Soulange TUDER",
                           "sexe": "F",
                           "naissance": "14/03/1835",
@@ -11550,6 +11601,55 @@
                             }
                           ],
                           "lieuNaissance": "La Désirade",
+                          "histoire": [
+                            {
+                              "titre": "Veuve à 30 ans, mère de six enfants",
+                              "texte": "Marie-Joseph Soulange perd son mari Médard en décembre 1865. Son plus jeune fils a moins d’un an. Elle vit jusqu’en 1903.",
+                              "liens": [
+                                {
+                                  "titre": "Arbre de D. Quénéhervé",
+                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=tuder&p=marie+joseph+soulange"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Un prénom pour une grand-mère disparue",
+                              "texte": "Soulange porte le prénom de la mère de sa mère, morte en 1817, dix-huit ans avant sa naissance.",
+                              "liens": [
+                                {
+                                  "titre": "Naissance de 1835",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0072.jpg/full/1500,/0/default.jpg"
+                                },
+                                {
+                                  "titre": "Mariage de 1834",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "L’île des lépreux",
+                              "texte": "Depuis 1725, La Désirade reçoit les lépreux de la Guadeloupe, isolés à Baie-Mahault, à l’est de l’île. La léproserie existe toujours quand Soulange y vit, et son frère Joseph en est l’entrepreneur en 1893.",
+                              "liens": [
+                                {
+                                  "titre": "Histoire de La Désirade (RCI)",
+                                  "url": "https://rci.fm/guadeloupe/infos/Societe/TRANCHES-DHISTOIRES-lile-de-la-Desirade"
+                                },
+                                {
+                                  "titre": "Naissance d’Hervéline, 1893",
+                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_132.jpg/full/1500,/0/default.jpg"
+                                }
+                              ]
+                            }
+                          ],
+                          "deces": "04/09/1903",
+                          "lieuDeces": "La Désirade",
+                          "mariages": [
+                            {
+                              "date": "17/01/1855",
+                              "avec": "Médard ROBIN"
+                            }
+                          ],
+                          "fratrie": "michel-archange-tuder-osone-poullin",
                           "parents": [
                             {
                               "nom": "Michel Archange TUDER",
@@ -11684,6 +11784,7 @@
                                   ]
                                 },
                                 {
+                                  "id": "marie-catherine-poullin-1781",
                                   "nom": "Marie Catherine POULLIN",
                                   "sexe": "F",
                                   "sources": [
@@ -11723,19 +11824,20 @@
                                   "lieuNaissance": "La Désirade",
                                   "deces": "22/05/1854",
                                   "lieuDeces": "La Désirade",
+                                  "mariages": [
+                                    {
+                                      "date": "09/10/1805",
+                                      "lieu": "La Désirade",
+                                      "avec": "John Ouen TUDER"
+                                    }
+                                  ],
+                                  "fratrie": "jean-baptiste-poullin-marie-francoise-devarieux",
                                   "parents": [
                                     {
                                       "voir": "jpou49"
                                     },
                                     {
                                       "voir": "devMF66"
-                                    }
-                                  ],
-                                  "mariages": [
-                                    {
-                                      "date": "09/10/1805",
-                                      "lieu": "La Désirade",
-                                      "avec": "John Ouen TUDER"
                                     }
                                   ]
                                 }
@@ -11777,6 +11879,7 @@
                               ]
                             },
                             {
+                              "id": "osone-poullin-1813",
                               "nom": "Osone POULLIN",
                               "sexe": "F",
                               "naissance": "22/05/1813",
@@ -11803,8 +11906,52 @@
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean+joseph"
                                 }
                               ],
+                              "histoire": [
+                                {
+                                  "titre": "Un prénom rare, écrit de trois façons",
+                                  "texte": "À sa naissance, en 1813, elle est « Ausone ». À son mariage, en 1834, « Osone ». En 1838, « Auzanne ». Ausone est le nom d’un poète latin de Bordeaux.",
+                                  "liens": [
+                                    {
+                                      "titre": "Naissance de 1813",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0976/FRANOM49_1DPPC0976_118.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
+                                      "titre": "Mariage de 1834",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
+                                      "titre": "Naissance de Joseph, 1838",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0151.jpg/full/1500,/0/default.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Un parrain de 6 ou 7 ans",
+                                  "texte": "Ses parents choisissent pour parrain son grand frère Gédéon, né en 1806.",
+                                  "liens": [
+                                    {
+                                      "titre": "Naissance de 1813",
+                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0976/FRANOM49_1DPPC0976_118.jpg/full/1500,/0/default.jpg"
+                                    },
+                                    {
+                                      "titre": "Arbre de D. Quénéhervé",
+                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean+joseph"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "deces": "1878",
+                              "mariages": [
+                                {
+                                  "date": "14/05/1834",
+                                  "lieu": "La Désirade",
+                                  "avec": "Michel Archange TUDER"
+                                }
+                              ],
+                              "fratrie": "jean-joseph-poullin-marie-joseph-solange-saint-auret",
                               "parents": [
                                 {
+                                  "id": "jean-joseph-poullin-1789",
                                   "nom": "Jean Joseph POULLIN",
                                   "sexe": "M",
                                   "lieuDeces": "La Désirade",
@@ -11874,6 +12021,7 @@
                                   "naissance": "03/07/1789",
                                   "lieuNaissance": "La Désirade",
                                   "deces": "20/07/1828",
+                                  "fratrie": "francois-poullin-marie-therese-bernard",
                                   "parents": [
                                     {
                                       "voir": "pouF44"
@@ -11884,6 +12032,7 @@
                                   ]
                                 },
                                 {
+                                  "id": "marie-joseph-solange-saint-auret-1787",
                                   "nom": "Marie Joseph Solange SAINT-AURET",
                                   "sexe": "F",
                                   "lieuDeces": "La Désirade",
@@ -11942,6 +12091,7 @@
                                   "naissance": "22/08/1787",
                                   "lieuNaissance": "La Désirade",
                                   "deces": "avril 1817",
+                                  "fratrie": "jean-de-dieu-etienne-saint-auret-victoire-poullin",
                                   "parents": [
                                     {
                                       "voir": "jdd"
@@ -11951,97 +12101,7 @@
                                     }
                                   ]
                                 }
-                              ],
-                              "histoire": [
-                                {
-                                  "titre": "Un prénom rare, écrit de trois façons",
-                                  "texte": "À sa naissance, en 1813, elle est « Ausone ». À son mariage, en 1834, « Osone ». En 1838, « Auzanne ». Ausone est le nom d’un poète latin de Bordeaux.",
-                                  "liens": [
-                                    {
-                                      "titre": "Naissance de 1813",
-                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0976/FRANOM49_1DPPC0976_118.jpg/full/1500,/0/default.jpg"
-                                    },
-                                    {
-                                      "titre": "Mariage de 1834",
-                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
-                                    },
-                                    {
-                                      "titre": "Naissance de Joseph, 1838",
-                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0151.jpg/full/1500,/0/default.jpg"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "titre": "Un parrain de 6 ou 7 ans",
-                                  "texte": "Ses parents choisissent pour parrain son grand frère Gédéon, né en 1806.",
-                                  "liens": [
-                                    {
-                                      "titre": "Naissance de 1813",
-                                      "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0976/FRANOM49_1DPPC0976_118.jpg/full/1500,/0/default.jpg"
-                                    },
-                                    {
-                                      "titre": "Arbre de D. Quénéhervé",
-                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean+joseph"
-                                    }
-                                  ]
-                                }
-                              ],
-                              "deces": "1878",
-                              "mariages": [
-                                {
-                                  "date": "14/05/1834",
-                                  "lieu": "La Désirade",
-                                  "avec": "Michel Archange TUDER"
-                                }
                               ]
-                            }
-                          ],
-                          "histoire": [
-                            {
-                              "titre": "Veuve à 30 ans, mère de six enfants",
-                              "texte": "Marie-Joseph Soulange perd son mari Médard en décembre 1865. Son plus jeune fils a moins d’un an. Elle vit jusqu’en 1903.",
-                              "liens": [
-                                {
-                                  "titre": "Arbre de D. Quénéhervé",
-                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=tuder&p=marie+joseph+soulange"
-                                }
-                              ]
-                            },
-                            {
-                              "titre": "Un prénom pour une grand-mère disparue",
-                              "texte": "Soulange porte le prénom de la mère de sa mère, morte en 1817, dix-huit ans avant sa naissance.",
-                              "liens": [
-                                {
-                                  "titre": "Naissance de 1835",
-                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0072.jpg/full/1500,/0/default.jpg"
-                                },
-                                {
-                                  "titre": "Mariage de 1834",
-                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
-                                }
-                              ]
-                            },
-                            {
-                              "titre": "L’île des lépreux",
-                              "texte": "Depuis 1725, La Désirade reçoit les lépreux de la Guadeloupe, isolés à Baie-Mahault, à l’est de l’île. La léproserie existe toujours quand Soulange y vit, et son frère Joseph en est l’entrepreneur en 1893.",
-                              "liens": [
-                                {
-                                  "titre": "Histoire de La Désirade (RCI)",
-                                  "url": "https://rci.fm/guadeloupe/infos/Societe/TRANCHES-DHISTOIRES-lile-de-la-Desirade"
-                                },
-                                {
-                                  "titre": "Naissance d’Hervéline, 1893",
-                                  "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_132.jpg/full/1500,/0/default.jpg"
-                                }
-                              ]
-                            }
-                          ],
-                          "deces": "04/09/1903",
-                          "lieuDeces": "La Désirade",
-                          "mariages": [
-                            {
-                              "date": "17/01/1855",
-                              "avec": "Médard ROBIN"
                             }
                           ]
                         }
@@ -12111,6 +12171,7 @@
                       ],
                       "parents": [
                         {
+                          "id": "willeb-saint-auret-1837",
                           "nom": "Willeb SAINT-AURET",
                           "sexe": "M",
                           "naissance": "07/11/1837",
@@ -12180,19 +12241,20 @@
                               ]
                             }
                           ],
+                          "metier": "marin",
+                          "mariages": [
+                            {
+                              "date": "1863",
+                              "avec": "Isabelle Lorvélie POULLIN"
+                            }
+                          ],
+                          "fratrie": "sebastien-saint-auret-marie-francoise-stephanie-ricou",
                           "parents": [
                             {
                               "voir": "sebastien"
                             },
                             {
                               "voir": "stephanie"
-                            }
-                          ],
-                          "metier": "marin",
-                          "mariages": [
-                            {
-                              "date": "1863",
-                              "avec": "Isabelle Lorvélie POULLIN"
                             }
                           ]
                         },
@@ -12328,6 +12390,14 @@
                                   "url": "https://rci.fm/guadeloupe/infos/Culture/Histoire-quand-la-Guadeloupe-affrontait-lepidemie-de-cholera"
                                 }
                               ],
+                              "mariages": [
+                                {
+                                  "date": "27/01/1819",
+                                  "lieu": "La Désirade",
+                                  "avec": "Marie Anne Francillette ROBERT"
+                                }
+                              ],
+                              "fratrie": "jean-baptiste-poullin-marie-francoise-devarieux",
                               "parents": [
                                 {
                                   "id": "jpou49",
@@ -12349,6 +12419,13 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
+                                  "mariages": [
+                                    {
+                                      "date": "02/06/1778",
+                                      "avec": "Marie Françoise DEVARIEUX"
+                                    }
+                                  ],
+                                  "fratrie": "louis-poullin-marie-jeanne-gollin",
                                   "parents": [
                                     {
                                       "id": "pouL02",
@@ -12692,6 +12769,14 @@
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
                                       ],
+                                      "mariages": [
+                                        {
+                                          "date": "03/11/1739",
+                                          "lieu": "Saint-François",
+                                          "avec": "Louis POULLIN"
+                                        }
+                                      ],
+                                      "fratrie": "michel-gollin-marie-anne-maugin",
                                       "parents": [
                                         {
                                           "id": "gollinM",
@@ -12734,20 +12819,7 @@
                                             }
                                           ]
                                         }
-                                      ],
-                                      "mariages": [
-                                        {
-                                          "date": "03/11/1739",
-                                          "lieu": "Saint-François",
-                                          "avec": "Louis POULLIN"
-                                        }
                                       ]
-                                    }
-                                  ],
-                                  "mariages": [
-                                    {
-                                      "date": "02/06/1778",
-                                      "avec": "Marie Françoise DEVARIEUX"
                                     }
                                   ]
                                 },
@@ -12783,6 +12855,13 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
+                                  "mariages": [
+                                    {
+                                      "date": "02/06/1778",
+                                      "avec": "Jean Baptiste POULLIN"
+                                    }
+                                  ],
+                                  "fratrie": "pierre-charles-devarieux-marie-elisabeth-louise-revestre",
                                   "parents": [
                                     {
                                       "id": "devPC21",
@@ -13084,19 +13163,20 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
+                                          "mariages": [
+                                            {
+                                              "date": "13/01/1722",
+                                              "lieu": "Saint-François",
+                                              "avec": "Louis REVESTRE"
+                                            }
+                                          ],
+                                          "fratrie": "jacques-roussel-jeanne-copieux",
                                           "parents": [
                                             {
                                               "voir": "rousselJ"
                                             },
                                             {
                                               "voir": "copieux"
-                                            }
-                                          ],
-                                          "mariages": [
-                                            {
-                                              "date": "13/01/1722",
-                                              "lieu": "Saint-François",
-                                              "avec": "Louis REVESTRE"
                                             }
                                           ]
                                         }
@@ -13109,20 +13189,7 @@
                                         }
                                       ]
                                     }
-                                  ],
-                                  "mariages": [
-                                    {
-                                      "date": "02/06/1778",
-                                      "avec": "Jean Baptiste POULLIN"
-                                    }
                                   ]
-                                }
-                              ],
-                              "mariages": [
-                                {
-                                  "date": "27/01/1819",
-                                  "lieu": "La Désirade",
-                                  "avec": "Marie Anne Francillette ROBERT"
                                 }
                               ]
                             },
@@ -13236,19 +13303,20 @@
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
                                       ],
+                                      "mariages": [
+                                        {
+                                          "date": "02/06/1739",
+                                          "lieu": "Saint-François",
+                                          "avec": "Jean Baptiste ROBERT"
+                                        }
+                                      ],
+                                      "fratrie": "michel-gollin-marie-anne-maugin",
                                       "parents": [
                                         {
                                           "voir": "gollinM"
                                         },
                                         {
                                           "voir": "maugin"
-                                        }
-                                      ],
-                                      "mariages": [
-                                        {
-                                          "date": "02/06/1739",
-                                          "lieu": "Saint-François",
-                                          "avec": "Jean Baptiste ROBERT"
                                         }
                                       ]
                                     }
@@ -13280,18 +13348,19 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ],
+                                  "mariages": [
+                                    {
+                                      "date": "24/10/1774",
+                                      "avec": "Mathieu ROBERT"
+                                    }
+                                  ],
+                                  "fratrie": "pierre-charles-devarieux-marie-elisabeth-louise-revestre",
                                   "parents": [
                                     {
                                       "voir": "devPC21"
                                     },
                                     {
                                       "voir": "revestreML"
-                                    }
-                                  ],
-                                  "mariages": [
-                                    {
-                                      "date": "24/10/1774",
-                                      "avec": "Mathieu ROBERT"
                                     }
                                   ]
                                 }

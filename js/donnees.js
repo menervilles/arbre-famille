@@ -21,6 +21,7 @@ import { allegerFamille } from './preuve.js';
  * @property {{ titre: string, texte: string, piste?: boolean, liens?: { titre: string, url: string }[] }[]} [histoire]
  * @property {string} [id]
  * @property {string} [voir]
+ * @property {string} [fratrie] sa fratrie dans fratries.json
  * @property {boolean} [suite]
  * @property {boolean} [masque]
  * @property {boolean} [inconnu]
@@ -31,6 +32,14 @@ import { allegerFamille } from './preuve.js';
  */
 
 /** @typedef {{ arbre: Fiche, notes?: string }} Famille */
+
+/**
+ * Un enfant d'une fratrie : un ancêtre (`voir`), ou une fiche sans parents.
+ * `demi` : l'enfant n'a qu'un parent commun avec les autres, et son autre parent est `avec`.
+ * @typedef {Fiche & { demi?: { par: 'pere' | 'mere', avec: string } }} EnfantFratrie
+ */
+
+/** @typedef {{ pere?: string, mere?: string, recherche?: { complete: boolean, texte: string }, enfants: EnfantFratrie[] }} Fratrie */
 
 /**
  * Une personne affichée. Un ancêtre présent dans deux branches donne deux personnes, avec la même fiche.
@@ -68,6 +77,9 @@ export const racines = {};
 export const personnes = {};
 /** Note générale de chaque famille. @type {Record<string, string>} */
 export const notes = {};
+
+/** Frères et sœurs, par couple de parents (fratries.json). @type {Record<string, Fratrie>} */
+export const fratries = {};
 
 /** Où en sont les histoires et les sources, qui arrivent après l'arbre. */
 export const histoires = { enAttente: true, enPanne: false };
@@ -108,6 +120,15 @@ export async function chargerArbre() {
     familles = await chargerComplet();
   }
   construire();
+}
+
+/** Charge les frères et sœurs, utiles seulement une fois l'arbre affiché. Sans eux, le reste marche. */
+export async function chargerFratries() {
+  try {
+    Object.assign(fratries, await lireJson(await fetch('fratries.json', { cache: 'no-cache' })));
+  } catch {
+    // Connexion coupée : la fiche s'affiche sans les frères et sœurs
+  }
 }
 
 /** Repart de famille.json, quand arbre.json n'est plus à jour. @param {Record<string, Famille>} completes */

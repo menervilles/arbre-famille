@@ -4,6 +4,7 @@ import { teinte } from './couleurs.js';
 import { $, esc } from './dom.js';
 import { lignee, personnesAffichees, racine } from './donnees.js';
 import { etat } from './etat.js';
+import { pastille } from './fratrie.js';
 import {
   de,
   estATrouver,
@@ -86,7 +87,7 @@ function dessinerArborescence() {
     const bascule = p.parents.length
       ? `<button class="tg" data-p="${p.id}" aria-expanded="${ouvert}" aria-label="${nomBascule(ouvert, p)}">${ouvert ? '−' : '+'}</button>`
       : '';
-    return `<div class="row"><button class="${classes.join(' ')}" style="--f:${teinte(p)}" data-id="${p.id}"><span>${lien}${texte}</span>${etoile(p)}</button>${bascule}</div>${parents.join('')}`;
+    return `<div class="row"><button class="${classes.join(' ')}" style="--f:${teinte(p)}" data-id="${p.id}"><span>${lien}${texte}</span>${pastille(p)}${etoile(p)}</button>${bascule}</div>${parents.join('')}`;
   };
 
   arbre.style.cssText = '';
@@ -194,7 +195,7 @@ function caseArbre(p, largeur, hauteur, allumee) {
   const titre = esc(p.nom + (p.generation ? ` : ${lienAvecEnfant(p)}` : ''));
   const nom = esc(largeur < 200 && !estATrouver(p) ? nomCourt(p) : p.nom);
   const details = detailsCourts(p, largeur).map((ligne) => `<span>${esc(ligne)}</span>`);
-  const bouton = `<button class="${classes.join(' ')}" style="--f:${teinte(p)};left:${p.x}px;top:${p.y}px;width:${largeur}px;height:${hauteur}px" data-id="${p.id}" title="${titre}"><b>${nom}</b>${details.join('')}${etoile(p)}</button>`;
+  const bouton = `<button class="${classes.join(' ')}" style="--f:${teinte(p)};left:${p.x}px;top:${p.y}px;width:${largeur}px;height:${hauteur}px" data-id="${p.id}" title="${titre}"><b>${nom}</b>${details.join('')}${pastille(p)}${etoile(p)}</button>`;
   if (!p.generation || !p.parents.length) return bouton;
   const ouvert = !etat.repliees.has(p);
   return `${bouton}<button class="pl2" style="left:${p.x + largeur - 13}px;top:${p.y + hauteur / 2 - 13}px" data-p="${p.id}" aria-expanded="${ouvert}" aria-label="${nomBascule(ouvert, p)}">${ouvert ? '−' : '+'}</button>`;

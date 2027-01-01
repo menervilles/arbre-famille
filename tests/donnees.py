@@ -1,5 +1,5 @@
 """Données : vie privée, sources, liens internes, arbre.json à jour, modules préchargés. Sans navigateur."""
-import json, re, subprocess
+import collections, datetime, json, re, subprocess
 from commun import RACINE, Bilan
 
 b = Bilan()
@@ -38,6 +38,32 @@ x = [n['voir'] for n in tous if n.get('voir') and n['voir'] not in ids]
 b(not x, 'renvois « voir » valides', x)
 x = [(n['nom'], m['date'], n['deces']) for n in ancetres for m in n.get('mariages', []) if annee(n.get('deces')) and annee(m['date']) > annee(n['deces'])]
 b(not x, 'aucun mariage après un décès', x)
+
+# Frères et sœurs
+S = json.loads((RACINE / 'fratries.json').read_text())
+siens = {}
+for n in gens:
+    if n.get('fratrie'):
+        siens.setdefault(n['fratrie'], []).append(n)
+x = [n['nom'] for n in vivants if n.get('fratrie')]
+b(not x, 'fratries : aucune pour une personne vivante', x)
+b(set(S) == set(siens), 'fratries : chacune sert, aucune ne manque', set(S) ^ set(siens))
+x = [(k, n['nom']) for k, l in siens.items() for n in l if not n.get('inconnu') and {'voir': n.get('id')} not in S[k]['enfants']]
+b(not x, 'fratries : chaque ancêtre est dans la sienne', x)
+x = [(k, e['voir']) for k, f in S.items() for e in f['enfants'] if e.get('voir') and ids.get(e['voir'], {}).get('fratrie') != k]
+b(not x, 'fratries : renvois « voir » valides', x)
+freres = [e for f in S.values() for e in f['enfants'] if not e.get('voir')]
+limite = datetime.date.today().year - 100
+x = [e['nom'] for e in freres if not e.get('deces') and annee(e.get('naissance')) > limite]
+b(not x, 'fratries : personne né il y a moins de 100 ans, sauf décès connu', x)
+x = [e['nom'] for e in freres if not e.get('sources') or e.get('sexe') not in ('M', 'F')]
+b(not x, 'fratries : une source et un sexe pour chacun', x)
+x = [e['nom'] for e in freres if annee(e.get('deces')) and annee(e.get('naissance')) > annee(e['deces'])]
+b(not x, 'fratries : aucun décès avant la naissance', x)
+x = [k for k, f in S.items() if 'recherche' in f and not f['recherche'].get('texte')]
+b(not x, 'fratries : l’état de la recherche est expliqué', x)
+x = [(k, n) for k, f in S.items() for n, t in collections.Counter((e['nom'], e.get('naissance')) for e in f['enfants'] if not e.get('voir')).items() if t > 1]
+b(not x, 'fratries : pas de doublon', x)
 
 x = [p.name for p in RACINE.rglob('*') if p.suffix in ('.html', '.json', '.md', '.mjs', '.js', '.css', '.py') and '.git' not in p.parts
      and re.search(r'[\w.+-]+@[\w-]+\.[a-z]{2,}', p.read_text())]
