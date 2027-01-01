@@ -34,11 +34,24 @@ export function initialiserFenetres() {
   });
 }
 
+/** Attend que le navigateur annonce le premier affichage de la page. @param {() => void} suite */
+function apresAffichage(suite) {
+  if (!window.PerformanceObserver?.supportedEntryTypes?.includes('paint')) {
+    requestAnimationFrame(() => requestAnimationFrame(suite));
+    return;
+  }
+  const observateur = new PerformanceObserver((liste) => {
+    if (!liste.getEntriesByName('first-contentful-paint').length) return;
+    observateur.disconnect();
+    suite();
+  });
+  observateur.observe({ type: 'paint', buffered: true });
+}
+
 /** Charge le reste du code quand le navigateur n'a rien de mieux à faire. Un échec ici est sans effet. */
 export function prechargerLeReste() {
   const auCalme = window.requestIdleCallback ?? ((suite) => setTimeout(suite, 200)); // absent de Safari
   const charger = () =>
     Promise.allSettled([recherche.charger(), aide.charger(), prechargerCarte(), prechargerRecit()]);
-  // Deux images de suite : la première est alors vraiment à l'écran, même sur un appareil lent
-  requestAnimationFrame(() => requestAnimationFrame(() => auCalme(charger)));
+  apresAffichage(() => auCalme(charger));
 }
