@@ -12974,12 +12974,17 @@
         "sexe": "F",
         "naissance": "vers 1829",
         "lieuNaissance": "Marie-Galante",
-        "note": "cuisinière, libre en 1848. Elle portait le numéro 5755",
+        "note": "cuisinière, libre en 1848. Elle portait le numéro 5755. Mère d’Elizabeth (1851), reconnue par Moïse Lara",
         "sources": [
           {
             "type": "acte",
             "titre": "Registre des nouveaux libres, Pointe-à-Pitre, 27 septembre 1848, articles 1857 à 1861 (Archives de la Guadeloupe)",
             "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_023_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Reconnaissance d’Elizabeth par Moïse Lara, 29 octobre 1851, Pointe-à-Pitre",
+            "url": "https://www.geneanet.org/registres/view/363766/87"
           }
         ]
       },

@@ -40,9 +40,17 @@ Reste :
 - Naissance du 21/03/1909, Pointe-à-Pitre, 1 E 1095 : pas en ligne.
 - Décès du 15/03/1999, Les Abymes, acte n° 222.
 - Fiche militaire d'Albert Marcel, classe 1929, aux Archives de la Guadeloupe : pas dans la base en ligne.
-- Julie, décès le 10/04/1868, et Jeanne, décès le 25/01/1869, Pointe-à-Pitre (d'après l'arbre `bretoncreole`).
+- Jeanne, décès le 25/01/1869, Pointe-à-Pitre (d'après l'arbre `bretoncreole`).
 - D'après la liste gratuite de Filae (88 réponses), d'autres Natendal à vérifier : Eustache Fénélon (1870), Justin Louis (1894, autre en 1897), Alexandre Marc Fernand (1886), Marie Zoé (1863), Henri Joseph (1857), Antony (1865). Monrose meurt entre 1902 et 1920.
 
 Branche d'Elmire, actes lus sur Geneanet :
 - Elmire, née le 12/12/1848 à Pointe-à-Pitre (362806, vue 88, n° 332), fille de Mélanie, inscrite au n° 1859 des nouveaux libres : donc petite-fille de Julie.
 - Ses enfants nés à Grand-Bourg, sans père nommé : Julien Emmanuel 30/01/1867 (363507, vue 10), Médard Raphaël 08/06/1870 (359257, vue 22), Marie Désirée 14/05/1872 (360624, vue 20), Jean Alfred 27/03/1874 (362958, vue 15), Edouard Gabriel 19/10/1875 (360782, vue 47), Achille Georges 11/1877 (363946, vue 48). Filae cite d'autres enfants : années 1866, 1868, 1869, 1871, 1873, 1876, 1878 et suivantes pas lues.
+
+Propriétaire de Julie avant 1848 (non trouvé) :
+- Indice : Mélanie accouche le 12/12/1848 « dans la maison du sieur Guilliod », rue « de la Reine » (lecture à confirmer). Famille Guilliod : GHC n° 52, pages 858 à 860. Jean François, notaire, marié à Grand-Bourg en 1838 avec Aurélie Pasquier. Chercher aussi du côté des Pasquier de Marie-Galante.
+- Base des indemnités de 1849 (esclavage-indemnites.fr) : fermée jusqu'au 04/01/2027. Y chercher Guilliod et Pasquier.
+- Livre d'Oruno D. Lara et Inez Fisher-Blanchet, « Guadeloupe : les propriétaires d'esclaves en 1848 ».
+- Registre des esclaves de Grand-Bourg, 1837-1841 (1 E 35/52) : pas numérisé d'après le catalogue. Pour Pointe-à-Pitre, seul l'an XIII est signalé.
+
+Décès de Julie lu : Pointe-à-Pitre, 11/04/1868, n° 154 (363352, vue 180). Elizabeth, fille de Jeanne et de Moïse Lara : naissance n° 298 (363766, vue 82), reconnaissance n° 319 (vue 87).

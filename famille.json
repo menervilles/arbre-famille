@@ -6522,6 +6522,16 @@
                                   "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_024_C.jpg"
                                 }
                               ]
+                            },
+                            {
+                              "titre": "Mère dans la maison du sieur Guilliod",
+                              "texte": "Elmire naît le 12 décembre 1848 à neuf heures du matin, « dans la maison du sieur Guilliod ». Mélanie déclare elle-même sa fille à la mairie, neuf jours plus tard. Elle ne sait pas signer.",
+                              "liens": [
+                                {
+                                  "titre": "Naissance d’Elmire, 1848",
+                                  "url": "https://www.geneanet.org/registres/view/362806/88"
+                                }
+                              ]
                             }
                           ],
                           "sources": [
@@ -6562,8 +6572,74 @@
                                   ]
                                 },
                                 {
+                                  "titre": "Venue avec un notaire ?",
+                                  "piste": true,
+                                  "texte": "En décembre 1848, sa fille Mélanie accouche à Pointe-à-Pitre « dans la maison du sieur Guilliod ». C’est sans doute Jean François Guilliod, notaire dans la ville depuis 1843. Il s’était marié à Grand-Bourg de Marie-Galante en 1838. Son fils aîné y naît en février 1839, puis meurt à Pointe-à-Pitre en novembre 1840. Julie et ses enfants, tous nés à Marie-Galante, ont pu faire le voyage avec cette famille. Aucun document trouvé ne dit qui était leur propriétaire.",
+                                  "liens": [
+                                    {
+                                      "titre": "Naissance d’Elmire, 1848",
+                                      "url": "https://www.geneanet.org/registres/view/362806/88"
+                                    },
+                                    {
+                                      "titre": "Jean François Guilliod (GHC n° 52)",
+                                      "url": "https://www.ghcaraibe.org/bul/ghc052/p0858.html"
+                                    },
+                                    {
+                                      "titre": "Ses enfants (GHC n° 52)",
+                                      "url": "https://www.ghcaraibe.org/bul/ghc052/p0860.html"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Dans la ville détruite de 1843 ?",
+                                  "piste": true,
+                                  "texte": "Le 8 février 1843, un tremblement de terre, puis un incendie, détruisent presque toute la ville de Pointe-à-Pitre. La femme de Guilliod et leur fils de 2 ans y meurent. Si Julie vivait déjà chez eux, elle et ses quatre enfants ont survécu à la catastrophe.",
+                                  "liens": [
+                                    {
+                                      "titre": "Le séisme de 1843 (RCI)",
+                                      "url": "https://rci.fm/guadeloupe/infos/Culture/Il-y-180-ans-un-seisme-faisait-3-000-morts-en-Guadeloupe"
+                                    },
+                                    {
+                                      "titre": "Famille Guilliod (GHC n° 52)",
+                                      "url": "https://www.ghcaraibe.org/bul/ghc052/p0860.html"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Une petite-fille nommée Lara",
+                                  "texte": "Le 22 septembre 1851, Jeanne, la fille cuisinière de Julie, met au monde Elizabeth. Un mois plus tard, Moïse Lara, commerçant de 29 ans, vient la reconnaître à la mairie. D’après l’arbre de David Quénéhervé, c’est le père d’Oruno Lara, né en 1879, l’auteur d’une histoire de la Guadeloupe parue en 1921. Elizabeth serait donc sa demi-sœur.",
+                                  "liens": [
+                                    {
+                                      "titre": "Reconnaissance d’Elizabeth, 1851",
+                                      "url": "https://www.geneanet.org/registres/view/363766/87"
+                                    },
+                                    {
+                                      "titre": "Naissance d’Elizabeth, 1851",
+                                      "url": "https://www.geneanet.org/registres/view/363766/82"
+                                    },
+                                    {
+                                      "titre": "Moïse Lara, arbre de bretoncreole",
+                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=lara&p=moise"
+                                    },
+                                    {
+                                      "titre": "Oruno Lara (Manioc)",
+                                      "url": "https://www.manioc.org/notice-download/2020"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Rue Peynier",
+                                  "texte": "Julie meurt le 10 avril 1868, à sept heures du soir, rue Peynier à Pointe-à-Pitre, dans la maison du sieur Mirtil où elle habitait. Elle a 65 ans et elle est libre depuis vingt ans. L’acte la dit née à Marie-Galante, « de parents inconnus ».",
+                                  "liens": [
+                                    {
+                                      "titre": "Voir l’acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/363352/180"
+                                    }
+                                  ]
+                                },
+                                {
                                   "titre": "L’ancêtre des Natendal",
-                                  "texte": "Les deux branches Natendal retrouvées viennent d’elle : celle de son fils Monrose, marin à Pointe-à-Pitre, et celle de sa petite-fille Elmire, à Marie-Galante. D’après un arbre en ligne, Julie meurt à Pointe-à-Pitre en avril 1868.",
+                                  "texte": "Les deux branches Natendal retrouvées viennent d’elle : celle de son fils Monrose, marin à Pointe-à-Pitre, et celle de sa petite-fille Elmire, à Marie-Galante.",
                                   "liens": [
                                     {
                                       "titre": "Mariage de la fille de Monrose, 1902",
@@ -6572,10 +6648,6 @@
                                     {
                                       "titre": "Naissance d’Elmire, 1848",
                                       "url": "https://www.geneanet.org/registres/view/362806/88"
-                                    },
-                                    {
-                                      "titre": "Julie, arbre de bretoncreole",
-                                      "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=natendal&p=julie"
                                     }
                                   ]
                                 }
@@ -6592,9 +6664,9 @@
                                   "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_024_C.jpg"
                                 },
                                 {
-                                  "type": "arbre",
-                                  "titre": "Julie Natendal, arbre de bretoncreole (Geneanet)",
-                                  "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=natendal&p=julie"
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 154 de Julie, 11 avril 1868, Pointe-à-Pitre",
+                                  "url": "https://www.geneanet.org/registres/view/363352/180"
                                 }
                               ]
                             }
