@@ -3,22 +3,22 @@ import { $, differer } from './dom.js';
 import { recitDe } from './donnees.js';
 import { etat } from './etat.js';
 
-/** Le style du récit ne sert à aucune autre vue. */
-const chargerStyle = () =>
+/** Ajoute un style qui ne sert pas au départ. @param {string} fichier */
+export const chargerStyle = (fichier) =>
   new Promise((pret, echec) => {
     const lien = document.createElement('link');
     lien.rel = 'stylesheet';
-    lien.href = 'recit.css';
+    lien.href = fichier;
     lien.onload = pret;
     lien.onerror = () => {
       lien.remove();
-      echec(new Error('recit.css'));
+      echec(new Error(fichier));
     };
     document.head.append(lien);
   });
 
 const recit = differer(async () => {
-  const [module] = await Promise.all([import('./recit.js'), chargerStyle()]);
+  const [module] = await Promise.all([import('./recit.js'), chargerStyle('recit.css')]);
   module.initialiserRecit();
   recitDe.chapitres = module.chapitresDe;
   document.dispatchEvent(new Event('recit-pret')); // la fiche peut maintenant y renvoyer

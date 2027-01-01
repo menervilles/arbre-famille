@@ -20,7 +20,7 @@ Le format des données et le rôle de chaque module sont décrits dans `README.m
 
 1. `git pull`
 2. Modifier `famille.json` (indentation de 2, UTF-8, retour à la ligne final). En Python : `json.dumps(d, ensure_ascii=False, indent=2) + '\n'`.
-3. `node alleger.mjs`, qui refait `arbre.json`. Nouveau lieu : compléter `lieux.json`.
+3. `node alleger.mjs`, qui refait `arbre.json`. Nouveau lieu : compléter `lieux.json`. Puis, juste avant de publier, `git fetch` et `node version.mjs`, qui refait `version.json` (v0.9.0 → v0.9.1). Pour une nouveauté sur le site : `node version.mjs mineure` (→ v0.10.0). La v1.0.0 se décide avec Stéphane. En cas de conflit sur ce fichier : garder l'un des deux, puis relancer la commande.
 4. `python3 tests/tout.py` : tout doit être « ok ». Code modifié : `npm run verifier` (types) et `npm run formater`. Un seul contrôle : `python3 tests/tout.py donnees` (rapide, sans navigateur). Il faut `playwright` pour Python et Chrome (variable `CHROME` s'il n'est pas trouvé).
 5. Commit, push sur `main`, puis attendre la fin du déploiement dans les Actions GitHub.
 
@@ -82,7 +82,7 @@ Avancement :
 - [ ] 2. Voyages vers la Guadeloupe : départs de Bordeaux 1749-1756 lus, le reste attend (visionneuse de la Gironde en panne), voir « Registres lus »
 - [x] 3. Événements historiques dans les fiches : 19 événements dans `evenements.json`, règle dans `README.md`, tests dans `tests/epoque.py`
 - [ ] 4. Le récit complet : plan validé par Stéphane le 01/01/2027, un chapitre à la fois, captures montrées avant chaque publication. Détail à l'étape 4
-- [ ] 5. Version à imprimer
+- [ ] 5. Version à imprimer : livret fait (`js/livret.js`, tests dans `tests/livret.py`), sans le récit, à ajouter quand il sera complet
 
 À chaque publication : tests du dépôt « ok », nouveaux tests pour les nouvelles vues, déploiement vérifié. Mesurer que le premier affichage ne ralentit pas : la nouvelle vue se charge à la demande (`js/differe.js`).
 
@@ -201,4 +201,4 @@ Les fiches renvoient au chapitre qui parle de la personne : bouton « Dans le r�
 
 ### Étape 5 : version à imprimer
 
-Un livret par famille : l'arbre, le récit, puis une page par ancêtre qui a une histoire. Lisible en noir et blanc.
+Un livret par famille, lisible en noir et blanc : couverture, éventail, ancêtres par génération avec leurs sources, puis les histoires à la suite (une page par ancêtre en ferait plus de 100). Le PDF vient de l'impression du navigateur, sans librairie. Boutons dans la vue Liste. Reste à faire : y ajouter le récit.

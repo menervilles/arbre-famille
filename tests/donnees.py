@@ -69,6 +69,13 @@ x = [p.name for p in RACINE.rglob('*') if p.suffix in ('.html', '.json', '.md', 
      and re.search(r'[\w.+-]+@[\w-]+\.[a-z]{2,}', p.read_text())]
 b(not x, 'aucune adresse e-mail dans le dépôt', x)
 
+git = lambda *a: subprocess.run(['git', *a], cwd=RACINE, capture_output=True, text=True).stdout
+change = [f for f in git('diff', '--name-only', 'origin/main').split() if f.endswith(('.json', '.js', '.css', '.html'))]
+en_ligne = json.loads(git('show', 'origin/main:version.json') or '{"version": "0.0.0"}')['version']
+ici = json.loads((RACINE / 'version.json').read_text())['version']
+numero = lambda v: [int(x) for x in v.split('.')]
+b(not change or numero(ici) > numero(en_ligne), 'version.json à jour', 'lancer « node version.mjs »')
+
 avant = (RACINE / 'arbre.json').read_bytes()
 subprocess.run(['node', 'alleger.mjs'], cwd=RACINE, check=True)
 apres = (RACINE / 'arbre.json').read_bytes()

@@ -1,7 +1,7 @@
 // Modules inutiles au premier affichage : chargés au premier usage, ou dès que la page est au calme.
 import { prechargerCarte } from './carte-acces.js';
 import { $, differer } from './dom.js';
-import { prechargerRecit } from './recit-acces.js';
+import { chargerStyle, prechargerRecit } from './recit-acces.js';
 
 const recherche = differer(async () => {
   const module = await import('./recherche.js');
@@ -15,6 +15,16 @@ const aide = differer(async () => {
   return module;
 });
 
+const livret = differer(async () => {
+  const [module] = await Promise.all([
+    import('./livret.js'),
+    chargerStyle('livret.css'),
+    import('./version.js').then(({ chargerVersion }) => chargerVersion()),
+  ]);
+  module.initialiserLivret();
+  return module;
+});
+
 /** Ouvre une fenêtre, tout de suite si son module est là : sur iPhone, le clavier ne s'ouvre qu'à cette condition. @param {typeof recherche | typeof aide} fenetre */
 async function ouvrir(fenetre) {
   const { ouvrir: montrer } = fenetre.module ?? (await fenetre.charger());
@@ -25,6 +35,10 @@ async function ouvrir(fenetre) {
 export function initialiserFenetres() {
   $('cher').addEventListener('click', () => ouvrir(recherche));
   $('aide').addEventListener('click', () => ouvrir(aide));
+  $('imprimer').addEventListener('click', async () => {
+    const { imprimer } = livret.module ?? (await livret.charger());
+    imprimer();
+  });
   addEventListener('keydown', (e) => {
     const { tagName } = /** @type {Element} */ (e.target);
     if (e.key !== '/' || /INPUT|TEXTAREA/.test(tagName)) return;
@@ -50,8 +64,15 @@ function apresAffichage(suite) {
 
 /** Charge le reste du code quand le navigateur n'a rien de mieux à faire. Un échec ici est sans effet. */
 export function prechargerLeReste() {
+  $('imprimer').disabled = false; // les histoires et les sources sont là
   const auCalme = window.requestIdleCallback ?? ((suite) => setTimeout(suite, 200)); // absent de Safari
   const charger = () =>
-    Promise.allSettled([recherche.charger(), aide.charger(), prechargerCarte(), prechargerRecit()]);
+    Promise.allSettled([
+      recherche.charger(),
+      aide.charger(),
+      livret.charger(),
+      prechargerCarte(),
+      prechargerRecit(),
+    ]);
   apresAffichage(() => auCalme(charger));
 }

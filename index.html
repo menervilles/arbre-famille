@@ -562,6 +562,7 @@
       <p id="exp"></p>
       <ul id="dl"></ul>
       <p class="notes" id="notes"></p>
+      <p class="version"></p>
       <button id="stop">Arrêter les animations du décor</button>
       <button id="dok">J’ai compris</button>
     </dialog>
@@ -662,6 +663,10 @@
         <div class="pane" id="v-recit" hidden></div>
         <div class="pane" id="v-liste" hidden>
           <h2>Génération par génération</h2>
+          <div class="sortie">
+            <button id="imprimer" type="button" disabled>Imprimer ou enregistrer en PDF</button>
+            <a id="donnees" href="famille.json" download="arbre-famille.json">Données (JSON)</a>
+          </div>
           <div id="gens"></div>
           <section class="quete">
             <h2>Ce qu’il reste à trouver</h2>
@@ -669,6 +674,7 @@
             <ul id="todo"></ul>
             <details class="g" id="sans"></details>
           </section>
+          <p class="version"></p>
         </div>
       </div>
       <div id="voile"></div>

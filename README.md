@@ -7,6 +7,7 @@ Site statique : https://menervilles.github.io/arbre-famille/
 - `js/` : le code, en modules JavaScript natifs (voir « Le code »)
 - `famille.json` : les données, **le seul fichier à modifier** pour compléter l'arbre
 - `arbre.json` : les mêmes données sans les histoires ni les sources, pour un affichage plus rapide. Fabriqué par `node alleger.mjs`, à relancer après chaque changement de `famille.json`. En cas d'oubli, la page utilise `famille.json`
+- `version.json` : numéro de version et date de mise à jour. Fabriqué par `node version.mjs`, à lancer avant chaque publication
 - `evenements.json` : les événements historiques montrés dans les frises (voir « La grande histoire »)
 - `roboto-flex.woff2` : la police Roboto Flex (licence SIL OFL, voir `LICENCE-police.txt`)
 
@@ -87,6 +88,8 @@ Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie,
 | `fiche.js`, `panneau.js` | Fiche d'une personne, et panneau qui la porte |
 | `vie.js`, `sources.js`, `fratrie.js` | Morceaux de la fiche : frise, preuves et sources, frères et sœurs |
 | `epoque.js` | Événements historiques de la frise, chargés après l’arbre |
+| `livret.js`, `livret-eventail.js` | Version à imprimer, ou à enregistrer en PDF, avec son style dans `livret.css` |
+| `version.js` | Numéro de version et date de mise à jour |
 | `recherche.js`, `aide.js`, `theme.js` | Recherche, aide, thème clair ou sombre |
 
 Les types sont décrits en commentaires (JSDoc). Facultatif, avec Node :

@@ -1,0 +1,219 @@
+/* Version à imprimer (js/livret.js). Rien de tout cela ne se voit à l'écran. */
+#livret {
+  display: none;
+}
+
+@page {
+  size: A4;
+  margin: 16mm 15mm 18mm;
+  @bottom-center {
+    content: counter(page);
+    font:
+      9pt 'Roboto Flex',
+      sans-serif;
+  }
+}
+@page large {
+  size: A4 landscape;
+  margin: 10mm;
+}
+
+@media print {
+  :root,
+  :root[data-theme] {
+    color-scheme: light;
+  }
+  html,
+  body {
+    display: block;
+    height: auto;
+    overflow: visible;
+    background: #fff;
+    color: #000;
+  }
+  body > :not(#livret) {
+    display: none !important;
+  }
+  #livret {
+    display: block;
+    font-size: 10.5pt;
+    line-height: 1.42;
+  }
+  #livret section + section {
+    break-before: page;
+  }
+  #livret :is(h1, h2, h3, h4) {
+    break-after: avoid;
+    color: #000;
+  }
+  #livret h2 {
+    font-size: 20pt;
+    margin: 0 0 6mm;
+  }
+  #livret h3 {
+    font-size: 14pt;
+    margin: 7mm 0 2mm;
+  }
+  #livret h4 {
+    display: inline;
+    font-size: 11pt;
+    margin: 0;
+  }
+  #livret p {
+    margin: 0 0 1mm;
+    orphans: 3;
+    widows: 3;
+  }
+  #livret a {
+    color: inherit;
+    text-underline-offset: 2px;
+  }
+  #livret em {
+    font-size: 8.5pt;
+    font-style: normal;
+    font-weight: 700;
+    padding: 0 1.5mm;
+    border: 0.3mm dashed #000;
+    border-radius: 1.5mm;
+    white-space: nowrap;
+  }
+
+  /* Couverture */
+  #livret .couv {
+    padding-top: 45mm;
+  }
+  #livret .couv h1 {
+    font-size: 38pt;
+  }
+  #livret .couv h2 {
+    font-size: 14pt;
+    margin: 28mm 0 3mm;
+  }
+  #livret .couv ul {
+    margin: 0 0 5mm;
+    padding-left: 5mm;
+  }
+  #livret .chiffres {
+    font-size: 14pt;
+    margin-top: 5mm;
+  }
+  #livret .date {
+    margin-top: 10mm;
+  }
+
+  /* Éventail */
+  #livret .large {
+    page: large;
+  }
+  #livret .large h2 {
+    margin-bottom: 0;
+  }
+  #livret svg {
+    display: block;
+    width: 100%;
+  }
+  #livret svg path {
+    fill: #fff;
+    stroke: #444;
+    stroke-width: 0.15;
+  }
+  #livret svg .u {
+    stroke-dasharray: 0.9 0.7;
+  }
+  #livret svg .b0 {
+    fill: #f8e0d8;
+  }
+  #livret svg .b1 {
+    fill: #f6ecd2;
+  }
+  #livret svg .b2 {
+    fill: #dbeef2;
+  }
+  #livret svg .b3 {
+    fill: #dfeede;
+  }
+  #livret svg text {
+    fill: #000;
+    font-weight: 500;
+    text-anchor: middle;
+  }
+
+  /* Ancêtres */
+  #livret .gens {
+    columns: 2;
+    column-gap: 8mm;
+    column-fill: auto;
+    font-size: 9.5pt;
+    line-height: 1.35;
+  }
+  #livret .gens ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  #livret .gens ul:not(.sources) > li {
+    break-inside: avoid;
+    padding: 2mm 0;
+    border-top: 0.2mm solid #999;
+  }
+  #livret .gens .piste > em {
+    float: right;
+  }
+  #livret .lien,
+  #livret .reserve {
+    font-style: italic;
+  }
+  #livret .sources li {
+    display: block;
+    margin: 0;
+    padding: 0 0 0 3mm;
+    text-indent: -3mm;
+    font-size: 8pt;
+    line-height: 1.3;
+  }
+  #livret .sources * {
+    display: inline;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #000;
+    font-size: inherit;
+    font-weight: 400;
+    white-space: normal;
+  }
+  #livret .sources em {
+    font-weight: 700;
+  }
+  #livret .sources em::after {
+    content: ' : ';
+  }
+
+  /* Histoires */
+  #livret .recits > .lien {
+    break-after: avoid;
+  }
+  #livret article {
+    break-inside: avoid;
+    margin: 0 0 4mm;
+  }
+  #livret article h4 {
+    display: block;
+    margin-top: 2mm;
+  }
+  #livret article.piste {
+    padding-left: 3mm;
+    border-left: 0.4mm dashed #000;
+  }
+  #livret article nav {
+    font-size: 8.5pt;
+  }
+  #livret article nav span {
+    margin-right: 1.5mm;
+  }
+  #livret article nav a:not(:last-child)::after {
+    content: ' ; ';
+    display: inline-block;
+    white-space: pre;
+  }
+}

@@ -2259,6 +2259,35 @@ main {
   font-size: clamp(23px, 2.6vw, 34px);
   margin: 4px 4px 14px;
 }
+.sortie {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px;
+}
+.sortie > * {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 24px;
+  background: var(--box2);
+  color: inherit;
+  font-weight: 650;
+  text-decoration: none;
+}
+.sortie button {
+  background: var(--pri);
+  color: var(--onpri);
+}
+.sortie button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.sortie a:hover {
+  background: var(--sec);
+  color: var(--onsec);
+}
 .quete {
   margin-top: 32px;
 }
@@ -2345,6 +2374,14 @@ main {
 #todo .p {
   background: var(--box);
   height: 100%;
+}
+.version {
+  font-size: 14px;
+  margin: 16px 4px;
+  color: var(--dim);
+}
+.version:empty {
+  display: none;
 }
 .notes {
   font-size: 14px;
