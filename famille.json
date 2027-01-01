@@ -8061,6 +8061,7 @@
                                               "avec": "Marguerite L’EAU"
                                             }
                                           ],
+                                          "fratrie": "jean-foy-marie-cecile-jousseaume",
                                           "parents": [
                                             {
                                               "nom": "Jean FOY",
@@ -8108,6 +8109,7 @@
                                               "metier": "scieur de long"
                                             },
                                             {
+                                              "id": "marie-cecile-jousseaume-1660",
                                               "nom": "Marie Cécile JOUSSEAUME",
                                               "sexe": "F",
                                               "naissance": "vers 1660",
@@ -8145,6 +8147,7 @@
                                                   ]
                                                 }
                                               ],
+                                              "fratrie": "etienne-jousseaume-jeanne-poullin",
                                               "parents": [
                                                 {
                                                   "nom": "Etienne JOUSSEAUME",
@@ -8234,6 +8237,7 @@
                                               "avec": "Etienne FOY"
                                             }
                                           ],
+                                          "fratrie": "jean-leau-jeanne-lemire",
                                           "parents": [
                                             {
                                               "nom": "Jean L’EAU",
@@ -8265,6 +8269,7 @@
                                               ]
                                             },
                                             {
+                                              "id": "jeanne-lemire-1676",
                                               "nom": "Jeanne LEMIRE",
                                               "sexe": "F",
                                               "naissance": "vers 1676",
@@ -8282,6 +8287,7 @@
                                                   "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
                                                 }
                                               ],
+                                              "fratrie": "francois-lemire-anne-hebert",
                                               "parents": [
                                                 {
                                                   "nom": "François LEMIRE",
@@ -10898,6 +10904,7 @@
                                         }
                                       ],
                                       "note": "capitaine de milice, premier marguillier de La Désirade",
+                                      "fratrie": "michel-robin-anne-lechelle",
                                       "parents": [
                                         {
                                           "nom": "Michel ROBIN",
@@ -11069,8 +11076,10 @@
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
                                       ],
+                                      "fratrie": "jean-millard-gertrude-renou-la-tour",
                                       "parents": [
                                         {
+                                          "id": "jean-millard-1659",
                                           "nom": "Jean MILLARD",
                                           "sexe": "M",
                                           "naissance": "vers 1659",
@@ -11108,6 +11117,7 @@
                                               "avec": "Gertrude RENOU LA TOUR"
                                             }
                                           ],
+                                          "fratrie": "leger-millard-marguerite-romain",
                                           "parents": [
                                             {
                                               "nom": "Léger MILLARD",
@@ -11195,6 +11205,7 @@
                                           ]
                                         },
                                         {
+                                          "id": "gertrude-renou-la-tour",
                                           "nom": "Gertrude RENOU LA TOUR",
                                           "sexe": "F",
                                           "note": "native de la Guadeloupe",
@@ -11235,6 +11246,7 @@
                                               "avec": "Jean MILLARD"
                                             }
                                           ],
+                                          "fratrie": "jacques-renou-marie-perronnet",
                                           "parents": [
                                             {
                                               "nom": "Jacques RENOU",
@@ -12051,6 +12063,7 @@
                                           "avec": "François LÉANVILLE"
                                         }
                                       ],
+                                      "fratrie": "jacques-revestre-jeanne-roussel",
                                       "parents": [
                                         {
                                           "id": "revestreJ",

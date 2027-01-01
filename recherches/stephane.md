@@ -13,15 +13,13 @@ Quand un père a deux épouses, la page ne dit pas clairement de qui est chaque 
 
 Devarieux (Etienne 1630 et ses descendants), Revestre, Roussel × Revestre, Bernard de Beautiran, Gauder, Siminiaty, Fortin, Foy, Dufleau, Favreau, Seveaux, Duval, Ricou, Robineau, Trigory.
 
-Ajoutés ensuite : Poullin de Mesquer, Requin, Savicq, Grégoire, Desamis, Fayette, Baillancourt, Devarieux × Teneau, Lezeau, Martineau, Léanville, Tuder, Fauchon, Bourgeois, Robert. Tout l'arbre `bretoncreole` est fait, sauf Revestre ci-dessous.
+Ajoutés ensuite : Poullin de Mesquer, Requin, Savicq, Grégoire, Desamis, Fayette, Baillancourt, Devarieux × Teneau, Lezeau, Martineau, Léanville, Tuder, Fauchon, Bourgeois, Robert. Tout l'arbre `bretoncreole` est fait.
+
+Arbre `m658` (Saintes, Trois-Rivières), fait : Foy, Jousseaume, L'Eau, Robin, Millard, Renou. Ses erreurs repérées : naissances de Jean et de Gilles Foy (mère trop jeune), décès de François L'Eau (c'est l'acte de sa sœur). Lemire : étude GHC 2015, plus sûre.
 
 Homonyme : dans la liste des Léanville, « Jacques × Anne Le Blanc » est le fils d'Elisabeth Normandie, et « Jacques × Marie Anne Baillancourt » son petit-fils.
 
 ## Reste
-
-Jacques Revestre × Jeanne Roussel (Marie Reveste) : descendance de Jacques Revestre pas encore ouverte dans `bretoncreole`.
-
-Dans l'arbre `m658` : Jean Foy × Jousseaume, Jousseaume × Poullin, L'Eau × Lemire, Lemire × Hébert, Robin × Léchelle, Millard × Romain, Millard × Renou, Renou × Perronnet.
 
 Autres : François Ménerville (enfants d'Ambroise et de Christonne Bellon Brigit), registres des Abymes de 1848 à 1870.
 

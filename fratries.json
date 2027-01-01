@@ -2713,7 +2713,7 @@
         "histoire": [
           {
             "titre": "Morts en Guyane à dix-sept jours d’écart",
-            "texte": "Louis et sa femme, Marie Jeanne Martineau, quittent La Désirade pour Sinnamary, en Guyane. Marie Jeanne y meurt le 23 janvier 1773, à 30 ans. Louis meurt le 9 février, à 41 ans. Son frère François, ancêtre de Stéphane, part lui aussi en Guyane, à Approuague.",
+            "texte": "Louis et sa femme, Marie Jeanne Martineau, quittent La Désirade pour Sinnamary, en Guyane. Marie Jeanne y meurt le 23 janvier 1773, à 30 ans. Louis meurt le 9 février, à 41 ans. Son frère François, ancêtre de Stéphane, part lui aussi en Guyane, à Approuague. Les deux frères avaient épousé deux demi-sœurs : Marie Jeanne Martineau et Marie Reveste, filles de Jeanne Roussel.",
             "liens": [
               {
                 "titre": "Descendance des Léanville",
@@ -14039,6 +14039,533 @@
             "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001276/4E31400601/813140059.jpg"
           }
         ]
+      }
+    ]
+  },
+  "jean-foy-marie-cecile-jousseaume": {
+    "pere": "Jean FOY",
+    "mere": "Marie Cécile JOUSSEAUME",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre Geneanet (« m658 »). Les registres restent à lire pour la vérifier. L’arbre donne à Jean et à Gilles des dates de naissance impossibles, avant les 15 ans de leur mère : elles ne sont pas reprises."
+    },
+    "enfants": [
+      {
+        "voir": "foyE"
+      },
+      {
+        "nom": "Jean FOY",
+        "sexe": "M",
+        "deces": "1745",
+        "lieuDeces": "Trois-Rivières",
+        "note": "sergent de milice à Terre-de-Haut, marié à Catherine Cocq",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Foy, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=foy&p=jean&oc=0&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Gilles FOY",
+        "sexe": "M",
+        "deces": "22/06/1742",
+        "lieuDeces": "Vieux-Fort",
+        "note": "marié à Elisabeth Cocq",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Foy, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=foy&p=jean&oc=0&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Cécile FOY",
+        "sexe": "F",
+        "naissance": "20/11/1684",
+        "lieuNaissance": "Les Saintes",
+        "note": "son mari est le frère de Jeanne Lemire, autre ancêtre de Stéphane",
+        "mariages": [
+          {
+            "date": "04/04/1701",
+            "lieu": "Terre-de-Bas",
+            "avec": "François LEMIRE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "etude",
+            "titre": "La famille Lemire des Saintes, revue GHC (2015)",
+            "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+          },
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Foy, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=foy&p=jean&oc=0&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Noël FOY",
+        "sexe": "M",
+        "naissance": "25/12/1691",
+        "lieuNaissance": "Terre-de-Bas",
+        "deces": "05/08/1783",
+        "lieuDeces": "Terre-de-Haut",
+        "note": "marié à Cécile Bride",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jean Foy, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=foy&p=jean&oc=0&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
+  },
+  "etienne-jousseaume-jeanne-poullin": {
+    "pere": "Etienne JOUSSEAUME",
+    "mere": "Jeanne POULLIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Les recensements de 1664 et de 1671 donnent deux enfants."
+    },
+    "enfants": [
+      {
+        "voir": "marie-cecile-jousseaume-1660"
+      },
+      {
+        "nom": "Jean JOUSSEAUME",
+        "sexe": "M",
+        "naissance": "vers 1662",
+        "note": "2 ans au recensement de 1664, à Trois-Rivières",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Recensement de 1664",
+            "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+          },
+          {
+            "type": "arbre",
+            "titre": "Descendance d’Etienne Jousseaume, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=jousseaume&p=etienne&oc=0&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-leau-jeanne-lemire": {
+    "pere": "Jean L’EAU",
+    "mere": "Jeanne LEMIRE",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre Geneanet (« m658 »). Les registres restent à lire pour la vérifier. Le décès de François donné par l’arbre est en fait celui de sa sœur Marguerite."
+    },
+    "enfants": [
+      {
+        "voir": "leau"
+      },
+      {
+        "nom": "François L’EAU",
+        "sexe": "M",
+        "naissance": "19/08/1692",
+        "lieuNaissance": "Terre-de-Haut",
+        "note": "baptisé le 26 août 1692 à Terre-de-Bas",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Fiche de François L’Eau, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=l+eau&p=francois"
+          }
+        ]
+      }
+    ]
+  },
+  "francois-lemire-anne-hebert": {
+    "pere": "François LEMIRE",
+    "mere": "Anne HEBERT",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’une étude publiée dans la revue GHC en 2015, d’après les registres et les recensements. Beaucoup de dates sont approximatives."
+    },
+    "enfants": [
+      {
+        "voir": "jeanne-lemire-1676"
+      },
+      {
+        "nom": "Charles LEMIRE",
+        "sexe": "M",
+        "naissance": "vers 1667",
+        "deces": "19/06/1730",
+        "metier": "habitant",
+        "note": "marié vers 1686 à Elisabeth Cello ; mort en mer entre la Dominique et les Saintes",
+        "sources": [
+          {
+            "type": "etude",
+            "titre": "La famille Lemire des Saintes, revue GHC (2015)",
+            "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+          }
+        ]
+      },
+      {
+        "nom": "Madeleine LEMIRE",
+        "sexe": "F",
+        "naissance": "vers 1671",
+        "lieuNaissance": "Les Saintes",
+        "deces": "24/04/1744",
+        "lieuDeces": "Trois-Rivières",
+        "note": "son mari vient de Dieppe",
+        "mariages": [
+          {
+            "date": "06/07/1686",
+            "lieu": "Trois-Rivières",
+            "avec": "Jacques DUHAMEL"
+          }
+        ],
+        "sources": [
+          {
+            "type": "etude",
+            "titre": "La famille Lemire des Saintes, revue GHC (2015)",
+            "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Catherine LEMIRE",
+        "sexe": "F",
+        "naissance": "vers 1672",
+        "deces": "02/02/1768",
+        "lieuDeces": "Terre-de-Haut",
+        "mariages": [
+          {
+            "date": "vers 1701",
+            "avec": "Pierre HÉBERT"
+          }
+        ],
+        "sources": [
+          {
+            "type": "etude",
+            "titre": "La famille Lemire des Saintes, revue GHC (2015)",
+            "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+          }
+        ]
+      },
+      {
+        "nom": "François LEMIRE",
+        "sexe": "M",
+        "naissance": "vers 1676",
+        "lieuNaissance": "Les Saintes",
+        "deces": "10/04/1721",
+        "lieuDeces": "Trois-Rivières",
+        "mariages": [
+          {
+            "date": "04/04/1701",
+            "lieu": "Terre-de-Bas",
+            "avec": "Cécile FOY"
+          }
+        ],
+        "sources": [
+          {
+            "type": "etude",
+            "titre": "La famille Lemire des Saintes, revue GHC (2015)",
+            "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Anne LEMIRE",
+        "sexe": "F",
+        "naissance": "juin 1684",
+        "lieuNaissance": "Les Saintes",
+        "note": "ondoyée le 20 juin, une semaine avant la mort de son père ; son parrain est Jean Foy, sans doute l’ancêtre de Stéphane",
+        "mariages": [
+          {
+            "date": "26/08/1704",
+            "lieu": "Terre-de-Bas",
+            "avec": "Gilles VANGOUT"
+          }
+        ],
+        "sources": [
+          {
+            "type": "etude",
+            "titre": "La famille Lemire des Saintes, revue GHC (2015)",
+            "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+          }
+        ]
+      },
+      {
+        "nom": "Jeannot LEMIRE",
+        "sexe": "M",
+        "deces": "24/05/1687",
+        "lieuDeces": "Terre-de-Bas",
+        "note": "mort par accident",
+        "sources": [
+          {
+            "type": "etude",
+            "titre": "La famille Lemire des Saintes, revue GHC (2015)",
+            "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "michel-robin-anne-lechelle": {
+    "pere": "Michel ROBIN",
+    "mere": "Anne LÉCHELLE",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre Geneanet (« m658 »). Les registres restent à lire pour la vérifier. Le lien entre Louis et Michel est lui-même une piste."
+    },
+    "enfants": [
+      {
+        "voir": "robinL"
+      },
+      {
+        "nom": "Jean Baptiste ROBIN",
+        "sexe": "M",
+        "naissance": "03/09/1692",
+        "lieuNaissance": "Basse-Terre",
+        "deces": "19/03/1774",
+        "lieuDeces": "Trois-Rivières",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Michel Robin, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=robin&p=michel&oc=3&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre ROBIN",
+        "sexe": "M",
+        "naissance": "23/04/1694",
+        "lieuNaissance": "Basse-Terre",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Michel Robin, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=robin&p=michel&oc=3&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Antoinette ROBIN",
+        "sexe": "F",
+        "naissance": "15/03/1696",
+        "lieuNaissance": "Basse-Terre",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Michel Robin, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=robin&p=michel&oc=3&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Guillaume ROBIN",
+        "sexe": "M",
+        "naissance": "mars 1698",
+        "lieuNaissance": "Basse-Terre",
+        "mariages": [
+          {
+            "date": "30/06/1733",
+            "lieu": "Vieux-Fort",
+            "avec": "Marie Anne DELANAY"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Michel Robin, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=robin&p=michel&oc=3&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "François ROBIN",
+        "sexe": "M",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Michel Robin, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=robin&p=michel&oc=3&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Antoine ROBIN",
+        "sexe": "M",
+        "naissance": "19/07/1708",
+        "lieuNaissance": "Terre-de-Bas",
+        "deces": "05/01/1735",
+        "lieuDeces": "Trois-Rivières",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Michel Robin, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=robin&p=michel&oc=3&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-millard-gertrude-renou-la-tour": {
+    "pere": "Jean MILLARD",
+    "mere": "Gertrude RENOU LA TOUR",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre Geneanet (« m658 »). Les registres restent à lire pour la vérifier. Cet arbre appelle notre ancêtre Marie Gertrude, née en 1689, et non Marie Anne."
+    },
+    "enfants": [
+      {
+        "voir": "millard"
+      },
+      {
+        "nom": "Marguerite MILLARD",
+        "sexe": "F",
+        "naissance": "juin 1691",
+        "lieuNaissance": "Trois-Rivières",
+        "deces": "09/07/1744",
+        "lieuDeces": "Terre-de-Bas",
+        "note": "mariée à Pierre Bédée",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Léger Millard, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=millard&p=leger&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Jeanne MILLARD",
+        "sexe": "F",
+        "naissance": "1693",
+        "lieuNaissance": "Trois-Rivières",
+        "deces": "31/01/1772",
+        "lieuDeces": "Terre-de-Haut",
+        "note": "mariée à Josselin Vanove",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Léger Millard, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=millard&p=leger&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Baptiste MILLARD",
+        "sexe": "M",
+        "naissance": "02/09/1702",
+        "lieuNaissance": "Terre-de-Bas",
+        "note": "sa femme est de la famille de Jeanne Lemire, autre ancêtre de Stéphane",
+        "mariages": [
+          {
+            "date": "vers 1724",
+            "avec": "Cécile LEMIRE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "etude",
+            "titre": "La famille Lemire des Saintes, revue GHC (2015)",
+            "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
+          },
+          {
+            "type": "arbre",
+            "titre": "Descendance de Léger Millard, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=millard&p=leger&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
+  },
+  "leger-millard-marguerite-romain": {
+    "pere": "Léger MILLARD",
+    "mere": "Marguerite ROMAIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste d’un arbre Geneanet (« m658 »). Les registres restent à lire pour la vérifier."
+    },
+    "enfants": [
+      {
+        "voir": "jean-millard-1659"
+      },
+      {
+        "nom": "Léger MILLARD",
+        "sexe": "M",
+        "naissance": "vers 1655",
+        "lieuNaissance": "Trois-Rivières",
+        "note": "marié à Simone Le Roy",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Léger Millard, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=millard&p=leger&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Louis MILLARD",
+        "sexe": "M",
+        "naissance": "vers 1656",
+        "lieuNaissance": "Trois-Rivières",
+        "note": "marié vers 1687 à Laurence Dugué",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Léger Millard, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=millard&p=leger&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marguerite MILLARD",
+        "sexe": "F",
+        "naissance": "vers 1660",
+        "lieuNaissance": "Trois-Rivières",
+        "note": "mariée la veille de son frère Jean",
+        "mariages": [
+          {
+            "date": "07/04/1687",
+            "lieu": "Trois-Rivières",
+            "avec": "Pierre FIDELIN"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Descendance de Léger Millard, arbre de « m658 » (Geneanet)",
+            "url": "https://gw.geneanet.org/m658?lang=fr&n=millard&p=leger&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      }
+    ]
+  },
+  "jacques-renou-marie-perronnet": {
+    "pere": "Jacques RENOU",
+    "mere": "Marie PERRONNET",
+    "recherche": {
+      "complete": false,
+      "texte": "Aucun autre enfant connu dans l’arbre de « m658 ». L’acte de mariage de 1687 nomme pourtant plusieurs Renou : à lire de près."
+    },
+    "enfants": [
+      {
+        "voir": "gertrude-renou-la-tour"
+      }
+    ]
+  },
+  "jacques-revestre-jeanne-roussel": {
+    "pere": "Jacques REVESTRE",
+    "mere": "Jeanne ROUSSEL",
+    "recherche": {
+      "complete": false,
+      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé. Sa mère se remarie en 1738 avec Pierre Martineau : leurs enfants sont dans la fratrie Martineau."
+    },
+    "enfants": [
+      {
+        "voir": "reveste"
       }
     ]
   }
