@@ -661,6 +661,7 @@
                           ]
                         },
                         {
+                          "id": "magdelaine-labelle-1843",
                           "nom": "Magdelaine LABELLE",
                           "sexe": "F",
                           "naissance": "31/07/1843",
@@ -710,8 +711,10 @@
                               "avec": "Pierre CASTERA"
                             }
                           ],
+                          "fratrie": "jean-labelle-marie-bedel",
                           "parents": [
                             {
+                              "id": "jean-labelle-1806",
                               "nom": "Jean LABELLE",
                               "sexe": "M",
                               "naissance": "19/07/1806",
@@ -747,8 +750,10 @@
                                   "avec": "Marie BEDEL"
                                 }
                               ],
+                              "fratrie": "jean-labelle-honoree-toulouse",
                               "parents": [
                                 {
+                                  "id": "jean-labelle-1781",
                                   "nom": "Jean LABELLE",
                                   "sexe": "M",
                                   "naissance": "30/01/1781",
@@ -799,6 +804,7 @@
                                     }
                                   ],
                                   "metier": "voiturier, puis manouvrier et jardinier",
+                                  "fratrie": "jean-labelle-marie-cazals",
                                   "parents": [
                                     {
                                       "nom": "Jean LABELLE",
@@ -1037,6 +1043,22 @@
                                           "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_011_02_6e017"
                                         }
                                       ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Cinq Jean Labelle",
+                                  "texte": "Son père s’appelle Jean, son grand-père aussi, et son oncle né en 1789 encore. En 1810, ses parents donnent une fois de plus ce prénom à un petit frère.",
+                                  "liens": [
+                                    {
+                                      "titre": "Baptême de son oncle, 1789",
+                                      "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_22_6e017"
+                                    },
+                                    {
+                                      "titre": "Naissance de son frère, 1810",
+                                      "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_004_02_6e017"
                                     }
                                   ]
                                 }
@@ -1999,6 +2021,7 @@
                   ]
                 },
                 {
+                  "id": "renee-bocheron-1908",
                   "nom": "Renée Henriette Jeanne BOCHERON",
                   "sexe": "F",
                   "naissance": "24/06/1908",
@@ -2067,8 +2090,10 @@
                       "avec": "Henri Antoine RIMONT"
                     }
                   ],
+                  "fratrie": "julien-andre-bocheron-louise-elisabeth-lesouple",
                   "parents": [
                     {
+                      "id": "julien-andre-bocheron-1892",
                       "nom": "Julien André BOCHERON",
                       "sexe": "M",
                       "naissance": "18/04/1892",
@@ -2106,8 +2131,10 @@
                           "avec": "Louise Elisabeth LESOUPLE"
                         }
                       ],
+                      "fratrie": "julien-guillaume-bocheron-jeanne-marguerite-esteyries",
                       "parents": [
                         {
+                          "id": "julien-guillaume-bocheron-1852",
                           "nom": "Julien Guillaume BOCHERON",
                           "sexe": "M",
                           "naissance": "06/01/1852",
@@ -2157,8 +2184,10 @@
                             }
                           ],
                           "metier": "cordonnier",
+                          "fratrie": "francois-auguste-bocheron-leocadie-laurence-hebert",
                           "parents": [
                             {
+                              "id": "francois-auguste-bocheron-1815",
                               "nom": "François Auguste BOCHERON",
                               "sexe": "M",
                               "naissance": "15/10/1815",
@@ -2179,7 +2208,8 @@
                                 }
                               ],
                               "suite": true,
-                              "metier": "maître cordonnier"
+                              "metier": "maître cordonnier",
+                              "fratrie": "jacques-pierre-marie-bocheron-jeanne-louise-olliero"
                             },
                             {
                               "nom": "Léocadie Laurence HEBERT",
@@ -2201,6 +2231,7 @@
                           ]
                         },
                         {
+                          "id": "jeanne-marguerite-esteyries-1864",
                           "nom": "Jeanne Marguerite ESTEYRIES",
                           "sexe": "F",
                           "naissance": "23/08/1864",
@@ -2230,6 +2261,7 @@
                               "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=esteyries&p=jeanne+marguerite"
                             }
                           ],
+                          "fratrie": "pierre-esteyries-jeanne-thibaud",
                           "parents": [
                             {
                               "nom": "Pierre ESTEYRIES",
@@ -2283,6 +2315,7 @@
                       ]
                     },
                     {
+                      "id": "louise-elisabeth-lesouple-1882",
                       "nom": "Louise Elisabeth LESOUPLE",
                       "sexe": "F",
                       "naissance": "18/07/1882",
@@ -2319,8 +2352,10 @@
                           "avec": "Julien André BOCHERON"
                         }
                       ],
+                      "fratrie": "jacques-gustave-lesouple-catherine-eucharis-audubert",
                       "parents": [
                         {
+                          "id": "jacques-gustave-lesouple-1851",
                           "nom": "Jacques Gustave LESOUPLE",
                           "sexe": "M",
                           "naissance": "06/10/1851",
@@ -2355,6 +2390,7 @@
                               "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=lesouple&p=jacques+gustave"
                             }
                           ],
+                          "fratrie": "jean-baptiste-louis-lesouple-marie-dausset",
                           "parents": [
                             {
                               "nom": "Jean Baptiste Louis LESOUPLE",
@@ -2433,6 +2469,7 @@
                           ]
                         },
                         {
+                          "id": "catherine-eucharis-audubert-1849",
                           "nom": "Catherine Eucharis AUDUBERT",
                           "sexe": "F",
                           "naissance": "08/03/1849",
@@ -2468,6 +2505,7 @@
                             }
                           ],
                           "metier": "couturière",
+                          "fratrie": "francois-audubert-jeanne-irma-tremoulet",
                           "parents": [
                             {
                               "nom": "François AUDUBERT",
@@ -2526,6 +2564,22 @@
                                 }
                               ],
                               "suite": true
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Une noce dans le journal",
+                              "texte": "Le 24 août 1874, « La Petite Gironde » annonce le mariage de Jacques et Catherine, célébré le 10 septembre. Elle est couturière, il colle des papiers peints. Elle lui survit 38 ans.",
+                              "liens": [
+                                {
+                                  "titre": "La Petite Gironde, 24 août 1874, page 3",
+                                  "url": "https://www.retronews.fr/journal/la-petite-gironde/24-aout-1874/3/b376a001-f87e-49a4-a504-0b4daabfe1af"
+                                },
+                                {
+                                  "titre": "Arbre de jeanphi07",
+                                  "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=lesouple&p=jacques+gustave"
+                                }
+                              ]
                             }
                           ]
                         }
@@ -3829,6 +3883,7 @@
                   "fratrie": "louis-plouzeau-emilie-taveau",
                   "parents": [
                     {
+                      "id": "louis-plouzeau-1868",
                       "nom": "Louis PLOUZEAU",
                       "sexe": "M",
                       "naissance": "26/07/1868",
@@ -3875,6 +3930,7 @@
                         }
                       ],
                       "lieuDeces": "Savigny",
+                      "fratrie": "louis-plouzeau-marie-leon",
                       "parents": [
                         {
                           "nom": "Louis PLOUZEAU",

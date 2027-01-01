@@ -8990,5 +8990,565 @@
         ]
       }
     ]
+  },
+  "jacques-pierre-marie-bocheron-jeanne-louise-olliero": {
+    "pere": "Jacques Pierre Marie BOCHERON",
+    "mere": "Jeanne Louise OLLIERO",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de jeanphi07. Les registres de Pontivy restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "francois-auguste-bocheron-1815"
+      },
+      {
+        "nom": "René Constant BOCHERON",
+        "sexe": "M",
+        "naissance": "1820",
+        "note": "témoin au mariage de son frère en 1851, et à la naissance de son neveu Julien en 1852",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=francois+auguste"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre Marie BOCHERON",
+        "sexe": "M",
+        "naissance": "1824",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=francois+auguste"
+          }
+        ]
+      }
+    ]
+  },
+  "francois-auguste-bocheron-leocadie-laurence-hebert": {
+    "pere": "François Auguste BOCHERON",
+    "mere": "Léocadie Laurence HEBERT",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de jeanphi07. Les tables de Brest, de 1851 à 1877, restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "julien-guillaume-bocheron-1852"
+      },
+      {
+        "nom": "Guillaume Louis BOCHERON",
+        "sexe": "M",
+        "naissance": "1853",
+        "lieuNaissance": "Brest",
+        "deces": "1854",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=julien+guillaume"
+          }
+        ]
+      },
+      {
+        "nom": "Auguste Yves BOCHERON",
+        "sexe": "M",
+        "naissance": "26/05/1855",
+        "lieuNaissance": "Brest",
+        "deces": "09/09/1883",
+        "lieuDeces": "Gorée (Sénégal)",
+        "histoire": [
+          {
+            "titre": "Mort sur l’île de Gorée",
+            "texte": "Auguste naît à Brest, le grand port de guerre. Il meurt à 28 ans sur l’île de Gorée, au Sénégal. On ne sait pas encore ce qu’il y faisait.",
+            "liens": [
+              {
+                "titre": "Arbre de jeanphi07",
+                "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=auguste+yves"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=auguste+yves"
+          }
+        ]
+      },
+      {
+        "nom": "Albert BOCHERON",
+        "sexe": "M",
+        "naissance": "vers 1859",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=julien+guillaume"
+          }
+        ]
+      }
+    ]
+  },
+  "julien-guillaume-bocheron-jeanne-marguerite-esteyries": {
+    "pere": "Julien Guillaume BOCHERON",
+    "mere": "Jeanne Marguerite ESTEYRIES",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de jeanphi07, qui donne le lien de chaque acte. Le couple se marie en 1895 et le père meurt en 1897."
+    },
+    "enfants": [
+      {
+        "voir": "julien-andre-bocheron-1892"
+      },
+      {
+        "nom": "Renée Louise BOCHERON",
+        "sexe": "F",
+        "naissance": "14/07/1894",
+        "lieuNaissance": "Bordeaux",
+        "deces": "10/06/1981",
+        "lieuDeces": "Toulouse",
+        "metier": "journalière",
+        "histoire": [
+          {
+            "titre": "Ses parents se marient quand elle a un an",
+            "texte": "Julien et Renée sont nés avant le mariage de leurs parents, en août 1895. L’acte les cite tous les deux. Leur père meurt dix-sept mois plus tard.",
+            "liens": [
+              {
+                "titre": "Mariage de 1895",
+                "url": "https://archives.gironde.fr/ark:/25651/vta21b7331dec2c556c/daogrp/0/169"
+              }
+            ]
+          }
+        ],
+        "mariages": [
+          {
+            "date": "29/10/1915",
+            "lieu": "Toulouse",
+            "avec": "Anatole Constan René Edouard RAYNAL"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 944, 1894, Bordeaux (AD33), cité par l’arbre",
+            "url": "https://archives.gironde.fr/ark:/25651/vtab0bfb46520de32f6/daogrp/0/157"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage des parents, n° 467, 24/08/1895, Bordeaux (AD33), cité par l’arbre",
+            "url": "https://archives.gironde.fr/ark:/25651/vta21b7331dec2c556c/daogrp/0/169"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=renee+louise"
+          }
+        ]
+      }
+    ]
+  },
+  "pierre-esteyries-jeanne-thibaud": {
+    "pere": "Pierre ESTEYRIES",
+    "mere": "Jeanne THIBAUD",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de jeanphi07, qui donne le lien de chaque acte. Les tables de Bordeaux restent à lire pour les enfants morts jeunes."
+    },
+    "enfants": [
+      {
+        "voir": "jeanne-marguerite-esteyries-1864"
+      },
+      {
+        "nom": "Anne Louise ESTEYRIES",
+        "sexe": "F",
+        "naissance": "1862",
+        "note": "citée en 1863, au mariage de ses parents",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage des parents, n° 400, 12/09/1863, Bordeaux (AD33), cité par l’arbre",
+            "url": "https://archives.gironde.fr/ark:/25651/vtae48568d2f873bff0/daogrp/0/141"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=esteyries&p=pierre"
+          }
+        ]
+      },
+      {
+        "nom": "André Louis ESTEYRIES",
+        "sexe": "M",
+        "naissance": "29/07/1873",
+        "lieuNaissance": "Bordeaux",
+        "metier": "tapissier",
+        "histoire": [
+          {
+            "titre": "Deux familles liées deux fois",
+            "texte": "En 1898, André épouse Jeanne Désirée Lesouple. Dix-neuf ans plus tard, son neveu Julien Bocheron épouse la sœur de Jeanne, Louise.",
+            "liens": [
+              {
+                "titre": "Mariage de 1898",
+                "url": "https://archives.gironde.fr/ark:/25651/vta03bede616a40d11a/daogrp/0/110"
+              }
+            ]
+          }
+        ],
+        "mariages": [
+          {
+            "date": "12/05/1898",
+            "lieu": "Bordeaux",
+            "avec": "Jeanne Désirée LESOUPLE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 946, 1873, Bordeaux (AD33), cité par l’arbre",
+            "url": "https://archives.gironde.fr/ark:/25651/vta7ac9191374280d1e/daogrp/0/135"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de mariage n° 305, 12/05/1898, Bordeaux (AD33), cité par l’arbre",
+            "url": "https://archives.gironde.fr/ark:/25651/vta03bede616a40d11a/daogrp/0/110"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=esteyries&p=andre+louis"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-baptiste-louis-lesouple-marie-dausset": {
+    "pere": "Jean Baptiste Louis LESOUPLE",
+    "mere": "Marie DAUSSET",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de jeanphi07, qui donne le lien de chaque acte. Les tables de Bordeaux restent à lire pour les enfants morts jeunes."
+    },
+    "enfants": [
+      {
+        "voir": "jacques-gustave-lesouple-1851"
+      },
+      {
+        "nom": "François LESOUPLE",
+        "sexe": "M",
+        "naissance": "27/01/1855",
+        "lieuNaissance": "Bordeaux",
+        "deces": "17/08/1905",
+        "lieuDeces": "Bègles",
+        "metier": "fabricant de caisses",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 136, 1855, Bordeaux (AD33), cité par l’arbre",
+            "url": "https://archives.gironde.fr/ark:/25651/vtaaed212fc4ad8d29d/daogrp/0/25"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 161, 1905, Bègles (AD33), cité par l’arbre",
+            "url": "https://archives.gironde.fr/ark:/25651/vta2aa626ca3c52b058/daogrp/0/83"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=lesouple&p=francois"
+          }
+        ]
+      }
+    ]
+  },
+  "jacques-gustave-lesouple-catherine-eucharis-audubert": {
+    "pere": "Jacques Gustave LESOUPLE",
+    "mere": "Catherine Eucharis AUDUBERT",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de jeanphi07, qui donne le lien de chaque acte. Les tables de Bordeaux restent à lire pour les enfants morts jeunes."
+    },
+    "enfants": [
+      {
+        "voir": "louise-elisabeth-lesouple-1882"
+      },
+      {
+        "nom": "Jeanne Désirée LESOUPLE",
+        "sexe": "F",
+        "naissance": "18/03/1878",
+        "lieuNaissance": "Bordeaux",
+        "deces": "09/05/1947",
+        "lieuDeces": "Bordeaux",
+        "histoire": [
+          {
+            "titre": "Trois deuils en trois semaines",
+            "texte": "Louise meurt le 22 avril 1947. Sa sœur Jeanne meurt le 9 mai, et sa fille Renée le 13 mai.",
+            "liens": [
+              {
+                "titre": "Naissance et décès de Jeanne",
+                "url": "https://archives.gironde.fr/ark:/25651/vtae179b8552be60721/daogrp/0/51"
+              }
+            ]
+          }
+        ],
+        "mariages": [
+          {
+            "date": "12/05/1898",
+            "lieu": "Bordeaux",
+            "avec": "André Louis ESTEYRIES"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 313, 1878, Bordeaux, avec son décès en marge (AD33), cité par l’arbre",
+            "url": "https://archives.gironde.fr/ark:/25651/vtae179b8552be60721/daogrp/0/51"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de mariage n° 305, 12/05/1898, Bordeaux (AD33), cité par l’arbre",
+            "url": "https://archives.gironde.fr/ark:/25651/vta03bede616a40d11a/daogrp/0/110"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=lesouple&p=jeanne+desiree"
+          }
+        ]
+      }
+    ]
+  },
+  "francois-audubert-jeanne-irma-tremoulet": {
+    "pere": "François AUDUBERT",
+    "mere": "Jeanne Irma TREMOULET",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de jeanphi07, qui donne le lien de chaque acte. Les tables de Bordeaux restent à lire pour les enfants morts jeunes. Le couple est marié depuis 1840."
+    },
+    "enfants": [
+      {
+        "voir": "catherine-eucharis-audubert-1849"
+      },
+      {
+        "nom": "Jacques AUDUBERT",
+        "sexe": "M",
+        "naissance": "1857",
+        "note": "témoin au décès de son père, en 1890",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de décès de son père, n° 2134, 1890, Bordeaux (AD33), cité par l’arbre",
+            "url": "https://archives.gironde.fr/ark:/25651/vtacdc1c1c9288a70a1/daogrp/0/271"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=audubert&p=francois"
+          }
+        ]
+      }
+    ]
+  },
+  "julien-andre-bocheron-louise-elisabeth-lesouple": {
+    "pere": "Julien André BOCHERON",
+    "mere": "Louise Elisabeth LESOUPLE",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de jeanphi07. La mère avait 34 ans au mariage, en 1917."
+    },
+    "enfants": [
+      {
+        "voir": "renee-bocheron-1908"
+      },
+      {
+        "nom": "Jean Charles Charlot BOCHERON",
+        "sexe": "M",
+        "naissance": "1918",
+        "deces": "2002",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=julien+andre"
+          }
+        ]
+      }
+    ]
+  },
+  "louis-plouzeau-marie-leon": {
+    "pere": "Louis PLOUZEAU",
+    "mere": "Marie LÉON",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables des naissances de Beaumont lues de 1863 à 1892. Restent à ouvrir : Henri Désiré (1879), et Marie, Louis et Honoré (entre 1883 et 1892), dont les parents ne sont pas vérifiés."
+    },
+    "enfants": [
+      {
+        "voir": "louis-plouzeau-1868"
+      },
+      {
+        "nom": "Marie Louise PLOUZEAU",
+        "sexe": "F",
+        "naissance": "11/01/1873",
+        "lieuNaissance": "Beaumont",
+        "histoire": [
+          {
+            "titre": "Déclarée par un garde champêtre",
+            "texte": "Deux Léon sont témoins à sa naissance, à la Meslaie : son grand-père François, et Joseph, garde champêtre de la commune.",
+            "liens": [
+              {
+                "titre": "Naissance de Marie Louise, 1873",
+                "url": "https://archives.touraine.fr/ark:/37621/jwnprv6b14s7/fbb9a4f7-2310-40ab-ac2d-d24c36c56194"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 1, 1873, Beaumont-en-Véron (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/jwnprv6b14s7/fbb9a4f7-2310-40ab-ac2d-d24c36c56194"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-labelle-marie-bedel": {
+    "pere": "Jean LABELLE",
+    "mere": "Marie BEDEL",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables des naissances de Bessens lues de 1839, année du mariage, à 1851, année de la mort de la mère. Seule celle de 1849 manque. Les autres enfants Labelle de ces années ont d’autres parents : actes ouverts."
+    },
+    "enfants": [
+      {
+        "voir": "magdelaine-labelle-1843"
+      },
+      {
+        "nom": "Jean LABELLE",
+        "sexe": "M",
+        "naissance": "07/10/1840",
+        "lieuNaissance": "Bessens",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 11, 08/10/1840, Bessens, vue 12 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_004_09_6e017"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-labelle-honoree-toulouse": {
+    "pere": "Jean LABELLE",
+    "mere": "Honorée TOULOUSE",
+    "recherche": {
+      "complete": false,
+      "texte": "Registres de naissances de Bessens parcourus de 1806 à 1825. Restent à lire : 1826 à 1833, et une deuxième fois 1812 à 1814."
+    },
+    "enfants": [
+      {
+        "voir": "jean-labelle-1806"
+      },
+      {
+        "nom": "Jean Pierre LABELLE",
+        "sexe": "M",
+        "naissance": "05/03/1808",
+        "lieuNaissance": "Bessens",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance, 06/03/1808, Bessens, vue 23 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_004_02_6e017"
+          }
+        ]
+      },
+      {
+        "nom": "Jean LABELLE",
+        "sexe": "M",
+        "naissance": "10/04/1810",
+        "lieuNaissance": "Bessens",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 13, 10/04/1810, Bessens, vue 42 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_004_02_6e017"
+          }
+        ]
+      },
+      {
+        "nom": "Anne LABELLE",
+        "sexe": "F",
+        "naissance": "mars 1817",
+        "lieuNaissance": "Bessens",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 7, mars 1817, Bessens, vue 14 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_004_04_6e017"
+          }
+        ]
+      },
+      {
+        "nom": "Magdelaine LABELLE",
+        "sexe": "F",
+        "naissance": "18/07/1821",
+        "lieuNaissance": "Bessens",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 11, 18/07/1821, Bessens, vue 22 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e/017/017_004_05_6e017"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-labelle-marie-cazals": {
+    "pere": "Jean LABELLE",
+    "mere": "Marie CAZALS",
+    "recherche": {
+      "complete": false,
+      "texte": "Registres de baptêmes de Bessens parcourus de 1782 à 1789, écriture difficile. Ceux d’après restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "jean-labelle-1781"
+      },
+      {
+        "nom": "Marguerite LABELLE",
+        "sexe": "F",
+        "naissance": "05/04/1779",
+        "lieuNaissance": "Bessens",
+        "deces": "mai 1779",
+        "lieuDeces": "Bessens",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême, 05/04/1779, et sépulture, 22/05/1779, Bessens, vues 7-8 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_17_6e017"
+          }
+        ]
+      },
+      {
+        "nom": "Jean LABELLE",
+        "sexe": "M",
+        "naissance": "21/01/1789",
+        "lieuNaissance": "Bessens",
+        "note": "son parrain est Jean Cazals, voiturier",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jean Labelle, 21/01/1789, Bessens, vue 1 (AD82)",
+            "url": "https://viewer-recherche.archives82.fr/series/001_etat_civil_bms/6e/017/017_001_22_6e017"
+          }
+        ]
+      }
+    ]
   }
 }
