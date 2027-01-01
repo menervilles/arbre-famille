@@ -115,7 +115,7 @@ with site() as (nav, url):
     par_mois = collections.Counter((a, m) for m, a in actes)
     g = page(nav, f'{url}#line-recit')
     g.wait_for_selector('#chap-1806 .mor')
-    b(g.evaluate("[...document.querySelectorAll('.som button b')].map(e=>e.textContent).join()") == '1806,1856', 'sommaire de Line')
+    b(g.evaluate("[...document.querySelectorAll('.som button b')].map(e=>e.textContent).join()") == '1806,1856,1868', 'sommaire de Line')
     m = g.evaluate("[...document.querySelectorAll('.mor ol > li')].map(l=>[l.querySelectorAll('i').length,l.querySelector('.an,.be')?.className||''])")
     attendu = [par_mois[(str(1806 + i // 12), f'{i % 12 + 1:02}')] for i in range(17)]
     b(len(actes) == 41 and [x[0] for x in m] == attendu, 'un point par soldat, comme dans le relevé', (len(actes), m, attendu))
@@ -129,6 +129,24 @@ with site() as (nav, url):
         g.wait_for_timeout(600)
         x = g.evaluate("[document.documentElement.scrollWidth-innerWidth,[...document.querySelectorAll('.mor ol > li')].filter(e=>e.scrollWidth>e.clientWidth+1).length]")
         b(x[0] <= 0 and not x[1], f'{l} : Huningue tient dans la page', x)
+        g.close()
+    # Chapitre « 1868 », famille de Line : la ligne des Castera, et le bon François des deux
+    g = page(nav, f'{url}#line-recit')
+    g.wait_for_selector('#chap-1868 .lig')
+    b(g.evaluate("[...document.querySelectorAll('.lig li')].map(l=>l.className+l.querySelector('b').textContent).join()") == 'terre1840,terre1864,rail1868,inconnu1898,vente1901,vente1911,vente1922', 'sept arrêts, du champ au magasin')
+    t = g.evaluate("document.querySelector('#chap-1868').innerText")
+    b(not any(x in t for x in ('undefined', 'null', "'")) and not g.erreurs, 'texte propre, aucune erreur', g.erreurs)
+    g.click('#chap-1868 section:nth-of-type(2) .nm')
+    g.wait_for_timeout(700)
+    f = g.evaluate("document.querySelector('#pane,aside').innerText")
+    b('1868' in f and 'Ruche' in f, 'François ouvre la fiche de l’épicier', f[:200])
+    g.close()
+    for l in (1400, 390, 320):
+        g = page(nav, f'{url}#line-recit', l, 800)
+        g.wait_for_selector('.lig')
+        g.wait_for_timeout(600)
+        x = g.evaluate("[document.documentElement.scrollWidth-innerWidth,[...document.querySelectorAll('.lig li')].filter(e=>e.scrollWidth>e.clientWidth+1).length]")
+        b(x[0] <= 0 and not x[1], f'{l} : la ligne tient dans la page', x)
         g.close()
     # Chapitre « 1856 », famille de Line : un tracé par signature, et les comptes du texte
     g = page(nav, f'{url}#stephane-recit')

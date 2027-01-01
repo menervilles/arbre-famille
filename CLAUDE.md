@@ -176,7 +176,7 @@ Famille de Line :
 
 - [x] Savigny, entre Loire et Vienne (`recit-1856.js`, graphique dans `recit-signatures.js`) : validé par Stéphane, publié le 01/01/2027. Les 14 mariages lus sont dans `NOCES`. À ajouter si la page s'ouvre : en 1827, les habitants de Bertignolles écrivent au ministre contre les digues (Inventaire du patrimoine, patrimoine.regioncentre.fr, dossier 3d0f1137), vu seulement dans un extrait de recherche
 - [x] Antoine, mort à Huningue (`recit-1806.js`) : validé par Stéphane, publié le 01/01/2027. Les 41 actes lus et ce qui reste à chercher sont dans `recherches/huningue.md`
-- [ ] Du champ au magasin
+- [ ] Du champ au magasin (`recit-1868.js`) : écrit, captures montrées, attend l'accord de Stéphane. Reste à lire : naissance de Jean Pierre Castera, Toulouse, 24/06/1898, pour le métier de François (base des Archives de Toulouse en maintenance le 01/01/2027)
 - [ ] Bordeaux, ville d'arrivée (carte des trajets)
 - [ ] 1914-1918 (graphique : leurs guerres, mois par mois)
 - [ ] 1944-1953 : accord de Line donné le 01/01/2027 (dit par Stéphane). Toujours rien sur les personnes vivantes
