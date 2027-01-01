@@ -42,6 +42,8 @@
   "Fronton": {"nom": "Fronton", "carte": "france", "lon": 1.3792, "lat": 43.8521, "commune": "31202"},
   "Huningue": {"nom": "Huningue", "carte": "france", "lon": 7.581, "lat": 47.5893, "commune": "68149"},
   "Pergain-Taillac": {"nom": "Pergain-Taillac", "carte": "france", "lon": 0.5959, "lat": 44.0551, "commune": "32311"},
+  "Saint-Mézard": {"nom": "Saint-Mézard", "carte": "france", "lon": 0.5719, "lat": 44.0363, "commune": "32396"},
+  "Lagarde": {"nom": "Lagarde (Gers)", "carte": "france", "lon": 0.5625, "lat": 43.9706, "commune": "32176"},
   "Astaffort": {"nom": "Astaffort", "carte": "france", "lon": 0.658, "lat": 44.0646, "commune": "47015"},
   "Viane": {"nom": "Viane", "carte": "france", "lon": 2.5867, "lat": 43.7464, "commune": "81314"},
   "Roquecourbe": {"nom": "Roquecourbe", "carte": "france", "lon": 2.2775, "lat": 43.673, "commune": "81227"},

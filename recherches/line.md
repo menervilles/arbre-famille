@@ -43,9 +43,19 @@ Savenès était une section de Verdun-sur-Garonne à l'état civil, mais une par
 
 Reste : Jeanne Salamon, morte en août 1792 ; Savenès après 1792 et avant 1771 ; baptêmes d'Aucamville (Lagrange × Claret) ; baptêmes et sépultures Toulouse (Marguerite Jeanne, 02/09/1783) ; Campsas avant 1785 ; mariage Bedel × Gendre ; décès Castera × Salamon ; prénom de Victor Lateule, à relire (`178_042_04`, vue 39).
 
+## Le Pergain-Taillac et Saint-Mézard (Gers), Astaffort (Lot-et-Garonne)
+
+- Gers : recherche par commune sur `https://www.archives32.fr/archives_numerisees/portail/etats_civils/` (`td` pour les tables décennales, `ec` pour les actes). Images sans compte, sous `/archives_numerisees/fonds/5E/`. Images lourdes : trois ou quatre à la fois.
+  - Le Pergain, actes : `1208_1` (naissances 1802-1822), `1208_2` (1823-1842), `1209_1` et `1210_1` (mariages), `1210_2` (mariages 1823-1842), `1212` (1843-1856), `1213` (1857-1864), `37584` (1865-1873), `18028` (1874-1883), `37943` (1884-1892).
+  - Saint-Mézard : naissances `1302` (1802-1842), mariages `1303`, puis `1305` (1843-1864).
+  - Table de 1883-1892 : la cote `38000_0009` annoncée pour le Pergain est celle d'une autre commune, les naissances du Pergain sont à la fin de `38000_0008`.
+- Lot-et-Garonne : `https://lotetgaronne.archives.prismia.fr/`. Les images ne s'ouvrent que dans la visionneuse du site, avec le champ « Aller au numéro de page ». Astaffort : tables 1802-1892 `470023871`, naissances 1823-1832 `470034626`, 1833-1842 `470034628`, 1843-1852 `470034630`, mariages 1843-1852 `470034631`.
+- **Homonymes au Pergain** : Joseph Grateloup × Jeanne Cazes, François Grateloup × Foy Cazes, Pierre × Antoinette Cazaubon, Clair, Jean × Marie Boué, tous cordonniers ou voisins. À Saint-Mézard : Jacques Castera × Marie Lalon.
+
+Reste : Marie Grateloup (19/10/1811, naissances de 1811 reliées par erreur avec les mariages) ; Joseph Pascal Grateloup (04/1864, images de `1213` qui ne s'ouvraient pas le 01/01/2027) ; Anne Cadeillan (vers 1821) et Joseph Cadeillan (04/1834) ; Castera de Saint-Mézard, 1847 à 1849 ; frères et sœurs de Bernard Castera et de Marie Bonnefont (née à Lagarde) ; frères et sœurs de Gabrielle Grateloup hors du Pergain ; Georgette Castera.
+
 ## Rien de commencé
 
-- Gers et Lot-et-Garonne : Grateloup × Cadeillan, Grateloup × Dubezy, Cadeillan × Castera.
 - Tarn : Marc × Alby, Marc × Combes, Alby × Brenac, Combes × Vareilles, Marc × Cavaillès, Brenac × Huc.
 - Indre-et-Loire : Avoine, Cravant, Braye-sous-Faye, Vallères.
 

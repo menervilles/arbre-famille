@@ -1695,6 +1695,7 @@
                       ]
                     },
                     {
+                      "id": "gabrielle-grateloup-1875",
                       "nom": "Marie Gabrielle GRATELOUP",
                       "sexe": "F",
                       "naissance": "08/01/1875",
@@ -1749,8 +1750,10 @@
                         }
                       ],
                       "metier": "tailleuse, puis négociante",
+                      "fratrie": "philippe-grateloup-marie-cadeillan",
                       "parents": [
                         {
+                          "id": "philippe-grateloup-1849",
                           "nom": "Philippe Thomas GRATELOUP",
                           "sexe": "M",
                           "naissance": "21/12/1849",
@@ -1766,6 +1769,11 @@
                               "type": "acte",
                               "titre": "Acte de naissance n° 2 de Marie Gabrielle Grateloup, 08/01/1875, Pergain-Taillac (AD32)",
                               "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0005.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de naissance de Philippe Thomas Grateloup, décembre 1849, Pergain-Taillac, vue 36 (AD32)",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu1/FRAD032_5E_1212/FRAD032_5E_1212_0036.jpg"
                             }
                           ],
                           "metier": "maçon",
@@ -1776,21 +1784,114 @@
                               "avec": "Marie CADEILLAN"
                             }
                           ],
+                          "fratrie": "guillaume-grateloup-marie-dubezy",
                           "parents": [
                             {
+                              "id": "guillaume-grateloup-1814",
                               "nom": "Guillaume GRATELOUP",
                               "sexe": "M",
-                              "note": "Cultivateur à Pergain-Taillac.",
+                              "note": "Il vit au village de Pergain.",
                               "sources": [
                                 {
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
                                   "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 4 de Guillaume Grateloup et Marie Dubezy, 30/01/1840, Pergain-Taillac, vues 114-115 (AD32)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1210_2/FRAD032_5E_1210_2_0114.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 11 de Guillaume Grateloup, 17/07/1814, Pergain, vue 59 (AD32)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1208_1/FRAD032_5E_1208_1_0059.jpg"
                                 }
                               ],
-                              "metier": "cultivateur"
+                              "metier": "cordonnier, puis cultivateur",
+                              "naissance": "17/07/1814",
+                              "lieuNaissance": "Pergain-Taillac",
+                              "mariages": [
+                                {
+                                  "date": "30/01/1840",
+                                  "lieu": "Pergain-Taillac",
+                                  "avec": "Marie DUBEZY"
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Marié avec la permission du général",
+                                  "texte": "En janvier 1840, Guillaume a 25 ans. Soldat de réserve de la classe 1834, il n’a pas le droit de se marier sans accord. Le maréchal de camp qui commande le Gers lui donne sa permission « par exception », le 13 décembre 1839. Sept semaines plus tard, il épouse Marie, qui vient d’avoir 17 ans. Il signe l’acte. Ses parents, eux, ne savent pas écrire.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1840",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1210_2/FRAD032_5E_1210_2_0114.jpg"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "fratrie": "joseph-grateloup-jeanne-bernes",
+                              "parents": [
+                                {
+                                  "nom": "Joseph GRATELOUP",
+                                  "sexe": "M",
+                                  "naissance": "vers 1775",
+                                  "metier": "cordonnier",
+                                  "note": "Cordonnier au village de Pergain, encore en vie en janvier 1840. Un autre Joseph Grateloup, plus âgé, y est cordonnier aussi.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 11 de Guillaume Grateloup, 17/07/1814, Pergain, vue 59 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1208_1/FRAD032_5E_1208_1_0059.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 15 de Françoise Grateloup, 04/12/1817, Pergain, vue 73 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1208_1/FRAD032_5E_1208_1_0073.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 3 de Louis Jouggla et Louise Grateloup, 05/04/1834, Pergain-Taillac, vue 77 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1210_2/FRAD032_5E_1210_2_0077.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 4 de Guillaume Grateloup et Marie Dubezy, 30/01/1840, Pergain-Taillac, vues 114-115 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1210_2/FRAD032_5E_1210_2_0114.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Jeanne BERNÈS",
+                                  "sexe": "F",
+                                  "note": "Encore en vie en janvier 1840.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 11 de Guillaume Grateloup, 17/07/1814, Pergain, vue 59 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1208_1/FRAD032_5E_1208_1_0059.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 15 de Françoise Grateloup, 04/12/1817, Pergain, vue 73 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1208_1/FRAD032_5E_1208_1_0073.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 3 de Louis Jouggla et Louise Grateloup, 05/04/1834, Pergain-Taillac, vue 77 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1210_2/FRAD032_5E_1210_2_0077.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 4 de Guillaume Grateloup et Marie Dubezy, 30/01/1840, Pergain-Taillac, vues 114-115 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1210_2/FRAD032_5E_1210_2_0114.jpg"
+                                    }
+                                  ]
+                                }
+                              ]
                             },
                             {
+                              "id": "marie-dubezy-1822",
                               "nom": "Marie DUBEZY",
                               "sexe": "F",
                               "deces": "24/01/1870",
@@ -1800,12 +1901,66 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
                                   "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 4 de Guillaume Grateloup et Marie Dubezy, 30/01/1840, Pergain-Taillac, vues 114-115 (AD32)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1210_2/FRAD032_5E_1210_2_0114.jpg"
+                                }
+                              ],
+                              "naissance": "05/12/1822",
+                              "lieuNaissance": "Pergain-Taillac",
+                              "mariages": [
+                                {
+                                  "date": "30/01/1840",
+                                  "lieu": "Pergain-Taillac",
+                                  "avec": "Guillaume GRATELOUP"
+                                }
+                              ],
+                              "note": "Avant son mariage, elle vit au lieu-dit Azin.",
+                              "fratrie": "bertrand-dubezy-antoinette-dargue",
+                              "parents": [
+                                {
+                                  "nom": "Bertrand DUBEZY",
+                                  "sexe": "M",
+                                  "metier": "cultivateur et propriétaire",
+                                  "note": "Il vit à Azin, au Pergain. Encore en vie en janvier 1840.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 4 de Guillaume Grateloup et Marie Dubezy, 30/01/1840, Pergain-Taillac, vues 114-115 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1210_2/FRAD032_5E_1210_2_0114.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 5 d’Urbain Dubezy, 25/05/1828, Pergain-Taillac, vue 31 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1208_2/FRAD032_5E_1208_2_0031.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Antoinette DARGUÉ",
+                                  "sexe": "F",
+                                  "note": "Encore en vie en janvier 1840.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 4 de Guillaume Grateloup et Marie Dubezy, 30/01/1840, Pergain-Taillac, vues 114-115 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1210_2/FRAD032_5E_1210_2_0114.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 5 d’Urbain Dubezy, 25/05/1828, Pergain-Taillac, vue 31 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1208_2/FRAD032_5E_1208_2_0031.jpg"
+                                    }
+                                  ]
                                 }
                               ]
                             }
                           ]
                         },
                         {
+                          "id": "marie-cadeillan-1854",
                           "nom": "Marie CADEILLAN",
                           "sexe": "F",
                           "naissance": "26/09/1854",
@@ -1841,8 +1996,10 @@
                               "avec": "Philippe Thomas GRATELOUP"
                             }
                           ],
+                          "fratrie": "arnaud-cadeillan-marie-castera",
                           "parents": [
                             {
+                              "id": "arnaud-cadeillan-1823",
                               "nom": "Arnaud CADEILLAN",
                               "sexe": "M",
                               "deces": "03/06/1868",
@@ -1852,11 +2009,92 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
                                   "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 39 d’Arnaud Cadeillan, 13/10/1823, Astaffort, vue 53 (AD47)",
+                                  "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034626%2Fmanifest"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 4 d’Arnaud Cadeillan et Marie Castera, 06/02/1851, Astaffort, vues 77-78 (AD47)",
+                                  "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034631%2Fmanifest"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 5 de Jean Cadeillan, 06/02/1852, Astaffort, vue 207 (AD47)",
+                                  "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034630%2Fmanifest"
                                 }
                               ],
-                              "metier": "boulanger"
+                              "metier": "boulanger",
+                              "naissance": "12/10/1823",
+                              "lieuNaissance": "Astaffort",
+                              "mariages": [
+                                {
+                                  "date": "06/02/1851",
+                                  "lieu": "Astaffort",
+                                  "avec": "Marie CASTERA"
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Une famille de boulangers",
+                                  "texte": "À Astaffort, Arnaud est boulanger comme son père Jean. En février 1851, libéré du service militaire, il épouse la fille d’un autre boulanger, Bernard Castera, de Saint-Mézard. Leur fils Jean naît le 6 février 1852, un an après le mariage, jour pour jour. La famille habite alors la Grande Rue.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1851",
+                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034631%2Fmanifest"
+                                    },
+                                    {
+                                      "titre": "Naissance de Jean, 1852",
+                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034630%2Fmanifest"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "fratrie": "jean-cadeillan-rose-lapeyronnie",
+                              "parents": [
+                                {
+                                  "nom": "Jean CADEILLAN",
+                                  "sexe": "M",
+                                  "naissance": "vers 1788",
+                                  "metier": "boulanger",
+                                  "note": "Boulanger à Astaffort. L’acte de mariage de son fils lui donne 63 ans en février 1851.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 39 d’Arnaud Cadeillan, 13/10/1823, Astaffort, vue 53 (AD47)",
+                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034626%2Fmanifest"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 4 d’Arnaud Cadeillan et Marie Castera, 06/02/1851, Astaffort, vues 77-78 (AD47)",
+                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034631%2Fmanifest"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Rose LAPEYRONNIE",
+                                  "sexe": "F",
+                                  "naissance": "vers 1798",
+                                  "note": "Elle vit à Astaffort en février 1851, à 52 ans.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 39 d’Arnaud Cadeillan, 13/10/1823, Astaffort, vue 53 (AD47)",
+                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034626%2Fmanifest"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 4 d’Arnaud Cadeillan et Marie Castera, 06/02/1851, Astaffort, vues 77-78 (AD47)",
+                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034631%2Fmanifest"
+                                    }
+                                  ]
+                                }
+                              ]
                             },
                             {
+                              "id": "marie-castera-1826",
                               "nom": "Marie CASTERA",
                               "sexe": "F",
                               "deces": "23/03/1856",
@@ -1866,24 +2104,156 @@
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
                                   "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 7 de Marie Castera, 18/03/1826, Saint-Mézard, vue 97 (AD32)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1302/FRAD032_5E_1302_0097.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 4 d’Arnaud Cadeillan et Marie Castera, 06/02/1851, Astaffort, vues 77-78 (AD47)",
+                                  "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034631%2Fmanifest"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 5 de Jean Cadeillan, 06/02/1852, Astaffort, vue 207 (AD47)",
+                                  "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034630%2Fmanifest"
                                 }
                               ],
+                              "naissance": "18/03/1826",
+                              "lieuNaissance": "Saint-Mézard",
+                              "mariages": [
+                                {
+                                  "date": "06/02/1851",
+                                  "lieu": "Astaffort",
+                                  "avec": "Arnaud CADEILLAN"
+                                }
+                              ],
+                              "fratrie": "bernard-castera-marie-bonnefont",
                               "parents": [
                                 {
+                                  "id": "bernard-castera-1801",
                                   "nom": "Bernard CASTERA",
                                   "sexe": "M",
-                                  "note": "Propriétaire à Saint-Mézard en 1873.",
+                                  "note": "Boulanger au village de Saint-Mézard, propriétaire en 1873.",
                                   "sources": [
                                     {
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
                                       "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 4 de Bernard Castera et Marie Bonnefont, 08/02/1825, Saint-Mézard, vues 78-79 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1303/FRAD032_5E_1303_0078.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 7 de Marie Castera, 18/03/1826, Saint-Mézard, vue 97 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1302/FRAD032_5E_1302_0097.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 4 d’Arnaud Cadeillan et Marie Castera, 06/02/1851, Astaffort, vues 77-78 (AD47)",
+                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034631%2Fmanifest"
+                                    }
+                                  ],
+                                  "naissance": "vers 1801",
+                                  "lieuNaissance": "Saint-Mézard",
+                                  "metier": "boulanger",
+                                  "mariages": [
+                                    {
+                                      "date": "08/02/1825",
+                                      "lieu": "Saint-Mézard",
+                                      "avec": "Marie BONNEFONT"
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Jean CASTERA",
+                                      "sexe": "M",
+                                      "metier": "propriétaire",
+                                      "note": "Il vit à Saint-Mézard en février 1825.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage n° 4 de Bernard Castera et Marie Bonnefont, 08/02/1825, Saint-Mézard, vues 78-79 (AD32)",
+                                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1303/FRAD032_5E_1303_0078.jpg"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Louise LAFFARGUE",
+                                      "sexe": "F",
+                                      "note": "Elle vit à Saint-Mézard en février 1825.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage n° 4 de Bernard Castera et Marie Bonnefont, 08/02/1825, Saint-Mézard, vues 78-79 (AD32)",
+                                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1303/FRAD032_5E_1303_0078.jpg"
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
                                 {
-                                  "nom": "Mère de Marie",
-                                  "inconnu": true
+                                  "nom": "Marie BONNEFONT",
+                                  "sexe": "F",
+                                  "naissance": "21/09/1800",
+                                  "lieuNaissance": "Lagarde",
+                                  "note": "Née le quatrième jour complémentaire de l’an VIII, d’après son acte de mariage. Encore en vie en février 1851.",
+                                  "mariages": [
+                                    {
+                                      "date": "08/02/1825",
+                                      "lieu": "Saint-Mézard",
+                                      "avec": "Bernard CASTERA"
+                                    }
+                                  ],
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 4 de Bernard Castera et Marie Bonnefont, 08/02/1825, Saint-Mézard, vues 78-79 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1303/FRAD032_5E_1303_0078.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de naissance n° 7 de Marie Castera, 18/03/1826, Saint-Mézard, vue 97 (AD32)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1302/FRAD032_5E_1302_0097.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 4 d’Arnaud Cadeillan et Marie Castera, 06/02/1851, Astaffort, vues 77-78 (AD47)",
+                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034631%2Fmanifest"
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Joseph BONNEFONT",
+                                      "sexe": "M",
+                                      "metier": "propriétaire",
+                                      "note": "Il vit à Saint-Mézard en février 1825.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage n° 4 de Bernard Castera et Marie Bonnefont, 08/02/1825, Saint-Mézard, vues 78-79 (AD32)",
+                                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1303/FRAD032_5E_1303_0078.jpg"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Marie DARROUS",
+                                      "sexe": "F",
+                                      "note": "Elle vit à Saint-Mézard en février 1825.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage n° 4 de Bernard Castera et Marie Bonnefont, 08/02/1825, Saint-Mézard, vues 78-79 (AD32)",
+                                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1303/FRAD032_5E_1303_0078.jpg"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 }
                               ]
                             }
