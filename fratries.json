@@ -3953,20 +3953,42 @@
             "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_001/FRAD971_1E36_001_101_087_C.jpg"
           }
         ],
-        "naissance": "vers 1819"
+        "naissance": "vers 1819",
+        "lieuNaissance": "Les Abymes",
+        "mariages": [
+          {
+            "date": "12/08/1851",
+            "lieu": "Les Abymes",
+            "avec": "Louis dit Monlouis BILY"
+          }
+        ]
       },
       {
         "nom": "Sidoine MENERVILLE",
         "sexe": "M",
-        "note": "libre en 1848, comme sa mère. Il portait le numéro 3351",
+        "note": "libre en 1848, comme sa mère. Il portait le numéro 3351. Il perd trois fils en trois semaines à l’automne 1856 : Paul, puis les jumeaux Elisée et Jean Paul",
         "sources": [
           {
             "type": "acte",
             "titre": "Registre des nouveaux libres, Les Abymes, 20 septembre 1848",
             "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_001/FRAD971_1E36_001_101_087_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de mariage n° 79, 23 septembre 1851, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_049/FRAD971_1E1_049_101_053_C.jpg"
           }
         ],
-        "naissance": "vers 1818"
+        "naissance": "vers 1818",
+        "lieuNaissance": "Les Abymes",
+        "metier": "cultivateur",
+        "mariages": [
+          {
+            "date": "23/09/1851",
+            "lieu": "Les Abymes",
+            "avec": "Févriette Aristide MOUËZA"
+          }
+        ]
       },
       {
         "nom": "Annézine MENERVILLE",
@@ -3979,6 +4001,37 @@
             "type": "acte",
             "titre": "Registre des nouveaux libres, Les Abymes, 20 septembre 1848, page suivante",
             "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_001/FRAD971_1E36_001_101_088_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 64, 8 juin 1856, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_070/FRAD971_1E1_070_101_019_C.jpg"
+          }
+        ],
+        "deces": "08/06/1856",
+        "lieuDeces": "Les Abymes",
+        "metier": "marchande de sirop",
+        "mariages": [
+          {
+            "date": "26/07/1852",
+            "lieu": "Les Abymes",
+            "avec": "Sylvain LADSON"
+          }
+        ],
+        "histoire": [
+          {
+            "titre": "Une heure après la naissance",
+            "texte": "Annézine vend du sirop au bourg des Abymes. Son mari, Sylvain Ladson, est planton à la mairie. Le dimanche 8 juin 1856, à sept heures du matin, elle met au monde Silvestre. À huit heures, elle est morte. Sylvain va déclarer son décès le jour même, à la mairie où il travaille. Il y revient cinq jours plus tard pour déclarer la naissance de son fils.",
+            "liens": [
+              {
+                "titre": "Décès d’Annézine",
+                "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_070/FRAD971_1E1_070_101_019_C.jpg"
+              },
+              {
+                "titre": "Naissance de Silvestre",
+                "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_067/FRAD971_1E1_067_101_021_C.jpg"
+              }
+            ]
           }
         ]
       },
@@ -3993,6 +4046,18 @@
             "type": "acte",
             "titre": "Registre des nouveaux libres, Les Abymes, 20 septembre 1848, page suivante",
             "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_001/FRAD971_1E36_001_101_088_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de mariage n° 9, 5 février 1850, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_045/FRAD971_1E1_045_101_007_C.jpg"
+          }
+        ],
+        "mariages": [
+          {
+            "date": "05/02/1850",
+            "lieu": "Les Abymes",
+            "avec": "Toussaint NAIGRE"
           }
         ]
       }
@@ -4007,26 +4072,39 @@
     "mere": "Françoise IGNAN",
     "recherche": {
       "complete": false,
-      "texte": "L’un d’eux est probablement le père ou la mère d’Annoncia. Liste établie avec les naissances de 1884 et 1886 et le registre militaire, où les filles manquent."
+      "texte": "L’un d’eux est probablement le père ou la mère d’Annoncia. Naissances lues dans les tables des Abymes de 1879 à 1901. Les registres de 1882, 1883, 1885, 1891, 1893 et 1895 à 1897 ne sont pas en ligne : une fille née ces années-là peut manquer. L’année 1880, sans table, reste à lire, et la fin de 1881 est en partie illisible (taches)."
     },
     "enfants": [
       {
         "nom": "Charles MENERVILLE",
         "sexe": "M",
-        "naissance": "1879",
+        "naissance": "28/10/1879",
         "lieuNaissance": "Les Abymes",
         "sources": [
           {
-            "type": "registre",
-            "titre": "Les fils au registre militaire",
-            "url": "https://earchives.archivesguadeloupe.fr/matricules/search/menerville"
+            "type": "acte",
+            "titre": "Acte de naissance n° 146, 5 novembre 1879, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_139/FRAD971_1E1_139_101_041_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de ses parents, 1881 (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_142/FRAD971_1E1_142_101_026_C.jpg"
           }
-        ]
+        ],
+        "mariages": [
+          {
+            "date": "21/08/1920",
+            "lieu": "Morne-à-l’Eau",
+            "avec": "Geneviève Eucharis CITRON"
+          }
+        ],
+        "note": "né avant le mariage de ses parents, sous le nom d’Ignan. Son mariage est noté en marge de son acte de naissance"
       },
       {
         "nom": "Valentine MENERVILLE",
         "sexe": "F",
-        "naissance": "1884",
+        "naissance": "24/02/1884",
         "lieuNaissance": "Les Abymes",
         "sources": [
           {
@@ -4039,7 +4117,7 @@
       {
         "nom": "Christonne MENERVILLE",
         "sexe": "F",
-        "naissance": "1886",
+        "naissance": "09/05/1886",
         "lieuNaissance": "Les Abymes",
         "sources": [
           {
@@ -4047,59 +4125,83 @@
             "titre": "Christonne, 1886",
             "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_153/FRAD971_1E1_153_101_027_C.jpg"
           }
-        ]
+        ],
+        "deces": "25/04/1980",
+        "lieuDeces": "Les Abymes",
+        "note": "morte à 93 ans. Elle porte le prénom de sa grand-mère, née esclave"
       },
       {
         "nom": "Justin MENERVILLE",
         "sexe": "M",
-        "naissance": "1888",
+        "naissance": "28/09/1888",
         "lieuNaissance": "Les Abymes",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Acte de naissance n° 175, 6 octobre 1888, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_159/FRAD971_1E1_159_101_048_C.jpg"
+          },
+          {
             "type": "registre",
-            "titre": "Les fils au registre militaire",
-            "url": "https://earchives.archivesguadeloupe.fr/matricules/search/menerville"
+            "titre": "Fiche du registre militaire (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/R/1R069/FRAD971_1R069_496_C.jpg"
           }
-        ]
+        ],
+        "metier": "cultivateur"
       },
       {
         "nom": "Octavien Jules MENERVILLE",
         "sexe": "M",
-        "naissance": "1891",
+        "naissance": "30/01/1891",
         "lieuNaissance": "Les Abymes",
         "sources": [
           {
             "type": "registre",
-            "titre": "Les fils au registre militaire",
-            "url": "https://earchives.archivesguadeloupe.fr/matricules/search/menerville"
+            "titre": "Fiche du registre militaire (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/R/1R078/FRAD971_1R078_105_C.jpg"
           }
-        ]
+        ],
+        "metier": "cultivateur",
+        "note": "soldat en 1915, il est envoyé jusqu’à Bordeaux, puis rentre en décembre de la même année pour raison de santé"
       },
       {
         "nom": "Joseph MENERVILLE",
         "sexe": "M",
-        "naissance": "1894",
+        "naissance": "12/03/1894",
         "lieuNaissance": "Les Abymes",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Acte de naissance n° 61, 20 mars 1894, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_175/FRAD971_1E1_175_101_014_C.jpg"
+          },
+          {
             "type": "registre",
-            "titre": "Les fils au registre militaire",
-            "url": "https://earchives.archivesguadeloupe.fr/matricules/search/menerville"
+            "titre": "Fiche du registre militaire (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/R/1R092/FRAD971_1R092_428_C.jpg"
           }
-        ]
+        ],
+        "metier": "cultivateur"
       },
       {
         "nom": "Irénée MENERVILLE",
         "sexe": "M",
-        "naissance": "1899",
+        "naissance": "02/04/1899",
         "lieuNaissance": "Les Abymes",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Acte de naissance n° 60, 10 avril 1899, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_186/FRAD971_1E1_186_101_014_C.jpg"
+          },
+          {
             "type": "registre",
-            "titre": "Les fils au registre militaire",
-            "url": "https://earchives.archivesguadeloupe.fr/matricules/search/menerville"
+            "titre": "Fiche du registre militaire (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/R/1R108/FRAD971_1R108_050_C.jpg"
           }
-        ]
+        ],
+        "metier": "cultivateur",
+        "note": "soldat de juin 1918 à 1921 : Martinique, Guyane, puis France"
       }
     ]
   },
@@ -16721,6 +16823,271 @@
             "type": "acte",
             "titre": "Acte de naissance n° 124 de Jean Pierre Alby, 27/11/1824, Montredon (AD81)",
             "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000830/4E18200702/811820047.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "ambroise-menerville-christonne-brigit": {
+    "pere": "Ambroise MENERVILLE",
+    "mere": "Christonne Bellon BRIGIT",
+    "recherche": {
+      "complete": true,
+      "texte": "Naissances lues dans les tables des Abymes de 1852 à 1864. Christonne meurt en 1861. Ambroise a ensuite un fils de son dernier mariage."
+    },
+    "enfants": [
+      {
+        "nom": "Ambroisine MENERVILLE",
+        "sexe": "F",
+        "naissance": "19/03/1855",
+        "lieuNaissance": "Les Abymes",
+        "note": "née au hameau Bonnier. Son prénom vient sans doute de celui de son père, Ambroise",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 33, 26 mars 1855, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_063/FRAD971_1E1_063_101_011_C.jpg"
+          }
+        ]
+      },
+      {
+        "voir": "francois-menerville-1858"
+      },
+      {
+        "nom": "Bernardin MENERVILLE",
+        "sexe": "M",
+        "naissance": "23/09/1889",
+        "lieuNaissance": "Les Abymes",
+        "metier": "charpentier",
+        "demi": {
+          "par": "pere",
+          "avec": "Agnès Chevry MIRVAL"
+        },
+        "histoire": [
+          {
+            "titre": "Des Abymes à la Macédoine",
+            "texte": "Bernardin part pour la France le 25 juin 1915, à 25 ans. Il sert dans l’infanterie coloniale, au 7e, au 8e, puis au 4e régiment. Sa fiche compte plus d’un an dans une unité combattante. En février 1918, il est envoyé au « camp de Créoles de Sorovitch », en Macédoine. Il débarque en Guadeloupe le 16 février 1919, après plus de trois ans et demi d’absence. Son père Ambroise, mort en 1892, était né esclave.",
+            "liens": [
+              {
+                "titre": "Sa fiche militaire",
+                "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/R/1R072/FRAD971_1R072_454_C.jpg"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 165, 1er octobre 1889, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_162/FRAD971_1E1_162_101_045_C.jpg"
+          },
+          {
+            "type": "registre",
+            "titre": "Fiche du registre militaire (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/R/1R072/FRAD971_1R072_454_C.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-ignan-fanchon": {
+    "pere": "Jean IGNAN",
+    "mere": "Fanchon IGNAN",
+    "recherche": {
+      "complete": false,
+      "texte": "L’acte de mariage de 1854 nomme cinq enfants, et Emile naît l’année suivante. Tables des Abymes lues pour 1850, puis de 1852 à 1864. Les registres des esclaves d’avant 1848 et l’année 1851 restent à lire : d’autres enfants ont pu mourir jeunes."
+    },
+    "enfants": [
+      {
+        "nom": "Jeanne IGNAN",
+        "sexe": "F",
+        "naissance": "vers 1845",
+        "lieuNaissance": "Les Abymes",
+        "note": "née esclave, libre à 3 ans. Elle portait le numéro 4397",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Même acte, page suivante (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_002/FRAD971_1E36_002_101_031_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Jean et Fanchon Ignan, 12 juillet 1854, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_061/FRAD971_1E1_061_101_018_C.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Noël IGNAN",
+        "sexe": "F",
+        "naissance": "vers 1846",
+        "lieuNaissance": "Les Abymes",
+        "note": "née esclave, libre à 2 ans. Elle portait le numéro 4398",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Même acte, page suivante (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_002/FRAD971_1E36_002_101_031_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Jean et Fanchon Ignan, 12 juillet 1854, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_061/FRAD971_1E1_061_101_018_C.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Petit Jean IGNAN",
+        "sexe": "M",
+        "naissance": "vers janvier 1848",
+        "lieuNaissance": "Les Abymes",
+        "metier": "cultivateur",
+        "note": "né esclave quelques mois avant l’abolition. Il déclare la mort de son père en 1873 et il est témoin au mariage de Françoise en 1881",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Même acte, page suivante (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_002/FRAD971_1E36_002_101_031_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Jean et Fanchon Ignan, 12 juillet 1854, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_061/FRAD971_1E1_061_101_018_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Décès de son père, 1873 (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_127/FRAD971_1E1_127_101_035_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de sa sœur Françoise, 1881 (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_142/FRAD971_1E1_142_101_026_C.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Félix IGNAN",
+        "sexe": "M",
+        "naissance": "20/07/1850",
+        "lieuNaissance": "Les Abymes",
+        "note": "le premier de la famille à naître libre",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 111, 24 juillet 1850, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_043/FRAD971_1E1_043_101_037_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Jean et Fanchon Ignan, 12 juillet 1854, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_061/FRAD971_1E1_061_101_018_C.jpg"
+          }
+        ]
+      },
+      {
+        "voir": "francoise-ignan-1853"
+      },
+      {
+        "nom": "Emile IGNAN",
+        "sexe": "M",
+        "naissance": "12/10/1855",
+        "lieuNaissance": "Les Abymes",
+        "deces": "10/05/1864",
+        "lieuDeces": "Les Abymes",
+        "note": "mort à 8 ans. L’un des témoins de sa naissance est Sylvain Ladson, planton de la mairie et gendre de Reine Ménerville",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 111, 20 octobre 1855, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_063/FRAD971_1E1_063_101_031_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 109, 10 mai 1864, Les Abymes (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_098/FRAD971_1E1_098_101_030_C.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "charles-brigit-fanchon-bellon": {
+    "pere": "Charles BRIGIT",
+    "mere": "Fanchon BELLON",
+    "recherche": {
+      "complete": false,
+      "texte": "En 1856, les parents déclarent deux enfants nés d’eux. Les registres des esclaves de Sainte-Anne d’avant 1848 restent à lire."
+    },
+    "enfants": [
+      {
+        "nom": "Dieudonné SARALBE",
+        "sexe": "M",
+        "naissance": "vers 1827",
+        "lieuNaissance": "Sainte-Anne",
+        "metier": "domestique",
+        "note": "libre en 1848 à Pointe-à-Pitre, sous un autre nom que ses parents. Légitimé par leur mariage en 1856",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Registre des nouveaux libres, Pointe-à-Pitre, 8 novembre 1848, n° 2314 (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_052_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Même acte, page suivante : leurs deux enfants légitimés (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/FRAD971_1E1_069/FRAD971_1E1_069_101_006_C.jpg"
+          }
+        ]
+      },
+      {
+        "voir": "christonne-brigit-1835"
+      }
+    ]
+  },
+  "soeurs-bellon-sainte-anne": {
+    "recherche": {
+      "complete": false,
+      "texte": "En 1849, trois femmes se déclarent filles de la même mère. Leur mère n’est pas nommée, et d’autres enfants ont pu exister."
+    },
+    "enfants": [
+      {
+        "nom": "Bellonie BELLON",
+        "sexe": "F",
+        "naissance": "vers 1787",
+        "lieuNaissance": "Sainte-Anne",
+        "note": "l’aînée, libre à 62 ans. Elle portait le numéro 4188",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Registre des nouveaux libres, Sainte-Anne, février 1849, n° 1178 (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_080/FRAD971_1E36_080_128_110_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Registre des nouveaux libres, Sainte-Anne, février 1849, n° 1178 à 1180 (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_080/FRAD971_1E36_080_128_111_C.jpg"
+          }
+        ]
+      },
+      {
+        "voir": "fanchon-bellon-1796"
+      },
+      {
+        "nom": "Marianne dite Matoute BELLON",
+        "sexe": "F",
+        "naissance": "vers 1807",
+        "lieuNaissance": "Sainte-Anne",
+        "note": "libre à 42 ans. Elle reconnaît le même jour que Fanchon deux enfants : Malgré-Toute, 21 ans, et Joseph dit Monfils, 17 ans",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Registre des nouveaux libres, Sainte-Anne, février 1849, n° 1178 à 1180 (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_080/FRAD971_1E36_080_128_111_C.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Registre des nouveaux libres, Sainte-Anne, 8 février 1849, n° 1269 (Archives de la Guadeloupe)",
+            "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_080/FRAD971_1E36_080_128_117_C.jpg"
           }
         ]
       }

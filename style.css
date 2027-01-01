@@ -2235,18 +2235,21 @@ main {
   margin-bottom: 8px;
   background: color-mix(in srgb, var(--onter) 16%, transparent);
 }
-#hist nav {
+#hist nav,
+.fra nav {
   display: flex;
   flex-wrap: wrap;
   gap: 0 18px;
   margin-top: 6px;
 }
-#hist nav span {
+#hist nav span,
+.fra nav span {
   font-size: 14px;
   align-self: center;
   color: color-mix(in srgb, currentColor 80%, transparent);
 }
-#hist a {
+#hist a,
+.fra nav a {
   color: inherit;
   font-weight: 650;
   font-size: 15px;

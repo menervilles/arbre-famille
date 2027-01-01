@@ -21,7 +21,7 @@ Homonyme : dans la liste des Léanville, « Jacques × Anne Le Blanc » est le f
 
 ## Reste
 
-Autres : François Ménerville (enfants d'Ambroise et de Christonne Bellon Brigit), registres des Abymes de 1848 à 1870.
+Ménerville : voir `recherches/abymes.md`.
 
 ## Natendal (grand-père paternel, piste)
 
