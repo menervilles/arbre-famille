@@ -174,7 +174,7 @@ Famille de Stéphane :
 
 Famille de Line :
 
-- [ ] Savigny, entre Loire et Vienne (`recit-1856.js`, graphique dans `recit-signatures.js`) : écrit, captures montrées, attend l'accord de Stéphane. Les 14 mariages lus sont dans `NOCES`. À ajouter si la page s'ouvre : en 1827, les habitants de Bertignolles écrivent au ministre contre les digues (Inventaire du patrimoine, patrimoine.regioncentre.fr, dossier 3d0f1137), vu seulement dans un extrait de recherche
+- [x] Savigny, entre Loire et Vienne (`recit-1856.js`, graphique dans `recit-signatures.js`) : validé par Stéphane, publié le 01/01/2027. Les 14 mariages lus sont dans `NOCES`. À ajouter si la page s'ouvre : en 1827, les habitants de Bertignolles écrivent au ministre contre les digues (Inventaire du patrimoine, patrimoine.regioncentre.fr, dossier 3d0f1137), vu seulement dans un extrait de recherche
 - [ ] Antoine, mort à Huningue
 - [ ] Du champ au magasin
 - [ ] Bordeaux, ville d'arrivée (carte des trajets)
