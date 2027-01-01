@@ -74,7 +74,7 @@ Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie,
 | Module | Rôle |
 |---|---|
 | `main.js` | Démarrage : charge l'arbre, l'affiche, puis ajoute les histoires |
-| `differe.js` | Charge plus tard ce qui ne sert pas au départ : carte, recherche, aide |
+| `differe.js` | Charge plus tard ce qui ne sert pas au départ : carte, récit, recherche, aide |
 | `etat.js` | Ce qui est affiché en ce moment : famille, vue, personne choisie |
 | `donnees.js`, `preuve.js` | Lecture des JSON, niveau de preuve |
 | `personnes.js`, `couleurs.js`, `composants.js`, `dom.js`, `gestes.js` | Outils communs aux vues |
@@ -82,6 +82,7 @@ Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie,
 | `eventail.js`, `eventail-repere.js`, `eventail-textes.js`, `remonter-temps.js`, `decor.js` | Vue éventail |
 | `arbre.js`, `liste.js` | Vues arbre et liste |
 | `carte-acces.js`, `carte.js`, `carte-donnees.js`, `carte-dessin.js`, `carte-liste.js` | Vue carte |
+| `recit-acces.js`, `recit.js`, `recit-outils.js`, `recit-vies.js`, puis un module par chapitre (`recit-1848.js`) | Vue récit, avec son style dans `recit.css`, chargé à la demande |
 | `fiche.js`, `panneau.js` | Fiche d'une personne, et panneau qui la porte |
 | `vie.js`, `sources.js`, `fratrie.js` | Morceaux de la fiche : frise, preuves et sources, frères et sœurs |
 | `recherche.js`, `aide.js`, `theme.js` | Recherche, aide, thème clair ou sombre |

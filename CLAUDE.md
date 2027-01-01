@@ -79,7 +79,7 @@ Une autre conversation cherche les frères et sœurs et modifie `famille.json` e
 Avancement :
 
 - [x] 0. Noter le plan ici
-- [x] 1. Maquette du chapitre « 1848 » : style et cinq boutons sur une ligne validés par Stéphane le 01/01/2027. Code pas encore envoyé ici (branche locale `maquette-recit` de la conversation du plan)
+- [x] 1. Maquette du chapitre « 1848 » : style et cinq boutons sur une ligne validés par Stéphane le 01/01/2027. Chapitre publié sur le site à sa demande (vue `#stephane-recit`, tests dans `tests/recit.py`)
 - [ ] 2. Voyages vers la Guadeloupe : commencée, voir « Registres lus »
 - [ ] 3. Événements historiques dans les fiches
 - [ ] 4. Le récit complet
