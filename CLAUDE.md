@@ -66,6 +66,7 @@ Il veut être prévenu pour passer sur un modèle plus puissant quand un acte re
 ## Prochaines étapes
 
 1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade est faite (méthode, relevé et sources de presse dans `recherches/desirade.md`). Savigny est bien avancée (registres, relevé et reste à faire dans `recherches/savigny.md`). Ensuite côté Line les communes autour de Savigny, Bordeaux, le Tarn-et-Garonne et Castres, puis Saint-François avant 1754, Angers et Beautiran. Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
+   - **À ajouter dans `fratries.json`, clé `reine-menerville`** (signalé le 01/01/2027) : Annézine, 23 ans, n° 3353, et Marcélie dite Chon, 19 ans, n° 3355, sœurs d'Ambroise, nées aux Abymes. Même acte que Sidoine et Héloïse, mais page suivante (`FRAD971_1E36_001_101_088_C.jpg`), relue. Âges de Sidoine (30 ans) et d'Héloïse (29 ans) dans le même acte. Garder ces prénoms au début de `nom` : le récit « 1848 » s'en sert pour créer les liens.
 2. Actes de la liste ci-dessus.
 3. Plan « Récit », ci-dessous.
 

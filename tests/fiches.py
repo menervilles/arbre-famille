@@ -19,6 +19,13 @@ with site() as (nav, url):
             print('    sans date ni lieu :', len(r['sansFrise']))
             b(g.evaluate('document.documentElement.scrollWidth') <= l, f'{l} {f} : pas de défilement horizontal')
             g.close()
+    g = page(nav, f'{url}#stephane-liste')
+    g.wait_for_timeout(1500)
+    for qui, attendu in (('Ambroise MENERVILLE', 'Sa mère'), ('Jean Baptiste ROBERT', 'Son père'), ('Firmin SAINT-AURET', 'Ses parents')):
+        g.locator('#gens [data-id]').filter(has_text=qui).first.click()
+        titre = g.locator('#lien h3').first.text_content()
+        b(titre == attendu, f'parents de {qui} : « {attendu} »', titre)
+    g.close()
     for v in ('stephane', 'stephane-liste'):
         g = page(nav, f'{url}#{v}')
         g.wait_for_timeout(1500)

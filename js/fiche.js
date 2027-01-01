@@ -113,9 +113,16 @@ function raccourcis(p) {
   ].join('');
 }
 
+/** « Ses parents », ou « Sa mère » quand un seul est connu. @param {Personne[]} parents */
+function titreParents([premier, second]) {
+  if (!premier || second) return 'Ses parents';
+  const seul = role(premier);
+  return `${seul === 'mère' ? 'Sa' : 'Son'} ${seul}`;
+}
+
 /** @param {Personne} p */
 function proches(p) {
-  const titre = p.parents.length === 1 ? 'Son père' : 'Ses parents';
+  const titre = titreParents(p.parents);
   const enfant = p.enfant
     ? `<h3>Son enfant dans la lignée</h3><div class="duo grp">${cartePersonne(p.enfant)}</div>`
     : '';
