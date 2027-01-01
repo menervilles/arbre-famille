@@ -82,7 +82,11 @@ with site() as (nav, url):
     b(s and all('Jean Zéphir' in x for x in s), 'puis l’ancêtre : lui seul est surligné', s)
     haut = "document.querySelector('#chap-1848').getBoundingClientRect().top - document.querySelector('#v-recit').getBoundingClientRect().top"
     g.click('.som [data-chap="1848"]')
-    g.wait_for_timeout(1200)
+    for _ in range(20):  # défilement animé : on attend qu'il s'arrête
+        avant = g.evaluate(haut)
+        g.wait_for_timeout(300)
+        if avant == g.evaluate(haut):
+            break
     b(abs(g.evaluate(haut)) < 40, 'le sommaire mène au chapitre', g.evaluate(haut))
     g.close()
     for l, h in ((1400, 900), (390, 800)):  # de la fiche au récit
