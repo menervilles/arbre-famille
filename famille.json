@@ -6114,6 +6114,7 @@
                           "fratrie": "michel-babouard-jeanne-galle",
                           "parents": [
                             {
+                              "id": "michel-babouard-1795",
                               "nom": "Michel BABOUARD",
                               "sexe": "M",
                               "note": "cultivateur en 1853",
@@ -6156,6 +6157,7 @@
                                   "avec": "Jeanne GALLÉ"
                                 }
                               ],
+                              "fratrie": "michel-babouard-marguerite-buisson",
                               "parents": [
                                 {
                                   "nom": "Michel BABOUARD",
@@ -8227,9 +8229,10 @@
                               "fratrie": "antoine-jacques-moreau-jeanne-dupuy",
                               "parents": [
                                 {
+                                  "id": "antoine-jacques-moreau-1809",
                                   "nom": "Antoine Jacques MOREAU",
                                   "sexe": "M",
-                                  "naissance": "1809",
+                                  "naissance": "18/07/1809",
                                   "lieuNaissance": "Savigny",
                                   "sources": [
                                     {
@@ -8241,6 +8244,11 @@
                                       "type": "arbre",
                                       "titre": "Fiche Geneanet, arbre de Valerie M.",
                                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=moreau&p=antoine+jacques"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 82 d’Antoine Jacques Moreau et Jeanne Dupuy, 01/12/1830, Savigny-en-Véron, vue 242-243 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/c1b52ff5-018d-47a6-9ca5-0960235f7e14"
                                     }
                                   ],
                                   "note": "maçon en 1854",
@@ -8258,15 +8266,83 @@
                                           "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "titre": "Un grand-père maçon à la noce",
+                                      "texte": "Antoine Jacques a 21 ans à son mariage, en décembre 1830. Il est déjà maçon. Son grand-père Joseph, 69 ans, est témoin : il est maçon lui aussi, au bourg de Savigny.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de 1830",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/c1b52ff5-018d-47a6-9ca5-0960235f7e14"
+                                        }
+                                      ]
                                     }
                                   ],
-                                  "metier": "maçon"
+                                  "metier": "maçon",
+                                  "mariages": [
+                                    {
+                                      "date": "01/12/1830",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Jeanne DUPUY"
+                                    }
+                                  ],
+                                  "fratrie": "antoine-jacques-moreau-marie-moutardier",
+                                  "parents": [
+                                    {
+                                      "nom": "Antoine Jacques MOREAU",
+                                      "sexe": "M",
+                                      "mariages": [
+                                        {
+                                          "date": "29/01/1801",
+                                          "lieu": "Savigny-en-Véron",
+                                          "avec": "Marie MOUTARDIER"
+                                        }
+                                      ],
+                                      "note": "Il vit au Puy-Rigault, à Savigny, en 1830. Présent au mariage de son fils.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage n° 82 d’Antoine Jacques Moreau et Jeanne Dupuy, 01/12/1830, Savigny-en-Véron, vue 242-243 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/c1b52ff5-018d-47a6-9ca5-0960235f7e14"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Table des mariages, 9 pluviôse an IX (29/01/1801), Savigny-en-Véron, vue 11 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/2rnxhc4f73jl/df4bedc0-ab75-4f5b-a7d4-7906437490ef"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Marie MOUTARDIER",
+                                      "sexe": "F",
+                                      "mariages": [
+                                        {
+                                          "date": "29/01/1801",
+                                          "lieu": "Savigny-en-Véron",
+                                          "avec": "Antoine Jacques MOREAU"
+                                        }
+                                      ],
+                                      "note": "Elle vit au Puy-Rigault, à Savigny, en 1830.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage n° 82 d’Antoine Jacques Moreau et Jeanne Dupuy, 01/12/1830, Savigny-en-Véron, vue 242-243 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/c1b52ff5-018d-47a6-9ca5-0960235f7e14"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Table des mariages, 9 pluviôse an IX (29/01/1801), Savigny-en-Véron, vue 11 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/2rnxhc4f73jl/df4bedc0-ab75-4f5b-a7d4-7906437490ef"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 },
                                 {
                                   "nom": "Jeanne DUPUY",
                                   "sexe": "F",
-                                  "naissance": "1808",
-                                  "lieuNaissance": "Savigny",
+                                  "naissance": "03/04/1808",
+                                  "lieuNaissance": "Beaumont",
                                   "sources": [
                                     {
                                       "type": "acte",
@@ -8277,14 +8353,23 @@
                                       "type": "arbre",
                                       "titre": "Fiche Geneanet, arbre de Valerie M.",
                                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=dupuy&p=anne+ou+jeanne"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 82 d’Antoine Jacques Moreau et Jeanne Dupuy, 01/12/1830, Savigny-en-Véron, vue 242-243 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/c1b52ff5-018d-47a6-9ca5-0960235f7e14"
                                     }
                                   ],
                                   "histoire": [
                                     {
                                       "titre": "Du côté des Dupuy",
-                                      "texte": "Jeanne naît à Savigny sous Napoléon, en 1808. Le nom Dupuy revient ailleurs dans l’arbre, chez Marie Louise, mariée en 1870. Le lien entre les deux n’est pas établi.",
+                                      "texte": "Jeanne naît à Beaumont-en-Véron sous Napoléon, en 1808. Le nom Dupuy revient ailleurs dans l’arbre, chez Marie Louise, mariée en 1870. Le lien entre les deux n’est pas établi.",
                                       "piste": true,
                                       "liens": [
+                                        {
+                                          "titre": "Mariage de 1830",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/c1b52ff5-018d-47a6-9ca5-0960235f7e14"
+                                        },
                                         {
                                           "titre": "Mariage de septembre 1854",
                                           "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
@@ -8292,6 +8377,38 @@
                                         {
                                           "titre": "Mariage de 1870",
                                           "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "01/12/1830",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Antoine Jacques MOREAU"
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Michel DUPUY",
+                                      "sexe": "M",
+                                      "note": "Présent au mariage de sa fille en 1830. Son frère Mathurin est journalier à Huismes.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage n° 82 d’Antoine Jacques Moreau et Jeanne Dupuy, 01/12/1830, Savigny-en-Véron, vue 242-243 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/c1b52ff5-018d-47a6-9ca5-0960235f7e14"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Marie JOULIN",
+                                      "sexe": "F",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage n° 82 d’Antoine Jacques Moreau et Jeanne Dupuy, 01/12/1830, Savigny-en-Véron, vue 242-243 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/c1b52ff5-018d-47a6-9ca5-0960235f7e14"
                                         }
                                       ]
                                     }

@@ -41,18 +41,19 @@ Registres gratuits, sans compte : archives.touraine.fr (AD37). Adresse d'une pag
 
 Actes lus : tous les enfants Page × Mexmain, Plouzeau × Taveau, Sourdais × Devant (à Savigny), Mexmain × Dupuy, Mexmain × Plouzeau, Taveau × Boucher, Boucher × Moreau, Page × Babouard. Taveau × Mureau (mariés en 1854) : un seul enfant, Louis, dans les tables de 1853 à 1882.
 
+Actes Boucher de Savigny écartés : Marie 1840 et Jean Baptiste 1844 (× Anne Gallé), Marie 1843 (Etienne × Marie Bouchet), Pierre 1844 (François × Jeanne Clémenceau). Actes Mureau de 1843 à 1852 : tous ouverts, aucun n’est à Jean × Blandin. Page 1835 : Henri (François × Jeanne Rouzier) et François (François, 26 ans).
+
 Actes ouverts et écartés (autres parents) : Anne Page 1858, Louis François Page 1867, François Page 1868 et 1870, Marie Louise Mexmain 1848, Jean Mexmain 1855, Louis Pierre Mexmain 1875, Germaine Sourdais 1899.
 
 ## Reste à faire
 
-- Enfants Mureau × Blandin et Moreau × Dupuy de 1843 à 1852 : table `6z5d92wqvhnm` vues 7-8, beaucoup de Mureau, actes à ouvrir.
-- Page × Babouard : Henri (03/1835) et François (06/1835), parents à vérifier. Babouard × Gallé : Louise (06/1830).
+- Enfants Mureau × Blandin de 1853 à 1861, et Moreau × Dupuy de 1853 à 1856 : table `8dzmnhb6pgq1` vues 5-6. Moreau et Mureau s’y ressemblent, une vingtaine d’actes à ouvrir.
+- Naissances Moreau de 1801 à 1822 (Moreau × Moutardier) et Babouard de 1795 à 1805 (Babouard × Buisson).
 - Michel Babouard, père de Louise (mère Duchesne) et de Michel (mère Buisson) : prouver que c’est le même, par son remariage (1794-1795, registres an II à an III).
 - Tables de 1913 à 1922 pour Page et Plouzeau ; actes de 1883 à 1892 pour Taveau.
 - Sourdais × Devant : rien à Anché de 1883 à 1902. Restent 1890-1892 à Champigny et autour.
 - Auguste Léon Sourdais : la marge de l'acte de naissance de Berthe Bourguignon (16/03/1895) la dit mariée à Savigny « le 28 avril 1894 » avec « Sourdais Léon Auguste ». L'année est impossible, et ce mariage n'est ni dans la table de 1913-1922, ni parmi les actes n° 1, 2, 3, 5, 7 et 9 de 1924. À chercher après 1924. Rien ne prouve encore que ce soit lui.
 - Registres matricules : Emile Plouzeau (classe 1915), Auguste Léon Sourdais (classe 1918).
-- Boucher × Mureau : actes Boucher de Savigny du 02/06/1840, de fin 1843 et de 1844 à ouvrir.
 - Registres paroissiaux de Savigny et d’Avoine d’avant 1792 : Boucher × Couriveau, Mureau × Beugnet (naissances de 1788 à 1800 aussi), Mureau × Mesmin, Dupuy × Harreault, Beugnet × Gallé.
 
 ## Presse et études

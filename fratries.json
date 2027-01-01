@@ -8806,8 +8806,8 @@
     "pere": "Pierre BOUCHER",
     "mere": "Madeleine MUREAU",
     "recherche": {
-      "complete": false,
-      "texte": "Naissances d’Avoine lues du mariage de 1820 à 1842, et table de Savigny de 1833 à 1842. Trois actes Boucher de Savigny, en 1840, 1843 et 1844, restent à ouvrir. Décès : arbre de Valerie M."
+      "complete": true,
+      "texte": "Naissances d’Avoine lues du mariage de 1820 à 1842, et celles de Savigny de 1833 à 1845. Les autres enfants Boucher ont d’autres parents : actes ouverts. Décès : arbre de Valerie M."
     },
     "enfants": [
       {
@@ -8960,7 +8960,7 @@
     "mere": "Jeanne DUPUY",
     "recherche": {
       "complete": false,
-      "texte": "Table des naissances de Savigny lue de 1833 à 1842, actes ouverts. Restent les actes Moreau de 1843 à 1852."
+      "texte": "Naissances de Savigny lues du mariage de 1830 à 1852, actes Moreau ouverts. Reste la table de 1853 à 1856, où Moreau et Mureau se confondent."
     },
     "enfants": [
       {
@@ -12835,8 +12835,8 @@
     "pere": "Jean PAGE",
     "mere": "Louise BABOUARD",
     "recherche": {
-      "complete": false,
-      "texte": "Tables des naissances de Savigny lues du mariage de 1813 à 1842. Les autres enfants Page d’avant 1832 ont d’autres parents. Restent à ouvrir : Henri et François, nés en 1835."
+      "complete": true,
+      "texte": "Tables des naissances de Savigny lues du mariage de 1813 à 1842. Les autres enfants Page ont d’autres parents : actes ouverts."
     },
     "enfants": [
       {
@@ -12942,8 +12942,8 @@
     "pere": "Michel BABOUARD",
     "mere": "Jeanne GALLÉ",
     "recherche": {
-      "complete": false,
-      "texte": "Tables des naissances de Savigny lues du mariage de 1816 à 1842. Reste à ouvrir : Louise Babouard, née en juin 1830."
+      "complete": true,
+      "texte": "Tables des naissances de Savigny lues du mariage de 1816 à 1842, actes ouverts."
     },
     "enfants": [
       {
@@ -13002,6 +13002,19 @@
             "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/e37536c9-56ad-44c9-83b4-b692172a45a3"
           }
         ]
+      },
+      {
+        "nom": "Louise BABOUARD",
+        "sexe": "F",
+        "naissance": "20/06/1830",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 44 de Louise Babouard, 21/06/1830, Savigny-en-Véron, vue 228 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/28867f20-88d7-45f4-b54d-cf795ab36845"
+          }
+        ]
       }
     ]
   },
@@ -13010,7 +13023,7 @@
     "mere": "Anne Emilie BLANDIN",
     "recherche": {
       "complete": false,
-      "texte": "Table des naissances de Savigny lue de 1833 à 1842. Les actes Mureau de 1843 à 1852 restent à ouvrir : ils sont très nombreux."
+      "texte": "Naissances de Savigny lues de 1833 à 1852, actes Mureau ouverts : aucun autre enfant après 1841. Restent ceux de 1853 à 1861, une vingtaine."
     },
     "enfants": [
       {
@@ -16208,7 +16221,7 @@
         "sexe": "F",
         "naissance": "28/11/1828",
         "lieuNaissance": "Avoine",
-        "note": "née neuf mois avant la mort de son père",
+        "note": "née huit mois avant la mort de son père",
         "sources": [
           {
             "type": "acte",
@@ -16401,6 +16414,62 @@
             "type": "acte",
             "titre": "Acte de décès de Marie Beugnet, 28 floréal an IX (18/05/1801), Avoine, vue 287 (AD37)",
             "url": "https://archives.touraine.fr/ark:/37621/6xz5dl2gkrj9/d266106b-8648-494a-8e26-d797a3f5082c"
+          }
+        ]
+      }
+    ]
+  },
+  "antoine-jacques-moreau-marie-moutardier": {
+    "pere": "Antoine Jacques MOREAU",
+    "mere": "Marie MOUTARDIER",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste tirée de l’acte de mariage de 1830. Les naissances Moreau de Savigny de 1801 à 1822 restent à ouvrir."
+    },
+    "enfants": [
+      {
+        "voir": "antoine-jacques-moreau-1809"
+      },
+      {
+        "nom": "Marie MOREAU",
+        "sexe": "F",
+        "note": "femme d’Antoine Roux, marchand et boulanger au bourg de Savigny, témoin au mariage de son frère en 1830",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 11 de Marie Roux, mars 1835, Savigny-en-Véron, vue 13 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/8gwnl56j49cf/69891a65-d6d6-4518-a59c-42e0bcef7f78"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de mariage n° 82 d’Antoine Jacques Moreau et Jeanne Dupuy, 01/12/1830, Savigny-en-Véron, vue 242-243 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/c1b52ff5-018d-47a6-9ca5-0960235f7e14"
+          }
+        ]
+      }
+    ]
+  },
+  "michel-babouard-marguerite-buisson": {
+    "pere": "Michel BABOUARD",
+    "mere": "Marguerite BUISSON",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste tirée d’un acte de naissance de 1830, qui le dit oncle paternel. Les naissances de Savigny de 1795 à 1805 restent à ouvrir."
+    },
+    "enfants": [
+      {
+        "voir": "michel-babouard-1795"
+      },
+      {
+        "nom": "Jacques BABOUARD",
+        "sexe": "M",
+        "naissance": "vers 1800",
+        "note": "cultivateur à Fougère, témoin de la naissance de sa nièce Louise en 1830",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 44 de Louise Babouard, 21/06/1830, Savigny-en-Véron, vue 228 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/28867f20-88d7-45f4-b54d-cf795ab36845"
           }
         ]
       }
