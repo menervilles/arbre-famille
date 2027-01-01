@@ -15030,9 +15030,13 @@
                           "histoire": [
                             {
                               "titre": "Décembre 1865",
-                              "texte": "Jean Zéphir meurt le 16 décembre 1865, en pleine épidémie de choléra. Quatre ancêtres de Stéphane meurent à La Désirade en quatre semaines, fin 1865 : Jean Baptiste Poullin le 20 novembre, Médard Robin le 14 décembre, Jean Zéphir Lezeau le 16 et Marie Joseph Fayette le 18. Le choléra est attesté pour Marie Joseph, probable pour les autres.",
+                              "texte": "Jean Zéphir meurt le 16 décembre 1865, en pleine épidémie de choléra. L’acte l’appelle « Jean Lezeau dit Zéphir ». Quatre ancêtres de Stéphane meurent à La Désirade en quatre semaines, fin 1865 : Jean Baptiste Poullin le 20 novembre, Médard Robin le 14 décembre, Jean Zéphir Lezeau le 16 et Marie Joseph Fayette le 18. Le choléra est attesté pour Marie Joseph, probable pour les autres.",
                               "piste": true,
                               "liens": [
+                                {
+                                  "titre": "Acte de décès n° 146",
+                                  "url": "https://www.geneanet.org/registres/view/363781/78"
+                                },
                                 {
                                   "titre": "Ancêtres de René (D. Quénéhervé)",
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -15049,6 +15053,11 @@
                             }
                           ],
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 146 de Jean Zéphir Lezeau, 1865, La Désirade",
+                              "url": "https://www.geneanet.org/registres/view/363781/78"
+                            },
                             {
                               "type": "acte",
                               "titre": "Mariage Lezeau et Robert, 19 janvier 1842, La Désirade",
@@ -15078,6 +15087,7 @@
                             }
                           ],
                           "fratrie": "charles-lezeau-marie-rose-martineau",
+                          "metier": "marin et propriétaire",
                           "parents": [
                             {
                               "id": "lezeauC",
@@ -16091,6 +16101,11 @@
                           "deces": "14/12/1865",
                           "sources": [
                             {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 130 de Médard Robin, 1865, La Désirade",
+                              "url": "https://www.geneanet.org/registres/view/363781/74"
+                            },
+                            {
                               "type": "registre",
                               "titre": "Table des naissances de 1836, La Désirade : acte n° 21",
                               "url": "https://www.geneanet.org/registres/view/361505/23"
@@ -16129,9 +16144,13 @@
                             },
                             {
                               "titre": "Probablement victime du choléra",
-                              "texte": "Médard meurt le 14 décembre 1865, quatre jours avant sa mère, emportée par le choléra. Quatre ancêtres de Stéphane meurent à La Désirade en quatre semaines, fin 1865 : Jean Baptiste Poullin le 20 novembre, Médard Robin le 14 décembre, Jean Zéphir Lezeau le 16 et Marie Joseph Fayette le 18.",
+                              "texte": "Médard meurt le 14 décembre 1865 au Souffleur, chez sa belle-mère, la veuve d’Archange Tuder. C’est quatre jours avant sa mère, emportée par le choléra. Quatre ancêtres de Stéphane meurent à La Désirade en quatre semaines, fin 1865 : Jean Baptiste Poullin le 20 novembre, Médard Robin le 14 décembre, Jean Zéphir Lezeau le 16 et Marie Joseph Fayette le 18.",
                               "piste": true,
                               "liens": [
+                                {
+                                  "titre": "Acte de décès n° 130",
+                                  "url": "https://www.geneanet.org/registres/view/363781/74"
+                                },
                                 {
                                   "titre": "Table des décès, décembre 1865",
                                   "url": "https://www.geneanet.org/registres/view/363781/110"
@@ -16964,8 +16983,12 @@
                               "histoire": [
                                 {
                                   "titre": "Emportée par le choléra",
-                                  "texte": "Marie Joseph meurt le 18 décembre 1865, à 54 ans, pendant l’épidémie de choléra. Son fils Médard est mort quatre jours avant elle. L’épidémie fait 298 morts sur la petite île.",
+                                  "texte": "Marie Joseph meurt le 18 décembre 1865, à 54 ans, dans sa maison de Baie-Mahault, un quartier de La Désirade, pendant l’épidémie de choléra. Son fils Médard est mort quatre jours avant elle. L’épidémie fait 298 morts sur la petite île.",
                                   "liens": [
+                                    {
+                                      "titre": "Acte de décès n° 164",
+                                      "url": "https://www.geneanet.org/registres/view/363781/83"
+                                    },
                                     {
                                       "titre": "GHC n° 44, famille Fayette",
                                       "url": "https://www.ghcaraibe.org/bul/ghc044/p0706.html"
@@ -16989,9 +17012,29 @@
                                       "url": "https://www.ghcaraibe.org/bul/ghc044/p0706.html"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Un père prénommé Guillaume ou Gabriel ?",
+                                  "piste": true,
+                                  "texte": "L’acte de décès de Marie Joseph nomme son père Gabriel Fayette, officier de santé. Ailleurs, il s’appelle Guillaume. Le métier et le nom de la mère sont les mêmes : c’est sans doute la même personne. Celui qui a déclaré la mort a pu se tromper, ou Gabriel était son prénom de tous les jours.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès n° 164",
+                                      "url": "https://www.geneanet.org/registres/view/363781/83"
+                                    },
+                                    {
+                                      "titre": "GHC n° 44, famille Fayette",
+                                      "url": "https://www.ghcaraibe.org/bul/ghc044/p0706.html"
+                                    }
+                                  ]
                                 }
                               ],
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 164 de Marie Joseph Fayette, 1865, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/363781/83"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Mariage Robin et Fayette, 5 août 1835, La Désirade",
@@ -18303,10 +18346,22 @@
                                   ]
                                 },
                                 {
-                                  "titre": "Mort pendant l’épidémie",
-                                  "texte": "Jean Baptiste meurt le 20 novembre 1865, à 78 ans. Quatre ancêtres de Stéphane meurent à La Désirade en quatre semaines, fin 1865 : Jean Baptiste Poullin le 20 novembre, Médard Robin le 14 décembre, Jean Zéphir Lezeau le 16 et Marie Joseph Fayette le 18. Le choléra, qui tue alors 298 personnes sur l’île, est une cause probable.",
+                                  "titre": "Trois générations en un jour",
+                                  "texte": "Le choléra arrive au Souffleur le 17 novembre 1865. Trois jours plus tard, Jean Baptiste y meurt dans sa maison, à midi. Il a 78 ans. À trois heures, c’est le tour de sa petite-fille Philomène, 5 ans. À dix heures du soir, celui de Léo, le père de Philomène et le fils de Jean Baptiste. Les actes ne disent pas la cause de ces morts, mais le choléra est très probable : il tue 298 personnes sur l’île.",
                                   "piste": true,
                                   "liens": [
+                                    {
+                                      "titre": "Jean Baptiste et Philomène, actes n° 27 et 28",
+                                      "url": "https://www.geneanet.org/registres/view/363781/8"
+                                    },
+                                    {
+                                      "titre": "Léo, acte n° 32",
+                                      "url": "https://www.geneanet.org/registres/view/363781/9"
+                                    },
+                                    {
+                                      "titre": "G. Cuzent, Épidémie de la Guadeloupe, 1867, page 75",
+                                      "url": "https://wellcomecollection.org/works/w5wv5bed/items?canvas=87"
+                                    },
                                     {
                                       "titre": "Ancêtres de Aimée (D. Quénéhervé)",
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -18323,6 +18378,11 @@
                                   "type": "acte",
                                   "titre": "Mariage Poullin et Robert, 27 janvier 1819, La Désirade",
                                   "url": "https://www.geneanet.org/registres/view/363143/3"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 27 de Jean Baptiste Poullin, 1865, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/363781/8"
                                 },
                                 {
                                   "type": "arbre",

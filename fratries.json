@@ -5839,8 +5839,13 @@
             "avec": "Marie Elisabeth ROBERT"
           }
         ],
-        "note": "mort le même jour que son père, pendant l’épidémie de 1865",
+        "note": "mort au Souffleur à dix heures du soir, le même jour que son père et que sa fille Philomène, 5 ans, pendant l’épidémie de 1865",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 32 de Léo Poullin, 1865, La Désirade",
+            "url": "https://www.geneanet.org/registres/view/363781/9"
+          },
           {
             "type": "registre",
             "titre": "Table des naissances, mariages et décès de 1828, La Désirade : acte n° 2",
@@ -5856,7 +5861,8 @@
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean+baptiste+dit+leo&oc=1"
           }
-        ]
+        ],
+        "metier": "marin"
       }
     ]
   },

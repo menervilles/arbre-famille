@@ -187,13 +187,7 @@ Lu le 01/01/2027, registre Geneanet 363781 : vues 8, 9, 14, 74, 77, 78, 83, 108 
 
 Source nouvelle : Gilbert Cuzent, *Épidémie de la Guadeloupe (1865-1866)*, 1867, pages 75 à 79 (https://wellcomecollection.org/works/w5wv5bed/items?canvas=87). Son texte date le début du 17 novembre, son tableau du 18.
 
-À reporter dans `famille.json` et `fratries.json` par l'autre conversation :
-
-- Jean Baptiste Poullin (`jpou86`) : acte n° 27, vue 8, mort à midi dans sa maison du Souffleur.
-- Jean Baptiste dit Léo Poullin : acte n° 32, vue 9, marin, mort à dix heures du soir au Souffleur. Sa fille Philomène, 5 ans, est morte le même jour à trois heures (n° 28, vue 8).
-- Médard Robin : acte n° 130, vue 74, mort chez la veuve Archange Tuder, au Souffleur.
-- Jean Zéphir Lezeau : acte n° 146, vue 78, « Jean Lezeau dit Zéphir », marin et propriétaire.
-- Marie Joseph Fayette : acte n° 164, vue 83, morte dans sa maison de Baie-Mahault. L'acte nomme son père **Gabriel** Fayette, officier de santé, alors que l'arbre dit Guillaume. Le métier et la mère (Madelaine Siminiaty) concordent : sans doute un prénom mal déclaré, ou un prénom d'usage.
+Reporté dans `famille.json` et `fratries.json` le 01/01/2027 : Jean Baptiste Poullin (n° 27), Léo Poullin (n° 32), Médard Robin (n° 130), Jean Zéphir Lezeau (n° 146), Marie Joseph Fayette (n° 164). Ce dernier acte nomme son père **Gabriel** Fayette au lieu de Guillaume : noté comme piste dans sa fiche.
 
 Enfants morts jeunes : pas de graphique pour l'instant, trop peu de fratries complètes (20 sur 104, et 8 sur 58 côté Line). Pas de durée de vie moyenne des ancêtres : elle serait trompeuse, car tous ont vécu assez longtemps pour avoir un enfant.
 
