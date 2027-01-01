@@ -177,7 +177,7 @@ Famille de Line :
 - [x] Du champ au magasin (`recit-1868.js`) : validé par Stéphane, publié le 01/01/2027. Reste à lire : naissance de Jean Pierre Castera, Toulouse, 24/06/1898, pour le métier de François (base des Archives de Toulouse en maintenance le 01/01/2027)
 - [x] Bordeaux, ville d'arrivée (`recit-1898.js`, carte dans `recit-arrivees.js`) : validé par Stéphane, publié le 01/01/2027. Aucune date d'arrivée connue, seulement la première trace. Geneanet bloque le navigateur en ligne de Claude (01/01/2027) : les actes n'ont pas été relus, le texte suit les fiches
 - [x] 1917, quinze jours de juillet (`recit-1917.js`, graphique dans `recit-guerre.js`) : validé par Stéphane, publié le 01/01/2027. Campagnes lues dans les fiches militaires, notes dans `recherches/savigny.md` et `recherches/line.md`. Reste à trouver : la fiche militaire de Julien Bocheron (Bordeaux, classe 1912)
-- [ ] 1944, les absents (`recit-1944.js`, carte dans `recit-train.js`) : écrit, à faire valider par Stéphane. Accord de Line donné le 01/01/2027 (dit par Stéphane). Toujours rien sur les personnes vivantes. Notes dans `recherches/line.md`
+- [x] 1944, les absents (`recit-1944.js`, carte dans `recit-train.js`) : validé par Stéphane, publié le 02/01/2027. Accord de Line donné le 01/01/2027 (dit par Stéphane). Toujours rien sur les personnes vivantes. Notes dans `recherches/line.md`
 
 #### Décès de 1865 à La Désirade
 
