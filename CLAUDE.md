@@ -59,6 +59,10 @@ Autres pistes : listes de passagers de Bordeaux, pour comprendre les départs ve
 Il veut être prévenu pour passer sur un modèle plus puissant quand un acte reste illisible ou que des indices se contredisent. S'arrêter, décrire le point qui bloque, donner la cote et la vue. Cas connu :
 
 - **Filiation de Bernard Saint-Auret.** Son acte de mariage nomme une autre mère, Jeanne Daman. Jean « St Orens », baptisé à Portets le 09/02/1702, aurait eu 13 ans en 1715, à la naissance d'Élisabeth Sentourens.
+  - Sépulture d'Antoine Sentorens, Beautiran, 31/12/1721 (1 Mi EC 211-R3, vue 85) : mère nommée Marguerite Baillargeau, pas Videau. À son baptême (04/12/1721, vue 83), nom de la mère illisible ; parrain : Jean Sentorens, son grand-père, tailleur d'habits à Portets. Erreur du vicaire ou deuxième couple : non tranché.
+  - Le Jean mort à Beautiran le 11/06/1763 avait environ 60 ans selon l'étude de David Quénéhervé, donc né vers 1703 : âge faux, ou autre Jean.
+  - Même registre, vues 86 à 120 (janvier 1722 à juillet 1725) parcourues rapidement : aucun autre baptême Sentorens vu avant celui de Bernard. Haut de la vue 86 illisible.
+  - Reste à lire : vues 121 à 176 (1725-1731). Un enfant Sentorens × Baillargeau né à moins de neuf mois d'un enfant Videau prouverait deux couples.
 
 ## Prochaines étapes
 
