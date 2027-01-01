@@ -73,5 +73,15 @@
   "Espagne": {"nom": "Espagne (lieu précis inconnu)", "carte": "monde"},
   "Tours": {"nom": "Tours", "carte": "france", "lon": 0.6949, "lat": 47.3943, "commune": "37261"},
   "Bourgueil": {"nom": "Bourgueil", "carte": "france", "lon": 0.1712, "lat": 47.31, "commune": "37031"},
-  "Saint-Benoît-la-Forêt": {"nom": "Saint-Benoît-la-Forêt", "carte": "france", "lon": 0.3215, "lat": 47.209, "commune": "37210"}
+  "Saint-Benoît-la-Forêt": {"nom": "Saint-Benoît-la-Forêt", "carte": "france", "lon": 0.3215, "lat": 47.209, "commune": "37210"},
+  "Jussac": {"nom": "Jussac", "carte": "france", "lon": 2.4214, "lat": 44.9925, "commune": "15083"},
+  "Saint-Gérons": {"nom": "Saint-Gérons", "carte": "france", "lon": 2.2133, "lat": 44.9436, "commune": "15189"},
+  "Langon": {"nom": "Langon", "carte": "france", "lon": -0.2489, "lat": 44.5533, "commune": "33227"},
+  "Hure": {"nom": "Hure", "carte": "france", "lon": 0.0, "lat": 44.549, "commune": "33204"},
+  "Quimper": {"nom": "Quimper", "carte": "france", "lon": -4.1025, "lat": 47.996, "commune": "29232"},
+  "Gouesnou": {"nom": "Gouesnou", "carte": "france", "lon": -4.4647, "lat": 48.4528, "commune": "29061"},
+  "Saint-Sulpice-les-Champs": {"nom": "Saint-Sulpice-les-Champs", "carte": "france", "lon": 2.0406, "lat": 45.9764, "commune": "23246"},
+  "Lizant": {"nom": "Lizant", "carte": "france", "lon": 0.2775, "lat": 46.0853, "commune": "86136"},
+  "Montégut-Lauragais": {"nom": "Montégut-Lauragais", "carte": "france", "lon": 1.9269, "lat": 43.4767, "commune": "31371"},
+  "Garos (Espagne)": {"nom": "Garos, dans le Val d’Aran, en Espagne", "carte": "monde", "lon": 0.823, "lat": 42.699, "court": "Garos"}
 }

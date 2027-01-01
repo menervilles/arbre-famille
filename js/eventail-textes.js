@@ -394,9 +394,10 @@ function mesurerCase(p, cadre) {
  * @param {string[]} lignes
  * @param {boolean} enRayon
  * @param {number} tailleEtoile
+ * @param {number} [bords] place laissée aux deux bouts du nom
  * @returns {Essai}
  */
-function essayer(p, c, lignes, enRayon, tailleEtoile) {
+function essayer(p, c, lignes, enRayon, tailleEtoile, bords = 6) {
   const hauteur = hauteurLignes(lignes);
   const largeur = Math.max(...lignes.map((l, i) => largeurMesuree(l) * proportion(i)));
   const k = zoom.k;
@@ -406,7 +407,7 @@ function essayer(p, c, lignes, enRayon, tailleEtoile) {
   }
   const rayon = c.rayon * k;
   const placeHauteur = enRayon ? c.longueurUtile : c.epaisseurUtile;
-  const placeLargeur = (enRayon ? c.epaisseurUtile : c.longueurVisible) - 6;
+  const placeLargeur = (enRayon ? c.epaisseurUtile : c.longueurVisible) - bords;
   let taille = Math.min(
     TAILLE_MAXI_TELEPHONE,
     (placeHauteur - (estATrouver(p) ? 1 : 4)) / hauteur,
@@ -424,10 +425,10 @@ function essayer(p, c, lignes, enRayon, tailleEtoile) {
   // En rayon, l'étoile suit le bord visible de la case, mais le nom reste au milieu de la case entière
   const coupe = enRayon ? radians(p.secteur.t0 - c.v0) * rayon : 0;
   const auDessus = placeHauteur / 2 - coupe - (hauteur * taille) / 2;
-  const auBout = (placeLargeur + 6 - largeur * taille) / 2;
+  const auBout = (placeLargeur + bords - largeur * taille) / 2;
   if (auDessus >= coin || auBout >= coin + 1) return { taille, recul: 0 };
   taille = Math.min(taille, (placeLargeur - coin) / largeur);
-  const recul = Math.max(0, coin + 1 - (placeLargeur + 6 - largeur * taille) / 2);
+  const recul = Math.max(0, coin + 1 - (placeLargeur + bords - largeur * taille) / 2);
   return { taille, recul };
 }
 
@@ -462,8 +463,8 @@ function choisirTexte(p, c, indispensable) {
   }
   if (indispensable && p.generation && !estATrouver(p)) {
     const lignes = choix.at(-1);
-    const rayon = essayer(p, c, lignes, true, 0);
-    const arc = essayer(p, c, lignes, false, 0);
+    const rayon = essayer(p, c, lignes, true, 0, 4);
+    const arc = essayer(p, c, lignes, false, 0, 4);
     const enRayon = rayon.taille >= arc.taille;
     const essai = enRayon ? rayon : arc;
     if (essai.taille >= 7) return { nom: { lignes, enRayon, ...essai }, tailleEtoile: 0 };

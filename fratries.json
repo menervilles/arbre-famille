@@ -9217,25 +9217,44 @@
       {
         "nom": "René Constant BOCHERON",
         "sexe": "M",
-        "naissance": "1820",
+        "naissance": "08/04/1820",
+        "lieuNaissance": "Pontivy",
+        "metier": "cordonnier",
         "note": "témoin au mariage de son frère en 1851, et à la naissance de son neveu Julien en 1852",
+        "mariages": [
+          {
+            "date": "03/10/1842",
+            "lieu": "Brest",
+            "avec": "Louise Élisa LEMARIE"
+          }
+        ],
         "sources": [
           {
             "type": "arbre",
             "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
-            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=francois+auguste"
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=rene+constant"
           }
         ]
       },
       {
         "nom": "Pierre Marie BOCHERON",
         "sexe": "M",
-        "naissance": "1824",
+        "naissance": "02/01/1824",
+        "lieuNaissance": "Pontivy",
+        "metier": "cordonnier",
+        "note": "veuf de Clarisse Raimond, il se remarie à 69 ans",
+        "mariages": [
+          {
+            "date": "26/08/1893",
+            "lieu": "Paris",
+            "avec": "Jeanne FONTAINE"
+          }
+        ],
         "sources": [
           {
             "type": "arbre",
             "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
-            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=francois+auguste"
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=pierre+marie"
           }
         ]
       }
@@ -9255,9 +9274,9 @@
       {
         "nom": "Guillaume Louis BOCHERON",
         "sexe": "M",
-        "naissance": "1853",
+        "naissance": "22/04/1853",
         "lieuNaissance": "Brest",
-        "deces": "1854",
+        "deces": "01/03/1854",
         "sources": [
           {
             "type": "arbre",
@@ -9303,7 +9322,8 @@
             "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
             "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=bocheron&p=julien+guillaume"
           }
-        ]
+        ],
+        "metier": "cordonnier"
       }
     ]
   },
@@ -9379,9 +9399,14 @@
       {
         "nom": "Anne Louise ESTEYRIES",
         "sexe": "F",
-        "naissance": "1862",
-        "note": "citée en 1863, au mariage de ses parents",
+        "naissance": "14/10/1862",
+        "note": "reconnue par ses parents à leur mariage, en 1863",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de mariage n° 400 de Pierre Esteyries et Jeanne Thibaud, 12/09/1863, Bordeaux (AD33)",
+            "url": "https://www.geneanet.org/registres/view/2297376/92"
+          },
           {
             "type": "acte",
             "titre": "Mariage des parents, n° 400, 12/09/1863, Bordeaux (AD33), cité par l’arbre",
@@ -9392,7 +9417,8 @@
             "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
             "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=esteyries&p=pierre"
           }
-        ]
+        ],
+        "lieuNaissance": "Bordeaux"
       },
       {
         "nom": "André Louis ESTEYRIES",
@@ -9540,17 +9566,138 @@
     "mere": "Jeanne Irma TREMOULET",
     "recherche": {
       "complete": false,
-      "texte": "Liste de l’arbre de jeanphi07, qui donne le lien de chaque acte. Les tables de Bordeaux restent à lire pour les enfants morts jeunes. Le couple est marié depuis 1840."
+      "texte": "Liste de l’arbre d’Annie Araud, mariage de 1840 relu. Cet arbre ajoute une Louise, née en 1867 : elle n’est pas reprise ici, car la mère aurait eu 52 ans. Le prénom Dixième laisse penser que des enfants manquent. Les tables de Bordeaux restent à lire."
     },
     "enfants": [
       {
         "voir": "catherine-eucharis-audubert-1849"
       },
       {
-        "nom": "Jacques AUDUBERT",
+        "nom": "Jeanne Catherine AUDUBERT",
+        "sexe": "F",
+        "naissance": "14/08/1841",
+        "lieuNaissance": "Bordeaux",
+        "deces": "06/07/1844",
+        "lieuDeces": "Bordeaux",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=jeanne+catherine"
+          }
+        ]
+      },
+      {
+        "nom": "Thomas Eugène AUDUBERT",
         "sexe": "M",
-        "naissance": "1857",
+        "naissance": "18/08/1842",
+        "lieuNaissance": "Bordeaux",
+        "deces": "10/04/1875",
+        "lieuDeces": "Bordeaux",
+        "mariages": [
+          {
+            "date": "10/05/1864",
+            "lieu": "Bordeaux",
+            "avec": "Marie Eulalie LAFITTE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=thomas+eugene"
+          }
+        ]
+      },
+      {
+        "nom": "Marthe Catherine Eucaris AUDUBERT",
+        "sexe": "F",
+        "naissance": "23/07/1844",
+        "lieuNaissance": "Bordeaux",
+        "deces": "29/04/1930",
+        "lieuDeces": "Bordeaux",
+        "note": "née dix-sept jours après la mort de sa sœur Jeanne Catherine",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=marthe+catherine+eucaris"
+          }
+        ]
+      },
+      {
+        "nom": "Raymond Gustave AUDUBERT",
+        "sexe": "M",
+        "naissance": "03/07/1847",
+        "lieuNaissance": "Bordeaux",
+        "deces": "21/09/1848",
+        "lieuDeces": "Bordeaux",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=raymond+gustave"
+          }
+        ]
+      },
+      {
+        "nom": "Charles AUDUBERT",
+        "sexe": "M",
+        "naissance": "07/04/1851",
+        "lieuNaissance": "Bordeaux",
+        "deces": "23/05/1920",
+        "lieuDeces": "Bégadan",
+        "mariages": [
+          {
+            "date": "06/06/1873",
+            "lieu": "Bégadan",
+            "avec": "Jeanne Marie GAUTRAIT"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=charles"
+          }
+        ]
+      },
+      {
+        "nom": "Thomas Stanislas AUDUBERT",
+        "sexe": "M",
+        "naissance": "15/03/1852",
+        "lieuNaissance": "Bordeaux",
+        "deces": "09/08/1890",
+        "lieuDeces": "Bordeaux",
+        "note": "né place Mériadeck. Son père est alors maçon",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 395 de Thomas Stanislas Audubert, 17/03/1852, Bordeaux (AD33)",
+            "url": "https://www.geneanet.org/registres/view/2297216/74"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=thomas+stanilas"
+          }
+        ]
+      },
+      {
+        "nom": "Jacques Dixième AUDUBERT",
+        "sexe": "M",
+        "naissance": "22/03/1857",
+        "lieuNaissance": "Bordeaux",
+        "deces": "24/12/1931",
+        "lieuDeces": "Bordeaux",
         "note": "témoin au décès de son père, en 1890",
+        "mariages": [
+          {
+            "date": "28/09/1878",
+            "lieu": "Bordeaux",
+            "avec": "Jeanne Marie LABRIC"
+          }
+        ],
         "sources": [
           {
             "type": "acte",
@@ -9559,8 +9706,8 @@
           },
           {
             "type": "arbre",
-            "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
-            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=audubert&p=francois"
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=jacques+dixieme"
           }
         ]
       }
@@ -14713,6 +14860,1167 @@
             "type": "acte",
             "titre": "Acte de naissance n° 41 de Pierre Paul Combes, 23/08/1841, Roquecourbe (AD81)",
             "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700705/812270015.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "francois-joseph-rimont-marie-ballarin": {
+    "pere": "François Joseph RIMONT",
+    "mere": "Marie BALLARIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables des naissances de Bordeaux lues de 1863 à 1882 et de 1893 à 1902. Celles de 1883 à 1892 restent à lire. Mariage des parents pas trouvé à Bordeaux : sans doute en Espagne. Le décès de Joseph n’est pas dans les tables de Bordeaux de 1871 à 1876."
+    },
+    "enfants": [
+      {
+        "voir": "antoine-rimont-1873"
+      },
+      {
+        "nom": "Joseph RIMONT",
+        "sexe": "M",
+        "naissance": "11/11/1870",
+        "lieuNaissance": "Bordeaux",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 1390 de Joseph Rimont, 14/11/1870, Bordeaux (AD33)",
+            "url": "https://www.geneanet.org/registres/view/2298088/182"
+          }
+        ]
+      }
+    ]
+  },
+  "antoine-rimont-pilar-castaneta": {
+    "pere": "Antoine RIMONT",
+    "mere": "Pilar Juana Margarita CASTAÑETA",
+    "recherche": {
+      "complete": false,
+      "texte": "Tables des naissances de Bordeaux lues de 1899 à 1912. Il manque les années 1913 à 1921."
+    },
+    "enfants": [
+      {
+        "voir": "henri-antoine-rimont-1903"
+      },
+      {
+        "nom": "Henri Maurice Raymond RIMONT",
+        "sexe": "M",
+        "naissance": "11/09/1899",
+        "lieuNaissance": "Bordeaux",
+        "deces": "18/12/1900",
+        "lieuDeces": "Bordeaux",
+        "note": "mort à 15 mois. Son frère, né en 1903, s’appelle aussi Henri",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 1137 d’Henri Maurice Raymond Rimont, 13/09/1899, Bordeaux (AD33)",
+            "url": "https://www.geneanet.org/registres/view/2298117/207"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 1585 d’Henri Maurice Raymond Rimont, 19/12/1900, Bordeaux (AD33)",
+            "url": "https://www.geneanet.org/registres/view/2298284/222"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Carmen RIMONT",
+        "sexe": "F",
+        "naissance": "22/09/1901",
+        "lieuNaissance": "Bordeaux",
+        "deces": "20/08/1955",
+        "lieuDeces": "Lourdes",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 1073 de Marie Carmen Rimont, 24/09/1901, Bordeaux, avec son décès en marge (AD33)",
+            "url": "https://www.geneanet.org/registres/view/2298119/190"
+          }
+        ]
+      },
+      {
+        "nom": "Joseph Charles RIMONT",
+        "sexe": "M",
+        "naissance": "26/02/1909",
+        "lieuNaissance": "Bordeaux",
+        "deces": "11/12/1985",
+        "lieuDeces": "L’Isle-sur-la-Sorgue",
+        "mariages": [
+          {
+            "date": "1933",
+            "lieu": "Marseille",
+            "avec": "Léonie AUTHEUIL"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 230 de Joseph Charles Rimont, 28/02/1909, Bordeaux, avec mariage et décès en marge (AD33)",
+            "url": "https://www.geneanet.org/registres/view/2298127/41"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-pierre-audubert-jeanne-martin": {
+    "pere": "Jean Pierre AUDUBERT",
+    "mere": "Jeanne MARTIN",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre d’Annie Araud. Les registres de Gagnac-sur-Cère restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "francois-audubert-1812"
+      },
+      {
+        "nom": "Jean AUDUBERT",
+        "sexe": "M",
+        "naissance": "27/12/1805",
+        "lieuNaissance": "Gagnac-sur-Cère",
+        "mariages": [
+          {
+            "date": "11/11/1828",
+            "lieu": "Gagnac-sur-Cère",
+            "avec": "Marie AUDUBERT"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=jean"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Pierre AUDUBERT",
+        "sexe": "M",
+        "naissance": "02/06/1808",
+        "lieuNaissance": "Gagnac-sur-Cère",
+        "deces": "11/01/1889",
+        "lieuDeces": "Bordeaux",
+        "mariages": [
+          {
+            "date": "11/02/1836",
+            "lieu": "Haux",
+            "avec": "Marie VACHÉ"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=jean+pierre"
+          }
+        ]
+      },
+      {
+        "nom": "Catherine AUDUBERT",
+        "sexe": "F",
+        "naissance": "22/07/1810",
+        "lieuNaissance": "Gagnac-sur-Cère",
+        "deces": "09/09/1831",
+        "lieuDeces": "Bordeaux",
+        "mariages": [
+          {
+            "date": "10/11/1829",
+            "lieu": "Bordeaux",
+            "avec": "Benoît BENNE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=catherine"
+          }
+        ]
+      },
+      {
+        "nom": "Magdeleine AUDUBERT",
+        "sexe": "F",
+        "naissance": "11/11/1815",
+        "lieuNaissance": "Gagnac-sur-Cère",
+        "mariages": [
+          {
+            "date": "21/08/1835",
+            "lieu": "Gagnac-sur-Cère",
+            "avec": "Bernard PONCHIE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=magdeleine"
+          }
+        ]
+      },
+      {
+        "nom": "Guillaume AUDUBERT",
+        "sexe": "M",
+        "naissance": "23/04/1819",
+        "lieuNaissance": "Gagnac-sur-Cère",
+        "mariages": [
+          {
+            "date": "24/02/1848",
+            "lieu": "Bordeaux",
+            "avec": "Jeanne Félicie DEJEAN"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=guillaume"
+          }
+        ]
+      }
+    ]
+  },
+  "francois-audubert-marie-lescure": {
+    "pere": "François AUDUBERT",
+    "mere": "Marie LESCURE",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre d’Annie Araud. Les registres de Gagnac-sur-Cère restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "jean-pierre-audubert-1778"
+      },
+      {
+        "nom": "Toinette AUDUBERT",
+        "sexe": "F",
+        "naissance": "15/12/1762",
+        "lieuNaissance": "Gagnac-sur-Cère",
+        "deces": "11/08/1763",
+        "lieuDeces": "Gagnac-sur-Cère",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=toinette"
+          }
+        ]
+      },
+      {
+        "nom": "Jean AUDUBERT",
+        "sexe": "M",
+        "naissance": "1763",
+        "lieuNaissance": "Gagnac-sur-Cère",
+        "deces": "04/08/1836",
+        "lieuDeces": "Gagnac-sur-Cère",
+        "mariages": [
+          {
+            "date": "21/09/1798",
+            "lieu": "Sousceyrac",
+            "avec": "Marie Catherine VERDIÉ"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&oc=1&p=jean"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre AUDUBERT",
+        "sexe": "M",
+        "naissance": "27/06/1765",
+        "lieuNaissance": "Gagnac-sur-Cère",
+        "deces": "12/03/1783",
+        "lieuDeces": "Gagnac-sur-Cère",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&oc=1&p=pierre"
+          }
+        ]
+      },
+      {
+        "nom": "Françoise AUDUBERT",
+        "sexe": "F",
+        "naissance": "15/05/1774",
+        "lieuNaissance": "Gagnac-sur-Cère",
+        "mariages": [
+          {
+            "date": "01/03/1798",
+            "lieu": "Gagnac-sur-Cère",
+            "avec": "Jean VERGNE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&oc=1&p=francoise"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-baptiste-audubert-guillaumette-felzines": {
+    "pere": "Jean Baptiste AUDUBERT",
+    "mere": "Guillaumette FELZINES",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre d’Annie Araud. Les registres de Gagnac-sur-Cère restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "francois-audubert-1738"
+      },
+      {
+        "nom": "Marie AUDUBERT",
+        "sexe": "F",
+        "naissance": "1734",
+        "lieuNaissance": "Savigny",
+        "deces": "1792",
+        "lieuDeces": "Savigny",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&oc=1&p=francois"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre AUDUBERT",
+        "sexe": "M",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&oc=1&p=francois"
+          }
+        ]
+      }
+    ]
+  },
+  "hugues-lescure-toinette-canals": {
+    "pere": "Hugues LESCURE",
+    "mere": "Toinette CANALS",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre d’Annie Araud. Les registres de Gagnac-sur-Cère restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "marie-lescure-1737"
+      },
+      {
+        "nom": "Pierre LESCURE",
+        "sexe": "M",
+        "naissance": "17/08/1739",
+        "lieuNaissance": "Gagnac-sur-Cère",
+        "deces": "10/12/1790",
+        "lieuDeces": "Gagnac-sur-Cère",
+        "mariages": [
+          {
+            "date": "22/10/1777",
+            "lieu": "Gagnac-sur-Cère",
+            "avec": "Françoise FEIS"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=lescure&p=pierre"
+          }
+        ]
+      }
+    ]
+  },
+  "guillaume-tremoulet-jeanne-labarbe": {
+    "pere": "Guillaume TREMOULET",
+    "mere": "Jeanne LABARBE",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre d’Annie Araud, mariage de 1817 relu. Les prénoms Dixième et Onzième laissent penser que des enfants manquent. Les registres de Bordeaux restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "jeanne-irma-tremoulet-1815"
+      },
+      {
+        "nom": "Pauline TREMOULET",
+        "sexe": "F",
+        "naissance": "27/08/1812",
+        "lieuNaissance": "Bordeaux",
+        "deces": "03/11/1812",
+        "lieuDeces": "Bordeaux",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=tremoulet&p=pauline"
+          }
+        ]
+      },
+      {
+        "nom": "Guillaume TREMOULET",
+        "sexe": "M",
+        "naissance": "18/12/1813",
+        "lieuNaissance": "Bordeaux",
+        "deces": "21/05/1814",
+        "lieuDeces": "Bordeaux",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=tremoulet&oc=1&p=guillaume"
+          }
+        ]
+      },
+      {
+        "nom": "Raymond TREMOULET",
+        "sexe": "M",
+        "naissance": "09/10/1816",
+        "lieuNaissance": "Bordeaux",
+        "deces": "23/05/1890",
+        "lieuDeces": "Caudéran",
+        "mariages": [
+          {
+            "date": "19/06/1844",
+            "lieu": "Bordeaux",
+            "avec": "Marguerite Laure FOURTON"
+          },
+          {
+            "date": "08/12/1857",
+            "lieu": "Bordeaux",
+            "avec": "Basiline CATHERINE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=tremoulet&p=raymond"
+          }
+        ]
+      },
+      {
+        "nom": "Jacques Dixième TREMOULET",
+        "sexe": "M",
+        "naissance": "17/08/1818",
+        "lieuNaissance": "Bordeaux",
+        "deces": "14/08/1891",
+        "lieuDeces": "Bordeaux",
+        "mariages": [
+          {
+            "date": "14/02/1867",
+            "lieu": "Bordeaux",
+            "avec": "Jeanne ETCHEVARNE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=tremoulet&p=jacques+dixieme"
+          }
+        ]
+      },
+      {
+        "nom": "Louis Onzième TREMOULET",
+        "sexe": "M",
+        "naissance": "04/10/1820",
+        "lieuNaissance": "Bordeaux",
+        "deces": "19/05/1895",
+        "lieuDeces": "Bordeaux",
+        "mariages": [
+          {
+            "date": "08/03/1845",
+            "lieu": "Bordeaux",
+            "avec": "Marie CIBEYRE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=tremoulet&p=louis+onzieme"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-pierre-tremoulet-antoinette-noel": {
+    "pere": "Jean Pierre TREMOULET",
+    "mere": "Antoinette NOËL",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre d’Annie Araud. Les registres de la paroisse Saint-Seurin, à Bordeaux, restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "guillaume-tremoulet-1786"
+      },
+      {
+        "nom": "Jeanne TREMOULET",
+        "sexe": "F",
+        "naissance": "08/07/1781",
+        "lieuNaissance": "Bordeaux",
+        "mariages": [
+          {
+            "date": "04/08/1806",
+            "lieu": "Bordeaux",
+            "avec": "Pierre Jacques DUBOIS"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=tremoulet+ou+trimoulet&p=jeanne"
+          }
+        ]
+      },
+      {
+        "nom": "Jeanne TREMOULET",
+        "sexe": "F",
+        "naissance": "20/08/1782",
+        "lieuNaissance": "Bordeaux",
+        "deces": "27/10/1860",
+        "lieuDeces": "Bordeaux",
+        "mariages": [
+          {
+            "date": "22/03/1804",
+            "lieu": "Bordeaux",
+            "avec": "Jacques RIFEAU"
+          },
+          {
+            "date": "01/08/1821",
+            "lieu": "Bordeaux",
+            "avec": "Jean SAIGNE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=tremoulet&p=jeanne"
+          }
+        ]
+      },
+      {
+        "nom": "Jean TREMOULET",
+        "sexe": "M",
+        "naissance": "13/04/1789",
+        "lieuNaissance": "Bordeaux",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=tremoulet&oc=1&p=jean"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre TREMOULET",
+        "sexe": "M",
+        "naissance": "11/03/1795",
+        "lieuNaissance": "Bordeaux",
+        "deces": "03/03/1839",
+        "lieuDeces": "Bordeaux",
+        "demi": {
+          "par": "pere",
+          "avec": "Marie LACOMBE"
+        },
+        "note": "son nom est aussi écrit Trimoulet",
+        "mariages": [
+          {
+            "date": "20/12/1817",
+            "lieu": "Bordeaux",
+            "avec": "Marie FOURCADE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=trimoulet&p=pierre"
+          }
+        ]
+      }
+    ]
+  },
+  "guillaume-noel-marie-chambaudet": {
+    "pere": "Guillaume NOËL",
+    "mere": "Marie CHAMBAUDET",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre d’Annie Araud. Les registres de Hure restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "antoinette-noel-1756"
+      },
+      {
+        "nom": "Guillaume NOËL",
+        "sexe": "M",
+        "naissance": "1772",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
+            "url": "https://gw.geneanet.org/aaraud?lang=fr&n=noel&p=antoinette"
+          }
+        ]
+      }
+    ]
+  },
+  "baptiste-esteyries-catherine-courboules": {
+    "pere": "Baptiste ESTEYRIES",
+    "mere": "Catherine COURBOULES",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre lespoune. Les registres de Laroquebrou et de Montvert restent à lire. Aucun enfant connu entre 1829 et 1836."
+    },
+    "enfants": [
+      {
+        "voir": "pierre-esteyries-1836"
+      },
+      {
+        "nom": "Jean Antoine ESTEYRIES",
+        "sexe": "M",
+        "naissance": "11/09/1840",
+        "lieuNaissance": "Montvert",
+        "note": "il vit à Bordeaux en 1875, à la naissance de sa fille Catherine",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&p=jean+antoine"
+          }
+        ]
+      },
+      {
+        "nom": "Philippe ESTEYRIES",
+        "sexe": "M",
+        "naissance": "vers 1843",
+        "lieuNaissance": "Savigny",
+        "note": "cité une seule fois, à 13 ans, au recensement de 1856. C’est peut-être Antoine, sous un autre prénom",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=2&p=philippe"
+          }
+        ]
+      },
+      {
+        "nom": "Antoine ESTEYRIES",
+        "sexe": "M",
+        "naissance": "20/11/1843",
+        "lieuNaissance": "Montvert",
+        "deces": "15/01/1893",
+        "lieuDeces": "Aurillac",
+        "metier": "cordonnier",
+        "note": "déclaré sous le nom d’Esturgies. Un jugement corrige l’erreur en août 1871, cinq mois avant son mariage",
+        "mariages": [
+          {
+            "date": "17/01/1872",
+            "lieu": "Laroquebrou",
+            "avec": "Marie FOUR"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=4&p=antoine"
+          }
+        ]
+      },
+      {
+        "nom": "Frédéric ESTEYRIES",
+        "sexe": "M",
+        "naissance": "09/07/1845",
+        "lieuNaissance": "Montvert",
+        "metier": "boucher",
+        "mariages": [
+          {
+            "date": "30/04/1872",
+            "lieu": "Saint-Paul-des-Landes",
+            "avec": "Marguerite DELROUX"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=1&p=frederic"
+          }
+        ]
+      },
+      {
+        "nom": "Catherine ESTEYRIES",
+        "sexe": "F",
+        "naissance": "11/04/1849",
+        "lieuNaissance": "Laroquebrou",
+        "metier": "lingère",
+        "mariages": [
+          {
+            "date": "1878",
+            "lieu": "Laroquebrou",
+            "avec": "Pierre PERISSAGOL"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=2&p=catherine"
+          }
+        ]
+      }
+    ]
+  },
+  "antoine-esteyries-gabrielle-belmont": {
+    "pere": "Antoine ESTEYRIES",
+    "mere": "Gabrielle BELMONT",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre lespoune, qui cite aussi une Marianne sans date : peut-être Marie Anne. Les registres de Laroquebrou restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "baptiste-esteyries-1804"
+      },
+      {
+        "nom": "Marie Anne ESTEYRIES",
+        "sexe": "F",
+        "naissance": "27/11/1797",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&p=marie+anne"
+          }
+        ]
+      },
+      {
+        "nom": "Jean ESTEYRIES",
+        "sexe": "M",
+        "naissance": "03/01/1800",
+        "lieuNaissance": "Laroquebrou",
+        "deces": "02/12/1839",
+        "lieuDeces": "Aigre",
+        "metier": "cordonnier",
+        "histoire": [
+          {
+            "titre": "Sur les pas de son oncle",
+            "texte": "En 1812, un Jean Esteyries de Laroquebrou se marie à Aigre, en Charente, à environ 200 km de chez lui. Treize ans plus tard, son neveu Jean, cordonnier, se marie dans le même bourg. Il y passe le reste de sa vie, et son nom y devient Estery.",
+            "liens": [
+              {
+                "titre": "L’oncle",
+                "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=10&p=jean"
+              },
+              {
+                "titre": "Le neveu",
+                "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries+estery&p=jean"
+              }
+            ]
+          }
+        ],
+        "mariages": [
+          {
+            "date": "03/10/1825",
+            "lieu": "Aigre",
+            "avec": "Marie Céleste DOMAIN"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries+estery&p=jean"
+          }
+        ]
+      },
+      {
+        "nom": "Antoine ESTEYRIES",
+        "sexe": "M",
+        "naissance": "05/10/1801",
+        "lieuNaissance": "Laroquebrou",
+        "metier": "cordonnier",
+        "mariages": [
+          {
+            "date": "24/11/1824",
+            "lieu": "Maurs",
+            "avec": "Marie CARVASSE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=1&p=antoine"
+          }
+        ]
+      },
+      {
+        "nom": "Jeanne ESTEYRIES",
+        "sexe": "F",
+        "naissance": "21/04/1807",
+        "lieuNaissance": "Laroquebrou",
+        "deces": "21/06/1889",
+        "lieuDeces": "Laroquebrou",
+        "note": "veuve de Jean Bennet",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=2&p=jeanne"
+          }
+        ]
+      },
+      {
+        "nom": "Marie ESTEYRIES",
+        "sexe": "F",
+        "naissance": "04/06/1809",
+        "lieuNaissance": "Laroquebrou",
+        "deces": "01/04/1884",
+        "lieuDeces": "Maurs",
+        "mariages": [
+          {
+            "date": "11/05/1831",
+            "lieu": "Laroquebrou",
+            "avec": "Antoine Justin BABOLÈNE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=4&p=marie"
+          }
+        ]
+      },
+      {
+        "nom": "Antoine ESTEYRIES",
+        "sexe": "M",
+        "naissance": "04/02/1812",
+        "lieuNaissance": "Laroquebrou",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=2&p=antoine"
+          }
+        ]
+      },
+      {
+        "nom": "Jean ESTEYRIES",
+        "sexe": "M",
+        "naissance": "09/05/1813",
+        "lieuNaissance": "Laroquebrou",
+        "deces": "20/12/1879",
+        "lieuDeces": "Laroquebrou",
+        "metier": "boucher",
+        "mariages": [
+          {
+            "date": "16/02/1835",
+            "lieu": "Saint-Victor",
+            "avec": "Marguerite VALS"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=6&p=jean"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-esteyries-marianne-crouzille": {
+    "pere": "Jean ESTEYRIES",
+    "mere": "Marianne CROUZILLE",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre lespoune. Les registres de Laroquebrou restent à lire : rien n’est connu de 1767 à 1778."
+    },
+    "enfants": [
+      {
+        "voir": "antoine-esteyries-1778"
+      },
+      {
+        "nom": "Marie ESTEYRIES",
+        "sexe": "F",
+        "note": "encore en vie en février 1813",
+        "mariages": [
+          {
+            "date": "06/07/1790",
+            "lieu": "Laroquebrou",
+            "avec": "Jean BONAL"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=8&p=marie"
+          }
+        ]
+      },
+      {
+        "nom": "Jean ESTEYRIES",
+        "sexe": "M",
+        "naissance": "26/01/1784",
+        "lieuNaissance": "Laroquebrou",
+        "mariages": [
+          {
+            "date": "02/05/1812",
+            "lieu": "Aigre",
+            "avec": "Catherine GUIDET"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=10&p=jean"
+          }
+        ]
+      },
+      {
+        "nom": "Géraud ESTEYRIES",
+        "sexe": "M",
+        "naissance": "08/10/1787",
+        "lieuNaissance": "Laroquebrou",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=4&p=geraud"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre ESTEYRIES",
+        "sexe": "M",
+        "naissance": "10/01/1789",
+        "lieuNaissance": "Laroquebrou",
+        "deces": "18/04/1790",
+        "lieuDeces": "Laroquebrou",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=1&p=pierre"
+          }
+        ]
+      }
+    ]
+  },
+  "bernard-belmont-elisabeth-alayrangue": {
+    "pere": "Bernard BELMONT",
+    "mere": "Elisabeth ALAYRANGUE",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre lespoune. Les registres de Laroquebrou restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "gabrielle-belmont-1773"
+      },
+      {
+        "nom": "Marie BELMONT",
+        "sexe": "F",
+        "naissance": "13/05/1785",
+        "lieuNaissance": "Laroquebrou",
+        "mariages": [
+          {
+            "date": "23/04/1804",
+            "lieu": "Laroquebrou",
+            "avec": "Joachim FOUR"
+          }
+        ],
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=belmont&p=marie"
+          }
+        ]
+      },
+      {
+        "nom": "Bernard BELMONT",
+        "sexe": "M",
+        "naissance": "11/01/1789",
+        "lieuNaissance": "Laroquebrou",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=belmont&oc=1&p=bernard"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-bernard-esteyries-marie-lassale": {
+    "pere": "Jean Bernard ESTEYRIES",
+    "mere": "Marie LASSALE",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre lespoune. Les registres de Laroquebrou restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "jean-esteyries-1746"
+      },
+      {
+        "nom": "Géraud François ESTEYRIES",
+        "sexe": "M",
+        "naissance": "1750",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=8&p=jean"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-crouzille-marie-caldemaison": {
+    "pere": "Jean CROUZILLE",
+    "mere": "Marie CALDEMAISON",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre lespoune. Les registres de Laroquebrou restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "marianne-crouzille-1744"
+      },
+      {
+        "nom": "Pierre CROUZILLE",
+        "sexe": "M",
+        "naissance": "1743",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=crouzille&p=marianne"
+          }
+        ]
+      },
+      {
+        "nom": "Marie CROUZILLE",
+        "sexe": "F",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=crouzille&p=marianne"
+          }
+        ]
+      }
+    ]
+  },
+  "pierre-belmont-marie-darses": {
+    "pere": "Pierre BELMONT",
+    "mere": "Marie DARSES",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre lespoune. Les registres de Saint-Gérons restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "bernard-belmont-1749"
+      },
+      {
+        "nom": "Hugues BELMONT",
+        "sexe": "M",
+        "naissance": "1740",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=belmont&p=bernard"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre BELMONT",
+        "sexe": "M",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=belmont&p=bernard"
+          }
+        ]
+      },
+      {
+        "nom": "François BELMONT",
+        "sexe": "M",
+        "naissance": "1744",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=belmont&p=bernard"
+          }
+        ]
+      },
+      {
+        "nom": "Jean BELMONT",
+        "sexe": "M",
+        "naissance": "1744",
+        "lieuNaissance": "Savigny",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
+            "url": "https://gw.geneanet.org/lespoune?lang=fr&n=belmont&p=bernard"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-guillaume-dausset-catherine-astorges": {
+    "pere": "Jean Guillaume DAUSSET",
+    "mere": "Catherine ASTORGES",
+    "recherche": {
+      "complete": false,
+      "texte": "Liste de l’arbre de jeanphi07. Les registres de Laroquebrou restent à lire. Guillaume Dausset, cordonnier à Bordeaux et témoin en 1856, est peut-être un frère."
+    },
+    "enfants": [
+      {
+        "voir": "marie-dausset-1831"
+      },
+      {
+        "nom": "Marie DAUSSET",
+        "sexe": "F",
+        "naissance": "18/08/1836",
+        "lieuNaissance": "Laroquebrou",
+        "deces": "24/09/1912",
+        "lieuDeces": "Bordeaux",
+        "note": "elle porte le même prénom que sa sœur aînée, encore en vie",
+        "sources": [
+          {
+            "type": "arbre",
+            "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
+            "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=dausset&p=marie"
           }
         ]
       }

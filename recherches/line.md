@@ -4,11 +4,36 @@ Savigny a son propre fichier : `savigny.md`.
 
 ## Bordeaux et Brest
 
-Source : arbre Geneanet `jeanphi07`, qui donne le lien de chaque acte (archives de la Gironde, Brest, Pontivy). Fait : Bocheron, Esteyries, Lesouple, Audubert.
+Source : arbre Geneanet `jeanphi07`, qui donne le lien de chaque acte (archives de la Gironde, Brest, Pontivy). Fait : Bocheron, Esteyries, Lesouple, Audubert, Rimont.
 
-Reste : tables des naissances de Bordeaux et de Brest, pour les enfants morts jeunes ; famille Rimont (Ballarin, Castaneta), absente de cet arbre ; parents de Léocadie Hébert, Jeanne Thibaud, Marie Dausset et Jeanne Irma Trémoulet. Auguste Yves Bocheron, mort à Gorée le 09/09/1883 : marin, soldat ou civil ?
+Aussi utilisés : arbre `aaraud` (Audubert et Trémoulet, avec les adresses de Bordeaux) et arbre `lespoune` (Esteyries, Laroquebrou).
 
-L'arbre nomme aussi les parents de François Auguste Bocheron, Pierre Esteyries, Jean Baptiste Louis Lesouple et François Audubert : une génération à ajouter après lecture des actes.
+### Lire les registres de Bordeaux sans payer
+
+Geneanet les montre gratuitement, en zoom. Une adresse : `https://www.geneanet.org/registres/view/ID/PAGE`. Pas de blocage constaté le 01/01/2027.
+
+- Liste des registres : `https://www.geneanet.org/registres/geo/FRA/F33/Bordeaux/france-gironde-bordeaux`, puis « Tables décennales » ou « État civil » (48 pages de 100, dans l'ordre des années).
+- Chaque année a 3 sections, plus La Bastide à partir de 1865. Les registres de la ville (`table annuelle…`) contiennent aussi les actes.
+- De 1863 à 1902, une table est rangée par lettre, puis par section et par année, pas par nom : il faut lire toute la lettre. De 1903 à 1912, elle est vraiment alphabétique.
+
+| Années | Naissances | Mariages | Décès |
+|---|---|---|---|
+| 1863-1872 | 1442944 (A-C), 1442955 (D-K), 1442960 (L-Z) | 1442013 (A-G), 1442024 (G-Z) | 1441464 (A-G), 1441476 (H-Z) |
+| 1873-1882 | 1442945 (A-C), 1442954 (D-G), 1442956 (H-Z) | 1442022 | 1441465, 1441477 (H-Z) |
+| 1883-1892 | 2298488, 2298489 | 1442015 (A-K), 1442026 (L-Z) | 1441462 (A-E), 1441473 (F-M), 1441479 (N-Z) |
+| 1893-1902 | 2298490, 2298491 (H-Z) | 1442014 (A-H), 1442025 (H-Z) | 1441463, 1441474 (G-Z) |
+| 1903-1912 | 1442946 (A-G), 1442957 (H-Z) | 1442023 | 1441466 (A-H), 1441475 (H-Z) |
+
+Lettre R lue : naissances de 1863 à 1882 et de 1893 à 1912 ; mariages de 1869 à août 1871 et de 1903 à 1912 ; décès de septembre 1870 à 1876 et de 1903 à 1912.
+
+### Reste
+
+- Rimont : naissances de 1883 à 1892 (2298489, images 440 à 505), et de 1913 à 1921 pour les enfants d'Antoine et Pilar. Mariage et divorce de François Joseph et Marie Ballarin. Thérésa Rimont, femme de Vincent Mirat, mère à Bordeaux en 1872 : sœur de François Joseph ?
+- Castañeta, de Garos : Magdeleine Marie, femme de Sébastien Turmo (enfants à Bordeaux en 1877), et Léontine (1869-1945), femme Bergeot, sont peut-être des sœurs de Pilar. Lien non prouvé.
+- Enfants morts jeunes : Esteyries et Thibaud (1864-1884), Lesouple et Dausset (1851-1875), Lesouple et Audubert (1874-1895), Bocheron et Esteyries (1885-1897). Aucun n'apparaît dans les index de Geneanet.
+- Audubert : l'arbre `aaraud` donne une Louise née en 1867, quand la mère aurait eu 52 ans. Non reprise.
+- Registres de Gagnac-sur-Cère (AD46), Laroquebrou et Montvert (AD15), Hure et Langon (AD33), La Rochelle, Saint-Sulpice-les-Champs : rien de lu, les listes viennent des arbres.
+- Auguste Yves Bocheron, mort à Gorée le 09/09/1883 : marin, soldat ou civil ?
 
 ## Bessens (Tarn-et-Garonne), famille Labelle
 
