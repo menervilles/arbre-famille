@@ -22,6 +22,7 @@
   "Cahors": {"nom": "Cahors", "carte": "france", "lon": 1.4406, "lat": 44.4507, "commune": "46042"},
   "La Désirade": {"nom": "La Désirade", "carte": "guadeloupe", "lon": -61.0486, "lat": 16.3208, "commune": "97110"},
   "Les Abymes": {"nom": "Les Abymes", "carte": "guadeloupe", "lon": -61.5017, "lat": 16.2727, "commune": "97101"},
+  "Pointe-à-Pitre": {"nom": "Pointe-à-Pitre", "carte": "guadeloupe", "lon": -61.5336, "lat": 16.2411, "commune": "97120"},
   "Bordeaux": {"nom": "Bordeaux", "carte": "france", "lon": -0.5734, "lat": 44.8576, "commune": "33063"},
   "Libourne": {"nom": "Libourne", "carte": "france", "lon": -0.2348, "lat": 44.9129, "commune": "33243"},
   "Castres": {"nom": "Castres", "carte": "france", "lon": 2.2382, "lat": 43.6156, "commune": "81065"},

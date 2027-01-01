@@ -5717,8 +5717,117 @@
           ],
           "parents": [
             {
-              "nom": "Grand-père paternel",
-              "inconnu": true
+              "nom": "Albert Marcel Loetare NATENDAL",
+              "sexe": "M",
+              "naissance": "21/03/1909",
+              "lieuNaissance": "Pointe-à-Pitre",
+              "deces": "15/03/1999",
+              "lieuDeces": "Les Abymes",
+              "hypothese": "d’après un souvenir de famille, à confirmer par un acte",
+              "sources": [
+                {
+                  "type": "fichier",
+                  "titre": "Fichier des décès de l’Insee, famille Natendal, acte n° 222 (acte-deces.fr)",
+                  "url": "https://www.acte-deces.fr/recherche-deces-famille-natendal"
+                },
+                {
+                  "type": "famille",
+                  "titre": "Nom et origine donnés par la famille : Marcel « Nathendal », venu de Marie-Galante"
+                }
+              ],
+              "histoire": [
+                {
+                  "titre": "Retrouvé grâce à un souvenir",
+                  "piste": true,
+                  "texte": "La famille se souvient d’un « Marcel Nathendal », venu de Marie-Galante, sans être sûre de l’orthographe. Le fichier des décès de l’Insee ne connaît qu’un seul Natendal : Albert Marcel Loetare, né à Pointe-à-Pitre et mort aux Abymes à 89 ans. C’est très probablement lui.",
+                  "liens": [
+                    {
+                      "titre": "Fichier des décès, famille Natendal",
+                      "url": "https://www.acte-deces.fr/recherche-deces-famille-natendal"
+                    }
+                  ]
+                },
+                {
+                  "titre": "Un prénom du calendrier, lui aussi",
+                  "texte": "Le 21 mars 1909 est le dimanche de Lætare, au milieu du carême. Son troisième prénom, Loetare, vient très probablement de là. Annoncia, elle, est née un 25 mars, le jour de l’Annonciation.",
+                  "liens": [
+                    {
+                      "titre": "Fichier des décès, famille Natendal",
+                      "url": "https://www.acte-deces.fr/recherche-deces-famille-natendal"
+                    }
+                  ]
+                },
+                {
+                  "titre": "Ce qui trancherait",
+                  "piste": true,
+                  "texte": "Son acte de naissance donnera le nom de ses parents. Le registre de 1909 n’est pas en ligne : il est à la mairie de Pointe-à-Pitre et aux Archives de la Guadeloupe (cote 1 E 1095). Son acte de décès, aux Abymes, peut aussi les nommer.",
+                  "liens": [
+                    {
+                      "titre": "Registre 1 E 1095, Archives de la Guadeloupe",
+                      "url": "https://earchives.archivesguadeloupe.fr/archives/search/default/Pointe-%C3%A0-Pitre%20naissances%201909?view=list"
+                    }
+                  ]
+                }
+              ],
+              "parents": [
+                {
+                  "nom": "Père ou mère d’Albert Marcel",
+                  "inconnu": true,
+                  "sexe": "?",
+                  "histoire": [
+                    {
+                      "titre": "Un nom né le 27 septembre 1848",
+                      "piste": true,
+                      "texte": "Ce jour-là, à Pointe-à-Pitre, Julie, 45 ans, ménagère, née à Marie-Galante, se présente à la mairie. L’esclavage est aboli depuis quatre mois. Elle reconnaît ses quatre enfants : Jeanne, 19 ans, cuisinière ; Mélanie, 17 ans, couturière ; Monrose, 14 ans ; Marguerite, 9 ans. L’officier leur donne « à tous cinq » le nom de Natendal. Albert Marcel descend très probablement de cette famille.",
+                      "liens": [
+                        {
+                          "titre": "Voir l’acte de 1848",
+                          "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_023_C.jpg"
+                        },
+                        {
+                          "titre": "Page suivante",
+                          "url": "https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E/1E36_055/FRAD971_1E36_055_120_024_C.jpg"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "Monrose, le marin",
+                      "piste": true,
+                      "texte": "Le garçon de 14 ans devient marin. Il épouse Simone Alphonsine Jacquot, dite « Petite Cabrite », qui avait reçu son nom à Petit-Canal en 1854. En décembre 1902, il est présent au mariage de leur fille Isaure Rosa, à Pointe-à-Pitre.",
+                      "liens": [
+                        {
+                          "titre": "Mariage de 1902",
+                          "url": "https://www.geneanet.org/registres/view/362753/102"
+                        },
+                        {
+                          "titre": "Simone Alphonsine Jacquot (Anchoukaj)",
+                          "url": "https://www.anchoukaj.org/resultats.php?nom=JACQUOT&button=rechercher"
+                        }
+                      ]
+                    },
+                    {
+                      "titre": "Deux candidats connus",
+                      "piste": true,
+                      "texte": "Deux Natendal, nés en 1875, figurent au registre militaire. Eugène Landry, fils de Monrose et de Simone Alphonsine Jacquot, est né et vit à Pointe-à-Pitre, où naîtra Albert Marcel. Edouard Gabriel, fils d’Elmire Natendal, est né à Grand-Bourg de Marie-Galante, l’île dont parle la famille. Rien ne permet encore de choisir, et il peut s’agir d’un autre enfant Natendal.",
+                      "liens": [
+                        {
+                          "titre": "Fiche d’Eugène Landry",
+                          "url": "https://earchives.archivesguadeloupe.fr/viewer/viewer/R/1R036/FRAD971_1R036_257_C.jpg?matriculeID=FRAD971_01R0036_0004072"
+                        },
+                        {
+                          "titre": "Fiche d’Edouard Gabriel",
+                          "url": "https://earchives.archivesguadeloupe.fr/viewer/viewer/R/1R036/FRAD971_1R036_046_C.jpg?matriculeID=FRAD971_01R0036_0003861"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nom": "Autre parent d’Albert Marcel",
+                  "inconnu": true,
+                  "sexe": "?"
+                }
+              ]
             },
             {
               "nom": "Annoncia MENERVILLE",

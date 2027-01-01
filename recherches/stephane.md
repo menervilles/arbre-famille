@@ -20,3 +20,21 @@ Descendances à ouvrir (nom/prénom/oc) : poullin/jean/0, requin/gregoire/0, sav
 Dans l'arbre `m658` : Jean Foy × Jousseaume, Jousseaume × Poullin, L'Eau × Lemire, Lemire × Hébert, Robin × Léchelle, Millard × Romain, Millard × Renou, Renou × Perronnet.
 
 Autres : François Ménerville (enfants d'Ambroise et de Christonne Bellon Brigit), registres des Abymes de 1848 à 1870.
+
+## Natendal (grand-père paternel, piste)
+
+Souvenir de famille : « Marcel Nathendal », de Marie-Galante. Retenu : Albert Marcel Loetare Natendal (1909-1999), seul du nom au fichier Insee. Nom très rare.
+
+Actes lus :
+- Nouveaux libres, Pointe-à-Pitre, 27/09/1848, 1 E 36/55, articles 1857 à 1861, vues 23 et 24 : Julie (45 ans) et ses enfants Jeanne, Mélanie, Monrose, Marguerite. Le relevé Anchoukaj donne 19 ans à Marguerite : l'acte dit 9.
+- Mariage Hautoir × Isaure Rosa Natendal, Pointe-à-Pitre, 03/12/1902 (Geneanet 362753, vues 102 et 103) : fille de Monrose, marin, et de Simone Alphonsine Jacquot, dite Petite Cabrite.
+- Registre militaire 1895, 1 R 36 : Eugène Landry (n° 756) et Edouard Gabriel (n° 545).
+
+Sans résultat : tables des naissances de Pointe-à-Pitre de 1903 à 1907 (aucun Natendal) ; relevé des mariages de Pointe-à-Pitre jusqu'en 1907 (seulement Isaure Rosa). Gallica n'a pas pu être consulté (accès bloqué le 01/01/2027).
+
+Reste :
+- Naissance du 21/03/1909, Pointe-à-Pitre, 1 E 1095 : pas en ligne.
+- Décès du 15/03/1999, Les Abymes, acte n° 222.
+- Fiche militaire d'Albert Marcel, classe 1929, aux Archives de la Guadeloupe : pas dans la base en ligne.
+- Julie, décès le 10/04/1868, et Jeanne, décès le 25/01/1869, Pointe-à-Pitre (d'après l'arbre `bretoncreole`).
+- Elmire, mère d'Edouard Gabriel (Grand-Bourg, 1875) : lien avec Julie inconnu.
