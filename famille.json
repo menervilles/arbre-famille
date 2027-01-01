@@ -5993,6 +5993,16 @@
                                               "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
                                             }
                                           ]
+                                        },
+                                        {
+                                          "titre": "Trois Foy et trois Vangout",
+                                          "texte": "Aux Saintes, son frère Etienne épouse Marie Vangout en 1736. Sa sœur Elisabeth épouse Jean Vangout en 1739. Et Marie Jeanne épouse Gilles Vangout en 1742, avant de se remarier avec Bernard Saint-Auret.",
+                                          "liens": [
+                                            {
+                                              "titre": "Descendance d’Etienne Foy",
+                                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=foy&p=etienne&oc=0&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ]
                                         }
                                       ],
                                       "sources": [
@@ -6023,6 +6033,7 @@
                                           "avec": "Bernard SAINT-AURET"
                                         }
                                       ],
+                                      "fratrie": "etienne-foy-marguerite-leau",
                                       "parents": [
                                         {
                                           "id": "foyE",
@@ -6493,6 +6504,7 @@
                                       "avec": "Marie Madeleine ROBIN"
                                     }
                                   ],
+                                  "fratrie": "antoine-favreau-marie-jeanne-dufleau",
                                   "parents": [
                                     {
                                       "id": "favreauA",
@@ -6552,6 +6564,7 @@
                                           "avec": "Antoine FAVREAU"
                                         }
                                       ],
+                                      "fratrie": "sebastien-dufleau-marie-rose-luce",
                                       "parents": [
                                         {
                                           "id": "dufleauS",
@@ -6569,6 +6582,7 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
+                                          "fratrie": "jean-dufleau-renee-david",
                                           "parents": [
                                             {
                                               "nom": "Jean DUFLEAU",
@@ -6730,6 +6744,7 @@
                                           ]
                                         }
                                       ],
+                                      "fratrie": "jean-baptiste-seveaux-marie-madelaine-fauchon",
                                       "parents": [
                                         {
                                           "id": "seveauxJB",
@@ -6936,6 +6951,7 @@
                                   "avec": "Marie Thérèse Elisabeth POULLIN"
                                 }
                               ],
+                              "fratrie": "andre-francois-ricou-victoire-fortin",
                               "parents": [
                                 {
                                   "id": "ricou41",
@@ -7001,6 +7017,7 @@
                                       "avec": "Victoire FORTIN"
                                     }
                                   ],
+                                  "fratrie": "francois-ricou-marguerite-louise-robineau",
                                   "parents": [
                                     {
                                       "id": "ricou12",
@@ -7132,6 +7149,7 @@
                                             }
                                           ],
                                           "metier": "tonnelier",
+                                          "fratrie": "pierre-ricou-marie-girard",
                                           "parents": [
                                             {
                                               "nom": "Pierre RICOU",
@@ -7483,6 +7501,7 @@
                                               "avec": "Louise TRIGORY"
                                             }
                                           ],
+                                          "fratrie": "jacques-robineau-marie-tournery",
                                           "parents": [
                                             {
                                               "id": "robineauJ1",
@@ -7586,6 +7605,7 @@
                                               "avec": "Jacques ROBINEAU"
                                             }
                                           ],
+                                          "fratrie": "pierre-trigory-louise-mesquin",
                                           "parents": [
                                             {
                                               "nom": "Pierre TRIGORY",
@@ -7660,6 +7680,7 @@
                                       "avec": "André François RICOU"
                                     }
                                   ],
+                                  "fratrie": "pierre-fortin-catherine-duval",
                                   "parents": [
                                     {
                                       "id": "fortinP",
@@ -7693,6 +7714,7 @@
                                           "avec": "Catherine DUVAL"
                                         }
                                       ],
+                                      "fratrie": "charles-fortin-elizabeth-bourgeois",
                                       "parents": [
                                         {
                                           "id": "fortinC",
@@ -7718,6 +7740,7 @@
                                               "avec": "Elizabeth BOURGEOIS"
                                             }
                                           ],
+                                          "fratrie": "jacques-fortin-marie-colin",
                                           "parents": [
                                             {
                                               "nom": "Jacques FORTIN",
@@ -7889,6 +7912,7 @@
                                           "avec": "Pierre FORTIN"
                                         }
                                       ],
+                                      "fratrie": "louis-duval-anne-guenon",
                                       "parents": [
                                         {
                                           "id": "duvalL",
@@ -10064,7 +10088,8 @@
                                               "lieu": "Saint-François",
                                               "avec": "Jeanne ROUSSEL"
                                             }
-                                          ]
+                                          ],
+                                          "fratrie": "thomas-revestre-marguerite-hullin"
                                         },
                                         {
                                           "voir": "rousselJe"
@@ -10810,6 +10835,7 @@
                                           ]
                                         }
                                       ],
+                                      "fratrie": "jacques-roussel-anne-revestre",
                                       "parents": [
                                         {
                                           "id": "rousselJ2",
@@ -10857,7 +10883,8 @@
                                               "lieu": "Saint-François",
                                               "avec": "Jacques ROUSSEL"
                                             }
-                                          ]
+                                          ],
+                                          "fratrie": "thomas-revestre-marguerite-hullin"
                                         }
                                       ]
                                     }
@@ -11511,6 +11538,7 @@
                                           "avec": "Magdeleine Elisabeth DESAMIS"
                                         }
                                       ],
+                                      "fratrie": "francois-bernard-marie-savicq",
                                       "parents": [
                                         {
                                           "id": "bernF",
@@ -11580,8 +11608,10 @@
                                               "avec": "Marie SAVICQ"
                                             }
                                           ],
+                                          "fratrie": "bernard-bernard-marie-gregoire",
                                           "parents": [
                                             {
+                                              "id": "bernard-bernard-1664",
                                               "nom": "Bernard BERNARD",
                                               "sexe": "M",
                                               "naissance": "25/06/1664",
@@ -11628,8 +11658,10 @@
                                                   "avec": "Marie GRÉGOIRE"
                                                 }
                                               ],
+                                              "fratrie": "arnaud-bernard-catherine-cousseillan",
                                               "parents": [
                                                 {
+                                                  "id": "arnaud-bernard-1621",
                                                   "nom": "Arnaud BERNARD",
                                                   "sexe": "M",
                                                   "naissance": "février 1621",
@@ -11685,6 +11717,7 @@
                                                       ]
                                                     }
                                                   ],
+                                                  "fratrie": "pierre-bernard-bernique-reynaud",
                                                   "parents": [
                                                     {
                                                       "id": "bernP0",
@@ -12328,6 +12361,7 @@
                                       "url": "https://www.ghcaraibe.org/bul/ghc044/p0706.html"
                                     }
                                   ],
+                                  "fratrie": "francois-siminiaty-gertrude-gauder",
                                   "parents": [
                                     {
                                       "id": "siminiatyF",
@@ -12456,6 +12490,7 @@
                                           "avec": "François SIMINIATY"
                                         }
                                       ],
+                                      "fratrie": "simon-gauder-marie-robin",
                                       "parents": [
                                         {
                                           "id": "gauderS",
@@ -12492,6 +12527,7 @@
                                               "avec": "Marie ROBIN"
                                             }
                                           ],
+                                          "fratrie": "henry-gauder-rose-toquiny",
                                           "parents": [
                                             {
                                               "nom": "Henry GAUDER",
@@ -13944,6 +13980,7 @@
                                           "avec": "Marie Elisabeth Louise REVESTRE"
                                         }
                                       ],
+                                      "fratrie": "charles-francois-devarieux-marie-catherine-desbonnes",
                                       "parents": [
                                         {
                                           "id": "devCF",
@@ -13963,8 +14000,10 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
+                                          "fratrie": "charles-devarieux-jeanne-legros",
                                           "parents": [
                                             {
+                                              "id": "charles-devarieux-1667",
                                               "nom": "Charles DEVARIEUX",
                                               "sexe": "M",
                                               "naissance": "1667",
@@ -13976,6 +14015,7 @@
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
                                               ],
+                                              "fratrie": "etienne-devarieux-magdelaine-langlois",
                                               "parents": [
                                                 {
                                                   "nom": "Etienne DEVARIEUX",
@@ -14125,6 +14165,7 @@
                                           "avec": "Pierre Charles DEVARIEUX"
                                         }
                                       ],
+                                      "fratrie": "louis-revestre-anne-roussel",
                                       "parents": [
                                         {
                                           "id": "revestreL",
@@ -14170,6 +14211,7 @@
                                               "avec": "Anne ROUSSEL"
                                             }
                                           ],
+                                          "fratrie": "thomas-revestre-marguerite-hullin",
                                           "parents": [
                                             {
                                               "nom": "Thomas REVESTRE",
