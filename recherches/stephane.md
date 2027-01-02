@@ -33,9 +33,9 @@ Précisions à reporter dans les fiches :
 
 ## Reste
 
-Ménerville : voir `recherches/abymes.md`. Beautiran : voir `recherches/beautiran.md`. Saint-François avant 1754 : voir `recherches/saint-francois.md`. Les Saintes, Trois-Rivières et Vieux-Fort : voir `recherches/saintes.md`.
+Ménerville : voir `recherches/abymes.md`. Beautiran : voir `recherches/beautiran.md`. Saint-François avant 1754 : voir `recherches/saint-francois.md`. Les Saintes, Trois-Rivières et Vieux-Fort : voir `recherches/saintes.md`. Capesterre-Belle-Eau : voir `recherches/capesterre.md`.
 
-Registres pas encore lus pour vérifier les listes venues d'arbres : Basse-Terre (Robin × Léchelle), Capesterre-Belle-Eau (Fortin, Bourgeois), Grand-Bourg et Capesterre de Marie-Galante (Desbonnes, Ricou).
+Registres pas encore lus pour vérifier les listes venues d'arbres : Basse-Terre (Robin × Léchelle), Goyave (Siminiaty), Grand-Bourg et Capesterre de Marie-Galante (Desbonnes, Ricou).
 
 ## Natendal (grand-père paternel, piste)
 

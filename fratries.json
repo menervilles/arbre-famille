@@ -10702,7 +10702,7 @@
     "mere": "Magdelaine LANGLOIS",
     "recherche": {
       "complete": false,
-      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier."
+      "texte": "Registres de Capesterre lus de 1654 à 1704, avec des lacunes. Le recensement de 1664 cite aussi Guillaume, 3 ans, sans dire s’il est leur fils. Celui de 1671 compte un garçon et une fille."
     },
     "enfants": [
       {
@@ -10711,15 +10711,21 @@
       {
         "nom": "Etienne DEVARIEUX",
         "sexe": "M",
-        "naissance": "1662",
+        "naissance": "vers avril 1662",
         "lieuNaissance": "Capesterre-Belle-Eau",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême d’Etienne Devarieux, 8 avril 1662, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359047/2"
+          },
           {
             "type": "arbre",
             "titre": "Descendance d’Etienne Devarieux, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=etienne&oc=1&m=D&t=I&v=5&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
-        ]
+        ],
+        "note": "l’acte nomme sa mère « Magdelaine La Croix » : une première femme, ou la même sous un autre nom"
       }
     ]
   },
@@ -11763,7 +11769,7 @@
     "mere": "Rose TOQUINY",
     "recherche": {
       "complete": false,
-      "texte": "Registres de Trois-Rivières lus du mariage, en 1698, à 1757. Plusieurs années manquent ou sont incomplètes : d’autres enfants sont possibles entre 1705 et 1716."
+      "texte": "Registres de Trois-Rivières lus du mariage, en 1698, à 1757, et ceux de Capesterre jusqu’en 1791. Il manque des années entre 1705 et 1716 : le baptême de Barthélemy en fait partie."
     },
     "enfants": [
       {
@@ -11781,7 +11787,7 @@
             "avec": "Thomas PATY"
           }
         ],
-        "note": "son mari vient de Dinan, en Bretagne",
+        "note": "son mari vient de Dinan, en Bretagne ; il est « machoquet », forgeron, comme le père de Marie",
         "sources": [
           {
             "type": "acte",
@@ -11792,8 +11798,15 @@
             "type": "acte",
             "titre": "Mariage de Thomas Paty et Marie Gauder, 15 septembre 1733, Trois-Rivières",
             "url": "https://www.geneanet.org/registres/view/361287/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Marie Gauder, 10 janvier 1744, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/362312/2"
           }
-        ]
+        ],
+        "deces": "09/01/1744",
+        "lieuDeces": "Capesterre-Belle-Eau"
       },
       {
         "nom": "Rose GAUDER",
@@ -11824,13 +11837,29 @@
         ]
       },
       {
+        "nom": "Barthélemy GAUDER",
+        "sexe": "M",
+        "naissance": "vers 1708",
+        "lieuNaissance": "Trois-Rivières",
+        "deces": "mars 1747",
+        "lieuDeces": "Capesterre-Belle-Eau",
+        "note": "il habite le bourg du Marigot et a son banc dans l’église : il est enterré dessous",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Sépulture de Barthélemy Gauder, 19 mars 1747, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359941/3"
+          }
+        ]
+      },
+      {
         "nom": "Magdelaine GAUDER",
         "sexe": "F",
         "naissance": "29/10/1710",
         "lieuNaissance": "Trois-Rivières",
         "deces": "décembre 1748",
         "lieuDeces": "Trois-Rivières",
-        "note": "mariée à Pierre Lulé, dit Gros Pierre ; morte en couches à 38 ans",
+        "note": "son mari, dit Gros Pierre, vient de Saintonge. Elle meurt en couches un an après la noce, à 38 ans.",
         "sources": [
           {
             "type": "acte",
@@ -11839,8 +11868,20 @@
           },
           {
             "type": "acte",
+            "titre": "Mariage de Pierre Hulet et Magdelaine Gauder, 28 novembre 1747, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/361759/2"
+          },
+          {
+            "type": "acte",
             "titre": "Sépulture de Magdelaine Gauder, 8 décembre 1748, Trois-Rivières",
             "url": "https://www.geneanet.org/registres/view/360153/3"
+          }
+        ],
+        "mariages": [
+          {
+            "date": "28/11/1747",
+            "lieu": "Capesterre-Belle-Eau",
+            "avec": "Pierre HULET"
           }
         ]
       },
@@ -12073,7 +12114,7 @@
     "mere": "Gertrude GAUDER",
     "recherche": {
       "complete": false,
-      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier."
+      "texte": "Registres de Capesterre lus du mariage, en 1769, à la mort des parents, en 1786. Marie Barbe et Marie sont nées à Goyave, d’après l’arbre de David Quénéhervé : ce registre reste à lire."
     },
     "enfants": [
       {
@@ -12095,17 +12136,28 @@
       {
         "nom": "Hyacinthe SIMINIATY",
         "sexe": "M",
-        "naissance": "vers 1773",
+        "naissance": "vers mars 1773",
         "lieuNaissance": "Capesterre-Belle-Eau",
-        "deces": "1775",
+        "deces": "janvier 1775",
         "lieuDeces": "Capesterre-Belle-Eau",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Hyacinthe Siminiaty, 22 mars 1773, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/360217/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Hyacinthe Siminiaty, 21 janvier 1775, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359526/1"
+          },
           {
             "type": "arbre",
             "titre": "Descendance d’Henry Gauder, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=gauder&p=henry&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
-        ]
+        ],
+        "note": "mort avant ses deux ans ; sa sœur Marie Barbe était sa marraine"
       },
       {
         "nom": "Marie SIMINIATY",
@@ -12138,11 +12190,17 @@
         "lieuDeces": "Pointe-à-Pitre",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de François Augustin Siminiaty, 22 juillet 1778, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359762/5"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance d’Henry Gauder, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=gauder&p=henry&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
-        ]
+        ],
+        "note": "en danger de mort à la naissance, il est ondoyé à la maison"
       },
       {
         "nom": "Lange Gabriel SIMINIATY",
@@ -12151,21 +12209,32 @@
         "lieuNaissance": "Capesterre-Belle-Eau",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de Lange Gabriel Siminiaty, 1er mars 1779, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/362378/3"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance d’Henry Gauder, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=gauder&p=henry&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
-        ]
+        ],
+        "note": "il porte le prénom de son grand-père vénitien"
       },
       {
         "nom": "Enfant sans prénom SIMINIATY",
-        "sexe": "M",
+        "sexe": "F",
         "naissance": "09/05/1783",
         "lieuNaissance": "Capesterre-Belle-Eau",
         "deces": "04/08/1783",
         "lieuDeces": "Capesterre-Belle-Eau",
-        "note": "sexe inconnu",
+        "note": "une fille, morte avant d’être baptisée",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Sépulture d’une fille Siminiaty, 4 août 1783, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/360563/6"
+          },
           {
             "type": "arbre",
             "titre": "Descendance d’Henry Gauder, arbre de David Quénéhervé (Geneanet)",
@@ -12180,11 +12249,177 @@
     "mere": "Marie COLIN",
     "recherche": {
       "complete": false,
-      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier."
+      "texte": "Registres de Capesterre lus de 1654 à 1704, avec des lacunes. Au recensement de 1671, le couple a six garçons et quatre filles : les six garçons sont là, mais il manque une fille."
     },
     "enfants": [
       {
         "voir": "fortinC"
+      },
+      {
+        "nom": "Jacques FORTIN",
+        "sexe": "M",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jacques Fortin, 19 mai 1654, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359033/1"
+          },
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jacques Fortin, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fortin&p=jacques&oc=1&m=D&t=I&v=4&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ],
+        "naissance": "mai 1654",
+        "lieuNaissance": "Capesterre-Belle-Eau"
+      },
+      {
+        "nom": "Hyacinthe FORTIN",
+        "sexe": "M",
+        "naissance": "vers mars 1656",
+        "lieuNaissance": "Capesterre-Belle-Eau",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Hyacinthe Fortin, 28 mars 1656, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359033/2"
+          }
+        ]
+      },
+      {
+        "nom": "Marie FORTIN",
+        "sexe": "F",
+        "naissance": "vers juin 1657",
+        "lieuNaissance": "Capesterre-Belle-Eau",
+        "mariages": [
+          {
+            "date": "05/08/1675",
+            "lieu": "Capesterre-Belle-Eau",
+            "avec": "Joseph DUPUY"
+          }
+        ],
+        "note": "son mari vient de Bruxelles. Le curé note à la noce « une grande foule de peuple ».",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Marie Fortin, juin 1657, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359044/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Joseph Dupuy et Marie Fortin, 5 août 1675, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/362945/2"
+          }
+        ]
+      },
+      {
+        "nom": "Jean FORTIN",
+        "sexe": "M",
+        "naissance": "mai 1659",
+        "lieuNaissance": "Capesterre-Belle-Eau",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jean Fortin, à huit jours, 2 juin 1659, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359054/2"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre FORTIN",
+        "sexe": "M",
+        "naissance": "vers août 1661",
+        "lieuNaissance": "Capesterre-Belle-Eau",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Pierre Fortin, 19 août 1661, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359047/2"
+          }
+        ]
+      },
+      {
+        "nom": "Marguerite FORTIN",
+        "sexe": "F",
+        "naissance": "vers septembre 1664",
+        "lieuNaissance": "Capesterre-Belle-Eau",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Marguerite Fortin, 23 septembre 1664, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359036/2"
+          }
+        ]
+      },
+      {
+        "nom": "Joseph FORTIN",
+        "sexe": "M",
+        "naissance": "mars 1669",
+        "lieuNaissance": "Capesterre-Belle-Eau",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Joseph Fortin, 27 mars 1669, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359040/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Joseph Fortin et Thérèse Duquéruy, 24 juillet 1692 : il donne l’origine des parents, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/362343/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jacques Fortin, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fortin&p=jacques&oc=1&m=D&t=I&v=4&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          },
+          {
+            "type": "etude",
+            "titre": "Les Duquéruy (GHC, 2016)",
+            "url": "https://www.ghcaraibe.org/articles/2016-art04.pdf"
+          }
+        ],
+        "metier": "scieur de long",
+        "mariages": [
+          {
+            "date": "24/07/1692",
+            "lieu": "Capesterre-Belle-Eau",
+            "avec": "Thérèse DUQUÉRUY"
+          }
+        ],
+        "histoire": [
+          {
+            "titre": "Réparer l’honneur de Thérèse",
+            "texte": "En juillet 1692, Joseph est si malade qu’on le croit perdu. Il a promis le mariage à Thérèse Duquéruy, et elle attend un enfant de lui. Elle est la fille d’un marchand et d’Angélique, « négresse libre ». Le curé les marie au chevet de Joseph. Il guérit : ils ont au moins neuf enfants.",
+            "liens": [
+              {
+                "titre": "Mariage de 1692",
+                "url": "https://www.geneanet.org/registres/view/362343/2"
+              },
+              {
+                "titre": "Les Duquéruy (GHC, 2016)",
+                "url": "https://www.ghcaraibe.org/articles/2016-art04.pdf"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nom": "Anne Claire FORTIN",
+        "sexe": "F",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême d’Anne Fortin, 16 mai 1670, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359040/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Descendance de Jacques Fortin, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fortin&p=jacques&oc=1&m=D&t=I&v=4&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ],
+        "naissance": "mai 1670",
+        "lieuNaissance": "Capesterre-Belle-Eau"
       },
       {
         "nom": "Rose FORTIN",
@@ -12198,46 +12433,18 @@
         ],
         "sources": [
           {
-            "type": "arbre",
-            "titre": "Descendance de Jacques Fortin, arbre de David Quénéhervé (Geneanet)",
-            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fortin&p=jacques&oc=1&m=D&t=I&v=4&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
-          }
-        ]
-      },
-      {
-        "nom": "Joseph FORTIN",
-        "sexe": "M",
-        "naissance": "vers 1669",
-        "lieuNaissance": "Capesterre-Belle-Eau",
-        "sources": [
+            "type": "acte",
+            "titre": "Baptême de Rose Fortin, 27 septembre 1672, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/361275/2"
+          },
           {
             "type": "arbre",
             "titre": "Descendance de Jacques Fortin, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fortin&p=jacques&oc=1&m=D&t=I&v=4&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
-        ]
-      },
-      {
-        "nom": "Anne Claire FORTIN",
-        "sexe": "F",
-        "sources": [
-          {
-            "type": "arbre",
-            "titre": "Descendance de Jacques Fortin, arbre de David Quénéhervé (Geneanet)",
-            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fortin&p=jacques&oc=1&m=D&t=I&v=4&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
-          }
-        ]
-      },
-      {
-        "nom": "Jacques FORTIN",
-        "sexe": "M",
-        "sources": [
-          {
-            "type": "arbre",
-            "titre": "Descendance de Jacques Fortin, arbre de David Quénéhervé (Geneanet)",
-            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fortin&p=jacques&oc=1&m=D&t=I&v=4&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
-          }
-        ]
+        ],
+        "naissance": "septembre 1672",
+        "lieuNaissance": "Capesterre-Belle-Eau"
       }
     ]
   },
@@ -12246,18 +12453,74 @@
     "mere": "Elizabeth BOURGEOIS",
     "recherche": {
       "complete": false,
-      "texte": "Registres de Saint-François lus de 1716 à 1754. Avant 1716, presque tout est perdu. Le baptême de Jean Baptiste, à Capesterre, vient de l’arbre de David Quénéhervé."
+      "texte": "Trois baptêmes à Capesterre, de 1690 à 1695. Ensuite, la famille part à Saint-François : les registres y sont lus de 1716 à 1754, mais ceux d’avant 1716 sont presque tous perdus."
     },
     "enfants": [
       {
         "voir": "fortinP"
       },
       {
+        "nom": "Magdelaine Elisabeth FORTIN",
+        "sexe": "F",
+        "mariages": [
+          {
+            "date": "03/05/1729",
+            "lieu": "Saint-François",
+            "avec": "Pierre NORMANDIE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Magdelaine Elisabeth Fortin, 25 avril 1690, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359621/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Magdelaine Elisabeth Fortin et Pierre Normandie, 3 mai 1729, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/362132/7"
+          }
+        ],
+        "naissance": "vers avril 1690",
+        "lieuNaissance": "Capesterre-Belle-Eau"
+      },
+      {
+        "nom": "Marguerite FORTIN",
+        "sexe": "F",
+        "naissance": "vers février 1693",
+        "deces": "mars 1753",
+        "lieuDeces": "Saint-François",
+        "note": "mariée à Charles Martigny avant 1713",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Marguerite Fortin, 22 février 1693, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359535/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Baptême de Jean Martigny, 28 janvier 1721 : elle est marraine et grand-mère, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/363456/7"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Marguerite Fortin, veuve Martigny, mars 1753, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/359119/5"
+          }
+        ],
+        "lieuNaissance": "Capesterre-Belle-Eau"
+      },
+      {
         "nom": "Jean Baptiste FORTIN",
         "sexe": "M",
-        "naissance": "1695",
+        "naissance": "mai 1695",
         "lieuNaissance": "Capesterre-Belle-Eau",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jean Baptiste Fortin, 25 mai 1695, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359535/2"
+          },
           {
             "type": "acte",
             "titre": "Mariage de Jean Baptiste Fortin et Elisabeth Rapinel, 14 mars 1722, Saint-François",
@@ -12274,26 +12537,6 @@
             "date": "14/03/1722",
             "lieu": "Saint-François",
             "avec": "Elisabeth RAPINEL"
-          }
-        ]
-      },
-      {
-        "nom": "Marguerite FORTIN",
-        "sexe": "F",
-        "naissance": "vers 1695",
-        "deces": "mars 1753",
-        "lieuDeces": "Saint-François",
-        "note": "mariée à Charles Martigny avant 1713",
-        "sources": [
-          {
-            "type": "acte",
-            "titre": "Baptême de Jean Martigny, 28 janvier 1721 : elle est marraine et grand-mère, Saint-François",
-            "url": "https://www.geneanet.org/registres/view/363456/7"
-          },
-          {
-            "type": "acte",
-            "titre": "Sépulture de Marguerite Fortin, veuve Martigny, mars 1753, Saint-François",
-            "url": "https://www.geneanet.org/registres/view/359119/5"
           }
         ]
       },
@@ -12333,24 +12576,6 @@
             "type": "arbre",
             "titre": "Descendance de Jacques Fortin, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fortin&p=jacques&oc=1&m=D&t=I&v=4&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
-          }
-        ]
-      },
-      {
-        "nom": "Magdelaine Elisabeth FORTIN",
-        "sexe": "F",
-        "mariages": [
-          {
-            "date": "03/05/1729",
-            "lieu": "Saint-François",
-            "avec": "Pierre NORMANDIE"
-          }
-        ],
-        "sources": [
-          {
-            "type": "acte",
-            "titre": "Mariage de Magdelaine Elisabeth Fortin et Pierre Normandie, 3 mai 1729, Saint-François",
-            "url": "https://www.geneanet.org/registres/view/362132/7"
           }
         ]
       },
@@ -15290,56 +15515,11 @@
     "mere": "Magdeleine ROBIN",
     "recherche": {
       "complete": false,
-      "texte": "Registres de Trois-Rivières lus du mariage, en 1733, à la mort du père, en 1754. Le baptême de Rose Gertrude n’y est pas : il vient de l’arbre de David Quénéhervé. La première femme du père, née à Nantes, meurt en 1730 ; les registres de Capesterre-Belle-Eau restent à lire."
+      "texte": "Registres lus : Capesterre de 1726 à 1791 et Trois-Rivières de 1733 à 1757. Seul le baptême de Rose Gertrude n’a pas été trouvé : il vient de l’arbre de David Quénéhervé."
     },
     "enfants": [
       {
         "voir": "desamisM"
-      },
-      {
-        "nom": "René Nicolas DESAMIS",
-        "sexe": "M",
-        "naissance": "15/06/1727",
-        "lieuNaissance": "Capesterre-Belle-Eau",
-        "deces": "1771",
-        "lieuDeces": "Capesterre-Belle-Eau",
-        "demi": {
-          "par": "pere",
-          "avec": "Jacquette PENTECOUTEAU"
-        },
-        "sources": [
-          {
-            "type": "arbre",
-            "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
-            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=desamis&p=francois&oc=1&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
-          }
-        ]
-      },
-      {
-        "nom": "Pierre Louis DESAMIS",
-        "sexe": "M",
-        "naissance": "29/06/1729",
-        "lieuNaissance": "Capesterre-Belle-Eau",
-        "deces": "17/04/1761",
-        "lieuDeces": "Le Moule",
-        "demi": {
-          "par": "pere",
-          "avec": "Jacquette PENTECOUTEAU"
-        },
-        "mariages": [
-          {
-            "date": "02/11/1756",
-            "lieu": "Le Moule",
-            "avec": "Marie Louise DAUBE"
-          }
-        ],
-        "sources": [
-          {
-            "type": "arbre",
-            "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
-            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=desamis&p=francois&oc=1&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
-          }
-        ]
       },
       {
         "nom": "Marie Thérèse DESAMIS",
@@ -15360,6 +15540,16 @@
             "type": "acte",
             "titre": "Baptême de Marie Thérèse Desamis, 23 septembre 1736, Trois-Rivières",
             "url": "https://www.geneanet.org/registres/view/363006/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Laurent Houëlche et Marie Thérèse Desamis, 24 novembre 1761, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/363939/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Marie Thérèse Desamis, 1er juillet 1783, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/360563/4"
           },
           {
             "type": "arbre",
@@ -15404,10 +15594,10 @@
         "sexe": "F",
         "naissance": "29/07/1746",
         "lieuNaissance": "Trois-Rivières",
-        "note": "son mari est négociant",
+        "note": "son mari, négociant, vient de Franche-Comté, près de Dole",
         "mariages": [
           {
-            "date": "février 1782",
+            "date": "11/02/1782",
             "lieu": "Capesterre-Belle-Eau",
             "avec": "Benoit ROUSSEAU"
           }
@@ -15417,6 +15607,11 @@
             "type": "acte",
             "titre": "Baptême de Gertrude Desamis, 7 août 1746, Trois-Rivières",
             "url": "https://www.geneanet.org/registres/view/363544/4"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Benoît Rousseau et Gertrude Desamis, 11 février 1782, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/362181/4"
           },
           {
             "type": "arbre",
@@ -15445,6 +15640,67 @@
             "type": "acte",
             "titre": "Baptême de Joachim Desamis, 28 juin 1749, Trois-Rivières",
             "url": "https://www.geneanet.org/registres/view/363133/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=desamis&p=francois&oc=1&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "René Nicolas DESAMIS",
+        "sexe": "M",
+        "naissance": "15/06/1727",
+        "lieuNaissance": "Capesterre-Belle-Eau",
+        "deces": "septembre 1771",
+        "lieuDeces": "Capesterre-Belle-Eau",
+        "demi": {
+          "par": "pere",
+          "avec": "Jacquette PENTECOUTEAU"
+        },
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de René Nicolas Desamis, 15 juillet 1727, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/363614/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Nicolas Desamis, 18 septembre 1771, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/361910/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=desamis&p=francois&oc=1&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ],
+        "note": "mort « presque subitement » de la « vérette », la variole"
+      },
+      {
+        "nom": "Pierre Louis DESAMIS",
+        "sexe": "M",
+        "naissance": "29/06/1729",
+        "lieuNaissance": "Capesterre-Belle-Eau",
+        "deces": "17/04/1761",
+        "lieuDeces": "Le Moule",
+        "demi": {
+          "par": "pere",
+          "avec": "Jacquette PENTECOUTEAU"
+        },
+        "mariages": [
+          {
+            "date": "02/11/1756",
+            "lieu": "Le Moule",
+            "avec": "Marie Louise DAUBE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Pierre Louis Desamis, 8 juillet 1729, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/361901/2"
           },
           {
             "type": "arbre",
@@ -15846,11 +16102,34 @@
     "mere": "Marguerite RODRIGUEZ",
     "recherche": {
       "complete": false,
-      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier."
+      "texte": "Registres de Capesterre lus de 1654 à 1704, avec des lacunes. Les baptêmes d’Elizabeth et de Marguerite n’y sont pas."
     },
     "enfants": [
       {
         "voir": "bourgeois"
+      },
+      {
+        "nom": "Marguerite BOURGEOIS",
+        "sexe": "F",
+        "mariages": [
+          {
+            "date": "14/10/1676",
+            "lieu": "Capesterre-Belle-Eau",
+            "avec": "Sébastien CANEQUITTE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage de Sébastien Canequitte et Marguerite Bourgeois, 14 octobre 1676, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/362945/2"
+          },
+          {
+            "type": "etude",
+            "titre": "Les Caniquit, du Brésil à la Guadeloupe (GHC, 2019)",
+            "url": "http://www.ghcaraibe.org/articles/2019-art08.pdf"
+          }
+        ]
       },
       {
         "nom": "Marie BOURGEOIS",
@@ -15864,11 +16143,31 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de Marie Bourgeois, 20 avril 1662, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/359047/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Richard Rouannay et Marie Bourgeois, 18 janvier 1684, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/362360/3"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Marie Bourgeois, 7 mars 1704, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/360976/2"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de Jean Bourgeois, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=bourgeois&p=jean&oc=0&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
-        ]
+        ],
+        "naissance": "vers avril 1662",
+        "lieuNaissance": "Capesterre-Belle-Eau",
+        "deces": "mars 1704",
+        "lieuDeces": "Capesterre-Belle-Eau",
+        "note": "son mari, né à Saint-Christophe, est chirurgien"
       }
     ]
   },
@@ -19418,6 +19717,46 @@
     "recherche": {
       "complete": false,
       "texte": "Connus par leurs mariages, à Saint-François de 1717 à 1748. Leurs baptêmes manquent : les registres d’avant 1716 sont presque tous perdus."
+    }
+  },
+  "simon-toquiny-anne-feret": {
+    "enfants": [
+      {
+        "voir": "toquinyR"
+      },
+      {
+        "nom": "Jeanne TOQUINY",
+        "sexe": "F",
+        "naissance": "vers novembre 1672",
+        "lieuNaissance": "Trois-Rivières",
+        "note": "baptisée à Capesterre ; l’acte nomme sa mère « Magdelaine Féré »",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jeanne Toquiny, 13 novembre 1672, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/361275/2"
+          }
+        ]
+      },
+      {
+        "nom": "Simon TOQUINY",
+        "sexe": "M",
+        "naissance": "vers 1675",
+        "deces": "octobre 1691",
+        "lieuDeces": "Capesterre-Belle-Eau",
+        "note": "mort à 16 ans ; l’acte ne nomme pas ses parents",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Sépulture de Simon Toquiny, 19 octobre 1691, Capesterre",
+            "url": "https://www.geneanet.org/registres/view/363276/2"
+          }
+        ]
+      }
+    ],
+    "recherche": {
+      "complete": false,
+      "texte": "Trouvés dans les registres de Capesterre et de Trois-Rivières. Beaucoup d’années manquent avant 1684."
     }
   }
 }
