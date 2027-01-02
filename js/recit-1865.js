@@ -1,7 +1,8 @@
 // Chapitre « 1865 » : le choléra à La Désirade, et ceux qui restent.
 // Uniquement des faits sourcés. Ce qui n'est pas prouvé passe par piste().
 import { frere, insecables, nom, sources } from './recit-outils.js';
-import { debutPeint, PISTE, planche, recitatif, scene } from './recit-peintures.js';
+import { debutPeint, PISTE, planche, recitatif } from './recit-peintures.js';
+import * as scenes from './scenes-1865.js';
 
 const REGISTRE = 'https://www.geneanet.org/registres/view/363781';
 const CUZENT = 'https://wellcomecollection.org/works/w5wv5bed/items?canvas=';
@@ -13,6 +14,10 @@ const S = {
   lepreux: { titre: 'Cuzent, page 76', url: `${CUZENT}88` },
   maire: { titre: 'page 77', url: `${CUZENT}89` },
   tableau: { titre: 'tableau des morts, page 79', url: `${CUZENT}91` },
+  medailles: {
+    titre: 'les récompenses de 1865-1866 (D. Quénéhervé)',
+    url: 'https://famillesdeladesirade.over-blog.com/2024/05/medailles-et-mentions-honorables-accordees-par-suite-de-l-epidemie-cholerique-de-1865-1866.html',
+  },
   evariste: { titre: 'actes n° 26 à 28', url: `${REGISTRE}/8` },
   leo: { titre: 'acte n° 32', url: `${REGISTRE}/9` },
   table1: { titre: 'table des décès de 1865, premier cahier', url: `${REGISTRE}/14` },
@@ -117,27 +122,30 @@ function calendrier(liste) {
 }
 
 const IMAGES = '1865';
+/** Ce qu'on sait de la couleur de peau : rien dans les actes, seulement la lignée. */
+const LIGNEE =
+  'Aucun acte lu ne dit la couleur de peau : elle est déduite de la lignée, qui remonte surtout à la France.';
 
 const debut = () =>
   planche(
     IMAGES,
     [
       {
-        taille: 'c4 grande',
-        plans: scene('souffleur', 'fond', 'sujet', 'devant'),
-        cadre: '52% 74%',
-        dit: 'Peinture : la nuit, un hameau de cases au bord de la mer, une seule porte éclairée',
-        haut: recitatif(
-          '<h3>Le Souffleur, 20 novembre</h3><p>Le 18 novembre, à cinq heures du matin, Évariste Robert meurt au Souffleur. Il a 8 ans. Un voisin, Joseph Tuder, signe l’acte de décès.</p>',
+        taille: 'c3',
+        calques: scenes.SOUFFLEUR,
+        dit: 'Peinture : la nuit, un homme inquiet tient une bougie, devant des cases au bord de la mer. Une seule porte est éclairée',
+        vrai: 'L’acte donne le lieu, l’heure et le nom du voisin. La scène et le visage sont imaginés.',
+        bas: recitatif(
+          '<h3>Le Souffleur, 18 novembre</h3><p>À cinq heures du matin, Évariste Robert meurt au Souffleur. Il a 8 ans. Un voisin, Joseph Tuder, signe l’acte de décès.</p>',
         ),
       },
       {
-        taille: 'c2',
-        plans: scene('tombes', 'fond', 'devant'),
-        cadre: '50% 78%',
-        dit: 'Peinture : trois croix de bois face à la mer, au couchant',
-        haut: recitatif(
-          '<p>Deux jours plus tard, le quartier perd trois générations d’une même famille.</p>',
+        taille: 'c3',
+        calques: scenes.FAMILLE,
+        dit: 'Peinture : Jean Baptiste Poullin assis devant une case, sa petite-fille Philomène contre lui et son fils Léo debout derrière eux',
+        vrai: `La scène est imaginée, avant la maladie. Les âges et le métier de Léo viennent des actes. ${LIGNEE}`,
+        bas: recitatif(
+          '<p>Deux jours plus tard, le quartier perd trois générations d’une même famille : un grand-père, son fils et sa petite-fille.</p>',
         ),
       },
       {
@@ -166,24 +174,35 @@ const panique = () =>
     [
       {
         taille: 'c3',
-        plans: scene('fuite', 'fond', 'sujet', 'devant'),
-        cadre: '36% 74%',
-        dit: 'Peinture : sous un ciel d’orage, des habitants s’éloignent, leurs affaires sur la tête',
-        haut: recitatif(
+        calques: scenes.FUITE,
+        dit: 'Peinture : sous un ciel d’orage, des habitants quittent leur hameau à pied, leurs affaires sur la tête ou sur l’épaule',
+        vrai: 'La fuite est racontée par Cuzent. Les personnes sont imaginées.',
+        bas: recitatif(
           '<p>Gilbert Cuzent, pharmacien de la Marine, raconte la suite. Pris de panique, presque tous les habitants abandonnent les malades.</p>',
         ),
       },
       {
         taille: 'c3',
-        plans: scene('elise', 'fond', 'sujet', 'devant'),
-        cadre: '50% 76%',
-        dit: 'Peinture : un maire, une religieuse et un gendarme, de dos, marchent vers des cases',
-        haut: recitatif(
-          '<p>Le 24 novembre, on trouve quinze morts dans les cases. Le maire, un gendarme et une religieuse, sœur Élise, les font enterrer.</p>',
+        calques: scenes.ELISE,
+        dit: 'Peinture : une religieuse avec un panier de linge et un gendarme avec une bêche marchent côte à côte. Derrière eux, deux cases brûlent',
+        vrai: 'Cuzent cite sœur Élise, le brigadier et les cases brûlées. Les visages et les tenues sont imaginés. Le maire n’est pas montré.',
+        bas: recitatif(
+          '<p>Le 24 novembre, on trouve quinze morts dans les cases. Le maire, le brigadier Lejeune et une religieuse, sœur Élise, les font enterrer.</p>',
         ),
+      },
+      {
+        taille: 'c3',
+        haut: '<p class="num">4 <small>cases brûlées</small></p>',
+        bas: '<p>Il n’y a plus assez de bras. On met le feu à quatre cases, pour arrêter la contagion.</p>',
+      },
+      {
+        taille: 'c3',
+        haut: '<p class="num">6 <small>médailles</small></p>',
+        bas: '<p>Sœur Élise Brière en reçoit une. Les autres vont à un médecin, un prêtre, un lieutenant de milice et deux commerçants de l’île.</p>',
       },
     ],
     S.cuzent,
+    S.medailles,
   );
 
 const decembre = () =>
@@ -192,19 +211,19 @@ const decembre = () =>
     [
       {
         taille: 'c3',
-        plans: scene('filets', 'fond', 'sujet'),
-        cadre: '66% 78%',
-        dit: 'Peinture : une barque tirée sur le sable, et un filet qui sèche',
-        haut: recitatif(
+        calques: scenes.OSONE,
+        dit: 'Peinture : Osone Poullin, en deuil, un chapelet dans les mains, sur la plage, devant une barque et un filet qui sèche',
+        vrai: `Osone a 52 ans, et elle est veuve depuis 1859. La scène et le visage sont imaginés. ${LIGNEE}`,
+        bas: recitatif(
           `<h3>Mi-décembre</h3><p>${nom('medard-robin-1836', 'Médard Robin')} meurt le 14 décembre, à 29 ans. Il est au Souffleur, chez sa belle-mère, ${nom('osone-poullin-1813', 'Osone Poullin')}.</p>`,
         ),
       },
       {
         taille: 'c3',
-        plans: scene('baie', 'fond', 'sujet', 'devant'),
-        cadre: '66% 74%',
-        dit: 'Peinture : une case seule près de la mer, au couchant',
-        haut: recitatif(
+        calques: scenes.FAYETTE,
+        dit: 'Peinture : Marie Joseph Fayette, assise devant sa maison, baisse les yeux sur un chapeau de paille',
+        vrai: `L’acte donne le lieu, la date et l’âge. La maison, le chapeau et le visage sont imaginés. ${LIGNEE}`,
+        bas: recitatif(
           `<p>Le 18, ${nom('fayetteMJ', 'Marie Joseph Fayette')}, la mère de Médard, meurt dans sa maison de Baie-Mahault. Elle a 54 ans. Elle a perdu son fils quatre jours plus tôt.</p>`,
         ),
       },
@@ -236,25 +255,31 @@ const ceuxQuiRestent = () =>
     [
       {
         taille: 'c6 grande',
-        plans: scene('soulange', 'fond', 'sujet', 'devant'),
-        cadre: '50% 76%',
-        dit: 'Peinture : une femme et ses six enfants, de dos, face à la mer',
-        haut: recitatif(
+        calques: scenes.SOULANGE,
+        format: 16 / 9,
+        dit: 'Peinture : Soulange en robe noire, son bébé dans les bras, et ses cinq autres enfants debout autour d’elle, au bord de la mer',
+        vrai: `Le nombre d’enfants et leurs âges viennent des registres : 9, 8, 6, 4 et 2 ans, et un bébé. Les visages et les vêtements sont imaginés. ${LIGNEE}`,
+        bas: recitatif(
           `<h3>Ceux qui restent</h3><p>${nom('marie-joseph-soulange-tuder-1835', 'Soulange Tuder')}, la femme de Médard, est veuve à 30 ans. Elle a six enfants. Le dernier, ${frere('marie-joseph-robin-1857', 'François Olympe')}, a deux mois.</p>`,
         ),
       },
       {
-        taille: 'c4',
-        plans: scene('juge', 'fond', 'sujet', 'devant'),
-        cadre: '50% 84%',
-        dit: 'Peinture : une jeune femme de dos devant quatre hommes, assis derrière une table',
-        haut: recitatif(
+        taille: 'c3',
+        calques: scenes.ORPHELINE,
+        dit: 'Peinture : Stéphanie à 9 ans, seule dans une chambre, serre le chapeau de paille de son père',
+        vrai: `Son âge vient des registres. La chambre, le chapeau et le visage sont imaginés. ${LIGNEE}`,
+        bas: recitatif(
           `<p>${nom('lezeauS', 'Stéphanie Lezeau')}, la fille de Jean Zéphir, a 9 ans. Sa mère est morte en 1862 : la voilà orpheline.</p>`,
         ),
       },
       {
-        taille: 'c2',
-        bas: '<p>Quand elle se marie, à 19 ans, un conseil de famille doit donner son accord devant le juge de paix.</p>',
+        taille: 'c3',
+        calques: scenes.JUGE,
+        dit: 'Peinture : Stéphanie à 19 ans, en robe bleue. Derrière elle, cinq hommes sont assis à une table, et l’un d’eux écrit',
+        vrai: 'L’acte de mariage cite le conseil de famille du 14 juin 1876. La salle et les visages sont imaginés.',
+        bas: recitatif(
+          '<p>Quand elle se marie, à 19 ans, un conseil de famille doit donner son accord devant le juge de paix.</p>',
+        ),
       },
     ],
     S.soulange,
@@ -267,11 +292,10 @@ const bebe = () =>
     [
       {
         taille: 'c3 haute',
-        plans: scene('marin', 'fond', 'sujet', 'devant'),
-        encre: true,
-        cadre: '46% 66%',
-        dit: 'Peinture : un jeune marin de dos, sa rame à la main, et une barque à voile',
-        haut: recitatif(
+        calques: scenes.MARIN,
+        dit: 'Peinture : un jeune marin souriant, sa rame à la main, sur une plage, près d’une barque à voile',
+        vrai: `L’acte donne son nom, son âge et son métier. La plage et le visage sont imaginés. ${LIGNEE}`,
+        bas: recitatif(
           `<h3>Le bébé de 1865</h3><p>Fin octobre 1884, au Souffleur, chez Soulange. Sa fille ${nom('marie-joseph-robin-1857', 'Marie Joseph')} met au monde ${nom('marie-narcilie-robin-1884', 'Marie Narcilie')}. Un marin de 19 ans, François Robin, va déclarer la naissance.</p>`,
         ),
       },
@@ -286,19 +310,19 @@ const bebe = () =>
       },
       {
         taille: 'c3',
-        plans: scene('willeb', 'fond', 'sujet', 'devant'),
-        cadre: '46% 76%',
-        dit: 'Peinture : un homme de dos, sa canne à la main, sur le chemin du bourg',
-        haut: recitatif(
+        calques: scenes.WILLEB,
+        dit: 'Peinture : Willeb, la barbe grise, regarde sa petite-fille nouveau-née dans ses bras, dans une rue du bourg',
+        vrai: `L’acte dit que Willeb, 55 ans, était là à la naissance. Le bourg et les visages sont imaginés. ${LIGNEE}`,
+        bas: recitatif(
           `<p>1893. Leur fille ${nom('herveline-robin-1893', 'Hervéline')} naît au bourg, pendant que Michel Archange est absent de l’île. Le grand-père, ${nom('willeb-saint-auret-1837', 'Willeb')}, marin, va la déclarer.</p>`,
         ),
       },
       {
         taille: 'c3',
-        plans: scene('vieille', 'fond', 'sujet', 'devant'),
-        cadre: '50% 76%',
-        dit: 'Peinture : une femme âgée et deux petites filles, de dos, face à la mer',
-        haut: recitatif(
+        calques: scenes.VIEILLE,
+        dit: 'Peinture : Soulange âgée, assise devant la mer, au soleil couchant',
+        vrai: `Elle a 64 ans en 1899. La scène et le visage sont imaginés. ${LIGNEE}`,
+        bas: recitatif(
           '<p>Michel Archange meurt en 1899, à 36 ans. Soulange, elle, vit jusqu’en 1903.</p>',
         ),
       },
@@ -321,6 +345,7 @@ ${debutPeint(
   '1865',
   'La barque du 17 novembre',
   'Une barque arrive de Pointe-à-Pitre au quartier du Souffleur, à La Désirade. Le choléra arrive avec elle. En moins de cinq mois, il tue 298 des 1 788 habitants de l’île : un sur six.',
+  { calques: scenes.OUV, format: 16 / 9, derriere: 1 },
 )}
 ${debut()}
 ${panique()}
