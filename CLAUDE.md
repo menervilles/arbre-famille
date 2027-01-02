@@ -112,7 +112,7 @@ Chercher les dates de traversée, d'abord dans les sources gratuites :
 | 3 | Pierre Martineau | Bordeaux | avant octobre 1738 | |
 | 4 | Jean Baptiste Robert | Bordeaux | avant juin 1739 | |
 | 5 | Louis Poullin | Mesquer | avant 1739 | peut-être par Nantes |
-| 6 | René Joachim Desamis | Grand'Landes | avant juin 1727 | baptême d'un fils à Capesterre ; le chapitre 1739 montre encore une date plus tardive |
+| 6 | René Joachim Desamis | Grand'Landes | avant juin 1727 | baptême d'un fils à Capesterre |
 | 7 | André François Ricou | Angers | avant 1771 | |
 | 8 | Guillaume Fayette | Courpière | entre 1785 et 1811 | |
 | 9 | Charles Lezeau | Laleu, près de La Rochelle | avant 1801 | |

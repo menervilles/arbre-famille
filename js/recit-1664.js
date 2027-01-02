@@ -129,7 +129,7 @@ const ecrire = () =>
 <section>
   <h3>Et Cécile ?</h3>
   <p>En 1671, elle est toujours à Trois-Rivières avec ses parents et son frère. La famille possède une vache, quatre armes, et une femme esclave dont le nom n’est pas écrit.</p>
-  <p>Dans le même quartier travaille un scieur de long, « Jean Fouet ». C’est très probablement ${nom('Jean FOY', 'Jean Foy')}, que Cécile épouse ensuite. Ils partent vivre aux Saintes, où naît leur fils ${nom('foyE', 'Etienne')}.</p>
+  <p>Dans le même quartier travaille un scieur de long, « Jean Fouet ». C’est très probablement ${nom('Jean FOY', 'Jean Foy')}, que Cécile épouse ensuite. Ils partent vivre aux Saintes, où leur fils ${nom('foyE', 'Etienne')} se marie en 1710.</p>
   <p>En 1757, à La Désirade, la petite-fille de Cécile, ${nom('foy', 'Marie Jeanne Foy')}, se marie avec un homme venu de Beautiran, près de Bordeaux : ${nom('bernardSA', 'Bernard Saint-Auret')}.</p>
   <p><button class="suite" data-chap="1739">Lire la suite en 1739</button></p>
   ${sources(S.cases, S.saintes, S.foy, S.desirade)}

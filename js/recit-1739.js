@@ -36,6 +36,10 @@ const S = {
     titre: 'origine des arrivants à La Désirade (GHC, n° 20)',
     url: 'https://www.ghcaraibe.org/bul/NS20comp.pdf',
   },
+  desamisFils: {
+    titre: 'baptême du fils de René Desamis, 1727',
+    url: `${REGISTRES}/363614/2`,
+  },
   desamis: { titre: 'décès de René Desamis, 1754', url: `${REGISTRES}/360788/2` },
   fayette: {
     titre: 'les familles Fayette et Siminiaty (GHC n° 44)',
@@ -386,7 +390,7 @@ ${noces()}
   <p>Aucune date de départ n’est connue. Chaque barre va de la naissance à la première trace en Guadeloupe : la traversée est quelque part dedans. Le point est cette première trace.</p>
   ${quelquePartDansLaBarre()}
   <p class="cle">Une barre qui s’efface à gauche : on ne connaît pas l’année de naissance. Plusieurs naissances sont calculées d’après l’âge, à quelques années près.</p>
-  <details class="srx"><summary>Sources</summary>${sources(S.duval, S.desamis, S.martineau, S.robert, S.poullin, S.saintAuret, S.bernard, S.siminiaty, S.ricou, S.fayette, S.lezeau, S.arrivants, S.oculi, S.ignan)}</details>
+  <details class="srx"><summary>Sources</summary>${sources(S.duval, S.desamisFils, S.desamis, S.martineau, S.robert, S.poullin, S.saintAuret, S.bernard, S.siminiaty, S.ricou, S.fayette, S.lezeau, S.arrivants, S.oculi, S.ignan)}</details>
 </section>
 ${enMer()}
 ${village()}
