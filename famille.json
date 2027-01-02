@@ -2147,6 +2147,11 @@
                               "sources": [
                                 {
                                   "type": "acte",
+                                  "titre": "Acte de décès n° 14, 23/03/1856, Astaffort, vue 180 (AD47)",
+                                  "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034633%2Fmanifest"
+                                },
+                                {
+                                  "type": "acte",
                                   "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
                                   "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
                                 },
@@ -2297,6 +2302,18 @@
                                           "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1303/FRAD032_5E_1303_0078.jpg"
                                         }
                                       ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Cinq jours après ses 30 ans",
+                                  "texte": "Marie meurt à midi, le 23 mars 1856, dans sa maison de la grande rue d’Astaffort. L’acte lui donne 28 ans ; elle vient d’en avoir 30. Un tourneur et l’appariteur de la mairie, ses voisins, déclarent sa mort. Sa fille Marie a 18 mois.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034633%2Fmanifest"
                                     }
                                   ]
                                 }
@@ -6092,6 +6109,11 @@
                           "sources": [
                             {
                               "type": "acte",
+                              "titre": "Acte de décès n° 15, 20/10/1885, Cravant-les-Côteaux, vue 242 (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/2314048a-fec6-4ab6-9fb1-cde33aba357c"
+                            },
+                            {
+                              "type": "acte",
                               "titre": "Acte de mariage, Anché, 12/05/1890 (AD37, 6NUM8/004/007, vue 56)",
                               "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59"
                             },
@@ -6130,6 +6152,16 @@
                                   "url": "https://archives.touraine.fr/ark:/37621/qbvj0t9l5fn1/a162a8c3-8545-4fa6-aa32-e598e730a8d2"
                                 }
                               ]
+                            },
+                            {
+                              "titre": "Déclaré par deux de ses fils",
+                              "texte": "René Léger meurt à Cravant le 19 octobre 1885, à quatre heures du soir. Il a 55 ans et il est toujours charron. Léon, journalier à Savigny, et Jean, employé à gages à Chinon, déclarent sa mort le lendemain et signent tous les deux.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/2314048a-fec6-4ab6-9fb1-cde33aba357c"
+                                }
+                              ]
                             }
                           ],
                           "naissance": "02/10/1830",
@@ -6147,12 +6179,106 @@
                               "nom": "René SOURDAIS",
                               "sexe": "M",
                               "metier": "charron",
-                              "note": "Il vit à Cravant et assiste au mariage de son fils en 1851.",
+                              "note": "Il est veuf en août 1858 et mort avant octobre 1885. Son décès n’est pas dans les registres de Cravant.",
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 7 de René Sourdais et Jeanne Juette, 07/07/1828, Cravant-les-Côteaux, vue 276 (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/70r4qstfwbl6/cdc24e46-8dbb-4754-8bbb-7b52c5aebf20"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance de René Sourdais, 18 floréal an XII (08/05/1804), Cravant-les-Côteaux, vue 194 (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/lfjnvtk1g3m6/9273b46f-7700-4a14-ae44-f852b1ab5693"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 4 de René Léger Sourdais et Marie Angelliaume, 11/11/1851, Cravant-les-Côteaux, vue 92 (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/r28lhx54qtg6/9f8dc3bf-670a-4d3d-a21f-4fa6d16275b4"
+                                }
+                              ],
+                              "id": "rene-sourdais-1804",
+                              "naissance": "07/05/1804",
+                              "lieuNaissance": "Cravant",
+                              "mariages": [
+                                {
+                                  "date": "07/07/1828",
+                                  "lieu": "Cravant",
+                                  "avec": "Jeanne JUETTE"
+                                }
+                              ],
+                              "fratrie": "jean-sourdais-renee-morand",
+                              "histoire": [
+                                {
+                                  "titre": "Un frère jumeau",
+                                  "texte": "René et Louis naissent le même soir, le 7 mai 1804, à huit heures. Louis est témoin au mariage de René en 1828. En 1840, les deux frères vont ensemble déclarer la mort de leur père Jean. René est charron, Louis est cultivateur.",
+                                  "liens": [
+                                    {
+                                      "titre": "Naissance de René",
+                                      "url": "https://archives.touraine.fr/ark:/37621/lfjnvtk1g3m6/9273b46f-7700-4a14-ae44-f852b1ab5693"
+                                    },
+                                    {
+                                      "titre": "Naissance de Louis",
+                                      "url": "https://archives.touraine.fr/ark:/37621/lfjnvtk1g3m6/8b8b6581-74ff-4207-bacb-9a754dee0b66"
+                                    },
+                                    {
+                                      "titre": "Décès de leur père",
+                                      "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/85c99968-c837-48df-8cef-a50146fd8959"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Jean SOURDAIS",
+                                  "sexe": "M",
+                                  "naissance": "1770",
+                                  "lieuNaissance": "Panzoult",
+                                  "deces": "27/01/1840",
+                                  "lieuDeces": "Cravant",
+                                  "metier": "cultivateur",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 3, 28/01/1840, Cravant-les-Côteaux, vue 17 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/85c99968-c837-48df-8cef-a50146fd8959"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 7 de René Sourdais et Jeanne Juette, 07/07/1828, Cravant-les-Côteaux, vue 276 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/70r4qstfwbl6/cdc24e46-8dbb-4754-8bbb-7b52c5aebf20"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Ses jumeaux déclarent sa mort",
+                                      "texte": "Jean meurt chez lui le 27 janvier 1840, à huit heures du soir, à « soixante-dix ans moins deux mois ». Il est né à Panzoult, la commune voisine, et il est veuf de Renée Morand. Ses fils jumeaux, René et Louis, 36 ans selon l’acte, viennent à la mairie le lendemain matin. Aucun des deux ne signe.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/85c99968-c837-48df-8cef-a50146fd8959"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Renée MORAND",
+                                  "sexe": "F",
+                                  "lieuDeces": "Cravant",
+                                  "note": "Morte à Cravant avant janvier 1840, d’après l’acte de décès de son mari.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 7 de René Sourdais et Jeanne Juette, 07/07/1828, Cravant-les-Côteaux, vue 276 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/70r4qstfwbl6/cdc24e46-8dbb-4754-8bbb-7b52c5aebf20"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 3 de Jean Sourdais, 28/01/1840, Cravant-les-Côteaux, vue 17 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/85c99968-c837-48df-8cef-a50146fd8959"
+                                    }
+                                  ]
                                 }
                               ]
                             },
@@ -6163,8 +6289,42 @@
                               "sources": [
                                 {
                                   "type": "acte",
+                                  "titre": "Acte de décès n° 14, 03/08/1858, Cravant-les-Côteaux, vue 102 (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/eb4e22b7-d7c2-4978-aee4-9720e6398a40"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage n° 7 de René Sourdais et Jeanne Juette, 07/07/1828, Cravant-les-Côteaux, vue 276 (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/70r4qstfwbl6/cdc24e46-8dbb-4754-8bbb-7b52c5aebf20"
+                                },
+                                {
+                                  "type": "acte",
                                   "titre": "Acte de mariage n° 4 de René Léger Sourdais et Marie Angelliaume, 11/11/1851, Cravant-les-Côteaux, vue 92 (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/r28lhx54qtg6/9f8dc3bf-670a-4d3d-a21f-4fa6d16275b4"
+                                }
+                              ],
+                              "deces": "03/08/1858",
+                              "lieuDeces": "Cravant",
+                              "naissance": "01/11/1804",
+                              "lieuNaissance": "Cravant",
+                              "metier": "employée à gages",
+                              "mariages": [
+                                {
+                                  "date": "07/07/1828",
+                                  "lieu": "Cravant",
+                                  "avec": "René SOURDAIS"
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Morte au coteau de Sonnay",
+                                  "texte": "Jeanne meurt chez elle, au coteau de Sonnay, le 3 août 1858, à cinq heures du soir. Elle a 53 ans. Son fils René Léger, charron, déclare sa mort deux heures après et signe l’acte.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/eb4e22b7-d7c2-4978-aee4-9720e6398a40"
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -6229,12 +6389,29 @@
                               "sexe": "M",
                               "deces": "09/04/1840",
                               "lieuDeces": "Cravant",
-                              "note": "Son acte de décès contenait une erreur : le tribunal de Chinon l’a corrigé le 6 novembre 1851, cinq jours avant le mariage de sa fille.",
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 8, 09/04/1840, Cravant-les-Côteaux, vue 18 (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/543db44a-6d80-49f4-93ca-88153c43160f"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Acte de mariage n° 4 de René Léger Sourdais et Marie Angelliaume, 11/11/1851, Cravant-les-Côteaux, vue 92 (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/r28lhx54qtg6/9f8dc3bf-670a-4d3d-a21f-4fa6d16275b4"
+                                }
+                              ],
+                              "metier": "cultivateur",
+                              "histoire": [
+                                {
+                                  "titre": "Un acte faux pendant onze ans",
+                                  "texte": "Michel Léger meurt à Cravant le 9 avril 1840, à six heures du soir. Il est cultivateur et il a 34 ans. Ses voisins, un forgeron et un cultivateur, se trompent sur le nom de sa femme : ils disent Bâtreau au lieu de Maurice. Et l’acte ne lui donne qu’un prénom, Léger. Le tribunal de Chinon corrige le tout le 6 novembre 1851, cinq jours avant le mariage de sa fille Marie.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/543db44a-6d80-49f4-93ca-88153c43160f"
+                                    }
+                                  ]
                                 }
                               ]
                             },
@@ -6850,13 +7027,31 @@
                                 {
                                   "nom": "Pierre PAGE",
                                   "sexe": "M",
-                                  "deces": "29/04/1812",
+                                  "deces": "27/04/1812",
                                   "lieuDeces": "Savigny",
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de décès, 29/04/1812, Savigny-en-Véron, vue 238 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/3523f228-6ca5-4bf7-a5d0-b9a19659bd95"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Acte de mariage de Jean Page et Louise Babouard, 24/02/1813, Savigny-en-Véron, vues 275-276 (AD37)",
                                       "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/0853a84f-04e7-43a3-9398-94627620ed92"
+                                    }
+                                  ],
+                                  "metier": "manouvrier",
+                                  "histoire": [
+                                    {
+                                      "titre": "Dix mois avant la noce",
+                                      "texte": "Pierre meurt chez lui, au hameau de Bertignolles, le 27 avril 1812, à cinq heures du soir. Il est manouvrier, c’est-à-dire ouvrier à la journée, et il a 52 ans. Son frère Jean et son beau-frère Pierre Dufresne déclarent sa mort deux jours après. Son fils Jean se marie dix mois plus tard.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/3523f228-6ca5-4bf7-a5d0-b9a19659bd95"
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
@@ -6970,14 +7165,31 @@
                                 {
                                   "nom": "Louise DUCHESNE",
                                   "sexe": "F",
-                                  "deces": "19/03/1794",
+                                  "deces": "18/03/1794",
                                   "lieuDeces": "Savigny",
-                                  "note": "Décédée le 29 ventôse an II, d’après l’acte de mariage de sa fille.",
+                                  "note": "L’acte est du 29 ventôse an II et dit qu’elle est morte la veille.",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès, 29 ventôse an II (19/03/1794), Savigny-en-Véron, vue 76 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/db3a4861-13ef-4c84-a56e-f273f7260355"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Acte de mariage de Jean Page et Louise Babouard, 24/02/1813, Savigny-en-Véron, vues 275-276 (AD37)",
                                       "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/0853a84f-04e7-43a3-9398-94627620ed92"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Enterrée sans son mari",
+                                      "texte": "Louise meurt à 25 ans, le 18 mars 1794, à cinq heures du soir, au hameau de Fougère. Son frère Claude et son beau-frère Jacques Babouard déclarent sa mort. Son mari Michel est là quand l’officier vient constater le décès, mais il ne peut pas aller au cimetière : il est souffrant.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/db3a4861-13ef-4c84-a56e-f273f7260355"
+                                        }
+                                      ]
                                     }
                                   ]
                                 }
@@ -7126,14 +7338,35 @@
                                 {
                                   "nom": "Marguerite BUISSON",
                                   "sexe": "F",
-                                  "deces": "21/05/1800",
+                                  "deces": "20/05/1800",
                                   "lieuDeces": "Savigny",
-                                  "note": "Décédée le 1er prairial an VIII, d’après l’acte de mariage de son fils.",
+                                  "note": "L’acte est du 1er prairial an VIII et dit qu’elle est morte la veille.",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès, 1er prairial an VIII (21/05/1800), Savigny-en-Véron, vue 271 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/995b6c8d-2bd6-449e-b1e4-e0dd597be722"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Acte de mariage de Michel Babouard et Jeanne Gallé, 18/05/1816, Savigny-en-Véron, vues 71-72 (AD37)",
                                       "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/6999c4e7-2624-4a68-913a-49d639cd76c9"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Le même hameau que Louise",
+                                      "texte": "Marguerite meurt à 35 ans, le 20 mai 1800, à trois heures du soir, chez son mari Michel Babouard, à Fougère. Louise Duchesne, la femme d’un Michel Babouard elle aussi, était morte dans ce hameau six ans plus tôt. C’est sans doute le même homme, marié deux fois.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/995b6c8d-2bd6-449e-b1e4-e0dd597be722"
+                                        },
+                                        {
+                                          "titre": "Décès de Louise Duchesne",
+                                          "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/db3a4861-13ef-4c84-a56e-f273f7260355"
+                                        }
+                                      ]
                                     }
                                   ]
                                 }

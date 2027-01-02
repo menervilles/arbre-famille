@@ -15029,6 +15029,26 @@
             "type": "acte",
             "titre": "Acte de naissance n° 13, 17/08/1852, Cravant-les-Côteaux, vue 98 (AD37)",
             "url": "https://archives.touraine.fr/ark:/37621/qbvj0t9l5fn1/7da331f5-7781-45d7-8cdf-c9d4daef1d9f"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 12, transcrit le 15/09/1875, Cravant-les-Côteaux, vue 192 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/51052f68-ef9f-4e15-8e07-112b079901b8"
+          }
+        ],
+        "deces": "05/12/1874",
+        "lieuDeces": "Chaudoc (Cochinchine)",
+        "metier": "soldat",
+        "histoire": [
+          {
+            "titre": "Mort à 22 ans en Cochinchine",
+            "texte": "René Louis est soldat au 2e régiment d’infanterie de marine. Il meurt le 5 décembre 1874 à l’hôpital de Chaudoc, aujourd’hui au Viêt Nam. Onze semaines plus tard, à Cravant, naît sa petite sœur Françoise. L’acte passe par Paris en juillet et n’arrive à la mairie qu’en septembre 1875.",
+            "liens": [
+              {
+                "titre": "Acte de décès",
+                "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/51052f68-ef9f-4e15-8e07-112b079901b8"
+              }
+            ]
           }
         ]
       },
@@ -20121,5 +20141,33 @@
       "complete": false,
       "texte": "Trouvés dans les registres de Capesterre et de Trois-Rivières. Beaucoup d’années manquent avant 1684."
     }
+  },
+  "jean-sourdais-renee-morand": {
+    "pere": "Jean SOURDAIS",
+    "mere": "Renée MORAND",
+    "recherche": {
+      "complete": false,
+      "texte": "Seuls les jumeaux sont connus. Les naissances de Cravant autour de 1804 restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "rene-sourdais-1804"
+      },
+      {
+        "nom": "Louis SOURDAIS",
+        "sexe": "M",
+        "naissance": "07/05/1804",
+        "lieuNaissance": "Cravant",
+        "metier": "journalier, puis cultivateur",
+        "note": "frère jumeau de René",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Louis Sourdais, 18 floréal an XII (08/05/1804), Cravant-les-Côteaux, vue 195 (AD37)",
+            "url": "https://archives.touraine.fr/ark:/37621/lfjnvtk1g3m6/8b8b6581-74ff-4207-bacb-9a754dee0b66"
+          }
+        ]
+      }
+    ]
   }
 }

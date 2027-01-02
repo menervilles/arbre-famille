@@ -56,7 +56,8 @@ Actes ouverts et écartés (autres parents) : Anne Page 1858, Louis François Pa
 - **Erreur d’acte** : le décès de Jean Page (1851) nomme sa mère « Renée Ménier ». Celui de son frère François (18/03/1870, `bs36wq1hnzj7`, vue 77) dit bien Renée Dufresne.
 - **Écartés, homonymes** : Marie Morais (17/01/1878, veuve Loiseau ; 01/02/1858, femme Mahiet), Marie Rouzier (07/03/1879, veuve Barré), Jean Mureau (31/03/1880, veuf Beugnet), Jeanne Dupuy (01/05/1868, veuve Brémard), Marie Babouard (05/01/1906, veuve Clémenceau), François Page (18/01/1888), Désiré Martin (28/08/1937, célibataire), Marie Léon (15/05/1893, 79 ans).
 - **Sans résultat dans les tables de Savigny** : Marie Babouard (après 1903), Marie Louise Mexmain (après 1942), Marie Léon (avant 1928), Marie Morais (après 1866), Jean Mureau (après 1877), Antoine Jacques Moreau (après 1876), Jeanne Dupuy, Simon Plouzeau, Jeanne Rouzier, Marie Rouzier (après 1877).
-- **À lire ensuite** : Pierre Page (1812), Marguerite Buisson (1800), Louise Duchesne (1794), Jean Gallé (1789). Frères d’Auguste Sourdais : Léon (14/05/1926), Jean (23/10/1932).
+- **Lus le 02/01/2027** : Pierre Page, Marguerite Buisson, Louise Duchesne. Les deux femmes Babouard meurent à Fougère, chez Michel (« Michel François » en 1800).
+- **À lire ensuite** : Jean Gallé (1789, registre paroissial). Frères d’Auguste Sourdais : Léon (14/05/1926), Jean (23/10/1932).
 
 ## Reste à faire
 
@@ -85,3 +86,11 @@ Reporté dans `fratries.json` et dans la fiche d’Adrien le 02/01/2027. Recherc
 - Gilbert Plouzeau (1900-1975), *En Touraine à l'aube du XXe siècle : un enfant du Véron*, éditions Sutton, 2002. Récit de la vie à Savigny avant 1914. À lire : il cite peut-être la famille.
 - Repères de crues de Savigny (4 juin 1856, 1866) : reperesdecrues.developpement-durable.gouv.fr.
 - Presse d'Indre-et-Loire sur archives.touraine.fr : pas encore cherchée.
+
+## Cravant : décès et famille Sourdais (lus le 02/01/2027)
+
+- Registres : an V-1806 `lfjnvtk1g3m6`, 1807-1836 `70r4qstfwbl6`, décès 1837-1905 `mk60vq9pfdbn`.
+- **Jean Sourdais** (né à Panzoult vers mars 1770, mort le 27/01/1840) × **Renée Morand** : parents de René, prouvés par le mariage du 07/07/1828 (`70r4qstfwbl6`, vue 276). Ajoutés à l’arbre. Les parents de Jean, d’après son acte de décès : Sourdais (prénom coupé par la reliure) et Marguerite Faré.
+- Nouveaux parents, pas encore dans l’arbre : Jean Juette × Jeanne Angelliaume (parents de Jeanne Juette) ; Michel Angelliaume, cultivateur, × Marguerite Buisson (parents de Michel Léger ; pas la Marguerite Buisson de Savigny).
+- Tables de décès de Cravant lues de 1843 à 1904 : rien pour René Sourdais père (mort entre 1858 et 1885), Marie Maurice (après 1851), Marie Angelliaume, veuve Sourdais (après 1890). Les Marie Angelliaume mortes en 1892, 1896 (deux) et 1901 ont d’autres maris.
+- Michel Léger Angelliaume meurt « au lieu appelé les Caves de Lhuilerier » (lecture à vérifier).

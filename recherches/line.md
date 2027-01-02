@@ -137,4 +137,5 @@ Né le « 25 juin 1898 » à Toulouse (le mariage dit le 24), étudiant puis com
 - **Pas trouvé** : Jeanne Martin, Bordeaux, 13/03/1859 : ni dans les tables des deux sections (1441168, 1441170), ni dans les actes du 13 au 15 mars. La date vient d’un arbre.
 - **Laroquebrou** (AD15, 8 actes lus le 02/01/2027) : décès an IX-1822 `5 Mi 170/6`, 1823-1872 `5 Mi 171/1`, 1873-1906 `5 Mi 171/2`. Conditions du site : licence ouverte, citer les Archives départementales du Cantal et la cote. Le site demande une vérification anti-robot, à faire par Stéphane. Lien d’une vue : volet « … », onglet Partager, « Permalien ». Dates corrigées : Marianne Crouzille 07/07/1814 (l’arbre disait 29/06), Gabrielle Belmont nuit du 14 au 15/03/1820 (11/03), Géraud Courboules 13/06/1824 (14/06).
 - À vérifier : Marie Esteyries, femme de Jean Bac, cordonnier, morte le 10/04/1839 à 50 ans environ (`5 Mi 171/1`, vue 101, n° 9) : parente ?
-- **Reste** : Brest (Bocheron 14/04/1885, Hébert 16/11/1884), Astaffort (Marie Castera 23/03/1856), Cravant (Sourdais 19/10/1885, Angelliaume 09/04/1840), Antoinette Noël (Bordeaux, 07/12/1790).
+- **Astaffort** : décès 1853-1862, `4E15-25`, visionneuse prismia, manifeste 470034633, vue 180.
+- **Reste** : Brest (Bocheron 14/04/1885, Hébert 16/11/1884) (site archives.mairie-brest.fr en panne le 02/01/2027), Antoinette Noël (Bordeaux, 07/12/1790).
