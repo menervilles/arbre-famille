@@ -1906,6 +1906,11 @@
                               "sources": [
                                 {
                                   "type": "acte",
+                                  "titre": "Acte de décès n° 2, 24/01/1870, Pergain-Taillac, vue 139 (AD32)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0139.jpg"
+                                },
+                                {
+                                  "type": "acte",
                                   "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
                                   "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
                                 },
@@ -1962,6 +1967,18 @@
                                     }
                                   ]
                                 }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Morte au village",
+                                  "texte": "Marie meurt dans sa maison du village de Pergain le 24 janvier 1870, à deux heures du matin. Elle a 47 ans. Deux voisins, un tisserand et un boucher, la déclarent.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0139.jpg"
+                                    }
+                                  ]
+                                }
                               ]
                             }
                           ]
@@ -2014,6 +2031,11 @@
                               "sources": [
                                 {
                                   "type": "acte",
+                                  "titre": "Acte de décès n° 799, 4 juin 1868, Bordeaux",
+                                  "url": "https://www.geneanet.org/registres/view/1441216/104"
+                                },
+                                {
+                                  "type": "acte",
                                   "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
                                   "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
                                 },
@@ -2055,6 +2077,16 @@
                                     {
                                       "titre": "Naissance de Jean, 1852",
                                       "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034630%2Fmanifest"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Mort seul à l’hôpital",
+                                  "texte": "Arnaud meurt à l’hôpital Saint-André de Bordeaux le 3 juin 1868. Il a 44 ans. Deux frotteurs de parquet le déclarent. Ils ne connaissent pas ses parents et le disent célibataire. Il était veuf, avec une fille de 13 ans restée au pays.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/1441216/104"
                                     }
                                   ]
                                 }
@@ -2587,6 +2619,11 @@
                               "sources": [
                                 {
                                   "type": "acte",
+                                  "titre": "Acte de décès n° 547 de Marie Antoinette Cavaillès, 13/11/1837, Castres (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000355/4E06510011/810650007.jpg"
+                                },
+                                {
+                                  "type": "acte",
                                   "titre": "Acte de mariage n° 1 de Jean David Marc et Marie Combes, 10/02/1855, Roquecourbe (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1392436/21"
                                 },
@@ -2594,6 +2631,20 @@
                                   "type": "acte",
                                   "titre": "Acte de naissance de Jean David et Jeanne Marie Marc, jumeaux, 28/11/1822, Viane (AD81)",
                                   "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001275/4E31400108/813140046.jpg"
+                                }
+                              ],
+                              "naissance": "vers 1785",
+                              "lieuNaissance": "Viane",
+                              "histoire": [
+                                {
+                                  "titre": "Née à Pierre-Ségade",
+                                  "texte": "Antoinette meurt chez elle, à Castres, chemin du Travet, le 13 novembre 1837, à trois heures du matin. Elle a 52 ans. L’acte la dit née à Pierre-Ségade, le hameau où Daniel était cordonnier. Ses parents étaient Jean Pierre Cavaillès et Jeanne Rose Bessière.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000355/4E06510011/810650007.jpg"
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -2691,6 +2742,11 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de décès n° 60, 02/07/1824, Montredon-Labessonnié (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000841/4E18203402/FRAD081_4E182_034_02_021.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Acte de mariage n° 2 de Jacques Combes et Elisabeth Vareilles, 04/02/1830, Roquecourbe (AD81)",
                                       "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700603/812270002.jpg"
                                     },
@@ -2713,6 +2769,19 @@
                                       "type": "acte",
                                       "titre": "Acte de naissance n° 99 de Pierre Combes, 24/10/1816, Montredon (AD81)",
                                       "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000829/4E18200506/811820013.jpg"
+                                    }
+                                  ],
+                                  "naissance": "vers 1764",
+                                  "histoire": [
+                                    {
+                                      "titre": "Déclaré par son fils Louis",
+                                      "texte": "Louis meurt chez lui, à Bellegarde, le 2 juillet 1824 à midi. Il a 60 ans. Son fils Louis, 25 ans, tisserand comme lui, le déclare le soir même. Il ne sait pas signer.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000841/4E18203402/FRAD081_4E182_034_02_021.jpg"
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
@@ -2758,6 +2827,11 @@
                               "sources": [
                                 {
                                   "type": "acte",
+                                  "titre": "Acte de décès n° 2, 09/01/1842, Roquecourbe (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700709/812270023.jpg"
+                                },
+                                {
+                                  "type": "acte",
                                   "titre": "Acte de mariage n° 1 de Jean David Marc et Marie Combes, 10/02/1855, Roquecourbe (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1392436/21"
                                 },
@@ -2795,17 +2869,31 @@
                                       "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700603/812270003.jpg"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Morte à 31 ans",
+                                  "texte": "Elisabeth meurt chez elle, à Roquecourbe, le 9 janvier 1842, à une heure du matin. Elle a 31 ans. Sa fille Marie a 8 ans, son fils Pierre Paul quatre mois. L’instituteur et un bonnetier la déclarent.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700709/812270023.jpg"
+                                    }
+                                  ]
                                 }
                               ],
                               "parents": [
                                 {
                                   "nom": "Simon VAREILLES",
                                   "sexe": "M",
-                                  "deces": "1825",
+                                  "deces": "07/07/1825",
                                   "lieuDeces": "Lautrec",
                                   "metier": "métayer",
-                                  "note": "Mort en juillet 1825.",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 37, 08/07/1825, Lautrec (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000653/4E13901702/811390019.jpg"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 2 de Jacques Combes et Elisabeth Vareilles, 04/02/1830, Roquecourbe (AD81)",
@@ -2815,6 +2903,20 @@
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 2, page suivante (AD81)",
                                       "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC001021/4E22700603/812270003.jpg"
+                                    }
+                                  ],
+                                  "naissance": "vers 1774",
+                                  "lieuNaissance": "Roquecourbe",
+                                  "histoire": [
+                                    {
+                                      "titre": "Métayer à Lengary",
+                                      "texte": "Simon meurt à Lengary, à Lautrec, le 7 juillet 1825, à dix heures du soir. Il a 51 ans. Il était né près de Roquecourbe, de Louis Vareilles et d’Elisabeth Monsarrat. L’acte donne aussi le nom de Monsarrat à sa femme, Jeanne Julien : c’est sans doute une erreur.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000653/4E13901702/811390019.jpg"
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
@@ -2955,6 +3057,11 @@
                               "sources": [
                                 {
                                   "type": "acte",
+                                  "titre": "Acte de décès n° 116, 25/11/1828, Montredon-Labessonnié (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000841/4E18203406/811820040.jpg"
+                                },
+                                {
+                                  "type": "acte",
                                   "titre": "Acte de mariage n° 48 de Jean Louis Alby et Suzanne Brenac, 07/03/1850, Castres (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1354044/40"
                                 },
@@ -2980,7 +3087,19 @@
                                 }
                               ],
                               "metier": "tisserand",
-                              "naissance": "vers 1772"
+                              "naissance": "vers 1772",
+                              "histoire": [
+                                {
+                                  "titre": "Mort à La Fargue",
+                                  "texte": "Louis meurt chez lui, à La Fargue, le 24 novembre 1828, à cinq heures du soir. L’acte lui donne 55 ans. Il est toujours tisserand. Son fils Jean Louis a 11 ans.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000841/4E18203406/811820040.jpg"
+                                    }
+                                  ]
+                                }
+                              ]
                             },
                             {
                               "nom": "Jeanne ALBY",
@@ -3053,6 +3172,11 @@
                               "sources": [
                                 {
                                   "type": "acte",
+                                  "titre": "Acte de décès n° 212, 17/07/1836, Castres (AD81)",
+                                  "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000355/4E06510002/810650033.jpg"
+                                },
+                                {
+                                  "type": "acte",
                                   "titre": "Acte de mariage n° 48 de Jean Louis Alby et Suzanne Brenac, 07/03/1850, Castres (AD81)",
                                   "url": "https://www.geneanet.org/registres/view/1354044/40"
                                 },
@@ -3118,6 +3242,16 @@
                                       "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000313/4E06501912/810650015.jpg"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Accordeur de pianos jusqu’au bout",
+                                  "texte": "Jean Jacques meurt chez lui, place du Temple, à Castres, le 17 juillet 1836, à sept heures du matin. Il a 48 ans. L’acte le dit « accordeur de pianos ».",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000355/4E06510002/810650033.jpg"
+                                    }
+                                  ]
                                 }
                               ],
                               "metier": "menuisier, ébéniste, puis accordeur de pianos",
@@ -3140,8 +3274,27 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de décès n° 50, 23/09/1807, Boissezon (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000174/4E03400510/810340018.jpg"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Acte de mariage n° 133 de Jean Jacques Brenac et Marie Marthe Huc, 11/11/1813, Castres (AD81)",
                                       "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000337/4E06506713/810650005.jpg"
+                                    }
+                                  ],
+                                  "naissance": "vers 1734",
+                                  "lieuNaissance": "Boissezon",
+                                  "histoire": [
+                                    {
+                                      "titre": "Au hameau du Linas",
+                                      "texte": "Pierre est né au Linas, un hameau de Boissezon, et il y meurt le 22 septembre 1807, à huit heures du soir. Il a 73 ans. Son fils David, cordonnier, 23 ans, le déclare et signe. L’acte donne les parents de Pierre : David Brenac et Judith Guiraud.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000174/4E03400510/810340018.jpg"
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
@@ -4864,7 +5017,7 @@
                                   "sexe": "M",
                                   "naissance": "01/07/1778",
                                   "lieuNaissance": "Gagnac-sur-Cère",
-                                  "deces": "19/09/1855",
+                                  "deces": "18/09/1855",
                                   "lieuDeces": "Bordeaux",
                                   "metier": "cultivateur",
                                   "mariages": [
@@ -4889,9 +5042,24 @@
                                           "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert+dit+cacayrac&p=jean+pierre"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "titre": "À l’hospice des vieillards",
+                                      "texte": "Jean Pierre meurt à l’hospice des vieillards de Bordeaux le 18 septembre 1855, à huit heures du soir. L’employé qui le déclare l’appelle François Audebert, journalier, 76 ans. Mais c’est bien lui : l’acte donne Gagnac, dans le Lot, et ses parents, François et Marie Lescure.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/1441156/193"
+                                        }
+                                      ]
                                     }
                                   ],
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 1731, 19 septembre 1855, Bordeaux",
+                                      "url": "https://www.geneanet.org/registres/view/1441156/193"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 313 de François Audubert et Jeanne Irma Trémoulet, 06/08/1840, Bordeaux (AD33)",
@@ -4934,9 +5102,27 @@
                                           "lieuDeces": "Gagnac-sur-Cère",
                                           "sources": [
                                             {
+                                              "type": "acte",
+                                              "titre": "Sépulture, 15 juillet 1767, Gagnac-sur-Cère",
+                                              "url": "https://www.geneanet.org/registres/view/1738459/1404"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
                                               "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=jean+baptiste"
+                                            }
+                                          ],
+                                          "metier": "brassier (ouvrier agricole)",
+                                          "histoire": [
+                                            {
+                                              "titre": "Brassier au Verdier",
+                                              "texte": "Jean Baptiste est brassier : il loue ses bras dans les champs. Il vit au village du Verdier, à Gagnac. Il y meurt le 14 juillet 1767, à environ 50 ans. Le curé l’appelle simplement Jean.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Sépulture",
+                                                  "url": "https://www.geneanet.org/registres/view/1738459/1404"
+                                                }
+                                              ]
                                             }
                                           ]
                                         },
@@ -4984,9 +5170,26 @@
                                           "lieuDeces": "Gagnac-sur-Cère",
                                           "sources": [
                                             {
+                                              "type": "acte",
+                                              "titre": "Sépulture, 15 septembre 1747, Gagnac-sur-Cère",
+                                              "url": "https://www.geneanet.org/registres/view/1738459/909"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
                                               "url": "https://gw.geneanet.org/aaraud?lang=fr&n=lescure&p=hugues"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Mort à 35 ans",
+                                              "texte": "Hugues meurt au bourg de Gagnac le 14 septembre 1747, à environ 35 ans. Sa fille Marie a 10 ans. Les deux sonneurs de cloches assistent à l’enterrement, le lendemain.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Sépulture",
+                                                  "url": "https://www.geneanet.org/registres/view/1738459/909"
+                                                }
+                                              ]
                                             }
                                           ]
                                         },
@@ -5157,9 +5360,24 @@
                                           "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=jacques+dixieme"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "titre": "Toujours tourneur à 91 ans",
+                                      "texte": "Guillaume meurt rue de la Chartreuse, à Bordeaux, le 24 décembre 1877, à neuf heures du matin. Il a 91 ans. L’acte lui donne encore son métier, tourneur. Jacques Trémoulet, 59 ans, tourneur aussi, le déclare et signe. C’est sans doute son fils Dixième.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/1441277/279"
+                                        }
+                                      ]
                                     }
                                   ],
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 2185, 24 décembre 1877, Bordeaux",
+                                      "url": "https://www.geneanet.org/registres/view/1441277/279"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 313 de François Audubert et Jeanne Irma Trémoulet, 06/08/1840, Bordeaux (AD33)",
@@ -5238,7 +5456,7 @@
                                           "sexe": "M",
                                           "naissance": "04/04/1725",
                                           "lieuNaissance": "Hure",
-                                          "deces": "05/11/1789",
+                                          "deces": "04/11/1789",
                                           "lieuDeces": "Hure",
                                           "mariages": [
                                             {
@@ -5249,9 +5467,26 @@
                                           ],
                                           "sources": [
                                             {
+                                              "type": "acte",
+                                              "titre": "Sépulture, 5 novembre 1789, Hure",
+                                              "url": "https://www.geneanet.org/registres/view/2348593/179"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
                                               "url": "https://gw.geneanet.org/aaraud?lang=fr&n=noel&p=guillaume"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Mort l’année de la Révolution",
+                                              "texte": "Guillaume meurt à Hure le 4 novembre 1789, quatre mois après la prise de la Bastille. Il a 64 ans. Le curé l’enterre le lendemain. Marie lui survit vingt et un ans.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Sépulture",
+                                                  "url": "https://www.geneanet.org/registres/view/2348593/179"
+                                                }
+                                              ]
                                             }
                                           ]
                                         },
@@ -5271,9 +5506,26 @@
                                           ],
                                           "sources": [
                                             {
+                                              "type": "acte",
+                                              "titre": "Acte de décès, 13 décembre 1810, Hure",
+                                              "url": "https://www.geneanet.org/registres/view/2348822/5"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
                                               "url": "https://gw.geneanet.org/aaraud?lang=fr&n=chambaudet&p=marie"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Au village des Glaudets",
+                                              "texte": "Marie meurt chez elle, au village des Glaudets, à Hure, le 13 décembre 1810, à dix heures du matin. Elle a 77 ans. Les deux instituteurs de la commune la déclarent. Ils signent : c’est souvent à eux qu’on demande ce service.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Acte de décès",
+                                                  "url": "https://www.geneanet.org/registres/view/2348822/5"
+                                                }
+                                              ]
                                             }
                                           ]
                                         }
@@ -5286,7 +5538,7 @@
                                   "sexe": "F",
                                   "naissance": "04/06/1785",
                                   "lieuNaissance": "Langon",
-                                  "deces": "27/09/1857",
+                                  "deces": "26/09/1857",
                                   "lieuDeces": "Bordeaux",
                                   "mariages": [
                                     {
@@ -5297,6 +5549,11 @@
                                   ],
                                   "note": "Elle ne sait pas écrire.",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 1131, 27 septembre 1857, Bordeaux",
+                                      "url": "https://www.geneanet.org/registres/view/1441163/125"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 313 de François Audubert et Jeanne Irma Trémoulet, 06/08/1840, Bordeaux (AD33)",
@@ -5318,7 +5575,7 @@
                                       "nom": "Raimond LABARBE",
                                       "sexe": "M",
                                       "naissance": "vers 1729",
-                                      "deces": "15/07/1805",
+                                      "deces": "14/07/1805",
                                       "lieuDeces": "Langon",
                                       "mariages": [
                                         {
@@ -5329,9 +5586,26 @@
                                       ],
                                       "sources": [
                                         {
+                                          "type": "acte",
+                                          "titre": "Acte de décès, 26 messidor an XIII (15 juillet 1805), Langon",
+                                          "url": "https://www.geneanet.org/registres/view/2358061/45"
+                                        },
+                                        {
                                           "type": "arbre",
                                           "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
                                           "url": "https://gw.geneanet.org/aaraud?lang=fr&n=labarbe&p=raimond"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Près des Capucins",
+                                          "texte": "Raimond meurt à Langon le 14 juillet 1805, à onze heures du matin, chez Marie Dubos, près des Capucins. Il a 76 ans. Deux voisins, un tisserand et un cultivateur, le déclarent.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://www.geneanet.org/registres/view/2358061/45"
+                                            }
+                                          ]
                                         }
                                       ]
                                     },
@@ -5340,7 +5614,7 @@
                                       "sexe": "F",
                                       "naissance": "vers 1736",
                                       "lieuNaissance": "Bordeaux",
-                                      "deces": "12/09/1809",
+                                      "deces": "11/09/1809",
                                       "lieuDeces": "Langon",
                                       "mariages": [
                                         {
@@ -5353,6 +5627,11 @@
                                       "sources": [
                                         {
                                           "type": "acte",
+                                          "titre": "Acte de décès, 12 septembre 1809, Langon",
+                                          "url": "https://www.geneanet.org/registres/view/2358061/177"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Acte de mariage n° 154 de Guillaume Trémoulet et Jeanne Labarbe, 05/05/1817, Bordeaux (AD33)",
                                           "url": "https://www.geneanet.org/registres/view/2297314/112"
                                         },
@@ -5360,6 +5639,30 @@
                                           "type": "arbre",
                                           "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
                                           "url": "https://gw.geneanet.org/aaraud?lang=fr&n=laborde&oc=5&p=jeanne"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Appelée Marie dans l’acte",
+                                          "texte": "Jeanne meurt à Langon le 11 septembre 1809, à midi, dans sa maison du quartier des « ci-devant Capucins ». L’acte l’appelle Marie, veuve de Raymond Labarbe. Il donne aussi ses parents : Etienne Laborde et Marie Jourdian.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://www.geneanet.org/registres/view/2358061/177"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Place Mériadeck",
+                                      "texte": "Jeanne meurt le 26 septembre 1857, à midi, place Mériadeck, à Bordeaux. Elle a 72 ans. Guillaume, son mari, lui survit vingt ans.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/1441163/125"
                                         }
                                       ]
                                     }
@@ -19506,9 +19809,24 @@
                                               "url": "https://www.ghcaraibe.org/bul/ghc044/p0706.html"
                                             }
                                           ]
+                                        },
+                                        {
+                                          "titre": "Enterré devant son fils Jean",
+                                          "texte": "Antoine, chirurgien, meurt à Courpière le 27 août 1791, à environ 59 ans. Son fils Jean est présent à l’enterrement. Son autre fils, Guillaume, est aux Antilles.",
+                                          "liens": [
+                                            {
+                                              "titre": "Sépulture",
+                                              "url": "https://www.geneanet.org/registres/view/1415679/222"
+                                            }
+                                          ]
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture, 28 août 1791, Courpière",
+                                          "url": "https://www.geneanet.org/registres/view/1415679/222"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Ancêtres de Michel Archange Robin, arbre de David Quénéhervé d’après les registres (Geneanet)",
