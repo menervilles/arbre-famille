@@ -57,7 +57,7 @@ Actes ouverts et écartés (autres parents) : Anne Page 1858, Louis François Pa
 - **Écartés, homonymes** : Marie Morais (17/01/1878, veuve Loiseau ; 01/02/1858, femme Mahiet), Marie Rouzier (07/03/1879, veuve Barré), Jean Mureau (31/03/1880, veuf Beugnet), Jeanne Dupuy (01/05/1868, veuve Brémard), Marie Babouard (05/01/1906, veuve Clémenceau), François Page (18/01/1888), Désiré Martin (28/08/1937, célibataire), Marie Léon (15/05/1893, 79 ans).
 - **Sans résultat dans les tables de Savigny** : Marie Babouard (après 1903), Marie Louise Mexmain (après 1942), Marie Léon (avant 1928), Marie Morais (après 1866), Jean Mureau (après 1877), Antoine Jacques Moreau (après 1876), Jeanne Dupuy, Simon Plouzeau, Jeanne Rouzier, Marie Rouzier (après 1877).
 - **Lus le 02/01/2027** : Pierre Page, Marguerite Buisson, Louise Duchesne. Les deux femmes Babouard meurent à Fougère, chez Michel (« Michel François » en 1800).
-- **À lire ensuite** : Jean Gallé (1789, registre paroissial). Frères d’Auguste Sourdais : Léon (14/05/1926), Jean (23/10/1932).
+- **À lire ensuite** : Frères d’Auguste Sourdais : Léon (14/05/1926), Jean (23/10/1932).
 
 ## Reste à faire
 
@@ -95,15 +95,26 @@ Reporté dans `fratries.json` et dans la fiche d’Adrien le 02/01/2027. Recherc
 - Tables de décès de Cravant lues de 1843 à 1904 : rien pour René Sourdais père (mort entre 1858 et 1885), Marie Maurice (après 1851), Marie Angelliaume, veuve Sourdais (après 1890). Les Marie Angelliaume mortes en 1892, 1896 (deux) et 1901 ont d’autres maris.
 - Michel Léger Angelliaume meurt « au lieu appelé les Caves de Lhuilerier » (lecture à vérifier).
 
-## Génération suivante, prête à ajouter (relevée le 02/01/2027)
+## Génération suivante, ajoutée le 02/01/2027
 
-Source : arbre de Dominique Mexmain (Geneanet), qui donne la cote et la page de chaque acte. Les sept actes contrôlés étaient justes, sauf le décès de Pierre Fouquet (17/11/1858, pas le 18).
+27 ancêtres ajoutés, nés entre 1722 et 1760. Point de départ : arbre de Dominique Mexmain (Geneanet). Presque tous les baptêmes, mariages et sépultures ont été relus dans les registres.
 
-- Louis Augustin et Marie Dupuy, frère et sœur : Michel Dupuy (1744-1820) × Jeanne Mureau (1751-1830). Leur fils Michel (1779-1860) épouse Anne Louise Joulin en 1813 : voir s’il y a un lien avec Michel Dupuy × Marie Joulin, parents de Jeanne (née à Beaumont en 1808).
-- Anne Page : Pierre Page (vers 1744-1794) × Anne Levert (vers 1752, morte après 1813) ; l’acte de 1843 écrit Jeanne Levert.
-- Pierre Fouquet : Pierre Fouquet (1756-1813) × Anne Dufresne (morte en 1828) ; puis Pierre Fouquet (1724-1767) × Marie Pelgault, et Pierre Dufresne (1724-1782) × Renée Devant.
-- Marie Ménier : Michel Ménier (1754-1806) × Louise Perrault.
-- Louis Mesmin : Louis Mesmin (1760-1821) × Marie Suzeau (1759-1836) ; puis Louis Mesmin (1737-1795) × Marie Besnard, et Charles Suzeau (1728-1801) × Marie Girard.
-- François Plouzeau : François Plouzeau (1749-1801) × Françoise Bouilly (vers 1739-1782).
-- Marie Benoist : Étienne Benoist (1743-1812) × Jeanne Dupuy (1739-1800).
-- D’après les actes de décès : Pierre Léon : Pierre Léon (mort le 07/12/1831, `5wlp6s2zj908`, vue 278) × Marie Ménier. Anne Richardin : Pierre Richardin × Marie Suzeau.
+- **Registres paroissiaux de Savigny en ligne, un par année** (122 registres). Liste : recherche par lieu « Savigny-en-Véron », filtre « Registres paroissiaux numérisés ». La page citée par l’arbre Mexmain est le numéro de la vue. Même chose pour Avoine, Beaumont et Chouzé-sur-Loire.
+- **Erreurs de l’arbre Mexmain** : Jeanne Levert (pas Anne) ; Pierre Page mort le 04/08/1794 (pas le 05) ; Pierre René Fouquet baptisé le 20/11/1756 (pas le 21) ; Anne Dufresne morte le 08/04/1828 (pas le 30) ; Michel Ménier né le 29/09/1754 (pas le 27) et mort le 20/09/1806 ; Étienne Benoist né le 24/09/1743 (pas le 04), avec un jumeau ; Pierre Dufresne mort à Savigny (pas à Saint-Amand-Montrond).
+- **Jean Benoist** est le père d’Étienne et de Jeanne Benoit. Preuve : sépulture de Jean Gallé, 15/12/1789 (`tzx6hdf7w0b5`, vue 27).
+- **À trouver** : naissances de Pierre Page, Jeanne Levert, Anne Dufresne, Louise Perrault, Françoise Bouilly ; mariages Page × Levert, Léon × Ménier, Richardin × Suzeau ; décès de Marie Ménier, femme Léon (avant octobre 1806 ; celle du 6 nivôse an XI est la veuve de Jean Morais).
+- Michel Dupuy, fils de Michel (1779-1860), épouse Anne Louise Joulin en 1813 : voir s’il y a un lien avec Michel Dupuy × Marie Joulin, parents de Jeanne (née à Beaumont en 1808).
+
+### Génération encore au-dessus, pas ajoutée
+
+Dans l’arbre Mexmain, ou nommée par les actes lus :
+
+- Michel Dupuy × Marie Mureau ; Charles Mureau (1718-1783) × Louise Suzeau (1725-1799), sœur de Charles Suzeau.
+- Pierre Fouquet (né en 1686) × Jeanne Rousseau ; François Pelgault (mort en 1753) × Jeanne Perreau.
+- Mathurin Dufresne × Louise Thouin (Chouzé-sur-Loire) ; Thomas Devant × Marie Suzeau.
+- François Ménier (vers 1719-1781) × Françoise Gallé (1718-1794) ; Urbain Perrault × Marie Bouchet.
+- Louis Mesmin (1706-1762) × Marie Bouilly (1699-1766) ; Pierre Besnard × Jeanne Rousseau.
+- Étienne Suzeau (1695-1740) × Louise Le Bloy (1695-1761) ; Urbain Girard (1695-1754) × Marie Anne Celleau (1700-1777).
+- Abraham Plouzeau (né en 1700) × Jeanne Bruneau ; Pierre Bouilly (1704-1779) × Renée Dudé (1708-1773).
+- Jean Dupuy (1702-1767) × Marie Molet (1704-1771).
+- François Léon × Marie Lemaître ; François Richardin × Marie Dupuy ; Jean Suzeau × Marie Bouilly ; Jean Jaquelin.

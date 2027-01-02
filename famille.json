@@ -7782,14 +7782,36 @@
                                 {
                                   "nom": "Jean GALLÉ",
                                   "sexe": "M",
-                                  "deces": "15/12/1789",
+                                  "deces": "14/12/1789",
                                   "lieuDeces": "Savigny",
-                                  "metier": "cultivateur",
+                                  "metier": "laboureur",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de sépulture, 15/12/1789, Savigny-en-Véron, vue 27 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/tzx6hdf7w0b5/53ddc40b-8392-4388-a517-56d0b79e26d8"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Acte de mariage de Michel Babouard et Jeanne Gallé, 18/05/1816, Savigny-en-Véron, vues 71-72 (AD37)",
                                       "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/6999c4e7-2624-4a68-913a-49d639cd76c9"
+                                    }
+                                  ],
+                                  "naissance": "vers 1756",
+                                  "histoire": [
+                                    {
+                                      "titre": "Mort avant ses 35 ans",
+                                      "texte": "Jean vit au hameau de la Place. Il meurt le 14 décembre 1789. L’acte lui donne « trente-trois à trente-quatre ans ». Son frère André et ses beaux-frères François et Étienne Benoit, des jumeaux, sont à l’enterrement.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de sépulture",
+                                          "url": "https://archives.touraine.fr/ark:/37621/tzx6hdf7w0b5/53ddc40b-8392-4388-a517-56d0b79e26d8"
+                                        },
+                                        {
+                                          "titre": "Baptême des jumeaux",
+                                          "url": "https://archives.touraine.fr/ark:/37621/15fvcw48nxd7/c23a2712-b706-483b-b3f5-d7f565dd4301"
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
@@ -7845,12 +7867,45 @@
                                     {
                                       "nom": "Jean BENOIST",
                                       "sexe": "M",
-                                      "note": "Mort avant mai 1801, d’après l’acte de mariage de sa fille.",
+                                      "note": "Mort avant juillet 1773, d’après l’acte de mariage de son fils Étienne. Le métier vient de l’arbre de Dominique Mexmain.",
                                       "sources": [
                                         {
                                           "type": "acte",
                                           "titre": "Acte de mariage de Michel Babouard et Jeanne Benoit, 19 floréal an IX (09/05/1801), Savigny-en-Véron, vue 310-311 (AD37)",
                                           "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/a1626296-b0ed-42f9-9f19-eb7336a43c01"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Étienne Benoist et Jeanne Dupuy, 12/07/1773, Savigny-en-Véron, vues 12-13 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/83xq46gmr50z/493f7783-8d3e-4e64-94d6-cc0eaff429b3"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de baptême, 24/09/1743, de ses jumeaux, Savigny-en-Véron, vue 10 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/15fvcw48nxd7/c23a2712-b706-483b-b3f5-d7f565dd4301"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=benoist&p=jean"
+                                        }
+                                      ],
+                                      "id": "jean-benoist",
+                                      "metier": "charron",
+                                      "histoire": [
+                                        {
+                                          "titre": "Deux fois dans l’arbre",
+                                          "texte": "Jean est le père d’Étienne, né de Marie Loiseau, et de Jeanne, née de Jeanne Pelgault. En 1789, à l’enterrement de Jean Gallé, le mari de Jeanne, François et Étienne Benoit sont dits « ses beaux-frères ». Cela prouve que les deux familles n’en font qu’une. D’après l’arbre de Dominique Mexmain, Jean s’est marié trois fois.",
+                                          "liens": [
+                                            {
+                                              "titre": "Sépulture de Jean Gallé",
+                                              "url": "https://archives.touraine.fr/ark:/37621/tzx6hdf7w0b5/53ddc40b-8392-4388-a517-56d0b79e26d8"
+                                            },
+                                            {
+                                              "titre": "Mariage d’Étienne",
+                                              "url": "https://archives.touraine.fr/ark:/37621/83xq46gmr50z/493f7783-8d3e-4e64-94d6-cc0eaff429b3"
+                                            }
+                                          ]
                                         }
                                       ]
                                     },
@@ -8127,6 +8182,339 @@
                                         }
                                       ]
                                     }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Louis MESMIN",
+                                      "sexe": "M",
+                                      "naissance": "21/08/1760",
+                                      "lieuNaissance": "Savigny",
+                                      "deces": "07/09/1821",
+                                      "lieuDeces": "Savigny",
+                                      "mariages": [
+                                        {
+                                          "date": "19/11/1787",
+                                          "lieu": "Savigny-en-Véron",
+                                          "avec": "Marie SUZEAU"
+                                        }
+                                      ],
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès, 08/09/1821, Savigny-en-Véron, vue 224 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/72ae249c-284b-4a01-b059-bb4b1107b62b"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Louis Mesmin et Marie Suzeau, 19/11/1787, Savigny-en-Véron, vue 20 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/6tqpjk70mf1b/37c21b15-73e3-4466-9c5f-ea43607ce07c"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de baptême, 22/08/1760, Savigny-en-Véron, vue 13 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/nft1h9m23z4j/b9dbfe95-3687-43e9-a47c-33441dc9f376"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=mesmin&p=louis&oc=1"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Trois Louis Mesmin de suite",
+                                          "texte": "Louis est le fils d’un Louis Mesmin et le père d’un autre. À son mariage, en 1787, son père et son frère Urbain sont là. Il meurt à Fougère le 7 septembre 1821, à dix heures du matin, à 61 ans. Son frère Urbain et son fils Louis le déclarent.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1787",
+                                              "url": "https://archives.touraine.fr/ark:/37621/6tqpjk70mf1b/37c21b15-73e3-4466-9c5f-ea43607ce07c"
+                                            },
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/72ae249c-284b-4a01-b059-bb4b1107b62b"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Louis MESMIN",
+                                          "sexe": "M",
+                                          "naissance": "15/11/1737",
+                                          "lieuNaissance": "Savigny",
+                                          "deces": "21/01/1795",
+                                          "lieuDeces": "Savigny",
+                                          "metier": "journalier",
+                                          "mariages": [
+                                            {
+                                              "date": "29/10/1759",
+                                              "lieu": "Savigny-en-Véron",
+                                              "avec": "Marie BESNARD"
+                                            }
+                                          ],
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de décès, 3 pluviôse an III (22/01/1795), Savigny-en-Véron, vue 103 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/97575b56-a735-4110-953b-3ea7545abe27"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de mariage de Louis Mesmin et Marie Besnard, 29/10/1759, Savigny-en-Véron, vues 16-17 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/4hqtcf6809wj/cb091b60-c3ed-4707-b847-287a3c46ae01"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de baptême, 16/11/1737, Savigny-en-Véron, vue 10 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/dg1s3m5lfzk0/7c414a30-a064-45a5-a3cd-dd3fe1e53b83"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                              "url": "https://gw.geneanet.org/mexmain?lang=fr&n=mesmin&p=louis&oc=2"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Une famille de dix enfants",
+                                              "texte": "Louis est journalier. Il épouse Marie Besnard en octobre 1759. L’arbre de Dominique Mexmain leur compte dix enfants. Il meurt à Fougère le 21 janvier 1795, à sept heures du matin, à 57 ans. Ses fils Jean et Urbain et son gendre Claude Duchesne le déclarent.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Acte de décès",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/97575b56-a735-4110-953b-3ea7545abe27"
+                                                },
+                                                {
+                                                  "titre": "Sa fiche, avec ses enfants",
+                                                  "url": "https://gw.geneanet.org/mexmain?lang=fr&n=mesmin&p=louis&oc=2"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Marie BESNARD",
+                                          "sexe": "F",
+                                          "naissance": "26/04/1735",
+                                          "lieuNaissance": "Savigny",
+                                          "deces": "03/12/1812",
+                                          "lieuDeces": "Savigny",
+                                          "mariages": [
+                                            {
+                                              "date": "29/10/1759",
+                                              "lieu": "Savigny-en-Véron",
+                                              "avec": "Louis MESMIN"
+                                            }
+                                          ],
+                                          "note": "La date de naissance est celle des cérémonies à l’église. Elle est née un peu avant.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de décès, décembre 1812, Savigny-en-Véron, vue 259 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/4cbf1736-4566-46ab-a06a-bf789b42363f"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de mariage de Louis Mesmin et Marie Besnard, 29/10/1759, Savigny-en-Véron, vues 16-17 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/4hqtcf6809wj/cb091b60-c3ed-4707-b847-287a3c46ae01"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Cérémonies du baptême, 26/04/1735, Savigny-en-Véron, vue 5 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/lvz7f8qmn1c0/f8b66754-b5d2-43f7-b631-6951fea9387d"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                              "url": "https://gw.geneanet.org/mexmain?lang=fr&n=besnard&p=marie"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Baptisée à la maison",
+                                              "texte": "Marie reçoit « l’eau à la maison » dès sa naissance. On le faisait quand on craignait pour la vie d’un bébé. Les cérémonies sont faites ensuite à l’église, le 26 avril 1735. Elle vivra 77 ans. Elle meurt à Fougère, chez son fils Urbain, le 3 décembre 1812, à neuf heures du matin.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Baptême",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/lvz7f8qmn1c0/f8b66754-b5d2-43f7-b631-6951fea9387d"
+                                                },
+                                                {
+                                                  "titre": "Acte de décès",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/4cbf1736-4566-46ab-a06a-bf789b42363f"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Marie SUZEAU",
+                                      "sexe": "F",
+                                      "naissance": "19/09/1759",
+                                      "lieuNaissance": "Savigny",
+                                      "deces": "17/11/1836",
+                                      "lieuDeces": "Savigny",
+                                      "mariages": [
+                                        {
+                                          "date": "19/11/1787",
+                                          "lieu": "Savigny-en-Véron",
+                                          "avec": "Louis MESMIN"
+                                        }
+                                      ],
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 33, 1836, Savigny-en-Véron, vue 30 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/097d202e-b728-41fa-a04f-dbd94cd35b55"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Louis Mesmin et Marie Suzeau, 19/11/1787, Savigny-en-Véron, vue 20 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/6tqpjk70mf1b/37c21b15-73e3-4466-9c5f-ea43607ce07c"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de baptême, 20/09/1759, Savigny-en-Véron, vue 14 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/4hqtcf6809wj/c2985c10-fc32-4f25-ba61-30f70a9a54a1"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=suzeau&p=marie"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Remariée à 66 ans",
+                                          "texte": "Louis meurt en 1821. Le 22 mai 1826, Marie épouse en deuxièmes noces Charles Mureau. Elle a 66 ans. Elle meurt dix ans plus tard, le 17 novembre 1836, à deux heures de l’après-midi. Elle a 77 ans.",
+                                          "liens": [
+                                            {
+                                              "titre": "Sa fiche, avec les deux mariages",
+                                              "url": "https://gw.geneanet.org/mexmain?lang=fr&n=suzeau&p=marie"
+                                            },
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/097d202e-b728-41fa-a04f-dbd94cd35b55"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Charles SUZEAU",
+                                          "sexe": "M",
+                                          "naissance": "30/09/1728",
+                                          "lieuNaissance": "Savigny",
+                                          "deces": "28/06/1801",
+                                          "lieuDeces": "Savigny",
+                                          "metier": "laboureur",
+                                          "mariages": [
+                                            {
+                                              "date": "23/09/1754",
+                                              "lieu": "Savigny-en-Véron",
+                                              "avec": "Marie GIRARD"
+                                            }
+                                          ],
+                                          "note": "La date de naissance est celle du baptême.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de décès, 10 messidor an IX (29/06/1801), Savigny-en-Véron, vue 333 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/6a7004c5-adf5-4a0c-a5fa-e65e8ac3df57"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de mariage de Charles Suzeau et Marie Girard, 23/09/1754, Savigny-en-Véron, vue 14 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/gz1thcxdm6r7/4eeb3449-79b6-4e83-865f-ca9cdadc3a58"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de baptême, 30/09/1728, Savigny-en-Véron, vue 5 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/zq2kcp1vnlrb/8fb594e4-0d99-4d01-975b-ed643bb0913a"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                              "url": "https://gw.geneanet.org/mexmain?lang=fr&n=suzeau&p=charles"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Il sait signer",
+                                              "texte": "En 1754, Charles signe son acte de mariage, ce que peu de gens du village savent faire. En 1780, deux Suzeau signent à l’enterrement de sa femme : sans doute lui et son fils Charles. Il meurt le 28 juin 1801, à six heures, à 72 ans. Son fils Étienne signe l’acte.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Mariage de 1754",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/gz1thcxdm6r7/4eeb3449-79b6-4e83-865f-ca9cdadc3a58"
+                                                },
+                                                {
+                                                  "titre": "Sépulture de Marie",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/pfwv49n0grdl/4bcb5089-cff3-4ffe-a7bd-a7fe1ccf2c51"
+                                                },
+                                                {
+                                                  "titre": "Acte de décès",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/6a7004c5-adf5-4a0c-a5fa-e65e8ac3df57"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Marie GIRARD",
+                                          "sexe": "F",
+                                          "naissance": "18/03/1729",
+                                          "lieuNaissance": "Savigny",
+                                          "deces": "09/10/1780",
+                                          "lieuDeces": "Savigny",
+                                          "mariages": [
+                                            {
+                                              "date": "23/09/1754",
+                                              "lieu": "Savigny-en-Véron",
+                                              "avec": "Charles SUZEAU"
+                                            }
+                                          ],
+                                          "note": "La date de naissance est celle du baptême.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de sépulture, 10/10/1780, Savigny-en-Véron, vues 28-29 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/pfwv49n0grdl/4bcb5089-cff3-4ffe-a7bd-a7fe1ccf2c51"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de mariage de Charles Suzeau et Marie Girard, 23/09/1754, Savigny-en-Véron, vue 14 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/gz1thcxdm6r7/4eeb3449-79b6-4e83-865f-ca9cdadc3a58"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de baptême, 18/03/1729, Savigny-en-Véron, vue 3 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/srpc0k1fhg8z/8d429c07-51bf-48e5-9f70-5bd20291f90d"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                              "url": "https://gw.geneanet.org/mexmain?lang=fr&n=girard&p=marie"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Veuve à 25 ans",
+                                              "texte": "Marie a 25 ans quand elle épouse Charles, et elle est déjà veuve d’Urbain Hermenoust. Elle vit à Fougère, qu’on appelle alors « le canton du Roy ». Elle y meurt le 9 octobre 1780, à 51 ans.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Mariage de 1754",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/gz1thcxdm6r7/4eeb3449-79b6-4e83-865f-ca9cdadc3a58"
+                                                },
+                                                {
+                                                  "titre": "Acte de sépulture",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/pfwv49n0grdl/4bcb5089-cff3-4ffe-a7bd-a7fe1ccf2c51"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
                                   ]
                                 },
                                 {
@@ -8175,6 +8563,14 @@
                                           "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/a33af1f6-c5ea-4d4e-8560-5e9cd0c16108"
                                         }
                                       ]
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "voir": "michel-dupuy-1744"
+                                    },
+                                    {
+                                      "voir": "jeanne-mureau-1751"
                                     }
                                   ]
                                 }
@@ -8293,6 +8689,106 @@
                                         }
                                       ]
                                     }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "François PLOUZEAU",
+                                      "sexe": "M",
+                                      "naissance": "30/07/1749",
+                                      "lieuNaissance": "Beaumont",
+                                      "deces": "05/04/1801",
+                                      "lieuDeces": "Savigny",
+                                      "metier": "manouvrier",
+                                      "mariages": [
+                                        {
+                                          "date": "27/06/1774",
+                                          "lieu": "Savigny-en-Véron",
+                                          "avec": "Françoise BOUILLY"
+                                        }
+                                      ],
+                                      "note": "La date de naissance est celle du baptême.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès, 16 germinal an IX (06/04/1801), Savigny-en-Véron, vue 328 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/56b014b8-22e9-4260-a130-6c81ec4a22b0"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de François Plouzeau et Françoise Bouilly, 27/06/1774, Savigny-en-Véron, vues 13-14 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/912vc8ph6tbw/6722e18c-4800-49bb-9845-a1769c934f95"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de baptême, 30/07/1749, Beaumont-en-Véron, vue 5 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/c9x5mldb648w/3f79453e-46da-4e8d-880a-68c8e3b1ab14"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=plouzeau&p=francois&oc=1"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Un orphelin se marie",
+                                          "texte": "François a 24 ans à son mariage, en juin 1774. Ses parents, Abraham Plouzeau et Jeanne Bruneau, sont morts et il est encore mineur : un curateur doit donner son accord. Sa femme a environ dix ans de plus que lui. Il meurt à Savigny le 5 avril 1801, à huit heures du matin, à 51 ans.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1774",
+                                              "url": "https://archives.touraine.fr/ark:/37621/912vc8ph6tbw/6722e18c-4800-49bb-9845-a1769c934f95"
+                                            },
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/56b014b8-22e9-4260-a130-6c81ec4a22b0"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Françoise BOUILLY",
+                                      "sexe": "F",
+                                      "naissance": "vers 1739",
+                                      "deces": "25/10/1782",
+                                      "lieuDeces": "Savigny",
+                                      "mariages": [
+                                        {
+                                          "date": "27/06/1774",
+                                          "lieu": "Savigny-en-Véron",
+                                          "avec": "François PLOUZEAU"
+                                        }
+                                      ],
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de sépulture, 26/10/1782, Savigny-en-Véron, vue 22 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/1q6v3sd4tj7p/ae106cb8-60ea-4179-90ef-0d36913a71bd"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de François Plouzeau et Françoise Bouilly, 27/06/1774, Savigny-en-Véron, vues 13-14 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/912vc8ph6tbw/6722e18c-4800-49bb-9845-a1769c934f95"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=bouilly&p=francoise"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Un fils de 6 ans",
+                                          "texte": "Françoise meurt à Fougère le 25 octobre 1782, à 43 ans environ. Son fils François a 6 ans. Son mari, son frère Jean et un cousin, Pierre Dudé, sont à l’enterrement.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de sépulture",
+                                              "url": "https://archives.touraine.fr/ark:/37621/1q6v3sd4tj7p/ae106cb8-60ea-4179-90ef-0d36913a71bd"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
                                   ]
                                 },
                                 {
@@ -8340,6 +8836,168 @@
                                         {
                                           "titre": "Acte de décès",
                                           "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/226f85d8-aff0-4800-95e8-93884e1c1711"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Étienne BENOIST",
+                                      "sexe": "M",
+                                      "naissance": "24/09/1743",
+                                      "lieuNaissance": "Savigny",
+                                      "deces": "16/12/1812",
+                                      "lieuDeces": "Savigny",
+                                      "metier": "laboureur",
+                                      "mariages": [
+                                        {
+                                          "date": "12/07/1773",
+                                          "lieu": "Savigny-en-Véron",
+                                          "avec": "Jeanne DUPUY"
+                                        }
+                                      ],
+                                      "note": "L’arbre de Dominique Mexmain le fait naître le 4 septembre. Le registre dit bien le 24.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès, décembre 1812, Savigny-en-Véron, vue 261 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/4c9c80c1-0245-40c1-885a-e736e73425bb"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Étienne Benoist et Jeanne Dupuy, 12/07/1773, Savigny-en-Véron, vues 12-13 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/83xq46gmr50z/493f7783-8d3e-4e64-94d6-cc0eaff429b3"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de baptême, 24/09/1743, Savigny-en-Véron, vue 10 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/15fvcw48nxd7/c23a2712-b706-483b-b3f5-d7f565dd4301"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de sépulture de Jean Gallé, 15/12/1789, Savigny-en-Véron, vue 27 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/tzx6hdf7w0b5/53ddc40b-8392-4388-a517-56d0b79e26d8"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=benoist&p=etienne"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Un jumeau",
+                                          "texte": "Étienne naît le 24 septembre 1743, avec un frère jumeau, François. Ils sont baptisés le jour même. François devient charron, Étienne laboureur. François est à son mariage en 1773. En décembre 1812, c’est encore lui qui déclare sa mort. Les jumeaux ont 69 ans.",
+                                          "liens": [
+                                            {
+                                              "titre": "Baptême des jumeaux",
+                                              "url": "https://archives.touraine.fr/ark:/37621/15fvcw48nxd7/c23a2712-b706-483b-b3f5-d7f565dd4301"
+                                            },
+                                            {
+                                              "titre": "Mariage de 1773",
+                                              "url": "https://archives.touraine.fr/ark:/37621/83xq46gmr50z/493f7783-8d3e-4e64-94d6-cc0eaff429b3"
+                                            },
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/4c9c80c1-0245-40c1-885a-e736e73425bb"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "voir": "jean-benoist"
+                                        },
+                                        {
+                                          "nom": "Marie LOISEAU",
+                                          "sexe": "F",
+                                          "note": "Morte avant 1758, d’après l’arbre de Dominique Mexmain : Jean se remarie ensuite avec Jeanne Pelgault.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de baptême, 24/09/1743, de ses jumeaux, Savigny-en-Véron, vue 10 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/15fvcw48nxd7/c23a2712-b706-483b-b3f5-d7f565dd4301"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de mariage de Étienne Benoist et Jeanne Dupuy, 12/07/1773, Savigny-en-Véron, vues 12-13 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/83xq46gmr50z/493f7783-8d3e-4e64-94d6-cc0eaff429b3"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                              "url": "https://gw.geneanet.org/mexmain?lang=fr&n=loiseau&p=marie"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Mère de jumeaux",
+                                              "texte": "Le 24 septembre 1743, Marie met au monde deux garçons, François et Étienne. Tous deux vivront au moins 69 ans.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Baptême des jumeaux",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/15fvcw48nxd7/c23a2712-b706-483b-b3f5-d7f565dd4301"
+                                                },
+                                                {
+                                                  "titre": "Décès d’Étienne, déclaré par François",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/4c9c80c1-0245-40c1-885a-e736e73425bb"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Jeanne DUPUY",
+                                      "sexe": "F",
+                                      "naissance": "21/03/1739",
+                                      "lieuNaissance": "Savigny",
+                                      "deces": "22/04/1800",
+                                      "lieuDeces": "Savigny",
+                                      "mariages": [
+                                        {
+                                          "date": "12/07/1773",
+                                          "lieu": "Savigny-en-Véron",
+                                          "avec": "Étienne BENOIST"
+                                        }
+                                      ],
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès, 3 floréal an VIII (23/04/1800), Savigny-en-Véron, vue 270 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/be37adfc-947a-46fa-8bb6-4affa00b869b"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Étienne Benoist et Jeanne Dupuy, 12/07/1773, Savigny-en-Véron, vues 12-13 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/83xq46gmr50z/493f7783-8d3e-4e64-94d6-cc0eaff429b3"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de baptême, 22/03/1739, Savigny-en-Véron, vue 3 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/23lsm8g5btc4/452c5c41-ef39-4e37-a4fa-828a2e1a3db6"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=dupuy&p=jeanne"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Mariée à 34 ans",
+                                          "texte": "Jeanne et Étienne sont du même hameau, le Puy-Rigault. Elle a 34 ans à leur mariage, quatre de plus que lui. Elle y meurt le 22 avril 1800, à trois heures de l’après-midi, à 61 ans.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1773",
+                                              "url": "https://archives.touraine.fr/ark:/37621/83xq46gmr50z/493f7783-8d3e-4e64-94d6-cc0eaff429b3"
+                                            },
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/be37adfc-947a-46fa-8bb6-4affa00b869b"
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
@@ -8527,6 +9185,129 @@
                                         }
                                       ]
                                     }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Michel DUPUY",
+                                      "sexe": "M",
+                                      "id": "michel-dupuy-1744",
+                                      "naissance": "24/10/1744",
+                                      "lieuNaissance": "Avoine",
+                                      "deces": "26/01/1820",
+                                      "lieuDeces": "Savigny",
+                                      "metier": "laboureur",
+                                      "mariages": [
+                                        {
+                                          "date": "13/02/1775",
+                                          "lieu": "Savigny-en-Véron",
+                                          "avec": "Jeanne MUREAU"
+                                        }
+                                      ],
+                                      "note": "La date de naissance est celle du baptême.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès, 27/01/1820, Savigny-en-Véron, vues 166-167 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/9bf20f10-dc27-466f-950b-e33d5c5af9cd"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Michel Dupuy et Jeanne Mureau, 13/02/1775, Savigny-en-Véron, vue 5 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/8mvtbpnxwzhq/11282eb2-8fc0-46b6-b437-64c7504d12ef"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de baptême, 24/10/1744, Avoine, vue 11 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/jl026r4579wx/e3ed1cf3-4d05-4381-9fcf-62febf3c40be"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=dupuy&p=michel"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Pierre Barreau, de la noce au dernier jour",
+                                          "texte": "Michel a 30 ans quand il se marie, en février 1775. Pierre Barreau est à ses côtés. Quarante-cinq ans plus tard, le même Pierre Barreau, son demi-frère, déclare sa mort. Michel s’éteint au Petit Chouzé le 26 janvier 1820, à onze heures du matin, à 75 ans.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1775",
+                                              "url": "https://archives.touraine.fr/ark:/37621/8mvtbpnxwzhq/11282eb2-8fc0-46b6-b437-64c7504d12ef"
+                                            },
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/9bf20f10-dc27-466f-950b-e33d5c5af9cd"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "titre": "Deux fois dans l’arbre",
+                                          "texte": "Michel et Jeanne sont les parents de Louis Augustin et de Marie. Ces deux enfants sont chacun des ancêtres de Line : elle descend donc deux fois du même couple.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1775",
+                                              "url": "https://archives.touraine.fr/ark:/37621/8mvtbpnxwzhq/11282eb2-8fc0-46b6-b437-64c7504d12ef"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Jeanne MUREAU",
+                                      "sexe": "F",
+                                      "id": "jeanne-mureau-1751",
+                                      "naissance": "11/04/1751",
+                                      "lieuNaissance": "Savigny",
+                                      "deces": "20/01/1830",
+                                      "lieuDeces": "Savigny",
+                                      "mariages": [
+                                        {
+                                          "date": "13/02/1775",
+                                          "lieu": "Savigny-en-Véron",
+                                          "avec": "Michel DUPUY"
+                                        }
+                                      ],
+                                      "note": "L’acte de décès de sa fille Marie, en 1854, l’appelle Anne par erreur.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 8, 21/01/1830, Savigny-en-Véron, vue 213 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/70df308e-7858-4974-a480-f84b6e969775"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Michel Dupuy et Jeanne Mureau, 13/02/1775, Savigny-en-Véron, vue 5 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/8mvtbpnxwzhq/11282eb2-8fc0-46b6-b437-64c7504d12ef"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de baptême, 11/04/1751, Savigny-en-Véron, vue 5 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/80t1jfmrsb7g/ef6d5c4b-e5ae-4188-a15c-2233a419ef3f"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=mureau&p=jeanne"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Mariée à 23 ans, encore mineure",
+                                          "texte": "L’acte de mariage dit Jeanne « fille mineure ». À l’époque, une femme ne peut se marier sans l’accord de ses parents qu’à partir de 25 ans. Elle vit alors chez son père, au Petit Chouzé. Elle y meurt le 20 janvier 1830, à cinq heures du matin, à 78 ans. Ses fils Michel et Louis la déclarent.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1775",
+                                              "url": "https://archives.touraine.fr/ark:/37621/8mvtbpnxwzhq/11282eb2-8fc0-46b6-b437-64c7504d12ef"
+                                            },
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/70df308e-7858-4974-a480-f84b6e969775"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
                                   ]
                                 },
                                 {
@@ -8574,6 +9355,82 @@
                                         {
                                           "titre": "Acte de décès",
                                           "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/02ad439f-6bf1-4a87-98f5-4a1dc1786599"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Pierre PAGE",
+                                      "sexe": "M",
+                                      "naissance": "vers 1736",
+                                      "deces": "04/08/1794",
+                                      "lieuDeces": "Savigny",
+                                      "metier": "manouvrier",
+                                      "note": "L’acte semble lui donner 58 ans. L’arbre de Dominique Mexmain le fait naître plus tard, vers 1744.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès, 18 thermidor an II (05/08/1794), Savigny-en-Véron, vue 81 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/34604137-7521-471f-87ca-5a237b1e5a5e"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=page&p=pierre"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Déclaré par ses voisins",
+                                          "texte": "Pierre meurt au Petit Chouzé le 4 août 1794. Trois voisins vont le déclarer, « pour l’absence et maladie » de sa femme Jeanne. Leur fille Anne a 9 ans.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/34604137-7521-471f-87ca-5a237b1e5a5e"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Jeanne LEVERT",
+                                      "sexe": "F",
+                                      "naissance": "vers 1752",
+                                      "deces": "11/02/1831",
+                                      "lieuDeces": "Savigny",
+                                      "note": "L’arbre de Dominique Mexmain l’appelle Anne. Les actes de 1794, 1831 et 1843 disent Jeanne.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 8, 12/02/1831, Savigny-en-Véron, vues 251-252 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/810175fc-599d-4bf2-b73a-84e0c9319d75"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès, 18 thermidor an II (05/08/1794), de son mari Pierre Page, Savigny-en-Véron, vue 81 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/34604137-7521-471f-87ca-5a237b1e5a5e"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=levert&p=anne"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Trente-six ans de veuvage",
+                                          "texte": "Jeanne est malade quand son mari meurt, en août 1794. Elle lui survit pourtant 36 ans. Elle meurt au Petit Chouzé le 11 février 1831, à sept heures du soir, à 79 ans. Son fils Laurent la déclare.",
+                                          "liens": [
+                                            {
+                                              "titre": "Décès de Pierre",
+                                              "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/34604137-7521-471f-87ca-5a237b1e5a5e"
+                                            },
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/810175fc-599d-4bf2-b73a-84e0c9319d75"
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
@@ -8705,6 +9562,366 @@
                                         }
                                       ]
                                     }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Pierre René FOUQUET",
+                                      "sexe": "M",
+                                      "naissance": "20/11/1756",
+                                      "lieuNaissance": "Avoine",
+                                      "deces": "09/11/1813",
+                                      "lieuDeces": "Avoine",
+                                      "mariages": [
+                                        {
+                                          "date": "01/07/1782",
+                                          "lieu": "Avoine",
+                                          "avec": "Anne DUFRESNE"
+                                        }
+                                      ],
+                                      "note": "Les autres actes l’appellent seulement Pierre.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès, 09/11/1813, Avoine, vue 138 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/c2219e5a-b556-47c0-a067-cafa8460c582"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Pierre Fouquet et Anne Dufresne, 01/07/1782, Avoine, vue 15 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/s82jvfth9mlx/a51325be-2d59-4911-975c-f2b4a5bd0aa6"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de baptême, 20/11/1756, Savigny-en-Véron, vue 14 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/wxf8rk4q971h/3c2fecc3-490e-4f79-a3b1-93924c4b01be"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Le même baptême, recopié par le curé d’Avoine, 20/11/1756, vue 13 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/7t14xdnrswp2/524e9d05-bac5-4c9f-952e-6e220f3627c4"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=fouquet&p=pierre&oc=3"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Un baptême dans deux registres",
+                                          "texte": "Pierre René est baptisé à Savigny le jour de sa naissance, alors que ses parents vivent à la Gilbardière, dans la paroisse d’Avoine. Le curé d’Avoine recopie l’acte dans son registre. Le parrain est le fils d’un marchand, fermier d’Orval. La marraine, Renée Piedfourché, vient de Saumur. Tous deux signent.",
+                                          "liens": [
+                                            {
+                                              "titre": "Registre de Savigny",
+                                              "url": "https://archives.touraine.fr/ark:/37621/wxf8rk4q971h/3c2fecc3-490e-4f79-a3b1-93924c4b01be"
+                                            },
+                                            {
+                                              "titre": "Registre d’Avoine",
+                                              "url": "https://archives.touraine.fr/ark:/37621/7t14xdnrswp2/524e9d05-bac5-4c9f-952e-6e220f3627c4"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "titre": "Les deux mêmes témoins",
+                                          "texte": "En 1782, son frère Antoine et son cousin Urbain Perrault assistent à son mariage. Trente et un ans plus tard, Antoine et un Urbain Perrault, sans doute le même, déclarent sa mort. Pierre meurt à la Gilbardière le 9 novembre 1813, à 56 ans.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1782",
+                                              "url": "https://archives.touraine.fr/ark:/37621/s82jvfth9mlx/a51325be-2d59-4911-975c-f2b4a5bd0aa6"
+                                            },
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/c2219e5a-b556-47c0-a067-cafa8460c582"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Pierre FOUQUET",
+                                          "sexe": "M",
+                                          "naissance": "12/05/1724",
+                                          "lieuNaissance": "Savigny",
+                                          "deces": "02/05/1767",
+                                          "lieuDeces": "Avoine",
+                                          "mariages": [
+                                            {
+                                              "date": "08/02/1751",
+                                              "lieu": "Avoine",
+                                              "avec": "Marie PELGAULT"
+                                            }
+                                          ],
+                                          "note": "La date de naissance est celle du baptême.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de sépulture, 03/05/1767, Avoine, vues 10-11 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/fm9ljx4qpcdw/0b2263a7-07e9-4ee3-95e0-f12768c4803d"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de mariage de Pierre Fouquet et Marie Pelgault, 08/02/1751, Avoine, vue 2 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/dq92f31g684l/c5c9430b-d122-4ce1-97e3-769e97288f31"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de baptême, 12/05/1724, Savigny-en-Véron, vue 3 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/wm73kdtzl2fn/9b68e3b4-4c40-4ac1-80d7-e201b6580446"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                              "url": "https://gw.geneanet.org/mexmain?lang=fr&n=fouquet&p=pierre&oc=4"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Mort à 42 ans",
+                                              "texte": "Pierre est de Savigny. Il épouse Marie, d’Avoine, et s’installe à la Gilbardière. Il y meurt le 2 mai 1767. Son fils Pierre a 10 ans. Urbain Perrault, son cousin germain, est à l’enterrement.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Acte de sépulture",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/fm9ljx4qpcdw/0b2263a7-07e9-4ee3-95e0-f12768c4803d"
+                                                },
+                                                {
+                                                  "titre": "Mariage de 1751",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/dq92f31g684l/c5c9430b-d122-4ce1-97e3-769e97288f31"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Marie PELGAULT",
+                                          "sexe": "F",
+                                          "naissance": "01/11/1722",
+                                          "lieuNaissance": "Avoine",
+                                          "deces": "06/11/1779",
+                                          "lieuDeces": "Avoine",
+                                          "mariages": [
+                                            {
+                                              "date": "08/02/1751",
+                                              "lieu": "Avoine",
+                                              "avec": "Pierre FOUQUET"
+                                            }
+                                          ],
+                                          "note": "Les dates sont celles du baptême et de l’enterrement.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de sépulture, 06/11/1779, Avoine, vues 23-24 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/hp4r2nj7l3ck/b90482f9-5c6c-4390-b399-614c59fc3aa1"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de mariage de Pierre Fouquet et Marie Pelgault, 08/02/1751, Avoine, vue 2 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/dq92f31g684l/c5c9430b-d122-4ce1-97e3-769e97288f31"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de baptême, 01/11/1722, Avoine, vue 17 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/g6s0tfc8kzbn/18766b59-b7ef-43e4-90ec-6f70e10b4ccf"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                              "url": "https://gw.geneanet.org/mexmain?lang=fr&n=pelgault&p=marie"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Ses deux fils à l’enterrement",
+                                              "texte": "Marie meurt à la Gilbardière, le hameau où elle vivait déjà chez son père avant son mariage. Elle a 57 ans. Ses fils Pierre et Antoine suivent l’enterrement, le 6 novembre 1779.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Acte de sépulture",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/hp4r2nj7l3ck/b90482f9-5c6c-4390-b399-614c59fc3aa1"
+                                                },
+                                                {
+                                                  "titre": "Mariage de 1751",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/dq92f31g684l/c5c9430b-d122-4ce1-97e3-769e97288f31"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "titre": "Un parrain Plouzeau",
+                                              "texte": "Le parrain de Marie, en 1722, s’appelle Abraham Plouzeau. C’est aussi le nom du père de François Plouzeau, un autre ancêtre de Line. Rien ne prouve encore que ce soit le même homme.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Baptême de 1722",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/g6s0tfc8kzbn/18766b59-b7ef-43e4-90ec-6f70e10b4ccf"
+                                                },
+                                                {
+                                                  "titre": "Baptême de François, en 1749",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/c9x5mldb648w/3f79453e-46da-4e8d-880a-68c8e3b1ab14"
+                                                }
+                                              ],
+                                              "piste": true
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Anne DUFRESNE",
+                                      "sexe": "F",
+                                      "deces": "08/04/1828",
+                                      "lieuDeces": "Avoine",
+                                      "mariages": [
+                                        {
+                                          "date": "01/07/1782",
+                                          "lieu": "Avoine",
+                                          "avec": "Pierre René FOUQUET"
+                                        }
+                                      ],
+                                      "note": "L’acte lui donne 75 ans. Ses parents se marient en novembre 1754 : elle est sans doute née ensuite, et elle aurait donc au plus 73 ans.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 7, 08/04/1828, Avoine, vue 111 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wgnbx3f8m1s/99cd41ff-b03e-41c4-9441-1006338ff9a5"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Pierre Fouquet et Anne Dufresne, 01/07/1782, Avoine, vue 15 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/s82jvfth9mlx/a51325be-2d59-4911-975c-f2b4a5bd0aa6"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=dufresne&p=anne&oc=1"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Veuve d’un maçon",
+                                          "texte": "Après la mort de Pierre, Anne se remarie avec Jean Arrault, maçon, et elle est veuve une deuxième fois. Elle meurt à la Gilbardière le 8 avril 1828, à dix heures du matin. Son gendre François Fournier et son fils Pierre la déclarent à midi.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/5wgnbx3f8m1s/99cd41ff-b03e-41c4-9441-1006338ff9a5"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Pierre DUFRESNE",
+                                          "sexe": "M",
+                                          "naissance": "25/09/1724",
+                                          "lieuNaissance": "Chouzé-sur-Loire",
+                                          "deces": "22/03/1782",
+                                          "lieuDeces": "Savigny",
+                                          "metier": "domestique",
+                                          "mariages": [
+                                            {
+                                              "date": "25/11/1754",
+                                              "lieu": "Savigny-en-Véron",
+                                              "avec": "Renée DEVANT"
+                                            }
+                                          ],
+                                          "note": "Son acte de sépulture nomme sa femme Anne Devant, au lieu de Renée.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de sépulture, 23/03/1782, Savigny-en-Véron, vue 9 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/1q6v3sd4tj7p/fd1f0790-7927-4c8c-a174-66c516f8d4b8"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de mariage de Pierre Dufresne et Renée Devant, 25/11/1754, Savigny-en-Véron, vue 17 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/gz1thcxdm6r7/499c8f64-203f-4b3f-9fa1-c54321478fca"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de baptême, 25/09/1724, Chouzé-sur-Loire, vue 20 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/27dfskxthnqw/fe0b4050-9a28-4c18-8c80-5723330410f7"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                              "url": "https://gw.geneanet.org/mexmain?lang=fr&n=dufresne&p=pierre&oc=10"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Le domestique venu de Chouzé",
+                                              "texte": "Pierre est né à Chouzé-sur-Loire, fils de Mathurin Dufresne et de Louise Thouin. Quand il se marie, en 1754, il est domestique à Savigny depuis six ans. Il a 30 ans, ses parents sont morts. Il épouse Renée, du Petit Chouzé, et il y reste toute sa vie.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Baptême",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/27dfskxthnqw/fe0b4050-9a28-4c18-8c80-5723330410f7"
+                                                },
+                                                {
+                                                  "titre": "Mariage de 1754",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/gz1thcxdm6r7/499c8f64-203f-4b3f-9fa1-c54321478fca"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "titre": "Mort à Savigny, pas dans le Cher",
+                                              "texte": "Pierre meurt au Petit Chouzé le 22 mars 1782, à 57 ans. Thomas Devant, son beau-frère, est à l’enterrement. L’arbre de Dominique Mexmain place cette mort à Saint-Amand-Montrond, dans le Cher. L’acte de Savigny montre que c’est une erreur. Sa fille Anne se marie trois mois plus tard.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Acte de sépulture",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/1q6v3sd4tj7p/fd1f0790-7927-4c8c-a174-66c516f8d4b8"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Renée DEVANT",
+                                          "sexe": "F",
+                                          "naissance": "23/04/1726",
+                                          "lieuNaissance": "Savigny",
+                                          "deces": "06/01/1779",
+                                          "lieuDeces": "Savigny",
+                                          "mariages": [
+                                            {
+                                              "date": "25/11/1754",
+                                              "lieu": "Savigny-en-Véron",
+                                              "avec": "Pierre DUFRESNE"
+                                            }
+                                          ],
+                                          "note": "La date de naissance est celle du baptême.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de sépulture, 07/01/1779, Savigny-en-Véron, vue 3 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/ck9npfxqs183/8c995f90-b672-4b6c-8e5d-41df6900af08"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de mariage de Pierre Dufresne et Renée Devant, 25/11/1754, Savigny-en-Véron, vue 17 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/gz1thcxdm6r7/499c8f64-203f-4b3f-9fa1-c54321478fca"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de baptême, 23/04/1726, Savigny-en-Véron, vue 3 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/cxpj4wv08km6/4a9ff1f1-b65f-4616-80ea-41cf979c9723"
+                                            },
+                                            {
+                                              "type": "arbre",
+                                              "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                              "url": "https://gw.geneanet.org/mexmain?lang=fr&n=devant&p=renee"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Un enterrement en famille",
+                                              "texte": "Renée meurt au Petit Chouzé le 6 janvier 1779, à 52 ans. Son mari, son frère Thomas et ses filles Renée et Françoise l’accompagnent au cimetière le lendemain.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Acte de sépulture",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/ck9npfxqs183/8c995f90-b672-4b6c-8e5d-41df6900af08"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
                                   ]
                                 },
                                 {
@@ -8752,6 +9969,121 @@
                                         {
                                           "titre": "Acte de décès",
                                           "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/e2037de9-7201-4e7c-956f-5d709d5e9efc"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Michel MÉNIER",
+                                      "sexe": "M",
+                                      "naissance": "29/09/1754",
+                                      "lieuNaissance": "Savigny",
+                                      "deces": "20/09/1806",
+                                      "lieuDeces": "Savigny",
+                                      "metier": "cultivateur",
+                                      "mariages": [
+                                        {
+                                          "date": "31/01/1785",
+                                          "lieu": "Avoine",
+                                          "avec": "Louise PERRAULT"
+                                        }
+                                      ],
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès, 21/09/1806, Savigny-en-Véron, vues 232-233 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/b827e515-2779-40ad-8c08-65e02795bac5"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Michel Ménier et Louise Perrault, 31/01/1785, Avoine, vue 5 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/m1hxc782njt0/06e5985b-c14b-4f51-9c2f-b0ef8efb1769"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de baptême, 29/09/1754, Savigny-en-Véron, vue 15 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/gz1thcxdm6r7/af655efb-5d57-4179-ab43-1177edfaf2bb"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=menier&p=michel&oc=2"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Une marraine qui est aussi dans l’arbre",
+                                          "texte": "Michel naît au Petit Chouzé le 29 septembre 1754. Sa marraine est Louise Suzeau, la femme de Charles Mureau. C’est la mère de Jeanne Mureau, une autre ancêtre de Line.",
+                                          "liens": [
+                                            {
+                                              "titre": "Baptême",
+                                              "url": "https://archives.touraine.fr/ark:/37621/gz1thcxdm6r7/af655efb-5d57-4179-ab43-1177edfaf2bb"
+                                            },
+                                            {
+                                              "titre": "Mariage de Jeanne, en 1775",
+                                              "url": "https://archives.touraine.fr/ark:/37621/8mvtbpnxwzhq/11282eb2-8fc0-46b6-b437-64c7504d12ef"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "titre": "Dix ans de moins",
+                                          "texte": "Michel meurt au Petit Chouzé le 20 septembre 1806, à deux heures de l’après-midi. L’acte lui donne 41 ans. Il en a presque 52. Son frère François et un neveu le déclarent.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/b827e515-2779-40ad-8c08-65e02795bac5"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Louise PERRAULT",
+                                      "sexe": "F",
+                                      "naissance": "vers 1755",
+                                      "lieuNaissance": "Savigny",
+                                      "deces": "22/09/1831",
+                                      "lieuDeces": "Savigny",
+                                      "mariages": [
+                                        {
+                                          "date": "31/01/1785",
+                                          "lieu": "Avoine",
+                                          "avec": "Michel MÉNIER"
+                                        }
+                                      ],
+                                      "note": "Elle a environ 29 ans et demi à son mariage, en janvier 1785. Son nom s’écrit aussi Perreau ou Paireault.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 45, 23/09/1831, Savigny-en-Véron, vues 270-271 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/05f7287a-d7ac-42ac-8c6d-3026174c3002"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Michel Ménier et Louise Perrault, 31/01/1785, Avoine, vue 5 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/m1hxc782njt0/06e5985b-c14b-4f51-9c2f-b0ef8efb1769"
+                                        },
+                                        {
+                                          "type": "arbre",
+                                          "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=perrault&p=louise"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Vingt-cinq ans sans Michel",
+                                          "texte": "Louise est veuve en septembre 1806. Elle meurt au Petit Chouzé vingt-cinq ans plus tard, le 22 septembre 1831, à onze heures du soir. Son gendre la déclare le lendemain.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/05f7287a-d7ac-42ac-8c6d-3026174c3002"
+                                            },
+                                            {
+                                              "titre": "Décès de Michel",
+                                              "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/b827e515-2779-40ad-8c08-65e02795bac5"
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
@@ -9178,11 +10510,11 @@
                                 {
                                   "nom": "Pierre LÉON",
                                   "sexe": "M",
-                                  "naissance": "vers 1782",
+                                  "naissance": "06/02/1782",
                                   "lieuNaissance": "Savigny",
                                   "deces": "24/08/1865",
                                   "lieuDeces": "Savigny",
-                                  "metier": "cultivateur",
+                                  "metier": "sabotier, puis cultivateur",
                                   "sources": [
                                     {
                                       "type": "acte",
@@ -9191,11 +10523,39 @@
                                     },
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de mariage de Pierre Léon et Anne Richardin, 27/10/1806, Savigny-en-Véron, vues 235-236 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/36d32941-5abd-4fb9-ba2a-706d205db5b8"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de baptême, 06/02/1782, Savigny-en-Véron, vue 6 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/1q6v3sd4tj7p/7420f9da-e31b-4aba-8559-d4c6ab3bec13"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Acte de décès n° 30 de François Léon, 30/07/1877, Savigny-en-Véron (AD37, vue 165)",
                                       "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/c5a81b87-27d2-4668-911a-0e5e87d3c9af"
                                     }
                                   ],
                                   "histoire": [
+                                    {
+                                      "titre": "Le sabotier",
+                                      "texte": "Pierre a 24 ans et il est sabotier quand il épouse Anne, en octobre 1806. Il l’est encore en 1824, à 42 ans. Sa marraine était Marie Anne Lenoir, la fille d’un notaire de Savigny.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de 1806",
+                                          "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/36d32941-5abd-4fb9-ba2a-706d205db5b8"
+                                        },
+                                        {
+                                          "titre": "Baptême",
+                                          "url": "https://archives.touraine.fr/ark:/37621/1q6v3sd4tj7p/7420f9da-e31b-4aba-8559-d4c6ab3bec13"
+                                        },
+                                        {
+                                          "titre": "Acte de 1824",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/ace5b7bc-b3bf-4cfa-9519-2101df18f1a5"
+                                        }
+                                      ]
+                                    },
                                     {
                                       "titre": "Onze ans sans Anne",
                                       "texte": "Pierre meurt le 24 août 1865, à trois heures du matin, dans sa maison du hameau de la Couéterie. Il a 83 ans et il est rentier. Il était veuf depuis onze ans. Ses fils Louis et Joseph, cultivateurs au bourg, le déclarent, comme ils l’avaient fait pour leur mère.",
@@ -9206,12 +10566,80 @@
                                         }
                                       ]
                                     }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "27/10/1806",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Anne RICHARDIN"
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Pierre LÉON",
+                                      "sexe": "M",
+                                      "naissance": "vers 1755",
+                                      "deces": "07/12/1831",
+                                      "lieuDeces": "Savigny",
+                                      "metier": "menuisier, puis cultivateur",
+                                      "note": "L’acte de décès de 1831 ne nomme pas sa femme. Le nom, l’âge (76 ans), le métier et le bourg sont les mêmes qu’en 1806 : c’est très probablement lui.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 57, 07/12/1831, Savigny-en-Véron, vue 278 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/9d59c902-414f-40c0-955d-1762060ed384"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Pierre Léon et Anne Richardin, 27/10/1806, Savigny-en-Véron, vues 235-236 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/36d32941-5abd-4fb9-ba2a-706d205db5b8"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de baptême, 06/02/1782, de son fils Pierre, Savigny-en-Véron, vue 6 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/1q6v3sd4tj7p/7420f9da-e31b-4aba-8559-d4c6ab3bec13"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Le menuisier du bourg",
+                                          "texte": "En 1782, au baptême de son fils, Pierre est menuisier au bourg de Savigny. La fille du notaire est la marraine. En 1806, les actes le disent cultivateur. Il vit toujours au bourg.",
+                                          "liens": [
+                                            {
+                                              "titre": "Baptême de 1782",
+                                              "url": "https://archives.touraine.fr/ark:/37621/1q6v3sd4tj7p/7420f9da-e31b-4aba-8559-d4c6ab3bec13"
+                                            },
+                                            {
+                                              "titre": "Mariage de 1806",
+                                              "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/36d32941-5abd-4fb9-ba2a-706d205db5b8"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Marie MÉNIER",
+                                      "sexe": "F",
+                                      "note": "Morte avant octobre 1806, d’après l’acte de mariage de son fils.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Pierre Léon et Anne Richardin, 27/10/1806, Savigny-en-Véron, vues 235-236 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/36d32941-5abd-4fb9-ba2a-706d205db5b8"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de baptême, 06/02/1782, de son fils Pierre, Savigny-en-Véron, vue 6 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/1q6v3sd4tj7p/7420f9da-e31b-4aba-8559-d4c6ab3bec13"
+                                        }
+                                      ]
+                                    }
                                   ]
                                 },
                                 {
                                   "nom": "Anne RICHARDIN",
                                   "sexe": "F",
-                                  "naissance": "vers 1790",
+                                  "naissance": "25/12/1789",
                                   "lieuNaissance": "Savigny",
                                   "deces": "17/07/1854",
                                   "lieuDeces": "Savigny",
@@ -9224,11 +10652,35 @@
                                     },
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de mariage de Pierre Léon et Anne Richardin, 27/10/1806, Savigny-en-Véron, vues 235-236 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/36d32941-5abd-4fb9-ba2a-706d205db5b8"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de baptême, 26/12/1789, Savigny-en-Véron, vue 28 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/tzx6hdf7w0b5/e4c1d947-9925-40e3-b6f6-184838b8acc2"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Acte de décès n° 30 de François Léon, 30/07/1877, Savigny-en-Véron (AD37, vue 165)",
                                       "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/c5a81b87-27d2-4668-911a-0e5e87d3c9af"
                                     }
                                   ],
                                   "histoire": [
+                                    {
+                                      "titre": "Née le jour de Noël",
+                                      "texte": "Anne naît à la Couéterie le 25 décembre 1789, l’année de la Révolution. Elle est baptisée le lendemain. Elle se marie à 16 ans, en octobre 1806. Son père et sa mère sont là.",
+                                      "liens": [
+                                        {
+                                          "titre": "Baptême",
+                                          "url": "https://archives.touraine.fr/ark:/37621/tzx6hdf7w0b5/e4c1d947-9925-40e3-b6f6-184838b8acc2"
+                                        },
+                                        {
+                                          "titre": "Mariage de 1806",
+                                          "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/36d32941-5abd-4fb9-ba2a-706d205db5b8"
+                                        }
+                                      ]
+                                    },
                                     {
                                       "titre": "Un fils cabaretier",
                                       "texte": "Anne meurt le 17 juillet 1854, à onze heures et demie du matin, au hameau de la Couéterie. Elle a 64 ans. Deux de ses fils la déclarent le soir même : Louis, marchand et cabaretier, et Joseph, cultivateur.",
@@ -9236,6 +10688,92 @@
                                         {
                                           "titre": "Acte de décès",
                                           "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/9415b8c2-68b2-495a-856b-cb0a2ab4a75f"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "27/10/1806",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Pierre LÉON"
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Pierre RICHARDIN",
+                                      "sexe": "M",
+                                      "naissance": "vers 1754",
+                                      "deces": "10/06/1824",
+                                      "lieuDeces": "Savigny",
+                                      "metier": "laboureur",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 59, 11/06/1824, Savigny-en-Véron, vue 59 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/ace5b7bc-b3bf-4cfa-9519-2101df18f1a5"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Pierre Léon et Anne Richardin, 27/10/1806, Savigny-en-Véron, vues 235-236 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/36d32941-5abd-4fb9-ba2a-706d205db5b8"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de baptême, 26/12/1789, de sa fille Anne, Savigny-en-Véron, vue 28 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/tzx6hdf7w0b5/e4c1d947-9925-40e3-b6f6-184838b8acc2"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Déclaré par ses gendres",
+                                          "texte": "Pierre meurt à la Couéterie le 10 juin 1824, à trois heures de l’après-midi, à 70 ans. Ses gendres Pierre Léon, sabotier, et Jean Fournier le déclarent. L’acte le dit « démissionnaire » : il avait sans doute déjà donné ses biens à ses enfants.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/ace5b7bc-b3bf-4cfa-9519-2101df18f1a5"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Marie SUZEAU",
+                                      "sexe": "F",
+                                      "naissance": "vers 1759",
+                                      "deces": "07/12/1808",
+                                      "lieuDeces": "Savigny",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès, 08/12/1808, Savigny-en-Véron, vue 98 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/803ad1e5-14e8-4c4b-8e21-3c416405baa8"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Pierre Léon et Anne Richardin, 27/10/1806, Savigny-en-Véron, vues 235-236 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/36d32941-5abd-4fb9-ba2a-706d205db5b8"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de baptême, 26/12/1789, de sa fille Anne, Savigny-en-Véron, vue 28 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/tzx6hdf7w0b5/e4c1d947-9925-40e3-b6f6-184838b8acc2"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Deux Marie Suzeau",
+                                          "texte": "Marie meurt à la Couéterie le 7 décembre 1808, à onze heures du soir, à 49 ans. Une autre Marie Suzeau, née en 1759 et femme de Louis Mesmin, est aussi une ancêtre de Line. Celle-ci est la fille de Jean Suzeau et de Marie Bouilly, l’autre de Charles Suzeau et de Marie Girard.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/803ad1e5-14e8-4c4b-8e21-3c416405baa8"
+                                            },
+                                            {
+                                              "titre": "Baptême de l’autre Marie",
+                                              "url": "https://archives.touraine.fr/ark:/37621/4hqtcf6809wj/c2985c10-fc32-4f25-ba61-30f70a9a54a1"
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
@@ -10937,12 +12475,31 @@
                                           "nom": "Marie JAQUELIN",
                                           "sexe": "F",
                                           "lieuDeces": "Savigny",
-                                          "note": "Morte à Savigny avant novembre 1863, d’après l’acte de décès de sa fille.",
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de décès n° 9, 4 frimaire an XI (25/11/1802), Savigny-en-Véron, vue 79 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/7082fe1c-1c64-4e9b-be92-d36a50c5fc79"
+                                            },
                                             {
                                               "type": "acte",
                                               "titre": "Acte de décès n° 27 de Marie Moutardier, 26/11/1863, Savigny-en-Véron (AD37, vue 8)",
                                               "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/634f1677-4903-4d70-bafd-0f06e77f615d"
+                                            }
+                                          ],
+                                          "naissance": "vers 1737",
+                                          "lieuNaissance": "Savigny",
+                                          "deces": "24/11/1802",
+                                          "histoire": [
+                                            {
+                                              "titre": "Un gendre maçon",
+                                              "texte": "Marie meurt le 24 novembre 1802, à midi, trois ans après son mari. Elle a 65 ans. Son fils François, cultivateur au Puy-Rigault, et son gendre Antoine Moreau, maçon, la déclarent.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Acte de décès",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/7082fe1c-1c64-4e9b-be92-d36a50c5fc79"
+                                                }
+                                              ]
                                             }
                                           ]
                                         }
