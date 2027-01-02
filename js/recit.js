@@ -90,7 +90,8 @@ function accorderFleches() {
   rangee.parentElement.classList.toggle('a-gauche', scrollLeft > 4);
   rangee.parentElement.classList.toggle('a-droite', scrollLeft < scrollWidth - clientWidth - 4);
 }
-const largeurBarre = new ResizeObserver(accorderFleches);
+/** Créé à l'affichage : alleger.mjs lit aussi ce module, hors du navigateur. @type {ResizeObserver | undefined} */
+let largeurBarre;
 
 /** Colore le chapitre en cours de lecture, et l'amène au milieu de la barre. @param {string} annee */
 function marquerChapitre(annee) {
@@ -170,7 +171,8 @@ function suivreLecture() {
   const rangee = $('v-recit').querySelector('.rangee');
   if (rangee) {
     rangee.addEventListener('scroll', accorderFleches, { passive: true });
-    largeurBarre.disconnect();
+    largeurBarre?.disconnect();
+    largeurBarre = new ResizeObserver(accorderFleches);
     largeurBarre.observe(rangee);
     marquerChapitre(attendu || etat.chapitre || pages[0].chapitre.annee);
   }

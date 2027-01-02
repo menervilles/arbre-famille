@@ -165,6 +165,30 @@ Un ou deux par personne au maximum, discrets dans la frise de vie, avec l'âge. 
 
 Cherché sans source assez précise, donc absent : La Désirade prise par les Anglais en 1759 ; les Vendéens à Chinon en juin 1793 et la guerre de 1914-1918 à Savigny ; rien cherché pour Castres, Brest, Astaffort, Pergain-Taillac ni Verdun-sur-Garonne. Le choléra arrive à La Désirade le 17 novembre 1865 (Cuzent, 1867, page 75) : il ne s'affiche pas pour un décès plus tôt.
 
+### Le récit devient une histoire suivie (plan validé par Stéphane le 02/01/2027)
+
+Une vraie histoire de famille, lue d’une traite. Ce plan remplace la liste de l’étape 4 pour la suite ; la liste garde les sources et les notes de chaque chapitre.
+
+**Un chapitre à la fois**, deux arrêts : le texte complet avant de peindre, puis toutes les scènes et une vidéo ordinateur et téléphone avant de publier. Une ou deux personnes au centre, un moment précis au début, une question ouverte, chaque scène change quelque chose, une fin forte, phrases courtes, 5 à 11 scènes. Les listes, les témoins sans rôle et les détails d’archives restent dans les fiches. Ni dialogue, ni pensée, ni émotion inventés. Graphiques et tableaux sortent du récit : signaler ce qui n’est pas dans les fiches avant de couper.
+
+Famille de Stéphane : *comment ceux qui possédaient et ceux qui étaient possédés ont-ils fini par avoir les mêmes petits-enfants ?* Le lien avec Reine et Julie est probable, pas prouvé : le dire une seule fois.
+
+- [x] 1664, Cécile (4 ans) et Grasse (5 ans, esclave) : publié le 02/01/2027
+- [ ] 1757 (remplace 1739 et 1754) : Bernard Saint-Auret, qui ne sait pas écrire, épouse Marie Jeanne Foy, petite-fille de Cécile. 1739 reste en ligne jusqu’à la publication de 1881. Les anciens liens partagés doivent mener au bon chapitre
+- [ ] 1794, resserré sur Luce, « citoyenne » en février 1802, et sa fille Lucile
+- [ ] 1848, coupé de moitié : Reine et Julie ; une seule scène pour le contrat de mariage et le prix de dix personnes
+- [ ] 1865, resserré sur Soulange
+- [ ] 1881, nouveau : au mariage de François Ménerville, Ambroise et Fanchon sont « propriétaires »
+- [ ] Épilogue, nouveau : Annoncia et Jeannot, rien sur les vivants
+
+Famille de Line : *comment ceux qui partent toujours ont-ils rencontré ceux qui ne partent jamais ?*
+
+- [ ] 1806 (Jeanne), 1856 réécrit (Marie Babouard, la crue), 1868 raccourci, 1898 réécrit (Pilar), 1917 (Rose, fin sur la photo d’Adrien), 1944 (Christiane ; Line lit le texte avant tout le monde), épilogue. Ordre de lecture, épilogues à la fin
+
+Peindre pour le téléphone : il ne montre que le milieu droit de la peinture. Visages entre x = 590 et 1345 sur 1680 (725 et 1588 sur 1960 pour une scène large), au-dessus de y = 780, et pas plus haut que y = 150. Contrôler chaque case sur 390 x 844 et 1440 x 900.
+
+**Barre des chapitres** (demandée par Stéphane le 02/01/2027) : toujours à l’écran, puce colorée sur le chapitre lu, flèches s’il en reste sur le côté (`js/recit.js`, `.som` dans `recit.css`). Sur téléphone, le titre s’efface en descendant et la rangée des vues reste en haut (`js/entete.js`, style dans `index.html`).
+
 ### Étape 4 : le récit complet
 
 Plan validé le 01/01/2027. Un module `js/recit-ANNEE.js` par chapitre.
@@ -206,7 +230,7 @@ Le récit prend la forme de planches peintes, pour les douze chapitres. 1739 : v
 - Cases de tailles variées (`planche` dans `js/recit-peintures.js`), une ou deux phrases par cartouche, arrondis et police du site. Un chapitre s'ouvre avec `debutPeint`, sur la scène `ouv`.
 - Anciennes peintures : quand elles montrent des personnes, tout le texte va en haut (`haut`) : en bas, il les cacherait sur téléphone. Le reste va dans une case unie. Une figure étroite se met à côté de son texte (`section.large.acote`).
 - Bulles : seulement les mots lus dans un acte, jamais de dialogue inventé.
-- **Nouvelles images (retour de Stéphane du 02/01/2027)** : les silhouettes noires de dos ne lui plaisent pas. Il veut de vrais personnages de face, des objets qu'on reconnaît, une parallaxe plus forte, dans l'esprit de l'intro de Divinity: Original Sin 2 (peinture numérique, clair-obscur, sans copier ce jeu). 1848 : les treize scènes refaites, validées par Stéphane et publiées le 02/01/2027. 1865 : treize scènes refaites (`s1865.py`, `js/scenes-1865.js`), validées et publiées le 02/01/2027. 1794 : neuf scènes refaites (`s1794.py`, `js/scenes-1794.js`), et décors de La Désirade et de Pointe-à-Pitre refaits en 1848 et 1865 d’après `outils/images/lieux.md` : validés et publiés le 02/01/2027. 1754 : huit scènes refaites (`s1754.py`, `js/scenes-1754.js`), validées et publiées le 02/01/2027. Les huit autres chapitres restent en silhouettes, à refaire un par un avec son accord.
+- **Nouvelles images (retour de Stéphane du 02/01/2027)** : les silhouettes noires de dos ne lui plaisent pas. Il veut de vrais personnages de face, des objets qu'on reconnaît, une parallaxe plus forte, dans l'esprit de l'intro de Divinity: Original Sin 2 (peinture numérique, clair-obscur, sans copier ce jeu). 1848 : les treize scènes refaites, validées par Stéphane et publiées le 02/01/2027. 1865 : treize scènes refaites (`s1865.py`, `js/scenes-1865.js`), validées et publiées le 02/01/2027. 1794 : neuf scènes refaites (`s1794.py`, `js/scenes-1794.js`), et décors de La Désirade et de Pointe-à-Pitre refaits en 1848 et 1865 d’après `outils/images/lieux.md` : validés et publiés le 02/01/2027. 1754 : huit scènes refaites (`s1754.py`, `js/scenes-1754.js`), validées et publiées le 02/01/2027. 1664 : onze scènes (`s1664.py`, `js/scenes-1664.js`), publiées le 02/01/2027. Les sept autres chapitres restent en silhouettes, à refaire un par un avec son accord.
 - **Images les plus factuelles possible** (demandé par Stéphane) : avant de peindre, relever dans les actes qui est là et son âge, et chercher une source de l'époque pour les vêtements et les lieux. Rien d'inventé qui passe pour un fait : si on ne sait rien d'une personne nommée, la laisser floue ou hors cadre. Chaque scène dit dans ses sources ce qui vient des documents et ce qui est imaginé (`vrai`). Pas de visage inventé pour les proches que la famille a connus (1944).
 - **Chaque élément à sa place, dans chaque image** (demandé par Stéphane le 02/01/2027, systématique) : plantes, cases, relief, bateaux, objets et vêtements doivent être ceux du lieu et de l’époque. Avant de peindre, lire la fiche du lieu dans `outils/images/lieux.md`, ou la créer avec ses sources. Après, contrôler l’image élément par élément avant de la garder.
 - **Couleur de peau** (précisé par Stéphane le 02/01/2027) : les personnes esclaves sont peintes noires. Pour les autres, se fier aux actes, sinon à la lignée, et dire dans `vrai` que c’est déduit. Lignée inconnue : visages variés, ou personne laissée floue. Pour La Désirade, le recensement de 1796 donne la couleur de chacun : voir `recherches/desirade.md`.

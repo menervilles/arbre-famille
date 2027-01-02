@@ -87,7 +87,7 @@ with site() as (nav, url):
         g.wait_for_timeout(300)
         if avant == g.evaluate(haut):
             break
-    b(abs(g.evaluate(haut)) < 40, 'le sommaire mène au chapitre', g.evaluate(haut))
+    b(abs(g.evaluate(haut) - 64) < 3, 'le sommaire mène au chapitre, sous la barre', g.evaluate(haut))
     g.close()
     for l, h in ((1400, 900), (390, 800)):  # de la fiche au récit
         g = page(nav, f'{url}#stephane-liste', l, h)
