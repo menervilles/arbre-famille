@@ -105,16 +105,17 @@ Reporté dans `fratries.json` et dans la fiche d’Adrien le 02/01/2027. Recherc
 - **À trouver** : naissances de Pierre Page, Jeanne Levert, Anne Dufresne, Louise Perrault, Françoise Bouilly ; mariages Page × Levert, Léon × Ménier, Richardin × Suzeau ; décès de Marie Ménier, femme Léon (avant octobre 1806 ; celle du 6 nivôse an XI est la veuve de Jean Morais).
 - Michel Dupuy, fils de Michel (1779-1860), épouse Anne Louise Joulin en 1813 : voir s’il y a un lien avec Michel Dupuy × Marie Joulin, parents de Jeanne (née à Beaumont en 1808).
 
-### Génération encore au-dessus, pas ajoutée
+## Génération née vers 1700, ajoutée le 02/01/2027
 
-Dans l’arbre Mexmain, ou nommée par les actes lus :
+36 ancêtres ajoutés, nés entre 1682 et 1730. Presque tous les actes ont été relus (registres paroissiaux de Savigny, Avoine, Beaumont, Chouzé et Saint-Germain-sur-Vienne).
 
-- Michel Dupuy × Marie Mureau ; Charles Mureau (1718-1783) × Louise Suzeau (1725-1799), sœur de Charles Suzeau.
-- Pierre Fouquet (né en 1686) × Jeanne Rousseau ; François Pelgault (mort en 1753) × Jeanne Perreau.
-- Mathurin Dufresne × Louise Thouin (Chouzé-sur-Loire) ; Thomas Devant × Marie Suzeau.
-- François Ménier (vers 1719-1781) × Françoise Gallé (1718-1794) ; Urbain Perrault × Marie Bouchet.
-- Louis Mesmin (1706-1762) × Marie Bouilly (1699-1766) ; Pierre Besnard × Jeanne Rousseau.
-- Étienne Suzeau (1695-1740) × Louise Le Bloy (1695-1761) ; Urbain Girard (1695-1754) × Marie Anne Celleau (1700-1777).
-- Abraham Plouzeau (né en 1700) × Jeanne Bruneau ; Pierre Bouilly (1704-1779) × Renée Dudé (1708-1773).
-- Jean Dupuy (1702-1767) × Marie Molet (1704-1771).
-- François Léon × Marie Lemaître ; François Richardin × Marie Dupuy ; Jean Suzeau × Marie Bouilly ; Jean Jaquelin.
+- **Familles reliées, avec preuve** : Louise et Charles Suzeau sont frère et sœur (mariages de 1750 et 1754). Marie et Jeanne Pelgault sont sœurs (mariage du 03/10/1757, `s72wx5qbfj98`, vues 10-11). Marie et Pierre Bouilly sont frère et sœur (sépulture du 15/03/1762).
+- **Erreurs de l’arbre Mexmain** : Marie Molet baptisée le 21/05/1704 (pas en mars) ; Pierre Bouilly enterré le 16/06/1779 (pas le 5) ; Abraham Plouzeau marié la première fois le 21/02/1724 (pas en janvier) ; Marie Suzeau, femme de Pierre Richardin, n’est pas celle de 1734, mais sa sœur du même prénom (sépulture du 22/09/1789, `tzx6hdf7w0b5`, vue 22). La date d’inhumation donnée est souvent celle de la mort.
+- **Mère de Pierre Léon** : l’acte de 1831 dit Marie Lemaître. Le décès de son père (18 fructidor an VIII) dit Marguerite.
+- **À vérifier** : mariage Suzeau × Le Bloy, Avoine, 23/01/1719 (registre pas trouvé en ligne) ; décès de Jean Suzeau, après 1789 ; baptême de Louise Perrault à Savigny vers 1755 ; baptême de Jeanne Pelgault, vers 1718.
+- **Piste Blandin** : Madeleine Suzeau, mère d’Anne Émilie Blandin, est peut-être Magdelaine Suzeau (1768-1843), femme de Pierre Blandin, fille de Charles Suzeau (1736-1792) et de Françoise Vazereau (1735-1805), d’après l’arbre Mexmain.
+- **Piste Perreau** : Urbain Perrault (marié en 1750) est le cousin germain de Jeanne Pelgault. Son père Urbain serait donc le frère de Jeanne Perreau.
+
+### Génération d’avant 1700, pas ajoutée
+
+Nommée par les actes lus, sauf mention : Jean Dupuy × Françoise Rousse ; Denis Mureau × Catherine Ménard ; Michel Mureau × Marie Gallé ; Jean Suzeau, notaire, × Étiennette Baillargeau ; Jean Le Bloy × Marie Rousselet ; Pierre Fouquet × Renée Berruyer ; Jean Rousseau × Marie Pascault ; Urbain Pelgault × Louise Chartier ; Urbain Perreau × Jeanne Mazery ; François Devant × Anne Luce ; Charles Ménier × Jeanne Boudier ; Étienne Gallé × Andrée Grondeau ; Urbain Perreau × Marie Mureau ; François Bouchet ; Antoine Mesmin × Renée Richer ; Pierre Bouilly × Marie Dufresne (deux fois) ; Pierre Besnard × Louise Bouchet ; Jean Rousseau × Marguerite Dudé ; Michel Girard × Françoise Couléon ; Jacques Celleau × Françoise Guyau ; Abraham Plouzeau × Renée Gallé ; Martin Bruneau ; René Dudé × Renée Léger ; Jean Dupuy × Louise Raffouault ; Antoine Molet, notaire, × Michelle Millet ; Michel Lyon × Marie Bel ; Jacques Lemaître × Marguerite Vaugouin ; Louis Richardin × Marguerite Gallé ; François Dupuy × Marie Fournier ; Charles Suzeau × Anne Mureau ; Gilles Bouilly × Jeanne Rouault ; Jean Jaquelin.
