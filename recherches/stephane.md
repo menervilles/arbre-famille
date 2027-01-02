@@ -66,3 +66,7 @@ Propriétaire de Julie avant 1848 (non trouvé) :
 - Registre des esclaves de Grand-Bourg, 1837-1841 (1 E 35/52) : pas numérisé d'après le catalogue. Pour Pointe-à-Pitre, seul l'an XIII est signalé.
 
 Décès de Julie lu : Pointe-à-Pitre, 11/04/1868, n° 154 (363352, vue 180). Elizabeth, fille de Jeanne et de Moïse Lara : naissance n° 298 (363766, vue 82), reconnaissance n° 319 (vue 87).
+
+## Décès à lire quand le site des ANOM rouvrira (essai du 02/01/2027)
+
+L’état civil d’outre-mer (recherche-bases-anom.culture.gouv.fr) était « fermé : maintenance en cours ». À lire : John Ouen Tuder (Petit-Bourg, 21/03/1826), Guillaume Fayette (Rivière-Salée, 03/02/1820), Madelaine Gertrude Siminiaty (Rivière-Salée, 12/01/1823), François Léanville (Approuague, 04/05/1786), Marie Reveste (Approuague, 23/03/1791), Jean Millard (Trois-Rivières, 02/03/1728), Michel Robin (Trois-Rivières, 26/08/1734). Le décès d’Ambroise Menerville (Les Abymes, 1892) n’est en ligne nulle part.
