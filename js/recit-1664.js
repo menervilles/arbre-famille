@@ -90,7 +90,7 @@ const ecrire = () =>
 <div class="ouv">
   <p class="an1" aria-hidden="true">1664</p>
   <h2><span class="lu">1664 : </span>Les premiers inscrits</h2>
-  <p>En août 1664, on dresse la liste des habitants de la Guadeloupe, case par case. Cinq ancêtres de Stéphane y sont, et peut-être sept autres. Des esclaves aussi, avec leurs prénoms.</p>
+  <p>En août 1664, on dresse la liste des habitants de la Guadeloupe, case par case. Cinq ancêtres de Stéphane y sont, et peut-être sept autres. Des esclaves aussi, parfois avec leur prénom.</p>
 </div>
 <section>
   <h3>Cécile a quatre ans</h3>
@@ -107,7 +107,7 @@ const ecrire = () =>
 </section>
 <section class="large">
   <h3>Dix-neuf personnes dans une case</h3>
-  <p>Trois pages avant Cécile, l’employé inscrit la case de ${nom('Léger MILLARD', 'Léger Millard')}, dit Champagne. Sept ans plus tard, il y revient.</p>
+  <p>Trois pages avant Cécile, l’employé inscrit la case de ${nom('Léger MILLARD', 'Léger Millard')}, dit Champagne. Sept ans plus tard, on recense l’île à nouveau.</p>
   ${laCase()}
   <p class="cle"><i class="paie"></i> Compte pour l’impôt. Prénoms dans l’orthographe d’aujourd’hui. Victor est une femme : c’est ce qu’écrit le registre.</p>
   ${sources(S.liste, S.cases)}
