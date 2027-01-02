@@ -83,6 +83,7 @@ Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie,
 | `personnes.js`, `couleurs.js`, `composants.js`, `dom.js`, `gestes.js` | Outils communs aux vues |
 | `navigation.js` | Passer d'une famille, d'une vue ou d'une personne à l'autre |
 | `adresse.js`, `partager.js` | Adresse de chaque fiche (`#stephane/reine-menerville`) et de chaque chapitre du récit (`#stephane-recit/1848`), bouton Retour, bouton Partager |
+| `../apercus.mjs`, `../404.html` | Pages du dossier `p/`, pour qu’un lien partagé dans WhatsApp montre un nom, un résumé et une image, puis mène au site. Refaites par `node alleger.mjs`, jamais à la main. Rien pour les personnes vivantes. Une ancienne adresse passe par `404.html`. Images dans `images/apercus/`, faites par `python3 outils/apercus.py` |
 | `lien.js` (et `lien.css`), `parente.js`, `parente-mots.js` | Fenêtre « Quel lien entre ces deux personnes ? » : la fenêtre, le calcul des ancêtres communs, et sa mise en mots. Adresse : `#stephane-lien/firmin-saint-auret/louise-saint-auret` |
 | `gedcom.js` | Export de la famille affichée au format GEDCOM 5.5.1, avec les conjoints, les sources et les histoires (bouton de la vue Liste) |
 | `lieux.js` | Nom complet et département des lieux de `lieux.json` |

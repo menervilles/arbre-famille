@@ -21,7 +21,7 @@ Le format des données et le rôle de chaque module sont décrits dans `README.m
 
 1. `git pull`
 2. Modifier `famille.json` (indentation de 2, UTF-8, retour à la ligne final). En Python : `json.dumps(d, ensure_ascii=False, indent=2) + '\n'`.
-3. `node alleger.mjs`, qui refait `arbre.json`. Nouveau lieu : compléter `lieux.json`. Puis, juste avant de publier, `git fetch` et `node version.mjs`, qui refait `version.json` (v0.9.0 → v0.9.1). Pour une nouveauté sur le site : `node version.mjs mineure` (→ v0.10.0). La v1.0.0 se décide avec Stéphane. En cas de conflit sur ce fichier : garder l'un des deux, puis relancer la commande.
+3. `node alleger.mjs`, qui refait `arbre.json` et les pages d'aperçu WhatsApp (dossier `p/`, à publier aussi). Scène d'ouverture d'un chapitre changée : `python3 outils/apercus.py 1848`. Nouveau portrait : `python3 outils/apercus.py`, avant `alleger.mjs`. Nouveau lieu : compléter `lieux.json`. Puis, juste avant de publier, `git fetch` et `node version.mjs`, qui refait `version.json` (v0.9.0 → v0.9.1). Pour une nouveauté sur le site : `node version.mjs mineure` (→ v0.10.0). La v1.0.0 se décide avec Stéphane. En cas de conflit sur ce fichier : garder l'un des deux, puis relancer la commande.
 4. `python3 tests/tout.py` : tout doit être « ok ». Code modifié : `npm run verifier` (types) et `npm run formater`. Un seul contrôle : `python3 tests/tout.py donnees` (rapide, sans navigateur). Il faut `playwright` pour Python et Chrome (variable `CHROME` s'il n'est pas trouvé).
 5. Commit, push sur `main`, puis attendre la fin du déploiement dans les Actions GitHub.
 

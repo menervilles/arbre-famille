@@ -106,7 +106,7 @@ with site() as (nav, url):
     g.locator('#partager').tap()
     g.wait_for_timeout(600)
     d = g.evaluate('window.partage') or {}
-    b(d.get('url', '').endswith('#stephane/reine-menerville') and 'Reine' in d.get('title', ''), 'téléphone : ouvre le menu de partage', d)
+    b(d.get('url', '').endswith('/p/stephane/reine-menerville.html') and 'Reine' in d.get('title', ''), 'téléphone : ouvre le menu de partage', d)
     c.close()
     c = nav.new_context(viewport={'width': 1400, 'height': 900}, permissions=['clipboard-read', 'clipboard-write'])
     g = c.new_page()
@@ -114,7 +114,7 @@ with site() as (nav, url):
     g.wait_for_timeout(2000)
     g.click('#partager')
     g.wait_for_timeout(500)
-    b(g.evaluate('navigator.clipboard.readText()').endswith('#stephane/reine-menerville') and 'copié' in g.inner_text('#copie'), 'ordinateur : copie le lien et le dit', g.inner_text('#copie'))
+    b(g.evaluate('navigator.clipboard.readText()').endswith('/p/stephane/reine-menerville.html') and 'copié' in g.inner_text('#copie'), 'ordinateur : copie le lien et le dit', g.inner_text('#copie'))
     g.wait_for_timeout(3000)
     b(not g.locator('#copie').text_content(), 'le message s’efface')
     g.click('#back')

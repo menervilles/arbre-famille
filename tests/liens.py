@@ -92,6 +92,6 @@ with site() as (nav, url):
     g.wait_for_selector('#par[open]')
     g.click('#pp')
     g.wait_for_timeout(400)
-    b(g.evaluate('navigator.clipboard.readText()').endswith('#stephane-lien/firmin-saint-auret/louise-saint-auret'), 'partager : copie la bonne adresse')
+    b(g.evaluate('navigator.clipboard.readText()').endswith('/p/stephane/lien.html#firmin-saint-auret/louise-saint-auret'), 'partager : copie la bonne adresse')
     c.close()
 b.fin()

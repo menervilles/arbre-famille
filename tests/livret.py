@@ -27,7 +27,8 @@ with site() as (nav, url), tempfile.TemporaryDirectory() as tmp:
         g.pdf(path=str(pdf), prefer_css_page_size=True, print_background=False)
         texte = subprocess.run(['pdftotext', '-layout', str(pdf), '-'], capture_output=True, text=True).stdout
         pages = texte.count('\f')
-        b(10 < pages < 90, f'{f} : {pages} pages')
+        vides = [i + 1 for i, x in enumerate(texte.split('\f')[:pages]) if len(plat(x)) < 60]
+        b(10 < pages < len(gens) / 2 and not vides, f'{f} : {pages} pages pour {len(gens)} personnes, aucune vide', vides)
         t = plat(texte)
         x = [n['nom'] for n in gens if plat(n['nom']) not in t]
         b(not x, f'{f} : tous les ancêtres y sont', x)

@@ -1,5 +1,6 @@
 // Bouton « Partager » d'une fiche ou d'un chapitre : menu de partage du téléphone, ou copie du lien.
-import { adresseDe } from './adresse.js';
+// Le lien passe par une page d'aperçu (apercus.mjs), pour que WhatsApp affiche un nom et une image.
+import { pageDe } from './adresse.js';
 import { $ } from './dom.js';
 import { etat } from './etat.js';
 
@@ -36,8 +37,8 @@ export async function envoyer(title, adresse, message) {
 }
 
 export const partager = () =>
-  envoyer(etat.choisie.nom, adresseDe(etat.famille, 'fan', etat.choisie), $('copie'));
+  envoyer(etat.choisie.nom, pageDe(etat.famille, etat.choisie), $('copie'));
 
 /** @param {{ annee: string, titre: string }} chapitre @param {HTMLElement} message */
 export const partagerChapitre = ({ annee, titre }, message) =>
-  envoyer(`${annee}, ${titre}`, `#${etat.famille}-recit/${annee}`, message);
+  envoyer(`${annee}, ${titre}`, `p/${etat.famille}/recit-${annee}.html`, message);

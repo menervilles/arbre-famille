@@ -60,7 +60,7 @@ with site() as (nav, url):
     g.wait_for_timeout(3000)
     g.locator('#chap-1917 [data-envoi]').click()
     g.wait_for_timeout(500)
-    b(g.evaluate('navigator.clipboard.readText()').endswith('#line-recit/1917') and 'copié' in g.inner_text('#chap-1917 .envoi'), 'récit : partager un chapitre')
+    b(g.evaluate('navigator.clipboard.readText()').endswith('/p/line/recit-1917.html') and 'copié' in g.inner_text('#chap-1917 .envoi'), 'récit : partager un chapitre')
     c.close()
 
     # Éventail au clavier : un seul arrêt avec Tab, puis les flèches

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Page introuvable, Nos arbres généalogiques</title>
+    <!-- Un ancien lien vers une fiche renommée ou redatée (dossier p/) : le site cherche la personne -->
+    <script>
+      const [, racine, famille, nom] = /^(.*\/)p\/(line|stephane)\/([\w-]+?)(?:\.html)?$/.exec(location.pathname) ?? [];
+      if (nom) location.replace(`${racine}#${famille}/${nom}`);
+    </script>
+    <style>
+      body {
+        font:
+          18px/1.5 system-ui,
+          sans-serif;
+        margin: 15vh auto;
+        max-width: 30rem;
+        padding: 0 1.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Page introuvable</h1>
+    <p>Ce lien ne mène plus à rien.</p>
+    <p><a href="/arbre-famille/">Ouvrir nos arbres généalogiques</a></p>
+  </body>
+</html>

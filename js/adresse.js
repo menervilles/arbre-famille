@@ -13,7 +13,7 @@ import { anneeDe, simplifier } from './personnes.js';
 /** Sans suite dans l'adresse, c'est l'éventail. @type {Vue[]} */
 export const VUES = ['arbre', 'fan', 'carte', 'recit', 'liste'];
 
-const TITRE = document.title;
+export const TITRE = 'Nos arbres généalogiques';
 
 /** Noms d'adresse d'une famille, refaits si ses données changent. @type {WeakMap<Personne[], Map<string, Personne>>} */
 const nomsConnus = new WeakMap();
@@ -22,7 +22,7 @@ const nomsConnus = new WeakMap();
 const nomSimple = (p) => simplifier(p.nom).replaceAll(' ', '-');
 
 /** Un nom par personne : « reine-menerville », et « michel-robin-1634 » pour des homonymes. @param {string} famille */
-function nomsDe(famille) {
+export function nomsDe(famille) {
   const liste = personnes[famille];
   const connus = nomsConnus.get(liste);
   if (connus) return connus;
@@ -60,11 +60,18 @@ export function adresseDe(famille, vue, p) {
   return `#${famille}${suite}${chapitre}${nom ? `/${nom}` : ''}`;
 }
 
-/** Adresse du lien entre deux ancêtres : #stephane-lien/firmin-saint-auret/louise-saint-auret. @param {string} famille @param {Personne} a @param {Personne} b */
+/**
+ * Page d'aperçu d'une fiche : WhatsApp ne lit pas la suite d'une adresse après « # ». Ces pages sont faites par apercus.mjs.
+ * @param {string} famille @param {Personne} p
+ */
+export const pageDe = (famille, p) =>
+  `p/${famille}/${[...nomsDe(famille)].find(([, { fiche }]) => fiche === p.fiche)[0]}.html`;
+
+/** Page d'aperçu du lien entre deux ancêtres, qui mène à #stephane-lien/firmin-saint-auret/louise-saint-auret. @param {string} famille @param {Personne} a @param {Personne} b */
 export function adresseDuLien(famille, a, b) {
   const nom = (/** @type {Personne} */ p) =>
     [...nomsDe(famille)].find(([, { fiche }]) => fiche === p.fiche)[0];
-  return `#${famille}-lien/${nom(a)}/${nom(b)}`;
+  return `p/${famille}/lien.html#${nom(a)}/${nom(b)}`;
 }
 
 /** Accorde l'adresse avec ce qui est affiché. @param {{ remplacer?: boolean }} [options] remplacer : sans étape de plus dans l'historique */

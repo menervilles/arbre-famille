@@ -92,10 +92,14 @@ ici = json.loads((RACINE / 'version.json').read_text())['version']
 numero = lambda v: [int(x) for x in v.split('.')]
 b(not change or numero(ici) > numero(en_ligne), 'version.json à jour', 'lancer « node version.mjs »')
 
-avant = (RACINE / 'arbre.json').read_bytes()
+apercus = lambda: {str(f.relative_to(RACINE)): f.read_bytes() for f in sorted((RACINE / 'p').rglob('*.html'))}
+avant, pages = (RACINE / 'arbre.json').read_bytes(), apercus()
 subprocess.run(['node', 'alleger.mjs'], cwd=RACINE, check=True)
 apres = (RACINE / 'arbre.json').read_bytes()
 (RACINE / 'arbre.json').write_bytes(avant)
+refaites = apercus()
+x = [f for f in {**pages, **refaites} if pages.get(f) != refaites.get(f)]
+b(not x, 'pages d’aperçu à jour (dossier p/, refait à l’instant)', x[:5])
 au_depart, a_lire = set(), ['main.js']
 while a_lire:
     if (m := a_lire.pop()) not in au_depart:

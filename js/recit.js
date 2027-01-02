@@ -22,7 +22,7 @@ import { chapitre1944 } from './recit-1944.js';
 /** @typedef {{ annee: string, titre: string, ecrire: () => string }} Chapitre l'année sert aussi d'identifiant */
 
 /** Chapitres de chaque famille, dans l'ordre du temps. @type {Record<string, Chapitre[]>} */
-const CHAPITRES = {
+export const CHAPITRES = {
   line: [chapitre1806, chapitre1856, chapitre1868, chapitre1898, chapitre1917, chapitre1944],
   stephane: [chapitre1664, chapitre1739, chapitre1754, chapitre1794, chapitre1848, chapitre1865],
 };
