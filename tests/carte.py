@@ -26,6 +26,7 @@ with site() as (nav, url):
                     reste[0] -= 1
                     r.abort() if reste[0] >= 0 else r.continue_()
                 g.route('**/carte.json', route)
+                g.route('**/fichiers.json', lambda r: r.abort())  # la copie pour lire sans connexion demande aussi carte.json
             g.goto(url + '#stephane')
             g.wait_for_selector('#fan path', state='attached')
             g.wait_for_timeout(600)

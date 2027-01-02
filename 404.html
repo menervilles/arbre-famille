@@ -9,7 +9,11 @@
     <!-- Un ancien lien vers une fiche renommée ou redatée (dossier p/) : le site cherche la personne -->
     <script>
       const [, racine, famille, nom] = /^(.*\/)p\/(line|stephane)\/([\w-]+?)(?:\.html)?$/.exec(location.pathname) ?? [];
-      if (nom) location.replace(`${racine}#${famille}/${nom}`);
+      const annee = /^recit-(\d+)$/.exec(nom)?.[1];
+      // Sans connexion, cette page remplace toutes celles du dossier p/ (sw.js)
+      if (annee) location.replace(`${racine}#${famille}-recit/${annee}`);
+      else if (nom === 'lien') location.replace(`${racine}#${famille}-lien/${location.hash.slice(1)}`);
+      else if (nom) location.replace(`${racine}#${famille}/${nom}`);
     </script>
     <style>
       body {

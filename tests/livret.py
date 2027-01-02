@@ -21,6 +21,7 @@ with site() as (nav, url), tempfile.TemporaryDirectory() as tmp:
         g.wait_for_selector('#imprimer:not([disabled])')
         g.evaluate('window.print = () => { window.imprime = document.querySelector("#livret")?.textContent.length }')
         g.click('#imprimer')
+        g.wait_for_function('window.imprime')
         b(g.evaluate('window.imprime') > 20000 and not g.erreurs, f'{f} : le livret est écrit avant l’impression', g.erreurs)
         b(not g.is_visible('#livret'), f'{f} : rien ne change à l’écran')
         pdf = Path(tmp) / f'{f}.pdf'
@@ -30,6 +31,9 @@ with site() as (nav, url), tempfile.TemporaryDirectory() as tmp:
         vides = [i + 1 for i, x in enumerate(texte.split('\f')[:pages]) if len(plat(x)) < 60]
         b(10 < pages < len(gens) / 2 and not vides, f'{f} : {pages} pages pour {len(gens)} personnes, aucune vide', vides)
         t = plat(texte)
+        photos = [n['portrait'] for n in gens if n.get('portrait')]
+        chargees = g.evaluate('[...document.querySelectorAll("#livret figure img")].filter((i) => i.naturalWidth).length')
+        b(chargees == len(photos) and all(plat(x['credit']) in plat(g.inner_text('#livret') or g.text_content('#livret')) for x in photos), f'{f} : {len(photos)} portrait, avec la mention des archives', chargees)
         x = [n['nom'] for n in gens if plat(n['nom']) not in t]
         b(not x, f'{f} : tous les ancêtres y sont', x)
         brut = plat(g.evaluate('document.querySelector("#livret").textContent'))

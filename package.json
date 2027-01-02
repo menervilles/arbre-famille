@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "alleger": "node alleger.mjs",
-    "formater": "npx prettier@3 --write js style.css lien.css index.html 404.html alleger.mjs apercus.mjs",
+    "formater": "npx prettier@3 --write js style.css lien.css index.html 404.html alleger.mjs apercus.mjs fichiers.mjs sw.js",
     "test": "python3 tests/tout.py",
     "verifier": "npx -p typescript@5 tsc --noEmit -p jsconfig.json"
   }

@@ -2438,6 +2438,25 @@ main {
   background: var(--sec);
   color: var(--onsec);
 }
+#garde {
+  margin: -8px 4px 18px;
+  color: var(--dim);
+}
+.hors-ligne #ver::after {
+  content: 'sans connexion';
+  display: inline-block; /* sur téléphone, passe en entier à la ligne */
+  margin-left: 6px;
+  font-weight: 700;
+}
+.hors-ligne:not(.peintures) #v-recit::before {
+  content: 'Sans connexion, les peintures ne s’affichent pas. On peut les garder d’avance sur l’appareil, avec le bouton de la vue Liste.';
+  display: block;
+  margin-bottom: 16px;
+  padding: 14px 18px;
+  border-radius: 20px;
+  background: var(--sec);
+  color: var(--onsec);
+}
 .sortie button:disabled {
   opacity: 0.5;
   cursor: default;

@@ -1,7 +1,7 @@
 // Version à imprimer : un livret par famille, écrit dans la page et visible seulement sur le papier.
 // Le navigateur en fait un PDF avec « Enregistrer au format PDF ». Chargé à la demande (differe.js).
 import { esc, pluriel } from './dom.js';
-import { histoires, notes, personnesAffichees, profondeur, racine } from './donnees.js';
+import { histoires, notes, personnes, personnesAffichees, profondeur, racine } from './donnees.js';
 import { etat } from './etat.js';
 import { eventailImprime } from './livret-eventail.js';
 import {
@@ -85,6 +85,13 @@ function couverture() {
   </section>`;
 }
 
+/** Photo à droite du texte, avec la mention demandée par les archives. @param {Personne} p */
+function portrait({ nom, fiche }) {
+  if (!fiche.portrait) return '';
+  const { image, legende, credit } = fiche.portrait;
+  return `<figure><img src="${esc(image)}" width="360" height="480" alt="Portrait de ${esc(nom)}"><figcaption>${esc(legende)}. ${esc(credit)}</figcaption></figure>`;
+}
+
 /** @param {Personne} p */
 function entree(p) {
   if (p.fiche.masque) {
@@ -94,7 +101,7 @@ function entree(p) {
   const usage = p.usage ? [`Prénom d’usage : ${p.usage}`] : [];
   const connues = p.lignes.filter((ligne) => !/^Née? : lieu/.test(ligne));
   const lignes = [...usage, ...connues, ...mariages(p)].map((ligne) => esc(majuscule(ligne)));
-  return `<li${hypothese ? ' class="piste"' : ''}>${hypothese ? '<em>Piste</em>' : ''}<h4>${esc(p.nom)}</h4><p class="lien">${esc(lien(p))}</p><p>${lignes.join('<br>')}</p>${reserve(p)}${listeSources(p.fiche.sources)}</li>`;
+  return `<li${hypothese ? ' class="piste"' : ''}>${portrait(p)}${hypothese ? '<em>Piste</em>' : ''}<h4>${esc(p.nom)}</h4><p class="lien">${esc(lien(p))}</p><p>${lignes.join('<br>')}</p>${reserve(p)}${listeSources(p.fiche.sources)}</li>`;
 }
 
 function parGeneration() {
@@ -147,13 +154,25 @@ function preparer() {
   ecrit = voulu;
 }
 
-export function imprimer() {
+/** Une image qui manque n'empêche pas d'imprimer. */
+const portraitsPrets = () =>
+  Promise.allSettled(
+    [...document.querySelectorAll('#livret img')].map((img) =>
+      /** @type {HTMLImageElement} */ (img).decode(),
+    ),
+  );
+
+export async function imprimer() {
   preparer();
+  await portraitsPrets();
   print();
 }
 
 /** Le livret sert aussi quand on imprime depuis le menu du navigateur. */
 export function initialiserLivret() {
+  // Déjà chargés si l'on imprime depuis le menu : rien ne peut alors attendre une image
+  for (const { fiche } of Object.values(personnes).flat())
+    if (fiche.portrait) new Image().src = fiche.portrait.image;
   addEventListener('beforeprint', () => {
     preparer();
     titre ||= document.title;

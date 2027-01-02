@@ -94,6 +94,12 @@ export function apresAffichage(suite) {
   observateur.observe({ type: 'paint', buffered: true });
 }
 
+/** En dernier : garder ce qui vient d'être chargé, pour le lire sans connexion. */
+async function garderSurAppareil() {
+  const { initialiserHorsLigne } = await import('./hors-ligne.js');
+  await initialiserHorsLigne();
+}
+
 /** Charge le reste du code quand le navigateur n'a rien de mieux à faire. Un échec ici est sans effet. */
 export function prechargerLeReste() {
   // Les histoires et les sources sont là
@@ -111,5 +117,6 @@ export function prechargerLeReste() {
       prechargerCarte(),
       prechargerRecit(),
     ]);
-  apresAffichage(() => auCalme(charger));
+  const garder = () => garderSurAppareil().catch(() => {}); // repris à la prochaine visite
+  apresAffichage(() => auCalme(() => charger().then(() => auCalme(garder))));
 }

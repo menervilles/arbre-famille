@@ -94,9 +94,11 @@ b(not change or numero(ici) > numero(en_ligne), 'version.json à jour', 'lancer 
 
 apercus = lambda: {str(f.relative_to(RACINE)): f.read_bytes() for f in sorted((RACINE / 'p').rglob('*.html'))}
 avant, pages = (RACINE / 'arbre.json').read_bytes(), apercus()
+liste = (RACINE / 'fichiers.json').read_bytes()
 subprocess.run(['node', 'alleger.mjs'], cwd=RACINE, check=True)
 apres = (RACINE / 'arbre.json').read_bytes()
 (RACINE / 'arbre.json').write_bytes(avant)
+b(liste == (RACINE / 'fichiers.json').read_bytes(), 'fichiers.json à jour (refait à l’instant)', 'lancer « node alleger.mjs » en dernier')
 refaites = apercus()
 x = [f for f in {**pages, **refaites} if pages.get(f) != refaites.get(f)]
 b(not x, 'pages d’aperçu à jour (dossier p/, refait à l’instant)', x[:5])
