@@ -4248,7 +4248,7 @@
                                   "lieuNaissance": "Laroquebrou",
                                   "deces": "21/01/1864",
                                   "lieuDeces": "Laroquebrou",
-                                  "metier": "boucher, puis cultivateur",
+                                  "metier": "boucher et cultivateur",
                                   "mariages": [
                                     {
                                       "date": "26/02/1829",
@@ -4257,6 +4257,11 @@
                                     }
                                   ],
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 6, 21 janvier 1864, Laroquebrou (Archives départementales du Cantal, 5 Mi 171/1, vue 287)",
+                                      "url": "https://www.archives.cantal.fr/ark:16075/1ebaa530af76629ca53a0050568bb1e3.fiche=arko_fiche_5fc4d8cf2073b.moteur=arko_default_5f8ef8b61e0d4"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 400 de Pierre Esteyries et Jeanne Thibaud, 12/09/1863, Bordeaux (AD33)",
@@ -4294,6 +4299,11 @@
                                       "note": "Veuf en mars 1820, il se remarie le 22/06/1820 avec Marianne Dubuisson.",
                                       "sources": [
                                         {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 6, 9 mars 1839, Laroquebrou (Archives départementales du Cantal, 5 Mi 171/1, vue 101)",
+                                          "url": "https://www.archives.cantal.fr/ark:16075/1ebaa52ffa8768909cea0050568bb1e3.fiche=arko_fiche_5fc4d8cf2073b.moteur=arko_default_5f8ef8b61e0d4"
+                                        },
+                                        {
                                           "type": "arbre",
                                           "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
                                           "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&p=antoine"
@@ -4324,12 +4334,29 @@
                                           ],
                                           "sources": [
                                             {
+                                              "type": "acte",
+                                              "titre": "Acte de décès n° 26, 29 mai 1816, Laroquebrou (Archives départementales du Cantal, 5 Mi 170/6, vue 148)",
+                                              "url": "https://www.archives.cantal.fr/ark:16075/1ebaa52ef9a46e42a8820050568bb1e3.fiche=arko_fiche_5fc4d8cf1c214.moteur=arko_default_5f8ef8b61e0d4"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
                                               "url": "https://gw.geneanet.org/lespoune?lang=fr&n=esteyries&oc=8&p=jean"
                                             }
                                           ],
-                                          "fratrie": "jean-bernard-esteyries-marie-lassale"
+                                          "fratrie": "jean-bernard-esteyries-marie-lassale",
+                                          "histoire": [
+                                            {
+                                              "titre": "Chez son fils, comme sa femme",
+                                              "texte": "Jean meurt le 29 mai 1816, à onze heures du matin, chez son fils, rue de la Trémolière. Il aurait eu 70 ans quatre jours plus tard. Marianne était morte dans la même rue, deux ans plus tôt.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Acte de décès",
+                                                  "url": "https://www.archives.cantal.fr/ark:16075/1ebaa52ef9a46e42a8820050568bb1e3.fiche=arko_fiche_5fc4d8cf1c214.moteur=arko_default_5f8ef8b61e0d4"
+                                                }
+                                              ]
+                                            }
+                                          ]
                                         },
                                         {
                                           "id": "marianne-crouzille-1744",
@@ -4337,7 +4364,7 @@
                                           "sexe": "F",
                                           "naissance": "18/10/1744",
                                           "lieuNaissance": "Laroquebrou",
-                                          "deces": "29/06/1814",
+                                          "deces": "07/07/1814",
                                           "lieuDeces": "Laroquebrou",
                                           "mariages": [
                                             {
@@ -4349,12 +4376,41 @@
                                           "note": "Fille d’un forgeron.",
                                           "sources": [
                                             {
+                                              "type": "acte",
+                                              "titre": "Acte de décès n° 33, 8 juillet 1814, Laroquebrou (Archives départementales du Cantal, 5 Mi 170/6, vue 134)",
+                                              "url": "https://www.archives.cantal.fr/ark:16075/1ebaa52ee69c662eb92b0050568bb1e3.fiche=arko_fiche_5fc4d8cf1c214.moteur=arko_default_5f8ef8b61e0d4"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
                                               "url": "https://gw.geneanet.org/lespoune?lang=fr&n=crouzille&p=marianne"
                                             }
                                           ],
-                                          "fratrie": "jean-crouzille-marie-caldemaison"
+                                          "fratrie": "jean-crouzille-marie-caldemaison",
+                                          "histoire": [
+                                            {
+                                              "titre": "Déclarée par son mari",
+                                              "texte": "Marianne meurt le 7 juillet 1814, à six heures du soir, chez son fils, rue de la Trémolière. Elle a 69 ans. Jean, son mari, boucher, va lui-même la déclarer. Il ne sait pas signer.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Acte de décès",
+                                                  "url": "https://www.archives.cantal.fr/ark:16075/1ebaa52ee69c662eb92b0050568bb1e3.fiche=arko_fiche_5fc4d8cf1c214.moteur=arko_default_5f8ef8b61e0d4"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Boucher, fils de boucher",
+                                          "texte": "Antoine meurt chez lui le 9 mars 1839, à dix heures du matin. Il a 60 ans. L’acte le dit encore boucher, comme l’était son père. Un conseiller municipal et un marchand le déclarent.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://www.archives.cantal.fr/ark:16075/1ebaa52ffa8768909cea0050568bb1e3.fiche=arko_fiche_5fc4d8cf2073b.moteur=arko_default_5f8ef8b61e0d4"
+                                            }
+                                          ]
                                         }
                                       ]
                                     },
@@ -4364,7 +4420,7 @@
                                       "sexe": "F",
                                       "naissance": "09/07/1773",
                                       "lieuNaissance": "Laroquebrou",
-                                      "deces": "11/03/1820",
+                                      "deces": "15/03/1820",
                                       "lieuDeces": "Laroquebrou",
                                       "mariages": [
                                         {
@@ -4374,6 +4430,11 @@
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 8, 15 mars 1820, Laroquebrou (Archives départementales du Cantal, 5 Mi 170/6, vue 172)",
+                                          "url": "https://www.archives.cantal.fr/ark:16075/1ebaa52f19e86d16b7720050568bb1e3.fiche=arko_fiche_5fc4d8cf1c214.moteur=arko_default_5f8ef8b61e0d4"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
@@ -4406,12 +4467,29 @@
                                           "note": "Il habite le moulin de Manhal, à Laroquebrou, quand sa fille se marie en 1796.",
                                           "sources": [
                                             {
+                                              "type": "acte",
+                                              "titre": "Acte de décès n° 22, 18 avril 1823, Laroquebrou (Archives départementales du Cantal, 5 Mi 171/1, vue 4)",
+                                              "url": "https://www.archives.cantal.fr/ark:16075/1ebaa52f7bb7674ab33e0050568bb1e3.fiche=arko_fiche_5fc4d8cf2073b.moteur=arko_default_5f8ef8b61e0d4"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Arbre Geneanet lespoune (familles Everaert et Esteyries)",
                                               "url": "https://gw.geneanet.org/lespoune?lang=fr&n=belmont&p=bernard"
                                             }
                                           ],
-                                          "fratrie": "pierre-belmont-marie-darses"
+                                          "fratrie": "pierre-belmont-marie-darses",
+                                          "histoire": [
+                                            {
+                                              "titre": "Rajeuni de cinq ans",
+                                              "texte": "Bernard meurt chez lui le 18 avril 1823, à huit heures du matin. L’acte lui donne 68 ans ; il en a 73. Il était veuf d’Elisabeth depuis plus de trente ans.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Acte de décès",
+                                                  "url": "https://www.archives.cantal.fr/ark:16075/1ebaa52f7bb7674ab33e0050568bb1e3.fiche=arko_fiche_5fc4d8cf2073b.moteur=arko_default_5f8ef8b61e0d4"
+                                                }
+                                              ]
+                                            }
+                                          ]
                                         },
                                         {
                                           "nom": "Elisabeth ALAYRANGUE",
@@ -4432,6 +4510,30 @@
                                               "url": "https://gw.geneanet.org/lespoune?lang=fr&n=belmont&p=bernard"
                                             }
                                           ]
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Morte dans la nuit",
+                                          "texte": "Gabrielle meurt dans la nuit du 14 au 15 mars 1820, dans sa maison de la rue de la Trémolière. Elle a 46 ans. Baptiste, son fils, en a 15.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://www.archives.cantal.fr/ark:16075/1ebaa52f19e86d16b7720050568bb1e3.fiche=arko_fiche_5fc4d8cf1c214.moteur=arko_default_5f8ef8b61e0d4"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Un « s » devant le tribunal",
+                                      "texte": "Baptiste meurt au quartier de la Figière le 21 janvier 1864. Il a 59 ans et il est boucher. Le maire écrit son nom « Esteyrie ». Sept ans plus tard, le tribunal d’Aurillac ordonne d’ajouter le « s » final : la correction est notée en marge, le 18 octobre 1871. Trois mois après, son fils Antoine se marie.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.archives.cantal.fr/ark:16075/1ebaa530af76629ca53a0050568bb1e3.fiche=arko_fiche_5fc4d8cf2073b.moteur=arko_default_5f8ef8b61e0d4"
                                         }
                                       ]
                                     }
@@ -4455,6 +4557,11 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de décès n° 37, 7 octobre 1878, Laroquebrou (Archives départementales du Cantal, 5 Mi 171/2, vue 53)",
+                                      "url": "https://www.archives.cantal.fr/ark:16075/1ebaa53131656be0895e0050568bb1e3.fiche=arko_fiche_5fc4d8cf26925.moteur=arko_default_5f8ef8b61e0d4"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Acte de mariage n° 400 de Pierre Esteyries et Jeanne Thibaud, 12/09/1863, Bordeaux (AD33)",
                                       "url": "https://www.geneanet.org/registres/view/2297376/92"
                                     },
@@ -4470,9 +4577,9 @@
                                       "sexe": "M",
                                       "naissance": "27/08/1777",
                                       "lieuNaissance": "Jussac",
-                                      "deces": "14/06/1824",
+                                      "deces": "13/06/1824",
                                       "lieuDeces": "Laroquebrou",
-                                      "metier": "chaudronnier",
+                                      "metier": "chaudronnier, puis voiturier",
                                       "mariages": [
                                         {
                                           "date": "07/08/1804",
@@ -4481,6 +4588,11 @@
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 18, 14 juin 1824, Laroquebrou (Archives départementales du Cantal, 5 Mi 171/1, vue 10)",
+                                          "url": "https://www.archives.cantal.fr/ark:16075/1ebaa52fa1206f86ae540050568bb1e3.fiche=arko_fiche_5fc4d8cf2073b.moteur=arko_default_5f8ef8b61e0d4"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
@@ -4507,6 +4619,18 @@
                                               "type": "arbre",
                                               "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
                                               "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=courboules&p=geraud"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Devenu voiturier",
+                                          "texte": "Géraud meurt chez lui, rue d’Amon, le 13 juin 1824, vers quatre heures du soir. Il a 46 ans. L’acte ne le dit plus chaudronnier, mais voiturier : il transporte des marchandises. Sa fille Catherine a 15 ans.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://www.archives.cantal.fr/ark:16075/1ebaa52fa1206f86ae540050568bb1e3.fiche=arko_fiche_5fc4d8cf2073b.moteur=arko_default_5f8ef8b61e0d4"
                                             }
                                           ]
                                         }
@@ -4554,6 +4678,18 @@
                                               "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=badet&p=elizabeth"
                                             }
                                           ]
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Revenue rue d’Amon",
+                                      "texte": "Catherine meurt rue d’Amon le 7 octobre 1878, à quatre heures du matin. Elle a 70 ans et elle est veuve depuis quatorze ans. Son père était mort dans cette rue en 1824.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.archives.cantal.fr/ark:16075/1ebaa53131656be0895e0050568bb1e3.fiche=arko_fiche_5fc4d8cf26925.moteur=arko_default_5f8ef8b61e0d4"
                                         }
                                       ]
                                     }
