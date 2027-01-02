@@ -1798,6 +1798,43 @@ main {
   }
 }
 
+/* Lecture du récit sur grand écran : toute la largeur pour les planches, la fiche se pose par-dessus */
+@media (min-width: 1100px) {
+  main.lecture {
+    grid-template-columns: minmax(0, 1fr);
+    position: relative;
+  }
+  main.lecture #pan {
+    position: absolute;
+    z-index: 5;
+    top: 12px;
+    right: calc(clamp(8px, 1.4vw, 24px) + 24px);
+    width: clamp(340px, 27vw, 420px);
+    max-height: calc(100% - 44px);
+    box-shadow: 0 12px 48px rgb(0 0 0 / 0.34);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(28px);
+    transition:
+      opacity 0.2s,
+      transform 0.25s cubic-bezier(0.2, 0, 0, 1),
+      visibility 0.2s;
+  }
+  main.lecture #pan.peek {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+  main.lecture #pf {
+    display: grid !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  main.lecture #pan {
+    transition: none;
+  }
+}
+
 #pan {
   background: var(--sec);
   color: var(--onsec);

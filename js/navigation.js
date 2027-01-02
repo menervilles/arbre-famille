@@ -104,7 +104,8 @@ function changerVue(vue) {
   etat.vue = vue;
   ecrireAdresse(etat.famille);
   arreterLecture();
-  if (etat.feuille === 'plein') ouvrirFeuille('peek');
+  if (grandEcran.matches) ouvrirFeuille('');
+  else if (etat.feuille === 'plein') ouvrirFeuille('peek');
   afficherVue();
   if (vue === 'fan') {
     oublierZoom();
@@ -153,7 +154,7 @@ export function choisir(id, { montrer: aMontrer = false } = {}) {
   afficherVue();
   afficherFiche();
   const petitEcran = !grandEcran.matches;
-  if (petitEcran && !etat.feuille) ouvrirFeuille('peek');
+  if ((petitEcran || etat.vue === 'recit') && !etat.feuille) ouvrirFeuille('peek');
   else actualiserPanneau();
   if (aMontrer) montrer(p);
   if (petitEcran && (etat.vue === 'fan' || !aMontrer)) degager(p);

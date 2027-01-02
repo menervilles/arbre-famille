@@ -190,6 +190,16 @@ Reporté dans `famille.json` et `fratries.json` le 01/01/2027 : Jean Baptiste Po
 
 Enfants morts jeunes : pas de graphique pour l'instant, trop peu de fratries complètes (20 sur 104, et 8 sur 58 côté Line). Pas de durée de vie moyenne des ancêtres : elle serait trompeuse, car tous ont vécu assez longtemps pour avoir un enfant.
 
+#### Roman graphique (demandé par Stéphane le 02/01/2027)
+
+Le récit prend la forme de planches peintes. Maquette : chapitre 1739, **à valider par Stéphane avant publication**. Ensuite, un chapitre à la fois.
+
+- Cases de tailles variées (`planche` dans `js/recit-peintures.js`), une ou deux phrases par cartouche, arrondis et police du site.
+- Bulles : seulement les mots lus dans un acte, jamais de dialogue inventé.
+- Aucun visage : les personnes sont de dos, en silhouette. Le chapitre dit que les scènes sont imaginées. Costumes de l'époque (tricorne au XVIIIe siècle, chapeau de paille dans les années 1860).
+- Sources repliées sous chaque planche. Sur grand écran, la fiche s'efface pendant la lecture et se pose par-dessus quand on touche un prénom.
+- Peintures : `outils/peintures/` (Python, numpy, opencv, pillow), plans séparés en `.webp` pour l'effet de profondeur. Dessins originaux, aucune image reprise ailleurs.
+
 Les fiches renvoient au chapitre qui parle de la personne : bouton « Dans le récit », trouvé d'après les noms cliquables du texte (`chapitresDe` dans `recit.js`).
 
 ### Étape 5 : version à imprimer

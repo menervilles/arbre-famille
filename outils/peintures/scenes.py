@@ -203,4 +203,5 @@ def rivage():
     F=Toile(W,H); n='#0f0c12'; cr=[(x,1180+45*np.sin(x/190+.6)+18*np.sin(x/70)) for x in range(0,1001,20)]; F.poly(cr+[(1000,1400),(0,1400)],n)
     for _ in range(420): x=R.uniform(0,1000); y=1215+45*np.sin(x/190+.6); l=R.uniform(50,210)*(.5+abs(x-500)/600); F.trait([(x,y),(x+l*.15,y-l*.6),(x+l*.42,y-l)],n,4)
     palmier(F,940,1260,980,-150,n,n,n,n=14,L=330,ep=2.); flou('e-devant.webp',F,5,640)
-for f in sys.argv[1:]: globals()[f]()
+if __name__ == "__main__":
+    for f in sys.argv[1:]: globals()[f]()

@@ -1,10 +1,12 @@
 // Panneau qui porte la fiche : colonne de droite sur grand écran, feuille qui monte du bas ailleurs.
 // Sur grand écran, il montre aussi la liste des lieux de la carte quand personne n'est choisi.
+// Pendant la lecture du récit, il s'efface : toucher un prénom le pose par-dessus la page, sans la décaler.
 import { $, grandEcran } from './dom.js';
 import { etat } from './etat.js';
 
 /** Ouvre, réduit ou ferme la feuille. @param {import('./etat.js').Feuille} position */
 export function ouvrirFeuille(position) {
+  if (position && grandEcran.matches) position = 'peek'; // à côté ou par-dessus la page, elle n'a qu'une taille
   etat.feuille = position;
   const panneau = $('pan');
   panneau.classList.remove('peek', 'plein');
@@ -23,7 +25,8 @@ export function actualiserPanneau() {
   if ($('cl').parentElement !== place) place.append($('cl'));
 
   const estPleine = etat.feuille === 'plein';
-  panneau.inert = !grand && !etat.feuille;
+  const enLecture = grand && etat.vue === 'recit';
+  panneau.inert = (!grand || enLecture) && !etat.feuille;
   $('voile').classList.toggle('vu', !grand && estPleine);
   $('poi').setAttribute('aria-label', estPleine ? 'Réduire la fiche' : 'Agrandir la fiche');
 
@@ -32,6 +35,7 @@ export function actualiserPanneau() {
   const page = panneau.parentElement;
   panneau.style.setProperty('--peek', apercu);
   page.style.setProperty('--peek', apercu);
+  page.classList.toggle('lecture', enLecture);
   page.classList.toggle('feuille', !grand && Boolean(etat.feuille));
 }
 
@@ -49,9 +53,7 @@ export function initialiserPanneau() {
   $('voile').addEventListener('click', () => ouvrirFeuille('peek'));
   addEventListener('keydown', (e) => {
     if (e.key !== 'Escape' || document.querySelector('dialog[open]')) return;
-    if (!grandEcran.matches && etat.feuille) {
-      ouvrirFeuille(etat.feuille === 'plein' ? 'peek' : '');
-    }
+    if (etat.feuille) ouvrirFeuille(etat.feuille === 'plein' ? 'peek' : '');
   });
   brancherGlissement($('pan'));
 }

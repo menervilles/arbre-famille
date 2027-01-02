@@ -1,7 +1,7 @@
 // Chapitre « 1739 » : ceux qui ont traversé l'océan, par choix ou de force.
 // Aucune traversée n'est prouvée : on dit d'où ils viennent, et quand on les voit pour la première fois.
-import { avecPeinture, ouverturePeinte } from './recit-peintures.js';
-import { insecables, nom, piste, sources } from './recit-outils.js';
+import { bulle, ouverturePeinte, planche, recitatif } from './recit-peintures.js';
+import { insecables, nom, sources } from './recit-outils.js';
 import { cartesDesTraversees, quelquePartDansLaBarre } from './recit-traversees.js';
 
 const REGISTRES = 'https://www.geneanet.org/registres/view';
@@ -95,54 +95,276 @@ const QUAI = ouverturePeinte(
   ],
 );
 
-const NOCES = {
-  dossier: '1739',
-  dit: 'Peinture : des mariés et deux témoins, de dos, devant une petite église entre des palmiers',
-  legende: 'Saint-François, scène imaginée',
-  plans: [
-    { img: 'b-fond', h: 1.4, x: -5, y: -5, l: 110, p: 4 },
-    { img: 'b-brume', h: 0.35, x: -15, y: 52, l: 130, p: 3, style: 'derive' },
-    { img: 'b-eglise', h: 1.4, x: -2, y: -1, l: 104, p: 1, z: 1.06 },
-    { img: 'b-devant', h: 1.4, x: -6, y: -4, l: 112, p: -4, z: 1.14, style: 'sol' },
-  ],
-};
-const NUIT = {
-  dossier: '1739',
-  dit: 'Peinture : la nuit, un homme de dos au bord d’un navire regarde un autre voilier sous la lune',
-  legende: 'En mer, scène imaginée',
-  gauche: true,
-  plans: [
-    { img: 'c-ciel', h: 1.4, x: -5, y: -5, l: 110, p: 5 },
-    { img: 'c-mer', h: 0.62, x: -3, y: 55.5, l: 106, p: 3 },
-    { img: 'c-navire', h: 1.111, x: 33, y: 33, l: 40, p: 2, z: 1.12, style: 'tangue' },
-    { img: 'c-brume', h: 0.35, x: -15, y: 49, l: 130, p: 1, style: 'derive' },
-    { img: 'c-devant', h: 1.4, x: -6, y: -3, l: 112, p: -3, z: 1.1, style: 'sol houle' },
-  ],
-};
-const VILLAGE = {
-  dossier: '1739',
-  dit: 'Peinture : un homme de dos, son sac à l’épaule, regarde un village et son clocher derrière les vignes',
-  legende: 'Beautiran et ses vignes, scène imaginée',
-  plans: [
-    { img: 'd-fond', h: 1.4, x: -5, y: -5, l: 110, p: 4 },
-    { img: 'd-brume', h: 0.35, x: -15, y: 48, l: 130, p: 3, style: 'derive' },
-    { img: 'd-village', h: 1.4, x: -2, y: -1, l: 104, p: 1, z: 1.04 },
-    { img: 'd-devant', h: 1.4, x: -6, y: -4, l: 112, p: -4, z: 1.14, style: 'sol' },
-  ],
-};
-const RIVAGE = {
-  dossier: '1739',
-  dit: 'Peinture : au crépuscule, un rivage vide et un voilier au loin',
-  legende: 'Un rivage d’Afrique, scène imaginée',
-  gauche: true,
-  plans: [
-    { img: 'e-ciel', h: 1.4, x: -5, y: -5, l: 110, p: 5 },
-    { img: 'e-mer', h: 0.64, x: -3, y: 54, l: 106, p: 3 },
-    { img: 'e-navire', h: 1.111, x: 50, y: 41.5, l: 23, p: 2.5, z: 0.8 },
-    { img: 'e-brume', h: 0.35, x: -15, y: 46, l: 130, p: 1, style: 'derive' },
-    { img: 'e-devant', h: 1.4, x: -6, y: -3, l: 112, p: -3, z: 1.1, style: 'sol' },
-  ],
-};
+/** @typedef {import('./recit-peintures.js').Plan} Plan */
+
+/** Plans d'une petite case : fond, sujet net, premier plan flou qui avance plus vite. @type {Record<string, Omit<Plan, 'img'>>} */
+const PLANS = { fond: { p: 3 }, sujet: { p: 1, z: 1.05 }, devant: { p: -3, z: 1.12 } };
+
+/** @param {string} scene @param {...string} plans */
+const scene = (scene, ...plans) =>
+  plans.map((plan) => ({ img: `${scene}-${plan}`, ...PLANS[plan] }));
+
+const NOCES = [
+  { img: 'b-fond', p: 3 },
+  { img: 'b-brume', p: 2, style: 'derive' },
+  { img: 'b-eglise', p: 1, z: 1.05 },
+  { img: 'b-devant', p: -2, z: 1.12 },
+];
+const VOILIER = [
+  { img: 'c-ciel', p: 3 },
+  { img: 'c-mer', p: 2 },
+  { img: 'c-navire', p: 1.5, z: 1.06, style: 'tangue' },
+  { img: 'c-brume', p: 1, style: 'derive' },
+];
+const NUIT = [...VOILIER, { img: 'c-devant', p: -2, z: 1.1, style: 'houle' }];
+const VILLAGE = [
+  { img: 'd-fond', p: 3 },
+  { img: 'd-brume', p: 2, style: 'derive' },
+  { img: 'd-village', p: 1, z: 1.04 },
+  { img: 'd-devant', p: -2, z: 1.12 },
+];
+const RIVAGE = [
+  { img: 'e-ciel', p: 3 },
+  { img: 'e-mer', p: 2 },
+  { img: 'e-navire', p: 1.5, style: 'tangue' },
+  { img: 'e-brume', p: 1, style: 'derive' },
+  { img: 'e-devant', p: -2, z: 1.08 },
+];
+
+const PISTE = '<em class="ptt">Piste, non prouvée</em>';
+
+const noces = () =>
+  planche(
+    '1739',
+    [
+      {
+        taille: 'c4 grande etroite',
+        plans: NOCES,
+        cadre: '50% 54%',
+        dit: 'Peinture : des mariés et leurs témoins, de dos, devant une petite église entre des palmiers',
+        haut: recitatif(
+          `<h3>Trois noces à Saint-François</h3><p>Octobre 1738. ${nom('martineauP', 'Pierre Martineau')}, de Bordeaux, veut se marier.</p>`,
+        ),
+      },
+      {
+        taille: 'c2',
+        plans: scene('registre', 'fond', 'sujet'),
+        cadre: '30% 50%',
+        dit: 'Peinture : un registre ouvert, une plume et une bougie',
+        bas: recitatif('<p>Le curé se méfie : a-t-il déjà une femme en France ?</p>'),
+      },
+      {
+        taille: 'c2',
+        plans: scene('acte', 'fond', 'sujet'),
+        cadre: '38% 50%',
+        dit: 'Peinture : un acte de notaire, avec son cachet de cire rouge',
+        haut: recitatif('<p>Un acte de notaire assure que non. Il a toujours vécu</p>'),
+        bas: bulle('en honnête homme'),
+      },
+      {
+        taille: 'c4',
+        plans: scene('livres', 'fond', 'sujet'),
+        cadre: '50% 75%',
+        dit: 'Peinture : des livres, des plumes et une ardoise, dans un rayon de soleil',
+        haut: recitatif(
+          `<p>En juin 1739, c’est le tour de ${nom('robertJB05', 'Jean Baptiste Robert')}, de Bordeaux lui aussi. En novembre, celui de ${nom('pouL02', 'Louis Poullin')}, un fils de journalier breton devenu précepteur.</p>`,
+        ),
+        bas: recitatif('<p>Louis dit avoir 34 ans. D’après son baptême, il en a 37.</p>'),
+      },
+      {
+        haut: '<p class="voix">C’est souvent ainsi qu’on les découvre : le jour de leurs noces. Ce qu’ils ont fait avant, on ne le sait pas.</p>',
+      },
+    ],
+    S.martineau,
+    S.robert,
+    S.poullin,
+    S.etudePoullin,
+  );
+
+const enMer = () =>
+  planche(
+    '1739',
+    [
+      {
+        taille: 'c3 haute',
+        plans: NUIT,
+        encre: true,
+        cadre: '50% 45%',
+        dit: 'Peinture : la nuit, un homme de dos au bord d’un navire regarde un autre voilier sous la lune',
+        haut: recitatif(
+          '<h3>Six ou sept semaines en mer</h3><p>De La Rochelle aux Antilles, un voilier met en moyenne quarante à cinquante jours.</p>',
+        ),
+      },
+      {
+        taille: 'c3',
+        plans: scene('port', 'fond', 'sujet', 'devant'),
+        cadre: '50% 70%',
+        dit: 'Peinture : un grand port sur un fleuve, ses façades et ses mâts',
+        haut: recitatif(
+          '<p>De 1717 à 1787, environ 20 000 passagers embarquent à Bordeaux. Sans compter les engagés, qui paient leur voyage par trois ans de travail.</p>',
+        ),
+      },
+      {
+        taille: 'c3',
+        plans: scene('manque', 'fond', 'sujet'),
+        cadre: '70% 45%',
+        dit: 'Peinture : un registre dont une page est arrachée',
+        bas: recitatif(
+          '<p>On les a cherchés dans une liste des départs, de 1749 à 1757. L’année 1750 manque. Un seul nom ressemble.</p>',
+        ),
+      },
+      {
+        taille: 'c6 grande',
+        plans: scene('soldat', 'fond', 'devant'),
+        cadre: '36% 30%',
+        dit: 'Peinture : un soldat de dos, sur un quai, devant un trois-mâts',
+        bas: recitatif(
+          `${PISTE}<p>Le 1er septembre 1749, un soldat nommé Pierre Bernard part pour la Martinique sur <i>L’Assomption</i> (COL F5B 39, vue 50). Le nôtre a alors 21 ans. Mais le registre ne donne ni âge ni village, et ce nom est courant.</p>`,
+        ),
+      },
+    ],
+    S.traversee,
+    S.bordeaux,
+    S.engages,
+  );
+
+const village = () =>
+  planche(
+    '1739',
+    [
+      {
+        taille: 'c3',
+        plans: scene('desirade', 'fond', 'devant'),
+        cadre: '45% 70%',
+        dit: 'Peinture : deux hommes de dos regardent une île longue et plate',
+        haut: recitatif(
+          `<h3>Deux hommes du même village</h3><p>1757. À La Désirade, ${nom('bernardSA', 'Bernard Saint-Auret')} se marie en février, ${nom('bernP', 'Pierre Bernard')} en juin.</p>`,
+        ),
+      },
+      {
+        taille: 'c3 haute',
+        plans: VILLAGE,
+        encre: true,
+        cadre: '50% 75%',
+        dit: 'Peinture : un homme de dos, son sac à l’épaule, regarde un village et son clocher derrière les vignes',
+        haut: recitatif(
+          '<p>Tous deux viennent de Beautiran, près de Bordeaux. Ont-ils voyagé ensemble ? Rien ne le montre.</p>',
+        ),
+      },
+      {
+        taille: 'c3',
+        plans: scene('croix', 'fond', 'devant'),
+        cadre: '70% 50%',
+        dit: 'Peinture : une croix de bois face à la mer, au couchant',
+        haut: `${recitatif('<p>1782. Bernard meurt. Pour le registre, il est toujours</p>')}${bulle('Européen')}`,
+      },
+      {
+        taille: 'c6 basse',
+        plans: scene('registre', 'fond', 'sujet'),
+        cadre: '50% 55%',
+        dit: 'Peinture : un registre ouvert, à la lumière d’une bougie',
+        haut: recitatif(
+          '<p>1803. Pierre meurt. Ses fils font noter le nom du village où il est né, soixante-quatorze ans plus tôt : Beautiran.</p>',
+        ),
+      },
+    ],
+    S.saintAuret,
+    S.bernard,
+    S.decesSA,
+    S.baptemeBernard,
+    S.decesBernard,
+  );
+
+const ailleurs = () =>
+  planche(
+    '1739',
+    [
+      {
+        taille: 'c2 grande',
+        plans: scene('venise', 'fond', 'sujet', 'devant'),
+        cadre: '36% 50%',
+        dit: 'Peinture : Venise, un campanile et une gondole',
+        haut: recitatif(
+          `<h3>Un Vénitien</h3><p>${nom('siminiatyF', 'François Siminiaty')}, négociant, est né à Venise. Il se marie à Capesterre en 1769.</p>`,
+        ),
+      },
+      {
+        taille: 'c2 grande',
+        plans: scene('auvergne', 'fond', 'sujet', 'devant'),
+        cadre: '40% 50%',
+        dit: 'Peinture : un homme de dos, sa sacoche à la main, devant un village d’Auvergne',
+        haut: recitatif(
+          `<h3>Un Auvergnat</h3><p>${nom('fayetteG', 'Guillaume Fayette')}, chirurgien, épouse ${nom('siminiatyM', 'Madelaine')}, la fille de François.</p>`,
+        ),
+      },
+      {
+        taille: 'c2 grande',
+        plans: scene('newlondon', 'fond', 'sujet', 'devant'),
+        cadre: '76% 50%',
+        dit: 'Peinture : un homme de dos, son sac à l’épaule, dans un port d’Amérique',
+        haut: recitatif(
+          `<h3>Un Américain</h3><p>${nom('john-ouen-tuder-1762', 'John Ouen Tuder')}, cordonnier, vient de New London. En 1834, l’employé de mairie écrit son prénom comme il l’entend.</p>`,
+        ),
+        bas: bulle('Thon ou en'),
+      },
+    ],
+    S.siminiaty,
+    S.fayette,
+    S.arrivants,
+    S.tuder,
+  );
+
+const sansChoix = () =>
+  planche(
+    '1739',
+    [
+      {
+        taille: 'c6 grande',
+        plans: RIVAGE,
+        cadre: '50% 58%',
+        dit: 'Peinture : au crépuscule, un rivage vide et un voilier au loin',
+        haut: recitatif(
+          `<h3>Ceux qui n’ont pas choisi</h3><p>${nom('Jean IGNAN', 'Jean')} et ${nom('Fanchon IGNAN', 'Fanchon')} sont « nés en Afrique ». Les actes ne disent rien de plus : ni leur pays, ni leur nom d’avant, ni leur bateau.</p>`,
+        ),
+        bas: recitatif(
+          `${PISTE}<p>Ce sont des ancêtres probables de Stéphane. Il manque un acte pour le prouver.</p>`,
+        ),
+      },
+      {
+        taille: 'c3',
+        haut: '<p class="voix">En Guadeloupe, ils portent un numéro.</p>',
+        bas: '<p class="num">808 <small>Jean</small></p><p class="num">3054 <small>Fanchon</small></p>',
+      },
+      {
+        taille: 'c3 grande',
+        plans: VOILIER,
+        cadre: '50% 42%',
+        dit: 'Peinture : un voilier, la nuit',
+        haut: recitatif(
+          '<p>Fanchon est née vers 1817, d’après son âge. Or le 8 janvier 1817, le roi interdit d’amener des esclaves dans les colonies.</p>',
+        ),
+        bas: recitatif(
+          '<p>Si cet âge est juste, elle a traversé sur un bateau hors la loi, sans doute très jeune. De 1815 à 1831, environ 100 000 Africains sont encore déportés sur des navires français.</p>',
+        ),
+      },
+      {
+        taille: 'c6 grande',
+        plans: scene('terre', 'fond', 'sujet', 'devant'),
+        cadre: '50% 85%',
+        dit: 'Peinture : un homme et une femme, de dos, devant leur case et leur champ',
+        haut: recitatif(
+          '<p>En 1848, Jean et Fanchon deviennent libres. Ils se marient, et possèdent un jour leur terre.</p>',
+        ),
+        bas: recitatif(
+          '<p>Mais jusqu’à leur acte de décès, en 1873 et en 1886, on écrit encore qu’ils sont nés en Afrique.</p>',
+        ),
+      },
+    ],
+    S.ignan,
+    S.nantes,
+    S.decesJean,
+    S.decesFanchon,
+  );
 
 const ecrire = () =>
   insecables(`
@@ -150,17 +372,9 @@ const ecrire = () =>
   ${QUAI}
   <h2><span class="lu">1739 : </span>Traverser l’océan</h2>
   <p>Ils viennent de Bordeaux, de Bretagne, d’Angers, et même de Venise ou d’Amérique. Deux autres sont arrachés à l’Afrique. Personne n’a encore retrouvé leur bateau.</p>
+  <p class="ima">Les scènes sont imaginées. Aucun portrait de ces personnes n’est connu : on les voit de dos. Les mots entre guillemets viennent des actes.</p>
 </div>
-${avecPeinture(
-  NOCES,
-  `<section>
-  <h3>Trois noces à Saint-François</h3>
-  <p>En octobre 1738, ${nom('martineauP', 'Pierre Martineau')}, de Bordeaux, veut se marier à Saint-François. Le curé se méfie : a-t-il déjà une femme en France ? Un acte de notaire assure que non, et qu’il a toujours vécu « en honnête homme ».</p>
-  <p>En juin 1739, c’est le tour de ${nom('robertJB05', 'Jean Baptiste Robert')}, de Bordeaux lui aussi. En novembre, celui de ${nom('pouL02', 'Louis Poullin')}, un fils de journalier breton devenu précepteur. Le curé vérifie encore. Louis dit avoir 34 ans. D’après son baptême, il en a 37.</p>
-  <p>C’est souvent ainsi qu’on les découvre : le jour de leurs noces. Ce qu’ils ont fait avant, on ne le sait pas.</p>
-  ${sources(S.martineau, S.robert, S.poullin, S.etudePoullin)}
-</section>`,
-)}
+${noces()}
 <section class="large">
   <h3>D’où viennent-ils ?</h3>
   <p>Voici les lieux que donnent les actes, pour quatorze ancêtres de Stéphane.</p>
@@ -172,44 +386,12 @@ ${avecPeinture(
   <p>Aucune date de départ n’est connue. Chaque barre va de la naissance à la première trace en Guadeloupe : la traversée est quelque part dedans. Le point est cette première trace.</p>
   ${quelquePartDansLaBarre()}
   <p class="cle">Une barre qui s’efface à gauche : on ne connaît pas l’année de naissance. Plusieurs naissances sont calculées d’après l’âge, à quelques années près.</p>
-  ${sources(S.duval, S.desamis, S.martineau, S.robert, S.poullin, S.saintAuret, S.bernard, S.siminiaty, S.ricou, S.fayette, S.lezeau, S.arrivants, S.oculi, S.ignan)}
+  <details class="srx"><summary>Sources</summary>${sources(S.duval, S.desamis, S.martineau, S.robert, S.poullin, S.saintAuret, S.bernard, S.siminiaty, S.ricou, S.fayette, S.lezeau, S.arrivants, S.oculi, S.ignan)}</details>
 </section>
-${avecPeinture(
-  NUIT,
-  `<section>
-  <h3>Six ou sept semaines en mer</h3>
-  <p>Au temps des voiliers, il faut en moyenne quarante à cinquante jours pour aller de La Rochelle aux Antilles. Bordeaux est un grand port de départ : environ 20 000 passagers y embarquent entre 1717 et 1787, sans compter les engagés, qui paient leur voyage par trois ans de travail.</p>
-  <p>On les a cherchés dans une liste des départs de Bordeaux, de 1749 à 1757, gardée aux Archives nationales d’outre-mer. L’année 1750 manque. Un seul nom ressemble.</p>
-  ${piste('<p>Le 1er septembre 1749, un soldat nommé Pierre Bernard part pour la Martinique sur <i>L’Assomption</i> (COL F5B 39, vue 50). Le nôtre a alors 21 ans. Mais le registre ne donne ni âge ni village, et ce nom est courant.</p>')}
-  ${sources(S.traversee, S.bordeaux, S.engages)}
-</section>`,
-)}
-${avecPeinture(
-  VILLAGE,
-  `<section>
-  <h3>Deux hommes du même village</h3>
-  <p>En 1757, deux hommes de Beautiran, près de Bordeaux, se marient à La Désirade : ${nom('bernardSA', 'Bernard Saint-Auret')} en février, ${nom('bernP', 'Pierre Bernard')} en juin. Ont-ils voyagé ensemble ? Rien ne le montre.</p>
-  <p>Mais leur village ne s’oublie pas. En 1782, le registre écrit que Bernard est mort « Européen », natif de Beautiran. Et en 1803, ce sont les fils de Pierre qui font noter le nom du village où leur père est né, soixante-quatorze ans plus tôt.</p>
-  ${sources(S.saintAuret, S.bernard, S.decesSA, S.baptemeBernard, S.decesBernard)}
-</section>
-<section>
-  <h3>Un Vénitien, un Auvergnat, un Américain</h3>
-  <p>${nom('siminiatyF', 'François Siminiaty')}, négociant, est né à Venise. Il se marie à Capesterre en 1769. Sa fille ${nom('siminiatyM', 'Madelaine')} épouse ${nom('fayetteG', 'Guillaume Fayette')}, un chirurgien venu d’Auvergne.</p>
-  <p>${nom('john-ouen-tuder-1762', 'John Ouen Tuder')}, cordonnier, vient de New London, un port des États-Unis. En 1834, au mariage de son fils, l’employé de mairie écrit son prénom comme il l’entend : « Thon ou en ».</p>
-  ${sources(S.siminiaty, S.fayette, S.arrivants, S.tuder)}
-</section>`,
-)}
-${avecPeinture(
-  RIVAGE,
-  `<section>
-  <h3>Ceux qui n’ont pas choisi</h3>
-  <p>${nom('Jean IGNAN', 'Jean')} et ${nom('Fanchon IGNAN', 'Fanchon')} sont « nés en Afrique ». Les actes ne disent rien de plus : ni leur pays, ni leur nom d’avant, ni leur bateau. En Guadeloupe, ils portent un numéro : 808 pour lui, 3054 pour elle.</p>
-  <p>D’après son âge, Fanchon est née vers 1817. Or le 8 janvier 1817, le roi interdit d’amener des esclaves dans les colonies. Si cet âge est juste, elle a donc traversé l’océan, sans doute très jeune, sur un bateau hors la loi. De 1815 à 1831, environ 100 000 Africains sont encore déportés sur des navires français.</p>
-  <p>Jean et Fanchon deviennent libres en 1848, se marient, et possèdent un jour leur terre. Mais jusqu’à leur acte de décès, en 1873 et en 1886, on écrit encore qu’ils sont nés en Afrique.</p>
-  ${piste('<p>Jean et Fanchon sont des ancêtres probables de Stéphane. Il manque un acte pour le prouver.</p>')}
-  ${sources(S.ignan, S.nantes, S.decesJean, S.decesFanchon)}
-</section>`,
-)}`);
+${enMer()}
+${village()}
+${ailleurs()}
+${sansChoix()}`);
 
 /** @type {import('./recit.js').Chapitre} */
 export const chapitre1739 = { annee: '1739', titre: 'Traverser l’océan', ecrire };
