@@ -111,7 +111,7 @@ Chercher les dates de traversée, d'abord dans les sources gratuites :
 | 1 | Bernard Saint-Auret | Beautiran | avant février 1757 | aussi Sentourens, Sentorens, St Orens, Cinturau |
 | 2 | Pierre Bernard | Beautiran | avant juin 1757 | a-t-il voyagé avec Bernard Saint-Auret ? |
 | 3 | Pierre Martineau | Bordeaux | avant octobre 1738 | |
-| 4 | Jean Baptiste Robert | Bordeaux | avant mars 1727 | à Marie-Galante ; sans doute dès septembre 1725. Le chapitre 1739 du récit dit encore 1739 |
+| 4 | Jean Baptiste Robert | Bordeaux | avant mars 1727 | à Marie-Galante ; sans doute dès septembre 1725. |
 | 5 | Louis Poullin | Mesquer | avant 1739 | peut-être par Nantes |
 | 6 | René Joachim Desamis | Grand'Landes | avant juin 1727 | baptême d'un fils à Capesterre |
 | 7 | André François Ricou | Angers | avant 1771 | |

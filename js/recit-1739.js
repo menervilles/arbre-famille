@@ -12,6 +12,10 @@ const GUADELOUPE = 'https://earchives.archivesguadeloupe.fr/viewer/show/full/E/0
 const S = {
   martineau: { titre: 'mariage de Pierre Martineau, 1738', url: `${REGISTRES}/361272/8` },
   robert: { titre: 'de Jean Baptiste Robert, 1739', url: `${REGISTRES}/363746/7` },
+  robertFille: {
+    titre: 'baptême de la fille de Jean Baptiste Robert, 1727',
+    url: `${REGISTRES}/360000/2`,
+  },
   poullin: { titre: 'de Louis Poullin, 1739', url: `${REGISTRES}/363746/12` },
   etudePoullin: {
     titre: 'étude sur Louis Poullin (D. Quénéhervé)',
@@ -379,7 +383,7 @@ ${noces()}
   <p>Aucune date de départ n’est connue. Chaque barre va de la naissance à la première trace en Guadeloupe : la traversée est quelque part dedans. Le point est cette première trace.</p>
   ${quelquePartDansLaBarre()}
   <p class="cle">Une barre qui s’efface à gauche : on ne connaît pas l’année de naissance. Plusieurs naissances sont calculées d’après l’âge, à quelques années près.</p>
-  <details class="srx"><summary>Sources</summary>${sources(S.duval, S.desamisFils, S.desamis, S.martineau, S.robert, S.poullin, S.saintAuret, S.bernard, S.siminiaty, S.ricou, S.fayette, S.lezeau, S.arrivants, S.oculi, S.ignan)}</details>
+  <details class="srx"><summary>Sources</summary>${sources(S.duval, S.desamisFils, S.desamis, S.martineau, S.robertFille, S.poullin, S.saintAuret, S.bernard, S.siminiaty, S.ricou, S.fayette, S.lezeau, S.arrivants, S.oculi, S.ignan)}</details>
 </section>
 ${enMer()}
 ${village()}

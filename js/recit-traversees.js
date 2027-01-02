@@ -82,6 +82,13 @@ const voyageurs = () =>
   /** @type {[string, string, number | undefined, number, string][]} */ ([
     [nom('Louis DUVAL', 'Louis Duval'), 'Montmorency', undefined, 1700, 'mariage, juin 1700'],
     [
+      nom('robertJB05', 'Jean Baptiste Robert'),
+      'Bordeaux',
+      1705,
+      1727,
+      'une fille naît, mars 1727',
+    ],
+    [
       nom('desamisR', 'René Joachim Desamis'),
       'Grand’Landes',
       undefined,
@@ -89,7 +96,6 @@ const voyageurs = () =>
       'un fils naît, juin 1727',
     ],
     [nom('martineauP', 'Pierre Martineau'), 'Bordeaux', undefined, 1738, 'mariage, octobre 1738'],
-    [nom('robertJB05', 'Jean Baptiste Robert'), 'Bordeaux', 1705, 1739, 'mariage, juin 1739'],
     [nom('pouL02', 'Louis Poullin'), 'Mesquer', 1702, 1739, 'mariage, novembre 1739'],
     [nom('bernardSA', 'Bernard Saint-Auret'), 'Beautiran', 1725, 1757, 'mariage, février 1757'],
     [nom('bernP', 'Pierre Bernard'), 'Beautiran', 1728, 1757, 'mariage, juin 1757'],
