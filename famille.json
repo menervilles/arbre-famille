@@ -10931,9 +10931,24 @@
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=joseph&oc=1"
                                 }
                               ]
+                            },
+                            {
+                              "titre": "Neuf jours après sa mère",
+                              "texte": "Sébastien meurt chez lui, au Souffleur, le 1er septembre 1864, à une heure du matin. Il a 56 ans. Sa mère, Marie Madeleine Favreau, est morte le 23 août, à la même heure. Les actes ne disent pas de quoi.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://www.geneanet.org/registres/view/363454/33"
+                                }
+                              ]
                             }
                           ],
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 46, 1er septembre 1864, La Désirade",
+                              "url": "https://www.geneanet.org/registres/view/363454/33"
+                            },
                             {
                               "type": "acte",
                               "titre": "Mariage Saint-Auret et Ricou, 1er avril 1834, La Désirade",
@@ -10976,9 +10991,24 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Déclaré par son fils Joseph",
+                                  "texte": "Gédéon meurt chez lui le 13 février 1830, à onze heures du soir. Il a 44 ans. Son fils Joseph va le déclarer le lendemain matin et signe l’acte. Marie Madeleine reste veuve trente-quatre ans.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/360879/3"
+                                    }
+                                  ]
                                 }
                               ],
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 2, 14 février 1830, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/360879/3"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Mariage Saint-Auret et Favreau, 14 juin 1803, La Désirade",
@@ -12196,9 +12226,24 @@
                                       "url": "https://famillesdeladesirade.over-blog.com/2022/11/rosette-boucousou-et-ses-enfants.html"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Neuf jours avant son fils",
+                                  "texte": "Marie Madeleine meurt le 23 août 1864, à une heure du matin, chez son fils Alexandre, au Souffleur. Elle a 81 ans. Son autre fils Sébastien meurt neuf jours plus tard, dans le même quartier.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/363454/33"
+                                    }
+                                  ]
                                 }
                               ],
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 42, 23 août 1864, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/363454/33"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Mariage Saint-Auret et Favreau, 14 juin 1803, La Désirade",
@@ -12401,6 +12446,11 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de décès, 17 mars 1808, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/362730/2"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Baptême de Marie Magdeleine Robin, 11 mai 1751, Saint-François",
                                       "url": "https://www.geneanet.org/registres/view/359982/7"
                                     },
@@ -12428,7 +12478,7 @@
                                     },
                                     {
                                       "titre": "Août 1802 : « appartenant à »",
-                                      "texte": "Le 29 août 1802, deux petits garçons, Samson et Valentin, sont inscrits au registre. Leur mère, Marie Anne, est dite « négresse appartenant à la citoyenne veuve Favreau », à la Baie-Mahault. C’est Marie Madeleine. L’esclavage, aboli en 1794, est alors en train d’être rétabli. Le parrain de Valentin est Gédéon Saint-Auret, 16 ans, qui épousera la fille de Marie Madeleine l’année suivante.",
+                                      "texte": "Le 29 août 1802, deux petits garçons, Samson et Valentin, sont inscrits au registre. Leur mère, Marie Anne, est dite « négresse appartenant à la citoyenne veuve Favreau », à la Baie-Mahault. C’est Marie Madeleine. Aboli en 1794, l’esclavage est en train d’être rétabli : avant l’été, les registres disaient « citoyenne » et « cultivatrice ». Le parrain de Valentin est Gédéon Saint-Auret, 16 ans, qui épousera la fille de Marie Madeleine l’année suivante.",
                                       "liens": [
                                         {
                                           "titre": "Actes du 11 fructidor an X",
@@ -12437,6 +12487,16 @@
                                         {
                                           "titre": "Le rétablissement de l’esclavage à la Guadeloupe (Niort et Richard, 2009)",
                                           "url": "https://www.erudit.org/revue/bshg/2009/v/n152/1036868ar.pdf"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Son gendre et son fils à la mairie",
+                                      "texte": "Marie Madeleine meurt à la Baie-Mahault le 16 mars 1808, à neuf heures. Elle a 57 ans. Son gendre Pierre Etienne Devarieux et son fils Michel Frédéric Favreau la déclarent.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/362730/2"
                                         }
                                       ]
                                     }
@@ -12745,9 +12805,24 @@
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                 }
                               ]
+                            },
+                            {
+                              "titre": "Deux fils marins à la mairie",
+                              "texte": "Stéphanie meurt au bourg le 29 septembre 1903, à onze heures du soir. Ses fils Paul Juillet, 68 ans, et Willeb, 64 ans, marins, la déclarent. Ni l’un ni l’autre ne sait signer.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://www.geneanet.org/registres/view/360329/28"
+                                }
+                              ]
                             }
                           ],
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 30, 30 septembre 1903, La Désirade",
+                              "url": "https://www.geneanet.org/registres/view/360329/28"
+                            },
                             {
                               "type": "acte",
                               "titre": "Mariage Saint-Auret et Ricou, 1er avril 1834, La Désirade",
@@ -12796,9 +12871,24 @@
                                       "url": "https://famillesdeladesirade.over-blog.com/2018/10/temoins-epars.html"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Ses filles orphelines",
+                                  "texte": "François meurt au Souffleur le 31 octobre 1830, à cinq heures du soir, dans la maison de la veuve Robert. Il a 47 ans. Sa femme est morte deux ans plus tôt. Stéphanie a 17 ans, Louise 16.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/360879/11"
+                                    }
+                                  ]
                                 }
                               ],
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 14, 1er novembre 1830, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/360879/11"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Mariage Ricou et Poullin, 7 juillet 1812, La Désirade",
@@ -14087,9 +14177,24 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Morte loin de chez elle",
+                                  "texte": "Marie Thérèse Elisabeth vit au Souffleur. Mais elle meurt près du bourg de Grande-Anse, dans la maison d’une demoiselle Trouvé, le 3 mai 1828 à six heures du soir. Elle a 43 ans.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/362005/6"
+                                    }
+                                  ]
                                 }
                               ],
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 8, 4 mai 1828, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/362005/6"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Mariage Ricou et Poullin, 7 juillet 1812, La Désirade",
@@ -14137,6 +14242,11 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Inhumation, 11 juillet 1791, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/359945/3"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Baptême de Jean Joseph Poullin, 2 août 1789",
                                       "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_076.jpg/full/1500,/0/default.jpg"
                                     },
@@ -14154,6 +14264,16 @@
                                         {
                                           "titre": "Acte de 1789",
                                           "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_076.jpg/full/1500,/0/default.jpg"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Enterré par les siens",
+                                      "texte": "François meurt le 10 juillet 1791, à 47 ans. Son frère Jean Baptiste est présent à l’enterrement, le lendemain, ainsi que Jean Etienne de Dieu Saint-Auret. Les deux hommes sont aussi des ancêtres de Stéphane.",
+                                      "liens": [
+                                        {
+                                          "titre": "Inhumation",
+                                          "url": "https://www.geneanet.org/registres/view/359945/3"
                                         }
                                       ]
                                     }
@@ -14180,6 +14300,11 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de décès, 10 messidor an XI (29 juin 1803), La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/361723/9"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Baptême de Marie Thérèse Bernard, 30 mars 1758, La Désirade",
                                       "url": "https://www.geneanet.org/registres/view/361757/3"
                                     },
@@ -14201,6 +14326,18 @@
                                     },
                                     {
                                       "voir": "desamisM"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Veuve depuis douze ans",
+                                      "texte": "Marie Thérèse meurt au Souffleur le 28 juin 1803, à six heures du soir. Elle avait perdu François en 1791. Charles François Poullin et Jean Pierre Martineau la déclarent.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/361723/9"
+                                        }
+                                      ]
                                     }
                                   ]
                                 }
@@ -14288,6 +14425,11 @@
                           "sources": [
                             {
                               "type": "acte",
+                              "titre": "Acte de décès n° 55, 30 décembre 1850, La Désirade",
+                              "url": "https://www.geneanet.org/registres/view/359272/67"
+                            },
+                            {
+                              "type": "acte",
                               "titre": "Mariage Saint-Auret et Ricou, août 1838, La Désirade",
                               "url": "https://www.geneanet.org/registres/view/359319/15"
                             },
@@ -14328,6 +14470,16 @@
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=joseph&oc=1"
                                 }
                               ]
+                            },
+                            {
+                              "titre": "Le dernier acte de l’année",
+                              "texte": "Saint-Charles meurt sur son habitation du Souffleur le 30 décembre 1850, à une heure du matin. Il a 37 ans. C’est le dernier décès inscrit cette année-là. Louise reste veuve quarante-sept ans.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://www.geneanet.org/registres/view/359272/67"
+                                }
+                              ]
                             }
                           ],
                           "parents": [
@@ -14345,9 +14497,14 @@
                           "sexe": "F",
                           "naissance": "24/03/1814",
                           "lieuNaissance": "La Désirade",
-                          "deces": "10/06/1898",
+                          "deces": "10/07/1898",
                           "lieuDeces": "La Désirade",
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 18, 11 juillet 1898, La Désirade",
+                              "url": "https://www.geneanet.org/registres/view/362424/28"
+                            },
                             {
                               "type": "acte",
                               "titre": "Mariage Saint-Auret et Ricou, août 1838, La Désirade",
@@ -14373,6 +14530,18 @@
                             },
                             {
                               "voir": "pouMTE"
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Entourée de ses petits-fils",
+                              "texte": "Louise meurt le 10 juillet 1898, à quatre heures du soir, chez son gendre Paul Juillet Saint-Auret, au bourg. Elle a 84 ans. Deux petits-fils la déclarent et signent : Amédée, économe d’habitation, et Maximilien, charpentier.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://www.geneanet.org/registres/view/362424/28"
+                                }
+                              ]
                             }
                           ]
                         }
@@ -14670,9 +14839,24 @@
                                   "url": "https://famillesdeladesirade.over-blog.com/2016/09/les-nouveaux-libres-articles-1-a-50.html"
                                 }
                               ]
+                            },
+                            {
+                              "titre": "Son fils et le futur maire",
+                              "texte": "Lucien meurt chez lui, à la Baie-Mahault, le 16 août 1886, à une heure de l’après-midi. Il a 76 ans. Deux heures plus tard, son fils Justin et son neveu Simplice Devarieux le déclarent. Simplice sera plus tard maire de l’île.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://www.geneanet.org/registres/view/362493/47"
+                                }
+                              ]
                             }
                           ],
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 26, 16 août 1886, La Désirade",
+                              "url": "https://www.geneanet.org/registres/view/362493/47"
+                            },
                             {
                               "type": "registre",
                               "titre": "Acte de naissance, registre de 1810, La Désirade",
@@ -14739,7 +14923,7 @@
                                 },
                                 {
                                   "titre": "Août 1802 : « appartenant à »",
-                                  "texte": "L’esclavage est aboli en Guadeloupe depuis 1794. Les registres parlent alors de citoyens et de cultivateurs. Mais le 29 août 1802, l’année où Bonaparte rétablit l’esclavage, le mot « appartenant » revient. Deux bébés nommés ce jour-là, Fanchonnette et Jean Pierre, sont les enfants de deux femmes « appartenant au citoyen Étienne Devarieux ». Le parrain de Jean Pierre est Benjamin Robin, autre ancêtre de Stéphane.",
+                                  "texte": "L’esclavage est aboli en Guadeloupe depuis 1794. Les registres parlent alors de citoyens et de cultivateurs. En 1802, l’année où Bonaparte rétablit l’esclavage, ces mots disparaissent. Le mot « appartenant », lui, est écrit dès le mois de juin. Deux bébés nommés le 29 août, Fanchonnette et Jean Pierre, sont les enfants de deux femmes « appartenant au citoyen Étienne Devarieux ». Le parrain de Jean Pierre est Benjamin Robin, autre ancêtre de Stéphane.",
                                   "liens": [
                                     {
                                       "titre": "Actes du 11 fructidor an X",
@@ -14754,9 +14938,24 @@
                                       "url": "https://www.erudit.org/revue/bshg/2009/v/n152/1036868ar.pdf"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Mort chez lui, à la Baie-Mahault",
+                                  "texte": "Pierre Etienne meurt le 3 février 1818, dans la nuit, à 59 ans, dans sa maison. Il ne vit plus à Grande-Anse, mais à la Baie-Mahault.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/362603/4"
+                                    }
+                                  ]
                                 }
                               ],
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès, 4 février 1818, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/362603/4"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Baptême de Pierre Etienne Devarieux, 18 janvier 1759, La Désirade",
@@ -14919,6 +15118,11 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Inhumation, 8 janvier 1791, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/361500/4"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Baptême de Marie Anne Robin, 27 décembre 1721, Terre-de-Bas",
                                       "url": "https://www.geneanet.org/registres/view/360663/3"
                                     },
@@ -14963,6 +15167,16 @@
                                         {
                                           "titre": "Les deux baptêmes, 27 décembre 1721",
                                           "url": "https://www.geneanet.org/registres/view/360663/3"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Quatre fils et trois gendres à son enterrement",
+                                      "texte": "Marie Anne meurt le 7 janvier 1791. Le registre lui donne 74 ans ; elle en a 69. Le lendemain, ses fils Pierre, Jean Baptiste, Etienne et Pierre François Devarieux sont là, avec ses gendres Laurent Mirre, Louis Seveaux et Izaïr Vangout.",
+                                      "liens": [
+                                        {
+                                          "titre": "Inhumation",
+                                          "url": "https://www.geneanet.org/registres/view/361500/4"
                                         }
                                       ]
                                     }
@@ -15494,6 +15708,11 @@
                               "sources": [
                                 {
                                   "type": "acte",
+                                  "titre": "Acte de décès n° 29, 21 août 1863, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/362398/30"
+                                },
+                                {
+                                  "type": "acte",
                                   "titre": "Mariage Devarieux et Favreau, 15 avril 1805, La Désirade",
                                   "url": "https://www.geneanet.org/registres/view/362334/14"
                                 },
@@ -15530,6 +15749,16 @@
                                       "url": "https://www.geneanet.org/registres/view/360165/5"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Deux petits-fils marins",
+                                  "texte": "Marie Julie meurt dans sa maison de la Baie-Mahault le 21 août 1863, à quatre heures du matin. Elle a 89 ans. Deux petits-fils de 24 ans, Etienne Frédéric et Augustin Devarieux, marins tous les deux, la déclarent.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/362398/30"
+                                    }
+                                  ]
                                 }
                               ],
                               "parents": [
@@ -15552,6 +15781,11 @@
                           "deces": "05/10/1891",
                           "lieuDeces": "La Désirade",
                           "sources": [
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 25, 5 octobre 1891, La Désirade",
+                              "url": "https://www.geneanet.org/registres/view/360378/26"
+                            },
                             {
                               "type": "acte",
                               "titre": "Acte de naissance de Julienne, 21 octobre 1811, La Désirade",
@@ -15616,6 +15850,16 @@
                                   "url": "https://www.geneanet.org/registres/view/361078/28"
                                 }
                               ]
+                            },
+                            {
+                              "titre": "Cinq ans après Lucien",
+                              "texte": "Julienne meurt chez elle, à la Baie-Mahault, le 5 octobre 1891, à une heure du matin. Elle a 80 ans. Simplice Devarieux, qui avait déclaré la mort de Lucien, déclare aussi la sienne.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://www.geneanet.org/registres/view/360378/26"
+                                }
+                              ]
                             }
                           ],
                           "fratrie": "jean-baptiste-julien-robin-anne-theotiste-poullin",
@@ -15629,6 +15873,11 @@
                               "deces": "21/07/1845",
                               "lieuDeces": "La Désirade",
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 12, 22 juillet 1845, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/360969/44"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Mariage Robin et Poullin, décembre 1809, La Désirade",
@@ -15718,6 +15967,10 @@
                                       "texte": "Jean Baptiste est enterré le 9 octobre 1788, à 70 ans. Trois de ses fils sont présents : Michel, Joseph et Benjamin. Moins de huit ans plus tard, Michel et Joseph ont quitté l’île pour la Martinique. Benjamin reste, et commandera l’île à son tour.",
                                       "liens": [
                                         {
+                                          "titre": "Inhumation",
+                                          "url": "https://www.geneanet.org/registres/view/363093/9"
+                                        },
+                                        {
                                           "titre": "Jean Baptiste Robin et ses trois mariages (GHC n° 139)",
                                           "url": "https://www.ghcaraibe.org/bul/ghc139/p3248.rtf"
                                         },
@@ -15729,6 +15982,11 @@
                                     }
                                   ],
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Inhumation, 9 octobre 1788, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/363093/9"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Baptême de Jean Baptiste Robin, 16 août 1718, Terre-de-Bas",
@@ -15788,6 +16046,11 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de décès n° 22, 14 août 1828, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/362005/12"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Baptême de Marie Magdeleine Elisabeth Gollin, 24 août 1755, La Désirade",
                                       "url": "https://www.geneanet.org/registres/view/360704/6"
                                     },
@@ -15827,11 +16090,15 @@
                                     },
                                     {
                                       "titre": "Veuve et cotonnière",
-                                      "texte": "Jean Baptiste meurt en 1788. Au recensement de l’an IV (1795-1796), la « veuve Robin » tient une habitation de coton, avec trois de ses enfants : Julien, 18 ans, garde national, Rose, 16 ans, et Jean Louis, 12 ans. Elle meurt au quartier des Galets en 1828.",
+                                      "texte": "Jean Baptiste meurt en 1788. Au recensement de l’an IV (1795-1796), la « veuve Robin » tient une habitation de coton, avec trois de ses enfants : Julien, 18 ans, garde national, Rose, 16 ans, et Jean Louis, 12 ans. Elle meurt dans sa maison du Galet le 13 août 1828, à quatre heures du soir. Elle a 72 ou 73 ans.",
                                       "liens": [
                                         {
                                           "titre": "Jean Baptiste Robin et ses trois mariages (GHC n° 139)",
                                           "url": "https://www.ghcaraibe.org/bul/ghc139/p3248.rtf"
+                                        },
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/362005/12"
                                         }
                                       ]
                                     }
@@ -16164,6 +16431,18 @@
                                     }
                                   ]
                                 }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Mort sur son habitation",
+                                  "texte": "Jean Baptiste Julien meurt le 21 juillet 1845, à quatre heures de l’après-midi, dans sa maison du Galet. Il a 67 ans. Son fils Michel Julien, futur maire de l’île, et son neveu Michel Robin le déclarent.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/360969/44"
+                                    }
+                                  ]
+                                }
                               ]
                             },
                             {
@@ -16175,6 +16454,11 @@
                               "deces": "19/05/1860",
                               "lieuDeces": "La Désirade",
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 16, 19 mai 1860, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/361722/35"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Mariage Robin et Poullin, décembre 1809, La Désirade",
@@ -16201,9 +16485,14 @@
                                   "sexe": "M",
                                   "naissance": "07/09/1740",
                                   "lieuNaissance": "Saint-François",
-                                  "deces": "1784",
+                                  "deces": "janvier 1784",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Inhumation, 15 janvier 1784, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/363092/2"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Baptême de Louis Poullin, 7 septembre 1740, Saint-François",
@@ -16235,6 +16524,18 @@
                                     {
                                       "voir": "gollinMJ"
                                     }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Enterré en « 1783 »",
+                                      "texte": "Le curé écrit que Louis est enterré le « quinze janvier mil sept cent quatre-vingt-trois ». Mais l’acte suit celui du 12 octobre 1783 : nous sommes en janvier 1784, et le curé a gardé l’habitude de l’année passée. Louis a 43 ans.",
+                                      "liens": [
+                                        {
+                                          "titre": "Inhumation",
+                                          "url": "https://www.geneanet.org/registres/view/363092/2"
+                                        }
+                                      ]
+                                    }
                                   ]
                                 },
                                 {
@@ -16244,6 +16545,11 @@
                                   "deces": "16/09/1825",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès, 16 septembre 1825, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/361878/12"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Mariage Poullin et Léanville, 25 mai 1762",
@@ -16565,6 +16871,30 @@
                                         }
                                       ]
                                     }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Morte au Galet",
+                                      "texte": "Marie Françoise, veuve de Louis Poullin depuis 1784, meurt dans sa maison du Galet le 16 septembre 1825, à quatre heures du matin. L’acte lui donne 72 ans. C’est trop peu : elle s’est mariée en 1762. Son fils François Poullin la déclare.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/361878/12"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Chez son gendre, au Galet",
+                                  "texte": "Anne Théotiste meurt le 19 mai 1860, à dix heures du matin, dans la maison d’Antoine Frédéric Devarieux, le mari de sa fille Marie Julienne. Elle a 81 ans.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/361722/35"
+                                    }
                                   ]
                                 }
                               ]
@@ -16718,9 +17048,24 @@
                                       "url": "https://www.ghcaraibe.org/bul/NS20comp.pdf"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "L’acte qu’il n’a pas signé",
+                                  "texte": "Charles meurt chez lui, à Grande-Anse, le 20 juin 1836, à cinq heures du soir. Il a 61 ans. L’acte rappelle qu’il était « officier de l’état civil en son vivant ». Un lieutenant de milice signe à sa place.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/361505/8"
+                                    }
+                                  ]
                                 }
                               ],
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 22, 21 juin 1836, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/361505/8"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Mariage Lezeau et Martineau, septembre 1801",
@@ -16810,9 +17155,24 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Morte au lendemain de Noël",
+                                  "texte": "Marie Rose meurt chez elle le 26 décembre 1841, à deux heures du matin. Elle a 60 ans. Son fils et un voisin, Michel Robin, autre ancêtre de Stéphane, la déclarent l’après-midi.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/361466/27"
+                                    }
+                                  ]
                                 }
                               ],
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 23, 26 décembre 1841, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/361466/27"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Mariage Lezeau et Martineau, septembre 1801",
@@ -16847,6 +17207,11 @@
                                   "deces": "17/10/1807",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès, 18 octobre 1807, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/359661/13"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Baptême de Jean Pierre Martineau, 1754, La Désirade",
@@ -16890,6 +17255,16 @@
                                         }
                                       ],
                                       "piste": true
+                                    },
+                                    {
+                                      "titre": "Déclaré par son gendre Lezeau",
+                                      "texte": "Jean Pierre meurt à Grande-Anse le 17 octobre 1807, à neuf heures du soir. Il a 53 ans. Son fils Charles et son gendre Charles Lezeau le déclarent.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/359661/13"
+                                        }
+                                      ]
                                     }
                                   ],
                                   "parents": [
@@ -17159,6 +17534,11 @@
                           "sources": [
                             {
                               "type": "acte",
+                              "titre": "Acte de décès n° 2, 1er février 1862, La Désirade",
+                              "url": "https://www.geneanet.org/registres/view/362714/24"
+                            },
+                            {
+                              "type": "acte",
                               "titre": "Mariage Lezeau et Robert, 19 janvier 1842, La Désirade",
                               "url": "https://www.geneanet.org/registres/view/363282/17"
                             },
@@ -17193,6 +17573,11 @@
                               "sources": [
                                 {
                                   "type": "acte",
+                                  "titre": "Acte de décès n° 15, 17 juillet 1865, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/363781/5"
+                                },
+                                {
+                                  "type": "acte",
                                   "titre": "Mariage Robert et Devarieux, 10 janvier 1815, La Désirade",
                                   "url": "https://www.geneanet.org/registres/view/359583/3"
                                 },
@@ -17220,6 +17605,11 @@
                                   "deces": "20/03/1824",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 4, 20 mars 1824, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/361308/3"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Mariage Robert et Devarieux, 10 janvier 1815, La Désirade",
@@ -17456,6 +17846,18 @@
                                         }
                                       ]
                                     }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Mort avant le jour",
+                                      "texte": "Pierre meurt à la Baie-Mahault le 20 mars 1824, à quatre heures du matin. L’acte lui donne 72 ans. Son baptême, en 1756, montre qu’il en a 67.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/361308/3"
+                                        }
+                                      ]
+                                    }
                                   ]
                                 },
                                 {
@@ -17467,6 +17869,11 @@
                                   "deces": "19/12/1839",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 13, 20 décembre 1839, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/359903/39"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Baptême de Marie Désirée Martineau, 17 juin 1765, La Désirade",
@@ -17500,6 +17907,16 @@
                                           "url": "https://www.geneanet.org/registres/view/359307/3"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "titre": "Morte chez Monvillier Poullin",
+                                      "texte": "Marie Marthe meurt le 19 décembre 1839, à deux heures de l’après-midi, dans la maison de Monvillier Poullin. L’acte lui donne 64 ans ; elle en a 74. Son fils Pierre Louis la déclare, mais ne sait pas signer.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/359903/39"
+                                        }
+                                      ]
                                     }
                                   ],
                                   "parents": [
@@ -17512,6 +17929,11 @@
                                       "deces": "21/03/1801",
                                       "lieuDeces": "La Désirade",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès, 1er germinal an IX (22 mars 1801), La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/361342/2"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Baptême de Pierre Louis Martineau, novembre 1739, Saint-François",
@@ -17536,6 +17958,16 @@
                                             {
                                               "titre": "Relevé de 1739",
                                               "url": "https://www.geneanet.org/registres/view/363746/12"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "titre": "Mort subitement",
+                                          "texte": "Pierre Louis est chargé d’administrer le quartier de la Baie-Mahault. L’acte dit qu’il « vient de décéder subitement à six heures du soir ». C’est sa femme, Marie Dieudonnée Léanville, qui vient le déclarer.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://www.geneanet.org/registres/view/361342/2"
                                             }
                                           ]
                                         }
@@ -17567,6 +17999,11 @@
                                       "sources": [
                                         {
                                           "type": "acte",
+                                          "titre": "Acte de décès, 28 fructidor an XIII (15 septembre 1805), La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/362334/21"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Mariage Martineau et Léanville, 7 février 1764",
                                           "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_069.jpg/full/1500,/0/default.jpg"
                                         },
@@ -17591,7 +18028,31 @@
                                         {
                                           "voir": "leblanc"
                                         }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Morte à la Baie-Mahault",
+                                          "texte": "Marie Dieudonnée meurt le 14 septembre 1805, à sept heures du soir. Elle a 68 ans. L’acte l’appelle Marie Désirée. Son beau-frère Jean Pierre Martineau, autre ancêtre de Stéphane, vient la déclarer.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://www.geneanet.org/registres/view/362334/21"
+                                            }
+                                          ]
+                                        }
                                       ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Mort au Galet",
+                                  "texte": "Veuf, Pierre Louis meurt au Galet le 17 juillet 1865, à neuf heures du matin, dans la maison de François Robin. Il a 81 ans. Le choléra arrivera sur l’île quatre mois plus tard.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/363781/5"
                                     }
                                   ]
                                 }
@@ -17606,6 +18067,11 @@
                               "deces": "20/07/1858",
                               "lieuDeces": "La Désirade",
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 36, 20 juillet 1858, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/360537/37"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Mariage Robert et Devarieux, 10 janvier 1815, La Désirade",
@@ -17640,6 +18106,11 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de décès, 5 nivôse an XIII (26 décembre 1804), La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/362334/12"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Baptême de Marie Françoise Poullin, 11 novembre 1768, La Désirade",
                                       "url": "https://www.geneanet.org/registres/view/363996/7"
                                     },
@@ -17662,7 +18133,43 @@
                                     {
                                       "voir": "leanvilleMF"
                                     }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Morte le jour de Noël",
+                                      "texte": "Marie Françoise meurt à la Baie-Mahault le 25 décembre 1804, à quatre heures de l’après-midi. Elle a 36 ans. Ses frères François et Louis la déclarent. Cinq jours plus tard, ils reviennent : sa fille Anne Adélaïde est morte à son tour.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/362334/12"
+                                        }
+                                      ]
+                                    }
                                   ]
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "L’habitation Belle Vue",
+                                  "texte": "Marie Françoise meurt le 20 juillet 1858, à trois heures du matin, dans sa maison. L’acte donne le nom de l’habitation : « Belle Vue ». Elle a 74 ans.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/360537/37"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Morte à la Saline",
+                              "texte": "Adélaïde meurt chez elle, à la Saline, le 1er février 1862, à dix heures du matin. Elle a 44 ans. Son mari Jean Zéphir Lezeau est marin. Leur fille Stéphanie a 5 ans.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://www.geneanet.org/registres/view/362714/24"
                                 }
                               ]
                             }
@@ -17878,6 +18385,11 @@
                               "sources": [
                                 {
                                   "type": "acte",
+                                  "titre": "Acte de décès n° 25, 10 décembre 1884, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/360986/24"
+                                },
+                                {
+                                  "type": "acte",
                                   "titre": "Acte de naissance de Michel, mai 1810, La Désirade",
                                   "url": "https://www.geneanet.org/registres/view/360214/4"
                                 },
@@ -17946,6 +18458,16 @@
                                       "url": "https://famillesdeladesirade.over-blog.com/2018/07/identification-des-esclaves-de-michel-robin-cites-dans-son-contrat-de-mariage.html"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Mort au bourg, à 76 ans",
+                                  "texte": "Michel meurt chez lui le 9 décembre 1884, à neuf heures du matin. Son gendre Clément Daney et son voisin Charles Tuder, commerçant, le déclarent.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/360986/24"
+                                    }
+                                  ]
                                 }
                               ],
                               "fratrie": "benjamin-robin-marie-dieudonnee-bernard",
@@ -17959,6 +18481,11 @@
                                   "deces": "23/08/1820",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès, 24 août 1820, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/363054/8"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Mariage Robin et Vérone, 9 février 1792, Grand-Bourg, Marie-Galante",
@@ -17993,6 +18520,10 @@
                                       "titre": "Cotonnier, puis commandant de l’île",
                                       "texte": "Au recensement de l’an IV (1795-1796), Benjamin cultive le coton et sert dans la garde nationale. Quand il meurt, en août 1820, dans sa maison du bourg, le registre le dit « habitant et commandant de l’île ». Son père l’avait été avant lui.",
                                       "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/363054/8"
+                                        },
                                         {
                                           "titre": "Les enfants de Jean Baptiste Robin (GHC n° 139)",
                                           "url": "https://www.ghcaraibe.org/bul/ghc139/p3249.rtf"
@@ -18036,6 +18567,11 @@
                                   "deces": "03/03/1829",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 8, 4 mars 1829, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/359836/5"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Mariage Robin et Bernard, 29 août 1804, La Désirade",
@@ -18775,6 +19311,18 @@
                                               "voir": "millard"
                                             }
                                           ]
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Morte au bourg",
+                                      "texte": "Marie Dieudonnée meurt dans sa maison du bourg le 3 mars 1829, à sept heures trois quarts du soir. Elle a 50 ans. Elle était veuve de Benjamin Robin depuis 1820.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/359836/5"
                                         }
                                       ]
                                     }
@@ -19578,6 +20126,11 @@
                           "sources": [
                             {
                               "type": "acte",
+                              "titre": "Acte de décès n° 27, 5 septembre 1903, La Désirade",
+                              "url": "https://www.geneanet.org/registres/view/360329/27"
+                            },
+                            {
+                              "type": "acte",
                               "titre": "Acte de naissance n° 5 de Marie Joseph Soulange, 16/03/1835, La Désirade (Archives nationales d’outre-mer)",
                               "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0072.jpg/full/1500,/0/default.jpg"
                             },
@@ -19639,6 +20192,16 @@
                                 {
                                   "titre": "Naissance d’Hervéline, 1893",
                                   "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0991/FRANOM21_1DPPC0991_132.jpg/full/1500,/0/default.jpg"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Morte au Souffleur",
+                              "texte": "Soulange meurt le 4 septembre 1903, à onze heures du matin, dans la maison de la veuve de Saint-Cyr Poullin. Elle a 68 ans. Un cousin, Léonard Tuder, employé de mairie, la déclare.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://www.geneanet.org/registres/view/360329/27"
                                 }
                               ]
                             }
@@ -19842,6 +20405,11 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de décès n° 13, 22 mai 1854, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/360705/45"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Baptême de Marie Catherine Poullin, 5 juillet 1783",
                                       "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_015.jpg/full/1500,/0/default.jpg"
                                     },
@@ -19868,6 +20436,16 @@
                                         {
                                           "titre": "Mariage de 1834",
                                           "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0051.jpg/full/1500,/0/default.jpg"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Chez son fils, au Souffleur",
+                                      "texte": "Marie Catherine meurt le 22 mai 1854, à une heure du matin, dans la maison de son fils Michel Archange Tuder. Elle a 72 ans. L’acte n’a pas oublié le métier de son mari : John Ouen était « en son vivant cordonnier ».",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/360705/45"
                                         }
                                       ]
                                     }
@@ -19902,6 +20480,11 @@
                               "naissance": "22/05/1813",
                               "lieuNaissance": "La Désirade",
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 24, 27 septembre 1878, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/361373/25"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Acte de naissance d’Osone Poullin, 27/06/1813, La Désirade (Archives nationales d’outre-mer)",
@@ -19955,6 +20538,16 @@
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=jean+joseph"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Morte chez son fils",
+                                  "texte": "Osone meurt le 26 septembre 1878, à une heure et demie de l’après-midi, dans la maison de son fils, à la Baie-Mahault. Elle a 65 ans. Son fils Joseph, 40 ans, la déclare. L’acte écrit son prénom « Auzone ».",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/361373/25"
+                                    }
+                                  ]
                                 }
                               ],
                               "deces": "26/09/1878",
@@ -19975,6 +20568,11 @@
                                   "lieuDeces": "La Désirade",
                                   "note": "habitant du Souffleur",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 19, 21 juillet 1828, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/362005/11"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Baptême de Jean Joseph Poullin, 2 août 1789",
@@ -20034,6 +20632,16 @@
                                           "url": "https://famillesdeladesirade.over-blog.com/2018/09/francois-peridot-vers-1827-1906.html"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "titre": "Mort deux mois après sa sœur",
+                                      "texte": "Jean Joseph meurt chez lui, au Souffleur, le 20 juillet 1828, à sept heures du matin. Il a 39 ans. Sa sœur Marie Thérèse Elisabeth est morte le 3 mai. Son cousin Jean Baptiste Poullin, autre ancêtre de Stéphane, vient le déclarer.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/362005/11"
+                                        }
+                                      ]
                                     }
                                   ],
                                   "naissance": "03/07/1789",
@@ -20055,6 +20663,11 @@
                                   "sexe": "F",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès, 21 avril 1817, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/361708/6"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Acte de naissance d’Osone Poullin, 27/06/1813, La Désirade (Archives nationales d’outre-mer)",
@@ -20093,8 +20706,12 @@
                                     },
                                     {
                                       "titre": "Morte à 29 ans",
-                                      "texte": "Soulange meurt en avril 1817 et laisse quatre enfants mineurs. Osone n’a pas encore 4 ans.",
+                                      "texte": "Soulange meurt au Souffleur dans la nuit du 20 au 21 avril 1817. Elle laisse quatre enfants mineurs. Osone n’a pas encore 4 ans. François Ricou, son beau-frère, et Benjamin Robin vont la déclarer : deux autres ancêtres de Stéphane.",
                                       "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/361708/6"
+                                        },
                                         {
                                           "titre": "Étude sur François Peridot",
                                           "url": "https://famillesdeladesirade.over-blog.com/2018/09/francois-peridot-vers-1827-1906.html"
@@ -20294,6 +20911,11 @@
                           "sources": [
                             {
                               "type": "acte",
+                              "titre": "Acte de décès n° 16, 5 juillet 1904, La Désirade",
+                              "url": "https://www.geneanet.org/registres/view/360278/24"
+                            },
+                            {
+                              "type": "acte",
                               "titre": "Table annuelle de 1831, La Désirade : acte n° 5 du 14 mars (Archives nationales d’outre-mer)",
                               "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/850400/DAFCAOM04_DPPCEC_850400_0013.jpg/full/1500,/0/default.jpg"
                             },
@@ -20355,6 +20977,16 @@
                                 {
                                   "titre": "Arbre de D. Quénéhervé",
                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=poullin&p=marie+catherine"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Morte à la Saline",
+                              "texte": "Isabelle meurt chez elle, à la Saline, le 4 juillet 1904, à quatre heures du soir. Elle a 73 ans. Willeb, son mari, et un frère de Willeb, Sébastien, vont la déclarer.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://www.geneanet.org/registres/view/360278/24"
                                 }
                               ]
                             }
@@ -20465,6 +21097,11 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de décès, 8 mai 1820, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/363054/5"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Mariage Poullin et Devarieux, 2 juin 1778",
                                       "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_171.jpg/full/1500,/0/default.jpg"
                                     },
@@ -20499,6 +21136,16 @@
                                         {
                                           "titre": "Baptême de Mathieu Robert, 25 avril",
                                           "url": "https://www.geneanet.org/registres/view/363840/8"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Mort au Souffleur",
+                                      "texte": "Jean Baptiste meurt le 7 mai 1820, à deux heures de l’après-midi, à 70 ans. Son gendre Raphaël Bernard et son neveu Jean Joseph Poullin le déclarent. Jean Joseph est un autre ancêtre de Stéphane.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/363054/5"
                                         }
                                       ]
                                     }
@@ -20935,9 +21582,24 @@
                                           "url": "https://www.geneanet.org/registres/view/361440/5"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "titre": "Veuve deux ans et demi",
+                                      "texte": "Marie Françoise meurt le 2 décembre 1822, à dix heures du soir. Elle a 56 ans. Ses neveux Louis Honoré et François Narcisse Ruillier la déclarent.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/360675/9"
+                                        }
+                                      ]
                                     }
                                   ],
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès, 3 décembre 1822, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/360675/9"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Baptême de Marie Françoise Devarieux, 29 mars 1766, La Désirade",
@@ -21267,6 +21929,11 @@
                                       "sources": [
                                         {
                                           "type": "acte",
+                                          "titre": "Acte de décès, 14 juillet 1815, La Désirade",
+                                          "url": "https://www.geneanet.org/registres/view/359583/11"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Baptême d’Elisabeth Louise Reveste, 25 mars 1733, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/362244/4"
                                         },
@@ -21489,6 +22156,18 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Vieillie de treize ans",
+                                          "texte": "Marie Elisabeth meurt à la Baie-Mahault le 13 juillet 1815, à onze heures et demie du matin. Son petit-fils Louis Ruillier, 25 ans, lui donne 95 ans. Elle en a 82.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://www.geneanet.org/registres/view/359583/11"
+                                            }
+                                          ]
+                                        }
                                       ]
                                     }
                                   ]
@@ -21504,6 +22183,11 @@
                               "deces": "05/02/1853",
                               "lieuDeces": "La Désirade",
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 8, 6 février 1853, La Désirade",
+                                  "url": "https://www.geneanet.org/registres/view/359704/56"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Mariage Poullin et Robert, 27 janvier 1819, La Désirade",
@@ -21538,6 +22222,11 @@
                                   "deces": "12/06/1824",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 6, 13 juin 1824, La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/361308/4"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Baptême de Mathieu Robert, 25 avril 1750, à La Désirade, Saint-François",
@@ -21681,6 +22370,18 @@
                                         }
                                       ]
                                     }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Trois mois après Pierre Robert",
+                                      "texte": "Mathieu meurt à la Baie-Mahault le 12 juin 1824, à dix heures. Il a 74 ans. Son fils Jean Mathieu le déclare. Un autre ancêtre, Pierre Robert, est mort dans le même quartier au mois de mars.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://www.geneanet.org/registres/view/361308/4"
+                                        }
+                                      ]
+                                    }
                                   ]
                                 },
                                 {
@@ -21692,6 +22393,11 @@
                                   "deces": "28/12/1802",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès, 8 nivôse an XI (29 décembre 1802), La Désirade",
+                                      "url": "https://www.geneanet.org/registres/view/361723/2"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Baptême de Marie Anne Francillette Robert, 29 novembre 1789",
@@ -21716,6 +22422,18 @@
                                     },
                                     {
                                       "voir": "revestreML"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Morte au Souffleur",
+                                  "texte": "Marie Anne Francillette meurt chez elle le 5 février 1853, à sept heures du soir. Elle a 63 ans. L’acte la dit « habitante propriétaire ». Son mari Jean Baptiste mourra lui aussi au Souffleur, en 1865, pendant le choléra.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://www.geneanet.org/registres/view/359704/56"
                                     }
                                   ]
                                 }

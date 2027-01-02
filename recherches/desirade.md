@@ -179,7 +179,18 @@ B : baptême. M : mariage. S : sépulture ou décès. Nos familles seulement.
 
 ## 1794-1802, la liberté et sa fin (02/01/2027)
 
-- **À corriger dans les fiches** de Pierre Etienne Devarieux et de Marie Madeleine Robin (histoires « Août 1802 : appartenant à ») : le mot « appartenant » ne revient pas le 29 août 1802, il est déjà écrit le 7 et le 19 juin. Ce qui disparaît en août, c’est « citoyenne » et « cultivatrice ». Rien n’a été modifié.
+- **Corrigé le 02/01/2027** dans les fiches de Pierre Etienne Devarieux et de Marie Madeleine Robin (histoires « Août 1802 : appartenant à ») : le mot « appartenant » est déjà écrit le 7 et le 19 juin 1802. Ce qui disparaît en août, c’est « citoyenne » et « cultivatrice ».
 - Huit naissances de l’an X, relevées par D. Quénéhervé : Lucile (09/02/1802), Anne Victoire (18/04, son article écrit « an VIII » par erreur), Gabriel Thézénasse (19/06), puis Samson, Valentin, Fanchonnette, Jean Pierre et Victorine (29/08). Parrains et marraines de nos familles : Gédéon Saint-Auret et Marie Madeleine Favreau, Jean Baptiste Julien Robin, Marie Françoise Devarieux, Benjamin Robin.
 - Chronologie : médiathèque Caraïbe (lameca.org), dossier « 1802, la rébellion en Guadeloupe ».
 - **Recensements de 1796 et 1797** saisis par D. Quénéhervé, publiés en images : https://famillesdeladesirade.over-blog.com/2016/06/recensement-de-la-desirade-de-1796.html et https://famillesdeladesirade.over-blog.com/2016/05/recensement-de-la-desirade-de-1797.html. À lire : foyers et cultivateurs de nos familles, avec les âges. Overblog refuse le navigateur en ligne de Claude (erreur 429), et les ANOM aussi (403).
+
+## Actes de décès des ancêtres (lus le 02/01/2027)
+
+Presque tous les ancêtres morts à La Désirade entre 1756 et 1904 ont maintenant leur acte de décès ou de sépulture en source (48 actes ajoutés, avec le numéro de registre et la vue).
+
+- **Date corrigée** : Louise Etienne Armand Ricou meurt le 10 juillet 1898, pas le 10 juin (acte n° 18 du lundi 11 juillet, 362424, vue 28).
+- **Date précisée** : Louis Poullin, inhumé le 15 janvier 1784. Le curé écrit 1783, mais l’acte suit celui du 12 octobre 1783 (363092, vue 2).
+- Sur la même page : Marie Devarieux, première femme de François Poullin, 25 ans environ, inhumée le 2 septembre 1783.
+- **Pas en ligne** (après 1905) : Rupert Adolphe Saint-Auret (1959), Ernest Sully Jeannot Saint-Auret (2011). Marie Narcilie Robin : la date est en marge de sa naissance.
+- **Date inconnue** : Louise Saint-Auret (1844), Justin Devarieux (1851), Stéphanie Lezeau (1856), Marie Joseph Robin (1857), Aimée Saint-Auret (1870), René Devarieux (1890), Hervéline Robin (1893). Sans doute tous après 1905 : à demander à la mairie.
+- Le registre de 1865 a deux cahiers de décès : le premier à partir de la vue 2, le second (à partir du 25 novembre, choléra) à la vue 38.
