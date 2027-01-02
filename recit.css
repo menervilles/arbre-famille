@@ -672,6 +672,10 @@
   width: var(--ws);
   aspect-ratio: 1900 / 1180;
 }
+.chap .toile.prof .an1 {
+  top: 0;
+  left: clamp(16px, 5cqi, 56px);
+}
 .toile::after {
   content: '';
   position: absolute;
@@ -764,12 +768,12 @@
   container-type: size;
 }
 .scp {
-  --ls: max(124cqw, 165.4cqh);
+  --ls: max(124cqw, 124cqh * var(--f, 1.3333));
   position: absolute;
-  top: calc((100cqh - 0.75 * var(--ls)) * 0.62);
+  top: calc((100cqh - var(--ls) / var(--f, 1.3333)) * 0.62);
   left: calc((100cqw - var(--ls)) * var(--ou, 0.66));
   width: var(--ls);
-  aspect-ratio: 4 / 3;
+  aspect-ratio: var(--f, 1.3333);
 }
 /* Le texte se pose en bas : il ne cache jamais un visage */
 .cas:has(.prof) {
@@ -964,6 +968,12 @@
 @container (min-width: 760px) {
   .cas.c4.grande:has(.prof) {
     min-height: 660px;
+  }
+  .cas.c3:has(.prof) {
+    min-height: 560px;
+  }
+  .cas.adroite .fin {
+    align-items: flex-end;
   }
   .plc {
     grid-template-columns: repeat(6, minmax(0, 1fr));

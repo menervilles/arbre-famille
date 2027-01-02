@@ -30,7 +30,7 @@ MESURE = """(annee) => {
     muettes: cases.filter((c) => c.querySelector('img') && !c.querySelector('.vue')?.getAttribute('aria-label')).length,
     vides: [...chap.querySelectorAll('img')].filter((i) => !i.naturalWidth).map((i) => i.src),
     images: [...chap.querySelectorAll('img')].map((i) => decodeURI(new URL(i.src).pathname).split('/images/')[1]),
-    ouverture: chap.querySelectorAll('.ouv.peinte .plan img').length,
+    ouverture: chap.querySelectorAll('.ouv.peinte .plan img, .ouv.peinte .cal').length,
     ouvertes: chap.querySelectorAll('.srx[open]').length,
     sources: [...chap.querySelectorAll('.pla')].every((p) => p.querySelector('.srx a')),
     texte: chap.innerText,

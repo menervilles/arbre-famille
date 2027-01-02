@@ -15,15 +15,16 @@ export const PISTE = '<em class="ptt">Piste, non prouvée</em>';
 /**
  * Un calque découpé d'une scène en profondeur, du plus loin au plus près.
  * @typedef {{ img: string, boite: number[], d: number, z: number }} Calque
- * boite : gauche, haut, largeur, hauteur, en % de la toile (sortie de outils/peintures/monter.py)
+ * boite : gauche, haut, largeur, hauteur, en % de la toile (écrite par outils/images/monter.py)
  * d : distance à la personne qu'on regarde, négative derrière elle, positive devant ; z : grossissement à la fin
  */
 
 /**
  * @typedef {object} Case
- * @property {string} [taille] classes de taille : c2, c3, c4, c6 (colonnes sur 6), haute (deux rangées), basse
+ * @property {string} [taille] classes de taille : c2, c3, c4, c6 (colonnes sur 6), haute (deux rangées), basse ; `adroite` : texte à droite
  * @property {Plan[]} [plans] sans plan, la case est unie
  * @property {Calque[]} [calques] scène en profondeur : des calques découpés, placés sur une toile au format 4/3
+ * @property {number} [format] largeur / hauteur de la toile des calques (4/3 si absent)
  * @property {string} [dit] ce que montre la peinture, pour les lecteurs d'écran
  * @property {string} [vrai] ce qui, dans la peinture, vient des documents, et ce qui est imaginé
  * @property {string} [cadre] partie gardée quand la case est recadrée, comme object-position
@@ -53,6 +54,10 @@ const calque =
   ({ img, boite: [x, y, l, h], d, z }) =>
     `<img class="cal" src="${adresse(dossier, img)}" alt="" loading="lazy" decoding="async" style="left:${x}%;top:${y}%;width:${l}%;height:${h}%;--d:${d};--z:${z}">`;
 
+/** Une toile et ses calques. @param {string} dossier @param {Calque[]} calques @param {number} [format] */
+const profondeur = (dossier, calques, format) =>
+  `<div class="scp"${format ? ` style="--f:${format}"` : ''}>${calques.map(calque(dossier)).join('')}</div>`;
+
 /** Voix du récit, dans un cartouche. @param {string} html */
 export const recitatif = (html) => `<div class="rct">${html}</div>`;
 
@@ -62,12 +67,12 @@ export const bulle = (mots) => `<p class="dit">« ${mots} »</p>`;
 /** @param {string} dossier @param {Case} une */
 function uneCase(
   dossier,
-  { taille = 'c6', plans = [], calques = [], dit = '', cadre, encre, haut = '', bas = '' },
+  { taille = 'c6', plans = [], calques = [], format, dit = '', cadre, encre, haut = '', bas = '' },
 ) {
   const peinte = plans.length || calques.length;
   const classes = `vue${encre ? ' encre' : ''}${calques.length ? ' prof' : ''}`;
   const toile = calques.length
-    ? `<div class="scp">${calques.map(calque(dossier)).join('')}</div>`
+    ? profondeur(dossier, calques, format)
     : plans.map(plan(dossier)).join('');
   const vue = peinte
     ? `<div class="${classes}" role="img" aria-label="${dit}"${cadre ? ` style="--cadre:${cadre}"` : ''}>${toile}</div>`
@@ -102,21 +107,44 @@ export const ouverturePeinte = (dossier, annee, ciel, devant) => `
 </div></div>`;
 
 /**
+ * Ouverture en profondeur : l'année se glisse derrière le premier calque posé devant elle.
+ * @typedef {{ calques: Calque[], format: number, derriere: number }} Ouverture
+ * derriere : nombre de calques placés derrière l'année
+ */
+
+/** @param {string} dossier @param {string} annee @param {Ouverture} ouverture */
+const ouvertureProfonde = (dossier, annee, { calques, format, derriere }) => `
+<div class="toile prof" aria-hidden="true">
+  ${profondeur(dossier, calques.slice(0, derriere), format)}
+  <p class="an1">${annee}</p>
+  ${profondeur(dossier, calques.slice(derriere), format)}
+</div>`;
+
+/**
  * Début d'un chapitre : la scène peinte `ouv`, l'année dans le ciel, le titre et une courte introduction.
  * @param {string} annee @param {string} titre @param {string} texte en HTML
+ * @param {Ouverture} [ouverture] sans elle, l'ancienne scène en trois plans
  */
-export const debutPeint = (annee, titre, texte) => `
+export const debutPeint = (annee, titre, texte, ouverture) => `
 <div class="ouv peinte">
-  ${ouverturePeinte(
-    annee,
-    annee,
-    [{ img: 'ouv-fond', h: 0.621, x: -4, y: -4, l: 108, p: 4 }],
-    [
-      { img: 'ouv-sujet', h: 0.621, x: -2, y: -2, l: 104, p: 1.5, z: 1.03 },
-      { img: 'ouv-devant', h: 0.621, x: -3, y: -3, l: 106, p: -3, z: 1.06, style: 'sol' },
-    ],
-  )}
+  ${
+    ouverture
+      ? ouvertureProfonde(annee, annee, ouverture)
+      : ouverturePeinte(
+          annee,
+          annee,
+          [{ img: 'ouv-fond', h: 0.621, x: -4, y: -4, l: 108, p: 4 }],
+          [
+            { img: 'ouv-sujet', h: 0.621, x: -2, y: -2, l: 104, p: 1.5, z: 1.03 },
+            { img: 'ouv-devant', h: 0.621, x: -3, y: -3, l: 106, p: -3, z: 1.06, style: 'sol' },
+          ],
+        )
+  }
   <h2><span class="lu">${annee} : </span>${titre}</h2>
   <p>${texte}</p>
-  <p class="ima">Les scènes sont imaginées, et on voit les personnes de dos. Les mots entre guillemets viennent des documents.</p>
+  <p class="ima">${
+    ouverture
+      ? 'Les visages et les scènes sont imaginés, d’après les documents. Sous chaque peinture, « Sources » dit ce qui est vrai.'
+      : 'Les scènes sont imaginées, et on voit les personnes de dos.'
+  } Les mots entre guillemets viennent des documents.</p>
 </div>`;

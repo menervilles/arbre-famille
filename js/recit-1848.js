@@ -2,8 +2,9 @@
 // Uniquement des faits sourcés. Ce qui n'est pas prouvé passe par piste().
 import { personnesAffichees } from './donnees.js';
 import { frere, insecables, nom, sources, trouver } from './recit-outils.js';
-import { debutPeint, PISTE, planche, recitatif, scene } from './recit-peintures.js';
+import { debutPeint, PISTE, planche, recitatif } from './recit-peintures.js';
 import { enVie, viesEnParallele } from './recit-vies.js';
+import * as scenes from './scenes-1848.js';
 
 const GUADELOUPE = 'https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E';
 const DESIRADE = 'https://famillesdeladesirade.over-blog.com';
@@ -33,6 +34,18 @@ const S = {
   longin: {
     titre: 'F. Longin, Voyage à la Guadeloupe, p. 224 (Wikisource)',
     url: 'https://fr.wikisource.org/wiki/Voyage_%C3%A0_la_Guadeloupe/24',
+  },
+  cases: {
+    titre: 'les cases des esclaves, fouillées par l’Inrap',
+    url: 'https://www.inrap.fr/sites/inrap.fr/files/atoms/files/memoire-fouilles-guadeloupe_2015.pdf',
+  },
+  ville: {
+    titre: 'Pointe-à-Pitre, reconstruite après 1843',
+    url: 'https://villagesfrancais.fr/commune/pointe-a-pitre-97110/visiter/',
+  },
+  ile: {
+    titre: 'les habitations de La Désirade',
+    url: 'https://www.guadeloupensites.com/desirade.php',
   },
   abolition: {
     titre: 'L’abolition en Guadeloupe (RCI)',
@@ -211,19 +224,20 @@ const nouvelle = () =>
     [
       {
         taille: 'c6 grande',
-        plans: scene('nouvelle', 'fond', 'sujet', 'devant'),
-        cadre: '50% 76%',
-        dit: 'Peinture : une foule de dos, des bras levés, entre des cases et des palmiers',
-        haut: recitatif(
+        calques: scenes.NOUVELLE,
+        format: 16 / 9,
+        dit: 'Peinture : des hommes, des femmes et des enfants devant des cases : un vieil homme pleure de joie, une femme serre sa fille, un homme lève les bras',
+        vrai: 'On ne connaît pas de récit de ce jour sur l’habitation de Reine : la scène et les visages sont imaginés. Les cases, en branches tressées et paille de canne, suivent les fouilles de l’Inrap.',
+        bas: recitatif(
           '<p>27 mai 1848. L’esclavage est aboli en Guadeloupe. C’est la deuxième fois.</p>',
         ),
       },
       {
         taille: 'c3',
-        plans: scene('huit', 'fond', 'sujet', 'devant'),
-        cadre: '46% 74%',
-        dit: 'Peinture : une petite fille seule, de dos, devant un champ de canne, au crépuscule',
-        haut: recitatif(
+        calques: scenes.HUIT,
+        dit: 'Peinture : Reine à 8 ans, en robe de toile, devant un champ de canne au crépuscule',
+        vrai: 'Son âge vient de l’acte de 1848. On ne sait pas où elle vivait en 1802 : le lieu et le visage sont imaginés.',
+        bas: recitatif(
           '<p>Reine est née vers 1794, autour de la première abolition. Mais en 1802, Bonaparte rétablit l’esclavage en Guadeloupe. Elle a alors environ 8 ans.</p>',
         ),
       },
@@ -235,24 +249,8 @@ const nouvelle = () =>
     ],
     S.abolition,
     S.premiere,
+    S.cases,
   );
-
-/**
- * Les dix personnes de l'acte, vues depuis la place de l'officier, flou au premier plan.
- * C'est Jean Baptiste Zénon, deuxième adjoint, qui a signé : on ne sait rien de son apparence, on ne la montre pas.
- * @type {import('./recit-peintures.js').Calque[]}
- */
-const MAIRIE = [
-  { img: 'mairie-fond', boite: [-5.65, -5.63, 111.37, 111.35], d: -1, z: 1.06 },
-  { img: 'mairie-freres', boite: [15.71, 27.7, 47.5, 53.65], d: -0.45, z: 1.1 },
-  { img: 'mairie-ambroise', boite: [61.9, 23.33, 23.57, 61.43], d: -0.14, z: 1.13 },
-  { img: 'mairie-reine', boite: [52.44, 30.16, 25, 59.6], d: 0, z: 1.14 },
-  { img: 'mairie-rayons', boite: [20.6, 22.46, 69.4, 78.1], d: 0.1, z: 1.15 },
-  { img: 'mairie-garcons', boite: [19.88, 48.65, 30.89, 41.75], d: 0.28, z: 1.17 },
-  { img: 'mairie-bureau', boite: [-8.33, 52.3, 107.2, 80.32], d: 0.9, z: 1.24 },
-  { img: 'mairie-poussiere', boite: [12.5, 20.48, 79.64, 69.6], d: 1.4, z: 1.34 },
-  { img: 'mairie-officier', boite: [75.95, 66.11, 38.33, 67.22], d: 2.4, z: 1.45 },
-];
 
 const numeros = () =>
   planche(
@@ -260,7 +258,7 @@ const numeros = () =>
     [
       {
         taille: 'c4 grande',
-        calques: MAIRIE,
+        calques: scenes.MAIRIE,
         dit: 'Peinture : Reine et sa famille, de face, debout devant un bureau et un registre ouvert',
         vrai: 'Les dix personnes et leurs âges viennent de l’acte. Les vêtements suivent la description de Félix Longin, qui a vécu en Guadeloupe vers 1820 : chemise et jupon de guingan, culotte de toile jaune, mouchoir sur la tête. Les visages et la salle sont imaginés. L’officier reste flou, car on ne sait rien de son apparence.',
         bas: recitatif(
@@ -284,10 +282,10 @@ const doyon = () =>
     [
       {
         taille: 'c3',
-        plans: scene('doyon', 'fond', 'sujet', 'devant'),
-        cadre: '52% 72%',
-        dit: 'Peinture : une grande maison sur une hauteur, des cases plus bas, et un champ de canne',
-        haut: recitatif(
+        calques: scenes.DOYON,
+        dit: 'Peinture : Reine assise sur une planche, entre deux de ses petits-fils, devant des cases et un champ de canne',
+        vrai: 'Reine est cultivatrice, et ses petits-fils ont 9 et 7 ans en 1848 : l’acte le dit. La planche posée sur des pierres et la calebasse viennent de l’inventaire d’une case par Félix Longin. On ne sait pas à quoi ressemblait Doyon.',
+        bas: recitatif(
           '<h3>Sur l’habitation Doyon</h3><p>En 1848, Reine vit aux Abymes chez Auguste Sainte-Marie Mazoire, propriétaire de l’habitation Doyon. Une « habitation » était une plantation, avec ses terres et ses cases.</p>',
         ),
       },
@@ -298,10 +296,11 @@ const doyon = () =>
       },
       {
         taille: 'c6 grande',
-        plans: scene('mai', 'fond', 'sujet', 'devant'),
-        cadre: '48% 78%',
-        dit: 'Peinture : la nuit, une femme de dos devant une case où brille une lumière',
-        haut: recitatif(
+        calques: scenes.MAI,
+        format: 16 / 9,
+        dit: 'Peinture : la nuit, dans une case, Héloïse assise tient un nouveau-né contre elle, près d’une petite flamme',
+        vrai: 'Les naissances et les morts viennent des registres. Le lit de planches et de feuilles de bananier est décrit par Félix Longin. Le visage est imaginé.',
+        bas: recitatif(
           `<p>Mai 1847 est un mois terrible pour ${frere(AMBROISE, 'Héloïse')}, la fille de Reine. Elle met au monde Bathilde le 1er, perd Augustine, 3 ans, le 10, puis Césaire, 2 ans, le 17.</p>`,
         ),
       },
@@ -311,6 +310,8 @@ const doyon = () =>
     S.bathilde,
     S.cesaire,
     S.francoise,
+    S.longin,
+    S.cases,
   );
 
 /** Julie et ses quatre enfants : branche encore en piste. */
@@ -322,11 +323,11 @@ const julie = () => {
     IMAGES,
     [
       {
-        taille: 'c4 grande',
-        plans: scene('natendal', 'fond', 'sujet', 'devant'),
-        cadre: '56% 78%',
-        dit: 'Peinture : une femme et ses quatre enfants, de dos, dans une rue de Pointe-à-Pitre',
-        haut: recitatif(
+        taille: 'c4 grande adroite',
+        calques: scenes.NATENDAL,
+        dit: 'Peinture : Julie et ses quatre enfants, de face, dans une rue de Pointe-à-Pitre',
+        vrai: 'Les âges et les métiers viennent de l’acte. Mélanie est enceinte : sa fille naît en décembre. Après le séisme de 1843, la ville est reconstruite avec un rez-de-chaussée en maçonnerie et un étage en bois. Les visages sont imaginés.',
+        bas: recitatif(
           `${PISTE}<h3>Une semaine plus tard, à Pointe-à-Pitre</h3><p>Le 27 septembre, ${julie}, ménagère, se présente à la mairie avec ses quatre enfants : ${enfant('Jeanne')}, 19 ans, cuisinière, ${melanie}, 17 ans, couturière, ${enfant('Monrose')}, 14 ans, et ${enfant('Marguerite')}, 9 ans.</p>`,
         ),
       },
@@ -337,19 +338,19 @@ const julie = () => {
       },
       {
         taille: 'c3',
-        plans: scene('fenetre', 'fond', 'sujet'),
-        cadre: '50% 50%',
-        dit: 'Peinture : la nuit, une fenêtre éclairée à l’étage d’une maison',
-        haut: recitatif(
-          `<p>Le 12 décembre, Mélanie met au monde ${nom('Elmire NATENDAL', 'Elmire')}, « dans la maison du sieur Guilliod ». Elmire naît libre.</p>`,
+        calques: scenes.FENETRE,
+        dit: 'Peinture : un matin, Mélanie assise près d’une fenêtre tient sa fille nouveau-née',
+        vrai: 'L’acte donne la maison, le jour et l’heure. La chambre et les visages sont imaginés.',
+        bas: recitatif(
+          `<p>Le 12 décembre, à neuf heures du matin, Mélanie met au monde ${nom('Elmire NATENDAL', 'Elmire')}, « dans la maison du sieur Guilliod ». Elmire naît libre.</p>`,
         ),
       },
       {
         taille: 'c3',
-        plans: scene('ruines', 'fond', 'sujet'),
-        cadre: '45% 60%',
-        dit: 'Peinture : une ville en ruine, après un tremblement de terre',
-        haut: recitatif(
+        calques: scenes.RUINES,
+        dit: 'Peinture : une rue en ruine après le tremblement de terre, et des rescapés couverts de poussière',
+        vrai: 'Le séisme a lieu le matin, et le feu achève la ville. Les personnes montrées sont des rescapés imaginés, pas Julie.',
+        bas: recitatif(
           '<p>Guilliod est sans doute un notaire venu de Marie-Galante, comme Julie. Si elle vivait déjà chez lui, elle et ses enfants ont survécu au tremblement de terre du 8 février 1843, qui détruit presque toute la ville.</p>',
         ),
       },
@@ -363,6 +364,7 @@ const julie = () => {
     S.elmire,
     S.guilliod,
     S.seisme,
+    S.ville,
     S.decesJulie,
   );
 };
@@ -373,15 +375,17 @@ const memeMoment = () =>
     [
       {
         taille: 'c6 grande',
-        plans: scene('habitation', 'fond', 'sujet'),
-        cadre: '54% 74%',
-        dit: 'Peinture : une habitation de La Désirade, sa grande maison, ses cases et son champ de coton',
-        haut: recitatif(
+        calques: scenes.HABITATION,
+        format: 16 / 9,
+        dit: 'Peinture : une femme et une enfant esclaves dans un champ de coton, devant la maison du propriétaire et le plateau de La Désirade',
+        vrai: 'L’île compte 44 petites habitations cotonnières en 1818. Les visages et la maison sont imaginés.',
+        bas: recitatif(
           '<h3>Au même moment, à La Désirade</h3><p>Dans d’autres branches de l’arbre, des ancêtres de Stéphane possèdent des esclaves. Les documents de l’époque le disent, et donnent des prénoms.</p>',
         ),
       },
     ],
     S.contrat,
+    S.ile,
   );
 
 const mornette = () =>
@@ -390,10 +394,10 @@ const mornette = () =>
     [
       {
         taille: 'c3',
-        plans: scene('mornette', 'fond', 'sujet', 'devant'),
-        cadre: '44% 76%',
-        dit: 'Peinture : une femme âgée de dos, sa canne à la main, face à la mer',
-        haut: recitatif(
+        calques: scenes.MORNETTE,
+        dit: 'Peinture : Jeanne Mornette, un châle sur les épaules, regarde la mer, devant le plateau de La Désirade',
+        vrai: 'Son âge et les dates viennent de l’étude citée. Le visage est imaginé.',
+        bas: recitatif(
           `<h3>Jeanne Mornette</h3><p>Jeanne a environ 50 ans quand elle reçoit son nom, en janvier 1851. Elle avait vécu chez ${nom('michel-archange-tuder-1810', 'Michel Archange Tuder')}. Elle meurt moins de cinq mois plus tard, le 8 juin.</p>`,
         ),
       },
@@ -414,10 +418,10 @@ const apres = () =>
     [
       {
         taille: 'c4 grande',
-        plans: scene('monrepos', 'fond', 'sujet', 'devant'),
-        cadre: '52% 78%',
-        dit: 'Peinture : une femme âgée de dos, devant une case et un grand arbre',
-        haut: recitatif(
+        calques: scenes.MONREPOS,
+        dit: 'Peinture : Reine, âgée, sourit, assise sur un banc entre un grand arbre et une case',
+        vrai: 'Le hameau et la date viennent de l’acte de décès. Elle a environ 59 ans. La case et le visage sont imaginés.',
+        bas: recitatif(
           '<h3>Après</h3><p>Reine vit libre cinq ans et demi. Elle meurt le 17 novembre 1853 au hameau Monrepos, aux Abymes. L’acte la dit née « de parents inconnus ».</p>',
         ),
       },
@@ -428,10 +432,11 @@ const apres = () =>
       },
       {
         taille: 'c6 grande',
-        plans: scene('naissance', 'fond', 'sujet', 'devant'),
-        cadre: '50% 76%',
-        dit: 'Peinture : un homme de dos, un bébé dans les bras, sur le chemin d’un village, au lever du jour',
-        haut: recitatif(
+        calques: scenes.NAISSANCE,
+        format: 16 / 9,
+        dit: 'Peinture : Ambroise marche dans le village, son fils nouveau-né dans les bras',
+        vrai: 'La date vient de l’acte. L’enfant a cinq jours, et la loi demandait de le montrer à l’officier. Ambroise a environ 31 ans. Le visage et le village sont imaginés.',
+        bas: recitatif(
           `<p>Le 17 avril 1858, Ambroise va à la mairie déclarer la naissance de son fils ${nom('François MENERVILLE', 'François')}. L’enfant est né libre, et il a un nom dès sa naissance : Ménerville.</p>`,
         ),
       },
@@ -448,6 +453,7 @@ ${debutPeint(
   '1848',
   'Dix personnes reçoivent un nom',
   `Le 27 mai 1848, l’esclavage est aboli en Guadeloupe. ${nom(REINE, 'Reine')} a environ 54 ans, son fils ${nom(AMBROISE, 'Ambroise')} environ 21. Moins de quatre mois plus tard, ils s’appellent Ménerville.`,
+  { calques: scenes.OUV, format: 16 / 9, derriere: 1 },
 )}
 ${nouvelle()}
 ${numeros()}
