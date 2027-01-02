@@ -1,6 +1,7 @@
 // Chapitre « 1865 » : le choléra à La Désirade, et ceux qui restent.
 // Uniquement des faits sourcés. Ce qui n'est pas prouvé passe par piste().
-import { frere, insecables, nom, piste, sources } from './recit-outils.js';
+import { frere, insecables, nom, sources } from './recit-outils.js';
+import { debutPeint, PISTE, planche, recitatif, scene } from './recit-peintures.js';
 
 const REGISTRE = 'https://www.geneanet.org/registres/view/363781';
 const CUZENT = 'https://wellcomecollection.org/works/w5wv5bed/items?canvas=';
@@ -115,55 +116,224 @@ function calendrier(liste) {
     .join('')}</ol></figure>`;
 }
 
+const IMAGES = '1865';
+
+const debut = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c4 grande',
+        plans: scene('souffleur', 'fond', 'sujet', 'devant'),
+        cadre: '52% 74%',
+        dit: 'Peinture : la nuit, un hameau de cases au bord de la mer, une seule porte éclairée',
+        haut: recitatif(
+          '<h3>Le Souffleur, 20 novembre</h3><p>Le 18 novembre, à cinq heures du matin, Évariste Robert meurt au Souffleur. Il a 8 ans. Un voisin, Joseph Tuder, signe l’acte de décès.</p>',
+        ),
+      },
+      {
+        taille: 'c2',
+        plans: scene('tombes', 'fond', 'devant'),
+        cadre: '50% 78%',
+        dit: 'Peinture : trois croix de bois face à la mer, au couchant',
+        haut: recitatif(
+          '<p>Deux jours plus tard, le quartier perd trois générations d’une même famille.</p>',
+        ),
+      },
+      {
+        taille: 'c2',
+        haut: '<p class="num">78 <small>ans, à midi</small></p>',
+        bas: `<p>${nom('jpou86', 'Jean Baptiste Poullin')}</p>`,
+      },
+      {
+        taille: 'c2',
+        haut: '<p class="num">5 <small>ans, à trois heures</small></p>',
+        bas: '<p>Philomène, sa petite-fille</p>',
+      },
+      {
+        taille: 'c2',
+        haut: '<p class="num">37 <small>ans, à dix heures du soir</small></p>',
+        bas: `<p>${frere('isabelle-lorvelie-poullin-1831', 'Jean Baptiste dit Léo')}, marin, le père de Philomène</p>`,
+      },
+    ],
+    S.evariste,
+    S.leo,
+  );
+
+const panique = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c3',
+        plans: scene('fuite', 'fond', 'sujet', 'devant'),
+        cadre: '36% 74%',
+        dit: 'Peinture : sous un ciel d’orage, des habitants s’éloignent, leurs affaires sur la tête',
+        haut: recitatif(
+          '<p>Gilbert Cuzent, pharmacien de la Marine, raconte la suite. Pris de panique, presque tous les habitants abandonnent les malades.</p>',
+        ),
+      },
+      {
+        taille: 'c3',
+        plans: scene('elise', 'fond', 'sujet', 'devant'),
+        cadre: '50% 76%',
+        dit: 'Peinture : un maire, une religieuse et un gendarme, de dos, marchent vers des cases',
+        haut: recitatif(
+          '<p>Le 24 novembre, on trouve quinze morts dans les cases. Le maire, un gendarme et une religieuse, sœur Élise, les font enterrer.</p>',
+        ),
+      },
+    ],
+    S.cuzent,
+  );
+
+const decembre = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c3',
+        plans: scene('filets', 'fond', 'sujet'),
+        cadre: '66% 78%',
+        dit: 'Peinture : une barque tirée sur le sable, et un filet qui sèche',
+        haut: recitatif(
+          `<h3>Mi-décembre</h3><p>${nom('medard-robin-1836', 'Médard Robin')} meurt le 14 décembre, à 29 ans. Il est au Souffleur, chez sa belle-mère, ${nom('osone-poullin-1813', 'Osone Poullin')}.</p>`,
+        ),
+      },
+      {
+        taille: 'c3',
+        plans: scene('baie', 'fond', 'sujet', 'devant'),
+        cadre: '66% 74%',
+        dit: 'Peinture : une case seule près de la mer, au couchant',
+        haut: recitatif(
+          `<p>Le 18, ${nom('fayetteMJ', 'Marie Joseph Fayette')}, la mère de Médard, meurt dans sa maison de Baie-Mahault. Elle a 54 ans. Elle a perdu son fils quatre jours plus tôt.</p>`,
+        ),
+      },
+      {
+        taille: 'c3',
+        haut: '<p class="num">13 <small>décès en un jour</small></p>',
+        bas: `<p>Le 16, la mairie inscrit treize décès. ${nom('lezeauZ', 'Jean Zéphir Lezeau')}, marin, 56 ans, est l’un d’eux.</p>`,
+      },
+      {
+        taille: 'c3',
+        haut: '<p class="num">26 <small>malades sur 88</small></p>',
+        bas: '<p>C’est ce que l’épidémie emporte à la léproserie de l’île. Le maire, Claude Philippe Pain, meurt à la fin de décembre.</p>',
+      },
+      {
+        bas: `<div>${PISTE}<p>Aucun de ces actes ne dit la cause de la mort. Une étude attribue au choléra celle de Marie Joseph. Pour les trois autres ancêtres, il est très probable. Jean Baptiste, par exemple, meurt trois jours après l’arrivée de la maladie, dans le quartier où elle commence.</p></div>`,
+      },
+    ],
+    S.medard,
+    S.zephir,
+    S.fayette,
+    S.ghc,
+    S.lepreux,
+    S.maire,
+  );
+
+const ceuxQuiRestent = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c6 grande',
+        plans: scene('soulange', 'fond', 'sujet', 'devant'),
+        cadre: '50% 76%',
+        dit: 'Peinture : une femme et ses six enfants, de dos, face à la mer',
+        haut: recitatif(
+          `<h3>Ceux qui restent</h3><p>${nom('marie-joseph-soulange-tuder-1835', 'Soulange Tuder')}, la femme de Médard, est veuve à 30 ans. Elle a six enfants. Le dernier, ${frere('marie-joseph-robin-1857', 'François Olympe')}, a deux mois.</p>`,
+        ),
+      },
+      {
+        taille: 'c4',
+        plans: scene('juge', 'fond', 'sujet', 'devant'),
+        cadre: '50% 84%',
+        dit: 'Peinture : une jeune femme de dos devant quatre hommes, assis derrière une table',
+        haut: recitatif(
+          `<p>${nom('lezeauS', 'Stéphanie Lezeau')}, la fille de Jean Zéphir, a 9 ans. Sa mère est morte en 1862 : la voilà orpheline.</p>`,
+        ),
+      },
+      {
+        taille: 'c2',
+        bas: '<p>Quand elle se marie, à 19 ans, un conseil de famille doit donner son accord devant le juge de paix.</p>',
+      },
+    ],
+    S.soulange,
+    S.stephanie,
+  );
+
+const bebe = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c3 haute',
+        plans: scene('marin', 'fond', 'sujet', 'devant'),
+        encre: true,
+        cadre: '46% 66%',
+        dit: 'Peinture : un jeune marin de dos, sa rame à la main, et une barque à voile',
+        haut: recitatif(
+          `<h3>Le bébé de 1865</h3><p>Fin octobre 1884, au Souffleur, chez Soulange. Sa fille ${nom('marie-joseph-robin-1857', 'Marie Joseph')} met au monde ${nom('marie-narcilie-robin-1884', 'Marie Narcilie')}. Un marin de 19 ans, François Robin, va déclarer la naissance.</p>`,
+        ),
+      },
+      {
+        taille: 'c3',
+        haut: '<p class="voix">C’est sans doute François Olympe, le bébé de 1865.</p>',
+        bas: '<p>Il meurt moins de deux ans plus tard, à 20 ans.</p>',
+      },
+      {
+        taille: 'c3',
+        bas: `<p>Son frère ${nom('michel-archange-robin-1863', 'Michel Archange')} avait 2 ans à la mort de leur père. Marin lui aussi, il épouse ${nom('aimee-saint-auret-1870', 'Aimée Saint-Auret')} en 1889. Le maire de l’île est alors son oncle, ${frere('marie-joseph-soulange-tuder-1835', 'Joseph Tuder')}, qui porte le même nom que le voisin du 18 novembre 1865.</p>`,
+      },
+      {
+        taille: 'c3',
+        plans: scene('willeb', 'fond', 'sujet', 'devant'),
+        cadre: '46% 76%',
+        dit: 'Peinture : un homme de dos, sa canne à la main, sur le chemin du bourg',
+        haut: recitatif(
+          `<p>1893. Leur fille ${nom('herveline-robin-1893', 'Hervéline')} naît au bourg, pendant que Michel Archange est absent de l’île. Le grand-père, ${nom('willeb-saint-auret-1837', 'Willeb')}, marin, va la déclarer.</p>`,
+        ),
+      },
+      {
+        taille: 'c3',
+        plans: scene('vieille', 'fond', 'sujet', 'devant'),
+        cadre: '50% 76%',
+        dit: 'Peinture : une femme âgée et deux petites filles, de dos, face à la mer',
+        haut: recitatif(
+          '<p>Michel Archange meurt en 1899, à 36 ans. Soulange, elle, vit jusqu’en 1903.</p>',
+        ),
+      },
+      {
+        haut: '<p class="voix">Ses petites-filles Marie Narcilie et Hervéline sont deux arrière-grands-mères de Stéphane.</p>',
+        bas: '<p>Il descend donc deux fois de Soulange et de Médard.</p>',
+      },
+    ],
+    S.narcilie,
+    S.noces,
+    S.herveline,
+    S.soulange,
+  );
+
 function ecrire() {
   const liste = semaines();
   const total = liste.reduce((somme, [, morts]) => somme + morts, 0);
   return insecables(`
-<div class="ouv">
-  <p class="an1" aria-hidden="true">1865</p>
-  <h2><span class="lu">1865 : </span>La barque du 17 novembre</h2>
-  <p>Une barque arrive de Pointe-à-Pitre au quartier du Souffleur, à La Désirade. Le choléra arrive avec elle. En moins de cinq mois, il tue 298 des 1 788 habitants de l’île : un sur six.</p>
-</div>
-<section>
-  ${sources(S.cuzent, S.tableau)}
-  <h3>Le Souffleur, 20 novembre</h3>
-  <p>Le 18 novembre, à cinq heures du matin, Évariste Robert meurt au Souffleur. Il a 8 ans. Un voisin, Joseph Tuder, signe l’acte de décès.</p>
-  <p>Deux jours plus tard, le quartier perd trois générations d’une même famille. À midi, ${nom('jpou86', 'Jean Baptiste Poullin')}, 78 ans. À trois heures, sa petite-fille Philomène, 5 ans. À dix heures du soir, le père de Philomène, ${frere('isabelle-lorvelie-poullin-1831', 'Jean Baptiste dit Léo')}, marin, 37 ans.</p>
-  ${sources(S.evariste, S.leo)}
-  <p>Gilbert Cuzent, pharmacien de la Marine, raconte la suite. Pris de panique, presque tous les habitants abandonnent les malades. Le 24 novembre, on trouve quinze morts dans les cases. Le maire, un gendarme et une religieuse, sœur Élise, les font enterrer.</p>
-  ${sources(S.cuzent)}
-</section>
-<section class="large">
+${debutPeint(
+  '1865',
+  'La barque du 17 novembre',
+  'Une barque arrive de Pointe-à-Pitre au quartier du Souffleur, à La Désirade. Le choléra arrive avec elle. En moins de cinq mois, il tue 298 des 1 788 habitants de l’île : un sur six.',
+)}
+${debut()}
+${panique()}
+<section class="large acote">
   <h3>Six semaines dans le registre</h3>
   <p>Du 1er janvier au 17 novembre, la mairie inscrit ${AVANT} décès. Du 18 novembre au 31 décembre, elle en inscrit ${total}. Dès le 24 novembre, il faut ouvrir un second cahier.</p>
   ${calendrier(liste)}
   <p class="cle">Sous les barres : quatre ancêtres de Stéphane, et sept frères et sœurs d’ancêtres. Touchez un nom : un frère ou une sœur s’ouvre dans la fiche de l’ancêtre. Les décès sont comptés d’après les tables du registre, toutes causes confondues.</p>
-  ${sources(S.table1, S.table2)}
+  <details class="srx"><summary>Sources</summary>${sources(S.cuzent, S.tableau, S.table1, S.table2)}</details>
 </section>
-<section>
-  <h3>Mi-décembre</h3>
-  <p>${nom('medard-robin-1836', 'Médard Robin')} meurt le 14 décembre, à 29 ans. Il est au Souffleur, chez sa belle-mère, ${nom('osone-poullin-1813', 'Osone Poullin')}.</p>
-  <p>Le 16, c’est le tour de ${nom('lezeauZ', 'Jean Zéphir Lezeau')}, marin, 56 ans. Ce jour-là, la mairie inscrit treize décès.</p>
-  <p>Le 18, ${nom('fayetteMJ', 'Marie Joseph Fayette')}, la mère de Médard, meurt dans sa maison de Baie-Mahault. Elle a 54 ans. Elle a perdu son fils quatre jours plus tôt.</p>
-  ${sources(S.medard, S.zephir, S.fayette)}
-  ${piste(`<p>Aucun de ces actes ne dit la cause de la mort. Une étude attribue au choléra celle de Marie Joseph. Pour les trois autres ancêtres, il est très probable. Jean Baptiste, par exemple, meurt trois jours après l’arrivée de la maladie, dans le quartier où elle commence.</p>${sources(S.ghc)}`)}
-  <p>À la léproserie de l’île, 26 malades sur 88 sont emportés. Le maire, Claude Philippe Pain, meurt à la fin de décembre.</p>
-  ${sources(S.lepreux, S.maire)}
-</section>
-<section>
-  <h3>Ceux qui restent</h3>
-  <p>${nom('marie-joseph-soulange-tuder-1835', 'Soulange Tuder')}, la femme de Médard, est veuve à 30 ans. Elle a six enfants. Le dernier, ${frere('marie-joseph-robin-1857', 'François Olympe')}, a deux mois.</p>
-  <p>${nom('lezeauS', 'Stéphanie Lezeau')}, la fille de Jean Zéphir, a 9 ans. Sa mère est morte en 1862 : la voilà orpheline. Quand elle se marie, à 19 ans, un conseil de famille doit donner son accord devant le juge de paix.</p>
-  ${sources(S.soulange, S.stephanie)}
-</section>
-<section>
-  <h3>Le bébé de 1865</h3>
-  <p>Fin octobre 1884, au Souffleur, chez Soulange. Sa fille ${nom('marie-joseph-robin-1857', 'Marie Joseph')} met au monde ${nom('marie-narcilie-robin-1884', 'Marie Narcilie')}. Un marin de 19 ans, François Robin, va déclarer la naissance. C’est sans doute François Olympe, le bébé de 1865. Il meurt moins de deux ans plus tard, à 20 ans.</p>
-  <p>Son frère ${nom('michel-archange-robin-1863', 'Michel Archange')} avait 2 ans à la mort de leur père. Marin lui aussi, il épouse ${nom('aimee-saint-auret-1870', 'Aimée Saint-Auret')} en 1889. Le maire de l’île est alors son oncle, ${frere('marie-joseph-soulange-tuder-1835', 'Joseph Tuder')}, qui porte le même nom que le voisin du 18 novembre 1865.</p>
-  <p>En 1893, leur fille ${nom('herveline-robin-1893', 'Hervéline')} naît au bourg, pendant que Michel Archange est absent de l’île. C’est le grand-père, ${nom('willeb-saint-auret-1837', 'Willeb')}, marin, qui va la déclarer. Michel Archange meurt en 1899, à 36 ans.</p>
-  <p>Soulange, elle, vit jusqu’en 1903. Ses petites-filles Marie Narcilie et Hervéline sont deux arrière-grands-mères de Stéphane : il descend donc deux fois de Soulange et de Médard.</p>
-  ${sources(S.narcilie, S.noces, S.herveline, S.soulange)}
-</section>`);
+${decembre()}
+${ceuxQuiRestent()}
+${bebe()}`);
 }
 
 /** @type {import('./recit.js').Chapitre} */

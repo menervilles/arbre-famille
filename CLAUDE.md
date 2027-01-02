@@ -168,7 +168,7 @@ Famille de Stéphane :
 - [x] 1739, traverser l'océan (`recit-1739.js`, figures dans `recit-traversees.js`) : validé par Stéphane, publié le 02/01/2027. Aucune traversée n'est prouvée : le chapitre donne la dernière trace avant et la première après. À compléter quand l'étape 2 avancera
 - [x] 1754, une île de cousins (`recit-1754.js`) : ton et longueur validés par Stéphane, publié le 01/01/2027
 - [x] 1794, la liberté reprise (`recit-1794.js`) : validé par Stéphane, publié le 02/01/2027. Sources et reste à faire dans `recherches/desirade.md`, « 1794-1802 »
-- [x] 1848. Reste à y raconter Julie Natendal et ses enfants, en piste
+- [x] 1848, avec Julie Natendal et ses enfants, en piste
 - [x] 1865, la barque du 17 novembre (`recit-1865.js`) : validé par Stéphane, publié le 01/01/2027. Voir « Décès de 1865 »
 - [ ] Jusqu'aux grands-parents de Stéphane
 
@@ -193,13 +193,16 @@ Enfants morts jeunes : pas de graphique pour l'instant, trop peu de fratries com
 
 #### Roman graphique (demandé par Stéphane le 02/01/2027)
 
-Le récit prend la forme de planches peintes. Chapitre 1739 : validé par Stéphane, publié le 02/01/2027. Ensuite, un chapitre à la fois, 1848 proposé en deuxième. Captures et vidéo montrées avant chaque publication.
+Le récit prend la forme de planches peintes, pour les douze chapitres. 1739 : validé par Stéphane, publié le 02/01/2027. Les onze autres ont été faits d'un coup, à sa demande (« fais-les toutes »), sans changer les faits ; 1848 raconte en plus Julie Natendal et ses quatre enfants, en piste. Captures et vidéo montrées avant chaque publication.
 
-- Cases de tailles variées (`planche` dans `js/recit-peintures.js`), une ou deux phrases par cartouche, arrondis et police du site.
+- Cases de tailles variées (`planche` dans `js/recit-peintures.js`), une ou deux phrases par cartouche, arrondis et police du site. Un chapitre s'ouvre avec `debutPeint`, sur la scène `ouv`.
+- Quand une peinture montre des personnes, tout le texte va en haut (`haut`) : en bas, il les cacherait sur téléphone. Le reste va dans une case unie. Une figure étroite se met à côté de son texte (`section.large.acote`).
 - Bulles : seulement les mots lus dans un acte, jamais de dialogue inventé.
 - Aucun visage : les personnes sont de dos, en silhouette. Le chapitre dit que les scènes sont imaginées. Costumes de l'époque (tricorne au XVIIIe siècle, chapeau de paille dans les années 1860).
 - Sources repliées sous chaque planche. Sur grand écran, la fiche s'efface pendant la lecture et se pose par-dessus quand on touche un prénom.
-- Peintures : `outils/peintures/` (Python, numpy, opencv, pillow), plans séparés en `.webp` pour l'effet de profondeur. Dessins originaux, aucune image reprise ailleurs.
+- Peintures : `outils/peintures/` (Python, numpy, opencv, pillow), plans séparés en `.webp` pour l'effet de profondeur. Décors et costumes dans `decors.py`, un fichier de scènes par chapitre (`c1848.py`) : `cd images/1848 && PYTHONPATH=../../outils/peintures python3 ../../outils/peintures/c1848.py ouv mairie`. Dessins originaux, aucune image reprise ailleurs.
+- Esclavage, guerre et déportation : rien de violent à l'image, des lieux vides ou des silhouettes de dos.
+- Tests : `tests/planches.py`.
 
 Les fiches renvoient au chapitre qui parle de la personne : bouton « Dans le récit », trouvé d'après les noms cliquables du texte (`chapitresDe` dans `recit.js`).
 

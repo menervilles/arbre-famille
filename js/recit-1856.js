@@ -2,6 +2,7 @@
 // Uniquement des faits sourcés. Ce qui n'est pas prouvé passe par piste().
 import { personnesAffichees } from './donnees.js';
 import { frere, insecables, nom, sources } from './recit-outils.js';
+import { bulle, debutPeint, planche, recitatif, scene } from './recit-peintures.js';
 import { signatures } from './recit-signatures.js';
 
 const AD37 = 'https://archives.touraine.fr/ark:/37621';
@@ -75,60 +76,189 @@ const NOCES = [
   { date: '1916', enfant: 'Ghislaine Madeleine PAGE', maries: [1, 1], parents: [1, 1, 1, 1] },
 ];
 
+const IMAGES = '1856';
+
+const hameaux = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c6 grande',
+        plans: scene('bertignolles', 'fond', 'sujet', 'devant'),
+        cadre: '52% 78%',
+        dit: 'Peinture : des maisons basses au ras du fleuve, et des bateaux à voile carrée',
+        haut: recitatif(
+          `<h3>Un hameau au ras du fleuve</h3><p>Bertignolles est le hameau des pêcheurs et des mariniers, au bord de la Loire. ${nom('jean-page', 'Jean Page')} y habite en 1813, avec sa mère. Son fils ${nom('francois-page-1829', 'François')} y vit encore en 1853.</p>`,
+        ),
+      },
+      {
+        taille: 'c3',
+        plans: scene('passeur', 'fond', 'sujet', 'devant'),
+        cadre: '46% 78%',
+        dit: 'Peinture : un passeur fait traverser le fleuve à une famille, sur un bateau plat',
+        haut: recitatif(
+          `<p>Tout près, au Petit Chouzé, ${nom('francois-dupuy-1818', 'François Dupuy')} est marinier en 1850. Son frère ${frere('francois-dupuy-1818', 'Louis')} est passeur de bac : il fait traverser les gens.</p>`,
+        ),
+      },
+      {
+        taille: 'c3',
+        plans: scene('puy', 'fond', 'sujet', 'devant'),
+        cadre: '56% 66%',
+        dit: 'Peinture : quelques maisons et un moulin en haut d’une butte, au-dessus des vignes',
+        haut: recitatif(
+          `<p>Plus haut, sur une butte, il y a le Puy-Rigault. Les familles ${nom('emilie-boucher-1859', 'Boucher')}, ${nom('louis-taveau-1833', 'Taveau')} et ${nom('jean-mexmain-1844', 'Mexmain')} y habitent.</p>`,
+        ),
+      },
+      {
+        haut: `<p class="voix">C’est à Bertignolles que l’arrière-petit-fils de Jean, ${nom('louis-emile-marcel-page-1896', 'Louis')}, rentre en 1919, après la guerre.</p>`,
+      },
+    ],
+    S.presquile,
+    S.hameau,
+    { ...S.m1813, titre: 'mariage de 1813' },
+    { ...S.m1853, titre: 'mariage de 1853' },
+    S.matricule,
+    noces1850,
+    { ...S.m1870, titre: 'mariage de 1870' },
+    { ...S.m1876, titre: 'mariage de 1876' },
+  );
+
+const laCrue = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c6 grande',
+        plans: scene('crue', 'fond', 'sujet', 'devant'),
+        cadre: '52% 66%',
+        dit: 'Peinture : la nuit, l’eau monte au pied des maisons, une seule fenêtre est éclairée',
+        haut: recitatif(
+          '<h3>La nuit du 3 au 4 juin</h3><p>En juin 1856, la Loire et la Vienne débordent ensemble. Un paysan de Savigny, Pierre Dupuy, du hameau de La Croix, le raconte.</p>',
+        ),
+        bas: bulle('On ne savait si l’on allait vivre ou mourir.'),
+      },
+      {
+        taille: 'c3',
+        plans: scene('grange', 'fond', 'sujet', 'devant'),
+        cadre: '58% 84%',
+        dit: 'Peinture : un paysan de dos, dans l’eau, devant les grandes portes de sa grange',
+        haut: recitatif(
+          '<p>L’eau monte jusque devant ses grandes portes. Une digue a cédé à La Chapelle. Sans cela, écrit-il, il ne serait resté que la butte du Puy-Rigault à couvrir.</p>',
+        ),
+      },
+      {
+        taille: 'c3',
+        plans: scene('cahier', 'fond', 'sujet'),
+        cadre: '60% 62%',
+        dit: 'Peinture : un cahier de comptes ouvert, à la lumière d’une bougie',
+        haut: recitatif(
+          '<p>Dans le cahier où il tient ses comptes, il note tout ce que la Loire lui a pris : deux champs de blé, des pommes de terre, du fourrage, et le vin d’une vigne.</p>',
+        ),
+      },
+      {
+        haut: `<p class="voix">François Page et sa femme ${nom('marie-babouard-1827', 'Marie Babouard')} habitent alors Bertignolles, au bord du fleuve. Leur fils ${frere('francois-louis-page-1862', 'François')} vient d’avoir deux ans.</p>`,
+        bas: '<p>Aucun document ne dit comment ils ont passé cette nuit-là. Il y a aussi des Dupuy dans l’arbre de Line : leur lien avec Pierre Dupuy n’est pas établi.</p>',
+      },
+    ],
+    S.dupuy,
+    S.crue,
+    S.chevire,
+    S.ne1854,
+  );
+
+const ecrireSonNom = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c2',
+        haut: '<p class="num">0 <small>marié sur 12</small></p>',
+        bas: '<p>De 1813 à 1853, aucun des douze mariés ne signe. En 1850 comme en 1853, le maire est même le seul à écrire son nom au bas de l’acte.</p><p>Un père fait exception, en 1841 : Louis Mesmin. Il signe « Mesmin », mais la famille finira par s’appeler Mexmain.</p>',
+      },
+      {
+        taille: 'c4 grande',
+        plans: scene('signer', 'fond', 'sujet', 'devant'),
+        cadre: '50% 82%',
+        dit: 'Peinture : une jeune femme de dos devant le registre, sa famille autour d’elle',
+        haut: recitatif(
+          `<h3>Un siècle pour écrire son nom</h3><p>En 1870, ${nom('Marie Louise DUPUY', 'Marie Louise Dupuy')}, 18 ans, signe seule : ni son mari, ni leurs parents, ni les témoins ne savent le faire.</p>`,
+        ),
+      },
+      {
+        bas: `<p>Elle meurt à 27 ans. En 1893, sa fille ${nom('marie-louise-mexmain-1872', 'Marie Louise')} signe à son tour, à côté de son mari. En 1894, il ne manque plus qu’une signature, celle de ${nom('marie-leon-1845', 'Marie Léon')}, la mère du marié. En 1916, tout le monde signe.</p>`,
+      },
+    ],
+    { ...S.m1841, titre: 'mariage de 1841' },
+    { ...S.m1870, titre: 'de 1870' },
+    { ...S.m1893, titre: 'de 1893' },
+    { ...S.m1894, titre: 'de 1894' },
+    { ...S.m1916, titre: 'de 1916' },
+  );
+
+const erreur = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c4 grande etroite',
+        plans: scene('rature', 'fond', 'sujet'),
+        cadre: '50% 40%',
+        dit: 'Peinture : une page de registre, avec des mots rayés et des corrections dans la marge',
+        haut: recitatif(
+          `<h3>Le maire s’est trompé de mariée</h3><p>Le 6 novembre 1876, ${nom('louis-taveau-1855', 'Louis Taveau')} épouse ${nom('emilie-boucher-1859', 'Emilie Boucher')}, 17 ans. Mais le maire écrit</p>`,
+        ),
+        bas: bulle('Marie Louise'),
+      },
+      {
+        taille: 'c2',
+        haut: `<p>C’est le prénom de ${frere('emilie-boucher-1859', 'Marie Louise', 'sa sœur aînée')}, morte bébé.</p><p class="num">4 <small>signatures</small></p>`,
+        bas: '<p>Il faut rayer, corriger dans la marge, et faire signer chaque correction. Ce jour-là, Emilie écrit son nom quatre fois.</p>',
+      },
+    ],
+    { ...S.m1876, titre: 'mariage de 1876' },
+  );
+
+const rester = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c6 grande',
+        plans: scene('savigny', 'fond', 'sujet', 'devant'),
+        cadre: '46% 76%',
+        dit: 'Peinture : un couple de dos, un bébé dans les bras, devant un village sous la neige',
+        haut: recitatif(
+          `<h3>Rester</h3><p>En décembre 1935, ${nom('Ghislaine Madeleine PAGE', 'Ghislaine Page')} naît à Savigny. Ses deux parents y sont nés, et trois de ses quatre grands-parents aussi. Le quatrième vient de Beaumont, le village d’à côté.</p>`,
+        ),
+      },
+    ],
+    { ...S.m1893, titre: 'mariage de 1893' },
+    { ...S.m1894, titre: 'de 1894' },
+    { ...S.m1916, titre: 'de 1916' },
+  );
+
 function ecrire() {
   const natifs = personnesAffichees().filter(
     ({ doublon, fiche }) => !doublon && fiche.lieuNaissance === 'Savigny',
   ).length;
   return insecables(`
-<div class="ouv">
-  <p class="an1" aria-hidden="true">1856</p>
-  <h2><span class="lu">1856 : </span>Entre Loire et Vienne</h2>
-  <p>Savigny-en-Véron est une presqu’île, là où la Vienne rejoint la Loire. Au moins ${natifs} ancêtres de Line y sont nés. Ils vivent dans quelques hameaux voisins, et leurs familles se marient entre elles.</p>
-</div>
-<section>
-  ${sources(S.presquile)}
-  <h3>Un hameau au ras du fleuve</h3>
-  <p>Bertignolles est le hameau des pêcheurs et des mariniers, au bord de la Loire. ${nom('jean-page', 'Jean Page')} y habite en 1813, avec sa mère. Son fils ${nom('francois-page-1829', 'François')} y vit encore en 1853. Et c’est là que son arrière-petit-fils ${nom('louis-emile-marcel-page-1896', 'Louis')} rentre en 1919, après la guerre.</p>
-  ${sources(S.hameau, { ...S.m1813, titre: 'mariage de 1813' }, { ...S.m1853, titre: 'mariage de 1853' }, S.matricule)}
-  <p>Tout près, au Petit Chouzé, on vit aussi de l’eau. En 1850, ${nom('francois-dupuy-1818', 'François Dupuy')} est marinier. Son frère ${frere('francois-dupuy-1818', 'Louis')} est passeur de bac : il fait traverser les gens.</p>
-  <p>Plus haut, sur une butte, il y a le Puy-Rigault. Les familles ${nom('emilie-boucher-1859', 'Boucher')}, ${nom('louis-taveau-1833', 'Taveau')} et ${nom('jean-mexmain-1844', 'Mexmain')} y habitent.</p>
-  ${sources(noces1850, { ...S.m1870, titre: 'mariage de 1870' }, { ...S.m1876, titre: 'mariage de 1876' })}
-</section>
-<section>
-  <h3>La nuit du 3 au 4 juin</h3>
-  <p>En juin 1856, la Loire et la Vienne débordent ensemble. Un paysan de Savigny, Pierre Dupuy, du hameau de La Croix, le raconte dans le cahier où il tient ses comptes : « On ne savait si l’on allait vivre ou mourir. »</p>
-  <p>L’eau monte jusque devant ses grandes portes. Il note tout ce que la Loire lui a pris : deux champs de blé, des pommes de terre, du fourrage, et le vin d’une vigne. Une digue a cédé à La Chapelle. Sans cela, écrit-il, il ne serait resté que la butte du Puy-Rigault à couvrir.</p>
-  ${sources(S.dupuy, S.crue, S.chevire)}
-  <p>François Page et sa femme ${nom('marie-babouard-1827', 'Marie Babouard')} habitent alors Bertignolles, au bord du fleuve. Leur fils ${frere('francois-louis-page-1862', 'François')} vient d’avoir deux ans. Aucun document ne dit comment ils ont passé cette nuit-là.</p>
-  <p class="cle">Il y a aussi des Dupuy dans l’arbre de Line. Leur lien avec Pierre Dupuy n’est pas établi.</p>
-  ${sources(S.ne1854)}
-</section>
+${debutPeint(
+  '1856',
+  'Entre Loire et Vienne',
+  `Savigny-en-Véron est une presqu’île, là où la Vienne rejoint la Loire. Au moins ${natifs} ancêtres de Line y sont nés. Ils vivent dans quelques hameaux voisins, et leurs familles se marient entre elles.`,
+)}
+${hameaux()}
+${laCrue()}
 <section class="large">
   <h3>Qui sait signer ?</h3>
   <p>À chaque mariage, le maire demande aux mariés et à leurs parents de signer. Voici quatorze noces d’ancêtres de Line, célébrées à Savigny.</p>
   ${signatures(NOCES)}
   <p class="cle">Trait de plume : la personne signe. Ligne vide en pointillés : elle est là, mais ne signe pas ; presque toujours, l’acte précise qu’elle ne sait pas. Rien du tout : elle est morte, ou absente.</p>
-  ${sources(S.m1813, S.m1816, S.m1832, S.m1841, S.m1850, S.m1853, S.m1854a, S.m1854b, S.m1867, S.m1870, S.m1876, S.m1893, S.m1894, S.m1916)}
+  <details class="srx"><summary>Sources</summary>${sources(S.m1813, S.m1816, S.m1832, S.m1841, S.m1850, S.m1853, S.m1854a, S.m1854b, S.m1867, S.m1870, S.m1876, S.m1893, S.m1894, S.m1916)}</details>
 </section>
-<section>
-  <h3>Un siècle pour écrire son nom</h3>
-  <p>De 1813 à 1853, aucun des douze mariés ne signe. En 1850 comme en 1853, le maire est même le seul à écrire son nom au bas de l’acte.</p>
-  <p>Un père fait exception, en 1841 : Louis Mesmin. Il signe « Mesmin », mais la famille finira par s’appeler Mexmain.</p>
-  <p>En 1870, ${nom('Marie Louise DUPUY', 'Marie Louise Dupuy')}, 18 ans, signe seule : ni son mari, ni leurs parents, ni les témoins ne savent le faire. Elle meurt à 27 ans. En 1893, sa fille ${nom('marie-louise-mexmain-1872', 'Marie Louise')} signe à son tour, à côté de son mari.</p>
-  <p>En 1894, il ne manque plus qu’une signature, celle de ${nom('marie-leon-1845', 'Marie Léon')}, la mère du marié. En 1916, tout le monde signe.</p>
-  ${sources({ ...S.m1841, titre: 'mariage de 1841' }, { ...S.m1870, titre: 'de 1870' }, { ...S.m1893, titre: 'de 1893' }, { ...S.m1894, titre: 'de 1894' }, { ...S.m1916, titre: 'de 1916' })}
-</section>
-<section>
-  <h3>Le maire s’est trompé de mariée</h3>
-  <p>Savoir signer peut servir. Le 6 novembre 1876, ${nom('louis-taveau-1855', 'Louis Taveau')} épouse ${nom('emilie-boucher-1859', 'Emilie Boucher')}, 17 ans. Mais le maire écrit « Marie Louise » : c’est le prénom de ${frere('emilie-boucher-1859', 'Marie Louise', 'sa sœur aînée')}, morte bébé.</p>
-  <p>Il faut rayer, corriger dans la marge, et faire signer chaque correction. Ce jour-là, Emilie écrit son nom quatre fois.</p>
-  ${sources({ ...S.m1876, titre: 'mariage de 1876' })}
-</section>
-<section>
-  <h3>Rester</h3>
-  <p>En décembre 1935, ${nom('Ghislaine Madeleine PAGE', 'Ghislaine Page')} naît à Savigny. Ses deux parents y sont nés, et trois de ses quatre grands-parents aussi. Le quatrième vient de Beaumont, le village d’à côté.</p>
-  ${sources({ ...S.m1893, titre: 'mariage de 1893' }, { ...S.m1894, titre: 'de 1894' }, { ...S.m1916, titre: 'de 1916' })}
-</section>`);
+${ecrireSonNom()}
+${erreur()}
+${rester()}`);
 }
 
 /** @type {import('./recit.js').Chapitre} */

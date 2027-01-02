@@ -686,6 +686,7 @@
   margin: 0;
   font-size: min(27cqi, 0.4 * var(--h));
   color: #f6e3bd;
+  text-shadow: 0 2px 44px rgb(9 20 26 / 0.5);
 }
 .peinte h2 {
   margin-top: 20px;
@@ -717,7 +718,7 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: clamp(150px, 42cqi, 190px);
+  gap: clamp(190px, 60cqi, 240px);
   min-height: 400px;
   padding: 14px;
   border-radius: 28px;
@@ -830,7 +831,7 @@
   color: #fff;
   justify-content: center;
 }
-.voix {
+.cas .voix {
   margin: 0;
   max-width: 30ch;
   font-size: clamp(23px, 3.2cqi, 34px);
@@ -839,13 +840,33 @@
   line-height: 1.25;
   text-wrap: balance;
 }
-.c6 .voix {
+.c2.cas .voix {
+  font-size: clamp(21px, 2.5cqi, 30px);
+}
+.c6.cas .voix {
   max-width: 46ch;
 }
 .unie .fin {
   align-items: flex-start;
 }
-.num {
+.unie p {
+  margin: 0;
+  max-width: 60ch;
+  font-size: clamp(17px, 1.75cqi, 21px);
+  line-height: 1.5;
+}
+.unie .nm {
+  color: inherit;
+}
+.voix + .voix {
+  margin-top: 10px;
+}
+.unie .num {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 16px;
+  max-width: none;
   margin: 0;
   font-size: clamp(64px, 10cqi, 120px);
   font-weight: 1000;
@@ -853,11 +874,22 @@
   line-height: 0.95;
   color: #6bc3cc;
 }
-.num small {
+.cas .num small {
+  line-height: 1.25;
   font-size: 18px;
   font-weight: 600;
   font-stretch: 100%;
   color: #fff;
+}
+/* Une case unie peut n'avoir qu'un texte */
+.unie .mots:empty {
+  display: none;
+}
+/* Un numéro d'esclave, remplacé par un nom */
+.raye {
+  text-decoration: line-through;
+  text-decoration-thickness: 0.07em;
+  text-decoration-color: #f6e3bd;
 }
 .srx {
   margin: 12px 0 0;
@@ -922,6 +954,24 @@
   .chap:has(.plc) section.large {
     max-width: calc(1240px + 2 * clamp(20px, 6cqi, 64px));
     margin-inline: auto;
+  }
+  /* Une figure étroite se pose à droite de son texte */
+  section.acote {
+    display: grid;
+    grid-template-columns: minmax(260px, 1fr) minmax(0, 1.75fr);
+    grid-template-rows: repeat(6, auto) 1fr;
+    column-gap: clamp(28px, 4cqi, 56px);
+  }
+  .acote > * {
+    grid-column: 1;
+    justify-self: start;
+  }
+  .acote > figure {
+    grid-column: 2;
+    grid-row: 1 / 8;
+    place-self: start stretch;
+    max-width: none;
+    margin: 28px 0 0;
   }
   .pla .srx {
     max-width: 1240px;

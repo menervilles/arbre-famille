@@ -1,6 +1,6 @@
 // Chapitre « 1739 » : ceux qui ont traversé l'océan, par choix ou de force.
 // Aucune traversée n'est prouvée : on dit d'où ils viennent, et quand on les voit pour la première fois.
-import { bulle, ouverturePeinte, planche, recitatif } from './recit-peintures.js';
+import { bulle, ouverturePeinte, PISTE, planche, recitatif, scene } from './recit-peintures.js';
 import { insecables, nom, sources } from './recit-outils.js';
 import { cartesDesTraversees, quelquePartDansLaBarre } from './recit-traversees.js';
 
@@ -99,15 +99,6 @@ const QUAI = ouverturePeinte(
   ],
 );
 
-/** @typedef {import('./recit-peintures.js').Plan} Plan */
-
-/** Plans d'une petite case : fond, sujet net, premier plan flou qui avance plus vite. @type {Record<string, Omit<Plan, 'img'>>} */
-const PLANS = { fond: { p: 3 }, sujet: { p: 1, z: 1.05 }, devant: { p: -3, z: 1.12 } };
-
-/** @param {string} scene @param {...string} plans */
-const scene = (scene, ...plans) =>
-  plans.map((plan) => ({ img: `${scene}-${plan}`, ...PLANS[plan] }));
-
 const NOCES = [
   { img: 'b-fond', p: 3 },
   { img: 'b-brume', p: 2, style: 'derive' },
@@ -134,8 +125,6 @@ const RIVAGE = [
   { img: 'e-brume', p: 1, style: 'derive' },
   { img: 'e-devant', p: -2, z: 1.08 },
 ];
-
-const PISTE = '<em class="ptt">Piste, non prouvée</em>';
 
 const noces = () =>
   planche(

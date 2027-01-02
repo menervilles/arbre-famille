@@ -1,7 +1,8 @@
 // Chapitre « 1848 » : Reine, Ambroise et leur famille deviennent libres et reçoivent un nom.
 // Uniquement des faits sourcés. Ce qui n'est pas prouvé passe par piste().
 import { personnesAffichees } from './donnees.js';
-import { frere, insecables, nom, piste, sources, trouver } from './recit-outils.js';
+import { frere, insecables, nom, sources, trouver } from './recit-outils.js';
+import { debutPeint, PISTE, planche, recitatif, scene } from './recit-peintures.js';
 import { enVie, viesEnParallele } from './recit-vies.js';
 
 const GUADELOUPE = 'https://earchives.archivesguadeloupe.fr/viewer/show/full/E/001E';
@@ -80,6 +81,30 @@ const S = {
   deces: {
     titre: 'décès de Reine, 1853',
     url: `${GUADELOUPE}/FRAD971_1E1_058/FRAD971_1E1_058_101_061_C.jpg`,
+  },
+  natendal: {
+    titre: 'Julie et ses enfants, n° 1857 à 1861',
+    url: `${GUADELOUPE}/1E36_055/FRAD971_1E36_055_120_023_C.jpg`,
+  },
+  natendal2: {
+    titre: 'page suivante',
+    url: `${GUADELOUPE}/1E36_055/FRAD971_1E36_055_120_024_C.jpg`,
+  },
+  elmire: {
+    titre: 'naissance d’Elmire, 1848',
+    url: 'https://www.geneanet.org/registres/view/362806/88',
+  },
+  guilliod: {
+    titre: 'la famille Guilliod (GHC n° 52)',
+    url: 'https://www.ghcaraibe.org/bul/ghc052/p0858.html',
+  },
+  seisme: {
+    titre: 'Le séisme de 1843 (RCI)',
+    url: 'https://rci.fm/guadeloupe/infos/Culture/Il-y-180-ans-un-seisme-faisait-3-000-morts-en-Guadeloupe',
+  },
+  decesJulie: {
+    titre: 'décès de Julie, 1868',
+    url: 'https://www.geneanet.org/registres/view/363352/180',
   },
   francois: {
     titre: 'naissance de François, 1858',
@@ -166,62 +191,261 @@ function vies() {
   };
 }
 
+const IMAGES = '1848';
+
+const nouvelle = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c6 grande',
+        plans: scene('nouvelle', 'fond', 'sujet', 'devant'),
+        cadre: '50% 76%',
+        dit: 'Peinture : une foule de dos, des bras levés, entre des cases et des palmiers',
+        haut: recitatif(
+          '<p>27 mai 1848. L’esclavage est aboli en Guadeloupe. C’est la deuxième fois.</p>',
+        ),
+      },
+      {
+        taille: 'c3',
+        plans: scene('huit', 'fond', 'sujet', 'devant'),
+        cadre: '46% 74%',
+        dit: 'Peinture : une petite fille seule, de dos, devant un champ de canne, au crépuscule',
+        haut: recitatif(
+          '<p>Reine est née vers 1794, autour de la première abolition. Mais en 1802, Bonaparte rétablit l’esclavage en Guadeloupe. Elle a alors environ 8 ans.</p>',
+        ),
+      },
+      {
+        taille: 'c3',
+        haut: '<p class="num">46 <small>ans</small></p><p class="voix">C’est le temps qu’elle attendra encore la liberté.</p>',
+        bas: `<div>${PISTE}<p>Reine et Ambroise sont très probablement des ancêtres de Stéphane. Pour le prouver, il manque un seul acte : la naissance d’${nom('Annoncia MENERVILLE', 'Annoncia')}, en 1919.</p></div>`,
+      },
+    ],
+    S.abolition,
+    S.premiere,
+  );
+
+const numeros = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c4 grande',
+        plans: scene('mairie', 'fond', 'sujet', 'devant'),
+        cadre: '50% 82%',
+        dit: 'Peinture : une famille de dos dans une salle de mairie, devant un employé et son registre ouvert',
+        haut: recitatif(
+          '<h3>Un prénom et un numéro</h3><p>Le 20 septembre 1848, la mairie des Abymes inscrit Reine, ses cinq enfants et ses quatre petits-enfants au registre des nouveaux libres.</p>',
+        ),
+      },
+      {
+        taille: 'c2',
+        haut: '<p>Jusque-là, un autre registre la désignait par un prénom et un numéro.</p><p class="num raye">3349</p>',
+        bas: '<p class="voix">Reine Ménerville</p>',
+      },
+    ],
+    S.acte,
+    S.acte2,
+  );
+
+const doyon = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c3',
+        plans: scene('doyon', 'fond', 'sujet', 'devant'),
+        cadre: '52% 72%',
+        dit: 'Peinture : une grande maison sur une hauteur, des cases plus bas, et un champ de canne',
+        haut: recitatif(
+          '<h3>Sur l’habitation Doyon</h3><p>En 1848, Reine vit aux Abymes chez Auguste Sainte-Marie Mazoire, propriétaire de l’habitation Doyon. Une « habitation » était une plantation, avec ses terres et ses cases.</p>',
+        ),
+      },
+      {
+        taille: 'c3',
+        haut: '<p>Trois de ses petits-enfants au moins y sont nés esclaves.</p><p class="voix">Augustin en 1841, Bathilde en 1847, Françoise le 2 avril 1848.</p>',
+        bas: '<p>Pour Françoise, c’est moins de deux mois avant l’abolition.</p>',
+      },
+      {
+        taille: 'c6 grande',
+        plans: scene('mai', 'fond', 'sujet', 'devant'),
+        cadre: '48% 78%',
+        dit: 'Peinture : la nuit, une femme de dos devant une case où brille une lumière',
+        haut: recitatif(
+          `<p>Mai 1847 est un mois terrible pour ${frere(AMBROISE, 'Héloïse')}, la fille de Reine. Elle met au monde Bathilde le 1er, perd Augustine, 3 ans, le 10, puis Césaire, 2 ans, le 17.</p>`,
+        ),
+      },
+    ],
+    S.acte,
+    S.augustin,
+    S.bathilde,
+    S.cesaire,
+    S.francoise,
+  );
+
+/** Julie et ses quatre enfants : branche encore en piste. */
+const julie = () => {
+  const julie = nom('Julie NATENDAL', 'Julie');
+  const melanie = nom('Mélanie NATENDAL', 'Mélanie');
+  const enfant = (/** @type {string} */ prenom) => frere('Mélanie NATENDAL', prenom);
+  return planche(
+    IMAGES,
+    [
+      {
+        taille: 'c4 grande',
+        plans: scene('natendal', 'fond', 'sujet', 'devant'),
+        cadre: '56% 78%',
+        dit: 'Peinture : une femme et ses quatre enfants, de dos, dans une rue de Pointe-à-Pitre',
+        haut: recitatif(
+          `${PISTE}<h3>Une semaine plus tard, à Pointe-à-Pitre</h3><p>Le 27 septembre, ${julie}, ménagère, se présente à la mairie avec ses quatre enfants : ${enfant('Jeanne')}, 19 ans, cuisinière, ${melanie}, 17 ans, couturière, ${enfant('Monrose')}, 14 ans, et ${enfant('Marguerite')}, 9 ans.</p>`,
+        ),
+      },
+      {
+        taille: 'c2',
+        haut: '<p>Julie a 45 ans. L’officier leur donne « à tous cinq » le même nom.</p><p class="num raye">5754</p>',
+        bas: '<p class="voix">Julie Natendal</p>',
+      },
+      {
+        taille: 'c3',
+        plans: scene('fenetre', 'fond', 'sujet'),
+        cadre: '50% 50%',
+        dit: 'Peinture : la nuit, une fenêtre éclairée à l’étage d’une maison',
+        haut: recitatif(
+          `<p>Le 12 décembre, Mélanie met au monde ${nom('Elmire NATENDAL', 'Elmire')}, « dans la maison du sieur Guilliod ». Elmire naît libre.</p>`,
+        ),
+      },
+      {
+        taille: 'c3',
+        plans: scene('ruines', 'fond', 'sujet'),
+        cadre: '45% 60%',
+        dit: 'Peinture : une ville en ruine, après un tremblement de terre',
+        haut: recitatif(
+          '<p>Guilliod est sans doute un notaire venu de Marie-Galante, comme Julie. Si elle vivait déjà chez lui, elle et ses enfants ont survécu au tremblement de terre du 8 février 1843, qui détruit presque toute la ville.</p>',
+        ),
+      },
+      {
+        haut: `<p>Julie meurt en avril 1868, rue Peynier, à Pointe-à-Pitre. Elle est libre depuis vingt ans. L’acte la dit née à Marie-Galante, « de parents inconnus ».</p>`,
+        bas: '<p>Julie, Mélanie et Elmire sont des ancêtres probables de Stéphane. Il manque l’acte de naissance d’Albert Marcel Natendal, en 1909. Aucun document trouvé ne dit qui était leur propriétaire.</p>',
+      },
+    ],
+    S.natendal,
+    S.natendal2,
+    S.elmire,
+    S.guilliod,
+    S.seisme,
+    S.decesJulie,
+  );
+};
+
+const memeMoment = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c6 grande',
+        plans: scene('habitation', 'fond', 'sujet'),
+        cadre: '54% 74%',
+        dit: 'Peinture : une habitation de La Désirade, sa grande maison, ses cases et son champ de coton',
+        haut: recitatif(
+          '<h3>Au même moment, à La Désirade</h3><p>Dans d’autres branches de l’arbre, des ancêtres de Stéphane possèdent des esclaves. Les documents de l’époque le disent, et donnent des prénoms.</p>',
+        ),
+      },
+    ],
+    S.contrat,
+  );
+
+const mornette = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c3',
+        plans: scene('mornette', 'fond', 'sujet', 'devant'),
+        cadre: '44% 76%',
+        dit: 'Peinture : une femme âgée de dos, sa canne à la main, face à la mer',
+        haut: recitatif(
+          `<h3>Jeanne Mornette</h3><p>Jeanne a environ 50 ans quand elle reçoit son nom, en janvier 1851. Elle avait vécu chez ${nom('michel-archange-tuder-1810', 'Michel Archange Tuder')}. Elle meurt moins de cinq mois plus tard, le 8 juin.</p>`,
+        ),
+      },
+      {
+        taille: 'c3',
+        haut: `<div>${PISTE}<p><b>Trois autres ancêtres.</b> En mars 1849, Jean Pierre, Jeanne et Jean reçoivent le nom Pioche : ils vivent sur l’habitation de ${nom('devL10', 'Lucien Devarieux')}. Le 1er juin 1848, cinq jours après l’abolition, Victor naît chez un Jean Baptiste Poullin, sans doute ${nom('jpou86', 'celui de l’arbre')}. En 1841, une « veuve Saint-Auret » possède des esclaves : c’est ${nom('favreauMM', 'Marie Madeleine Favreau')}, ou sa belle-fille.</p></div>`,
+      },
+    ],
+    S.mornette,
+    S.pioche,
+    S.victor,
+    S.rosette,
+  );
+
+const apres = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c4 grande',
+        plans: scene('monrepos', 'fond', 'sujet', 'devant'),
+        cadre: '52% 78%',
+        dit: 'Peinture : une femme âgée de dos, devant une case et un grand arbre',
+        haut: recitatif(
+          '<h3>Après</h3><p>Reine vit libre cinq ans et demi. Elle meurt le 17 novembre 1853 au hameau Monrepos, aux Abymes. L’acte la dit née « de parents inconnus ».</p>',
+        ),
+      },
+      {
+        taille: 'c2',
+        haut: '<p class="num">126 <small>millions</small></p>',
+        bas: '<p>En 1849, une loi accorde 126 millions de francs. Ils vont aux anciens propriétaires d’esclaves des colonies françaises.</p>',
+      },
+      {
+        taille: 'c6 grande',
+        plans: scene('naissance', 'fond', 'sujet', 'devant'),
+        cadre: '50% 76%',
+        dit: 'Peinture : un homme de dos, un bébé dans les bras, sur le chemin d’un village, au lever du jour',
+        haut: recitatif(
+          `<p>Le 17 avril 1858, Ambroise va à la mairie déclarer la naissance de son fils ${nom('François MENERVILLE', 'François')}. L’enfant est né libre, et il a un nom dès sa naissance : Ménerville.</p>`,
+        ),
+      },
+    ],
+    S.indemnite,
+    S.deces,
+    S.francois,
+  );
+
 function ecrire() {
   const { nombre, graphique } = vies();
   return insecables(`
-<div class="ouv">
-  <p class="an1" aria-hidden="true">1848</p>
-  <h2><span class="lu">1848 : </span>Dix personnes reçoivent un nom</h2>
-  <p>Le 27 mai 1848, l’esclavage est aboli en Guadeloupe. ${nom(REINE, 'Reine')} a environ 54 ans, son fils ${nom(AMBROISE, 'Ambroise')} environ 21. Moins de quatre mois plus tard, ils s’appellent Ménerville.</p>
-</div>
-<section>
-  ${sources(S.abolition)}
-  ${piste(`<p>Reine et Ambroise sont très probablement des ancêtres de Stéphane. Pour le prouver, il manque un seul acte : la naissance d’${nom('Annoncia MENERVILLE', 'Annoncia')}, en 1919.</p>`)}
-  <p>Reine est née vers 1794, autour de la première abolition. Mais en 1802, Bonaparte rétablit l’esclavage en Guadeloupe. Elle a alors environ 8 ans. Elle attendra la liberté encore quarante-six ans.</p>
-  ${sources(S.premiere)}
-</section>
-<section>
-  <h3>Un prénom et un numéro</h3>
-  <p>Le 20 septembre 1848, la mairie des Abymes inscrit Reine, ses cinq enfants et ses quatre petits-enfants au registre des nouveaux libres. Jusque-là, un autre registre les désignait par un prénom et un numéro.</p>
+${debutPeint(
+  '1848',
+  'Dix personnes reçoivent un nom',
+  `Le 27 mai 1848, l’esclavage est aboli en Guadeloupe. ${nom(REINE, 'Reine')} a environ 54 ans, son fils ${nom(AMBROISE, 'Ambroise')} environ 21. Moins de quatre mois plus tard, ils s’appellent Ménerville.`,
+)}
+${nouvelle()}
+${numeros()}
+<section class="large acote">
+  <h3>Les dix Ménerville</h3>
   ${registre()}
   <p>L’acte ne dit pas pourquoi ce nom a été choisi.</p>
-  ${sources(S.acte, S.acte2)}
+  <details class="srx"><summary>Sources</summary>${sources(S.acte, S.acte2)}</details>
 </section>
-<section>
-  <h3>Sur l’habitation Doyon</h3>
-  <p>En 1848, Reine vit aux Abymes chez Auguste Sainte-Marie Mazoire, propriétaire de l’habitation Doyon. Une « habitation » était une plantation, avec ses terres et ses cases.</p>
-  <p>Trois de ses petits-enfants au moins y sont nés esclaves : Augustin en 1841, Bathilde en 1847, et Françoise le 2 avril 1848, moins de deux mois avant l’abolition.</p>
-  <p>Mai 1847 est un mois terrible pour ${frere(AMBROISE, 'Héloïse')}. Elle met au monde Bathilde le 1er, perd Augustine, 3 ans, le 10, puis Césaire, 2 ans, le 17.</p>
-  ${sources(S.augustin, S.bathilde, S.cesaire, S.francoise)}
-</section>
-<section>
-  <h3>Au même moment, à La Désirade</h3>
-  <p>Dans d’autres branches de l’arbre, des ancêtres de Stéphane possèdent des esclaves. Les documents de l’époque le disent, et donnent des prénoms.</p>
-  <h4>Dix personnes, un prix</h4>
+${doyon()}
+${julie()}
+${memeMoment()}
+<section class="large acote">
+  <h3>Dix personnes, un prix</h3>
   <p>En août 1835, ${nom('robinMi08', 'Michel Robin')} épouse ${nom('fayetteMJ', 'Marie Joseph Fayette')}. Leur contrat de mariage dresse la liste des esclaves de Michel, avec un prix pour chacun.</p>
   ${contrat()}
   <p>Marie Joseph en possède aussi : Anne, Alexandre, Alexandrine, Félicien, Auguste et Andria.</p>
-  ${sources(S.contrat, S.felicien)}
-  <h4>Jeanne Mornette</h4>
-  <p>Jeanne a environ 50 ans quand elle reçoit son nom, en janvier 1851. Elle avait vécu chez ${nom('michel-archange-tuder-1810', 'Michel Archange Tuder')}. Elle meurt moins de cinq mois plus tard, le 8 juin.</p>
-  ${sources(S.mornette)}
-  ${piste(`<p><b>Trois autres ancêtres.</b> En mars 1849, Jean Pierre, Jeanne et Jean reçoivent le nom Pioche : ils vivent sur l’habitation de ${nom('devL10', 'Lucien Devarieux')}. Le 1er juin 1848, cinq jours après l’abolition, Victor naît chez un Jean Baptiste Poullin, sans doute ${nom('jpou86', 'celui de l’arbre')}. En 1841, une « veuve Saint-Auret » possède des esclaves : c’est ${nom('favreauMM', 'Marie Madeleine Favreau')}, ou sa belle-fille.</p>${sources(S.pioche, S.victor, S.rosette)}`)}
+  <details class="srx"><summary>Sources</summary>${sources(S.contrat, S.felicien)}</details>
 </section>
+${mornette()}
 <section class="large">
   <h3>Les vies en parallèle</h3>
   <p>Au moins ${nombre} ancêtres de Stéphane sont en vie le 27 mai 1848. Touchez une ligne pour ouvrir la fiche.</p>
   ${graphique}
   <p class="cle"><i></i>Bout effacé : date approximative ou inconnue. Nom souligné en pointillés : ancêtre probable, non prouvé. « Les autres » : les documents lus jusqu’ici ne citent pas d’esclaves chez eux.</p>
-  ${sources(S.premiere, S.abolition, S.cholera)}
+  <details class="srx"><summary>Sources</summary>${sources(S.premiere, S.abolition, S.cholera)}</details>
 </section>
-<section>
-  <h3>Après</h3>
-  <p>En 1849, une loi accorde 126 millions de francs aux anciens propriétaires d’esclaves des colonies françaises.</p>
-  ${sources(S.indemnite)}
-  <p>Reine vit libre cinq ans et demi. Elle meurt le 17 novembre 1853 au hameau Monrepos, aux Abymes. L’acte la dit née « de parents inconnus ».</p>
-  <p>Le 17 avril 1858, Ambroise va à la mairie déclarer la naissance de son fils ${nom('François MENERVILLE', 'François')}. L’enfant est né libre, et il a un nom dès sa naissance : Ménerville.</p>
-  ${sources(S.deces, S.francois)}
-</section>`);
+${apres()}`);
 }
 
 /** @type {import('./recit.js').Chapitre} */

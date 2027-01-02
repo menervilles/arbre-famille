@@ -1,6 +1,7 @@
 // Chapitre « 1794 » : huit ans de liberté, puis le retour de l'esclavage, vus dans le registre de La Désirade.
 // Uniquement des faits sourcés. Le lien avec Reine, Fanchon, Julie et Charles est encore une piste.
-import { insecables, nom, piste, sources } from './recit-outils.js';
+import { insecables, nom, sources } from './recit-outils.js';
+import { debutPeint, PISTE, planche, recitatif, scene } from './recit-peintures.js';
 
 const REGISTRES = 'https://www.geneanet.org/registres/view';
 const DESIRADE = 'https://famillesdeladesirade.over-blog.com';
@@ -121,53 +122,174 @@ function lesMots() {
 </figure>`;
 }
 
+const IMAGES = '1794';
+
+const juin = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c3',
+        plans: scene('flotte', 'fond', 'sujet', 'devant'),
+        cadre: '56% 62%',
+        dit: 'Peinture : sous un ciel d’orage, un couple de dos regarde passer des navires de guerre',
+        haut: recitatif(
+          `<p>Avril 1794. Les Anglais prennent la Guadeloupe. Ils emmènent des habitants, dont deux de La Désirade. L’un d’eux, « Salinière Martineau fils », est sans doute parent de ${nom('martineauJP', 'Jean Pierre Martineau')} : on ne sait pas qui c’est.</p>`,
+        ),
+      },
+      {
+        taille: 'c3 haute',
+        plans: scene('proclame', 'fond', 'sujet', 'devant'),
+        encre: true,
+        cadre: '52% 66%',
+        dit: 'Peinture : une foule de dos écoute un officier, devant une maison au drapeau tricolore',
+        haut: recitatif(
+          '<h3>Le 7 juin 1794</h3><p>Des soldats arrivent de France avec Victor Hugues, l’envoyé de la Convention. Le 7, il proclame la fin de l’esclavage.</p>',
+        ),
+      },
+      {
+        taille: 'c3',
+        plans: scene('garde', 'fond', 'devant'),
+        cadre: '46% 62%',
+        dit: 'Peinture : un jeune garde de dos, son fusil à l’épaule, face à la mer sous la lune',
+        haut: recitatif(
+          `<p>En 1796, on recense La Désirade. La veuve Robin, ${nom('gollinME', 'Marie Magdeleine Gollin')}, cultive le coton avec ses enfants. Son fils ${nom('robinJBJ', 'Julien')}, 18 ans, est garde national.</p>`,
+        ),
+      },
+    ],
+    S.anglais,
+    S.deportes,
+    S.chronologie,
+    S.robin,
+  );
+
+const pasPartir = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c6 grande',
+        plans: scene('barriere', 'fond', 'sujet', 'devant'),
+        cadre: '50% 76%',
+        dit: 'Peinture : une femme de dos devant une barrière fermée, au bord d’un champ de coton',
+        haut: recitatif(
+          '<h3>Libres, mais pas de partir</h3><p>Les anciens esclaves deviennent citoyens. On les appelle « cultivateurs ». Mais ils doivent rester sur leur ancienne habitation, sauf pour entrer à l’armée. Ils ne votent jamais.</p>',
+        ),
+        bas: recitatif(
+          '<p>En 1799, un règlement leur promet un salaire : on ne sait pas s’il a été payé à La Désirade.</p>',
+        ),
+      },
+      {
+        haut: '<p class="voix">Victoire, 15 ans. Luce, 15 ans. Marianne, 11 ans.</p>',
+        bas: `<p>Trois cultivatrices, recensées en 1796 : Victoire chez la veuve Robin, Luce et Marianne chez ${nom('robinMM51', 'Marie Madeleine Robin')}, la veuve Favreau. On les retrouve sans doute toutes les trois dans le registre, six ans plus tard : Marianne y est écrite Marie-Anne.</p>`,
+      },
+    ],
+    S.glossaire,
+    S.chronologie,
+    S.robin,
+    S.huit,
+  );
+
+const leMot = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c3',
+        plans: scene('mot', 'fond', 'sujet'),
+        cadre: '50% 45%',
+        dit: 'Peinture : une page de registre, avec des mots rayés',
+        bas: recitatif(
+          '<p>En février, Luce est une citoyenne. En juin, on écrit déjà que Marie « appartient » à quelqu’un. En août, le mot « citoyenne » a disparu pour les mères. Les propriétaires, eux, le gardent.</p>',
+        ),
+      },
+      {
+        taille: 'c3',
+        plans: scene('soldats', 'fond', 'sujet', 'devant'),
+        cadre: '50% 66%',
+        dit: 'Peinture : une rangée de soldats de dos, au crépuscule',
+        haut: recitatif(
+          '<p>Le salaire promis est supprimé. En Guadeloupe, on recommence à vendre des personnes dès juillet 1802. La loi, elle, n’est publiée qu’en mai 1803.</p>',
+        ),
+      },
+    ],
+    S.huit,
+    S.chronologie,
+    S.glossaire,
+  );
+
+const parrains = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c4 grande',
+        plans: scene('bapteme', 'fond', 'sujet', 'devant'),
+        cadre: '50% 70%',
+        dit: 'Peinture : une femme porte un bébé vers l’église, entre un homme et une autre femme',
+        haut: recitatif(
+          `<h3>Le parrain et la marraine</h3><p>Février 1802. D’après David Quénéhervé, Lucile a pour parrain ${nom('gedeon', 'Gédéon Saint-Auret')}, 16 ans, et pour marraine ${nom('favreauMM', 'Marie Madeleine Favreau')}, 19 ans, la fille de la veuve.</p>`,
+        ),
+        bas: recitatif('<p>Ils se marient l’année suivante. Stéphane descend d’eux.</p>'),
+      },
+      {
+        taille: 'c2',
+        haut: '<p>Le 29 août, Gédéon est encore parrain, celui de Valentin. C’est la même habitation, la même année.</p>',
+        bas: '<p class="voix">Lucile était la fille d’une « citoyenne ».</p><p class="voix">Valentin est le fils d’une femme « appartenante ».</p>',
+      },
+      {
+        bas: `<p>Ce jour-là, ${nom('robinBe', 'Benjamin Robin')} et ${nom('devMF84', 'Marie Françoise Devarieux')}, deux autres ancêtres, sont parrain et marraine du petit Jean Pierre.</p>`,
+      },
+    ],
+    S.huit,
+    S.aout,
+    S.aoutSuite,
+    S.noces,
+  );
+
+const encore = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c6 grande',
+        plans: scene('enfants', 'fond', 'sujet', 'devant'),
+        cadre: '50% 72%',
+        dit: 'Peinture : deux petites filles de dos face à la mer, sous la lune',
+        haut: recitatif(
+          `<h3>Quarante-six ans de plus</h3><p>Ailleurs en Guadeloupe, d’autres enfants perdent leur liberté. Si les âges écrits en 1848 et 1849 sont justes, ${nom('Reine MENERVILLE', 'Reine')} a environ 8 ans en 1802, et ${nom('fanchon-bellon-1796', 'Fanchon')} 6 ans. Fanchon serait donc née libre.</p>`,
+        ),
+      },
+      {
+        haut: '<p class="voix">Tous les quatre attendront 1848.</p>',
+        bas: `<div>${PISTE}<p>${nom('Charles BRIGIT', 'Charles')} et ${nom('Julie NATENDAL', 'Julie')} naissent vers 1803, juste après. Tous les quatre sont des ancêtres probables de Stéphane : il manque encore des actes pour le prouver.</p><p><button class="suite" data-chap="1848">Lire la suite en 1848</button></p></div>`,
+      },
+    ],
+    S.reine,
+    S.fanchon,
+    S.charles,
+    S.julie,
+  );
+
 const ecrire = () =>
   insecables(`
-<div class="ouv">
-  <p class="an1" aria-hidden="true">1794</p>
-  <h2><span class="lu">1794 : </span>La liberté reprise</h2>
-  <p>En 1794, l’esclavage est aboli en Guadeloupe. En 1802, Bonaparte le rétablit. Dans le registre de La Désirade, on voit la liberté s’en aller, mot après mot.</p>
-</div>
-<section>
-  <h3>Le 7 juin 1794</h3>
-  <p>En avril 1794, les Anglais prennent la Guadeloupe. Ils emmènent des habitants, dont deux de La Désirade. L’un d’eux, « Salinière Martineau fils », est sans doute parent de ${nom('martineauJP', 'Jean Pierre Martineau')} : on ne sait pas qui c’est.</p>
-  <p>En juin, des soldats arrivent de France avec Victor Hugues, l’envoyé de la Convention. Le 7, il proclame la fin de l’esclavage.</p>
-  ${sources(S.anglais, S.deportes, S.chronologie)}
-</section>
-<section>
-  <h3>Libres, mais pas de partir</h3>
-  <p>Les anciens esclaves deviennent citoyens. On les appelle « cultivateurs ». Mais ils doivent rester sur leur ancienne habitation, sauf pour entrer à l’armée. Ils ne votent jamais. En 1799, un règlement leur promet un salaire : on ne sait pas s’il a été payé à La Désirade.</p>
-  <p>En 1796, on recense l’île. La veuve Robin, ${nom('gollinME', 'Marie Magdeleine Gollin')}, cultive le coton avec ses enfants. Son fils ${nom('robinJBJ', 'Julien')}, 18 ans, est garde national. Parmi les cultivatrices, il y a Victoire, 15 ans.</p>
-  <p>Chez ${nom('robinMM51', 'Marie Madeleine Robin')}, la veuve Favreau, on trouve Luce, 15 ans, et Marianne, 11 ans. On les retrouve sans doute toutes les trois dans le registre, six ans plus tard : Marianne y est écrite Marie-Anne.</p>
-  ${sources(S.glossaire, S.chronologie, S.robin, S.huit)}
-</section>
-<section class="large">
+${debutPeint(
+  '1794',
+  'La liberté reprise',
+  'En 1794, l’esclavage est aboli en Guadeloupe. En 1802, Bonaparte le rétablit. Dans le registre de La Désirade, on voit la liberté s’en aller, mot après mot.',
+)}
+${juin()}
+${pasPartir()}
+<section class="large acote">
   <h3>Sept mois, neuf actes</h3>
   <p>En 1802, le registre de La Désirade note huit enfants de cultivatrices, et la mort d’un cultivateur. Voici comment il nomme ces personnes, de février à août.</p>
   ${lesMots()}
   <p class="cle">Mots des actes, dans l’orthographe d’aujourd’hui. Celui du 18 avril est connu par le résumé de David Quénéhervé, qui a étudié ces naissances.</p>
-  ${sources(S.huit, S.affriquin, S.aout, S.aoutSuite, S.chronologie, S.glossaire)}
+  <details class="srx"><summary>Sources</summary>${sources(S.huit, S.affriquin, S.aout, S.aoutSuite, S.chronologie, S.glossaire)}</details>
 </section>
-<section>
-  <p>En février, Luce est une citoyenne. En juin, on écrit déjà que Marie « appartient » à quelqu’un. En août, le mot « citoyenne » a disparu pour les mères. Les propriétaires, eux, le gardent.</p>
-  <p>Le salaire promis est supprimé. En Guadeloupe, on recommence à vendre des personnes dès juillet 1802. La loi, elle, n’est publiée qu’en mai 1803.</p>
-  ${sources(S.huit, S.chronologie, S.glossaire)}
-</section>
-<section>
-  <h3>Le parrain et la marraine</h3>
-  <p>En février 1802, d’après David Quénéhervé, Lucile a pour parrain ${nom('gedeon', 'Gédéon Saint-Auret')}, 16 ans, et pour marraine ${nom('favreauMM', 'Marie Madeleine Favreau')}, 19 ans, la fille de la veuve. Ils se marient l’année suivante. Stéphane descend d’eux.</p>
-  <p>Le 29 août, Gédéon est encore parrain, celui de Valentin. C’est la même habitation, la même année. Mais Lucile était la fille d’une « citoyenne ». Valentin, né deux mois plus tôt, est le fils d’une femme « appartenante ».</p>
-  <p>Ce jour-là, ${nom('robinBe', 'Benjamin Robin')} et ${nom('devMF84', 'Marie Françoise Devarieux')}, deux autres ancêtres, sont parrain et marraine du petit Jean Pierre.</p>
-  ${sources(S.huit, S.aout, S.aoutSuite, S.noces)}
-</section>
-<section>
-  <h3>Quarante-six ans de plus</h3>
-  <p>Ailleurs en Guadeloupe, d’autres enfants perdent leur liberté. Si les âges écrits en 1848 et 1849 sont justes, ${nom('Reine MENERVILLE', 'Reine')} a environ 8 ans en 1802, et ${nom('fanchon-bellon-1796', 'Fanchon')} 6 ans. Fanchon serait donc née libre. ${nom('Charles BRIGIT', 'Charles')} et ${nom('Julie NATENDAL', 'Julie')} naissent vers 1803, juste après.</p>
-  <p>Tous les quatre attendront 1848.</p>
-  ${piste('<p>Reine, Fanchon, Charles et Julie sont des ancêtres probables de Stéphane. Il manque encore des actes pour le prouver.</p>')}
-  <p><button class="suite" data-chap="1848">Lire la suite en 1848</button></p>
-  ${sources(S.reine, S.fanchon, S.charles, S.julie)}
-</section>`);
+${leMot()}
+${parrains()}
+${encore()}`);
 
 /** @type {import('./recit.js').Chapitre} */
 export const chapitre1794 = { annee: '1794', titre: 'La liberté reprise', ecrire };

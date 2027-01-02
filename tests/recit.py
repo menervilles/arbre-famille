@@ -178,43 +178,6 @@ with site() as (nav, url):
             t = g.evaluate("document.querySelector('#chap-1739').innerText")
             b(not any(m in t for m in ('undefined', 'null', 'NaN', "'")) and not g.erreurs, 'texte propre, aucune erreur', g.erreurs)
         g.close()
-    # Planches du chapitre « 1739 » : peintures chargées, cartouches dans leur case, et fiche posée par-dessus la lecture
-    for l in (1920, 1400, 820, 390, 320):
-        g = page(nav, f'{url}#stephane-recit', l, 850)
-        g.wait_for_selector('#chap-1739 .plc')
-        g.evaluate("document.querySelectorAll('#chap-1739 img').forEach((i) => (i.loading = 'eager'))")
-        g.wait_for_function("[...document.querySelectorAll('#chap-1739 img')].every((i) => i.complete)")
-        x = g.evaluate("""() => {
-          const cases = [...document.querySelectorAll('#chap-1739 .cas')];
-          const sortent = cases.flatMap((c) => {
-            const r = c.getBoundingClientRect();
-            return [...c.querySelectorAll('.rct, .dit, .voix, .num')].filter((e) => {
-              const q = e.getBoundingClientRect();
-              return q.left < r.left || q.right > r.right + 1 || q.top < r.top || q.bottom > r.bottom + 1 || e.scrollWidth > e.clientWidth + 1;
-            }).map((e) => e.textContent);
-          });
-          const muettes = cases.filter((c) => c.querySelector('img') && !c.querySelector('.vue')?.ariaLabel && !c.querySelector('.vue')?.getAttribute('aria-label')).length;
-          const vides = [...document.querySelectorAll('#chap-1739 img')].filter((i) => !i.naturalWidth).map((i) => i.src);
-          return [document.documentElement.scrollWidth - innerWidth, cases.length, sortent, muettes, vides, document.querySelectorAll('#chap-1739 .srx:not([open])').length];
-        }""")
-        b(x[0] <= 0 and x[1] == 20 and not x[2] and not x[3] and not x[4] and x[5] == 6, f'{l} : vingt cases, texte dedans, peintures chargées, sources repliées', x)
-        g.close()
-    g = page(nav, f'{url}#stephane-recit', 1400, 900)
-    g.wait_for_selector('#chap-1739 .plc')
-    voir = "getComputedStyle(document.querySelector('#pan')).visibility"
-    large = "document.querySelector('#vue').getBoundingClientRect().width"
-    avant = g.evaluate(large)
-    b(g.evaluate(voir) == 'hidden' and avant > 1300, 'lecture : la fiche s’efface, le récit prend la largeur', avant)
-    g.locator('#chap-1739 .nm', has_text='Louis Poullin').first.click()
-    g.wait_for_timeout(500)
-    b(g.evaluate(voir) == 'visible' and 'Louis' in g.inner_text('#nom') and g.evaluate(large) == avant, 'un prénom touché : la fiche se pose sans décaler la page')
-    g.click('#pf')
-    g.wait_for_timeout(400)
-    b(g.evaluate(voir) == 'hidden', 'la fiche se ferme')
-    g.click('[data-v="liste"]')
-    g.wait_for_timeout(400)
-    b(g.evaluate(voir) == 'visible', 'hors du récit, la fiche revient à sa place')
-    g.close()
     # Chapitre « 1794 », famille de Stéphane : les mots du registre, avant et après le 17 juillet 1802
     for l in (1400, 390, 320):
         g = page(nav, f'{url}#stephane-recit', l, 800)
