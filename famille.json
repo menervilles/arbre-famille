@@ -11723,7 +11723,7 @@
                                       "sexe": "M",
                                       "sources": [
                                         {
-                                          "type": "releve",
+                                          "type": "acte",
                                           "titre": "Mariage Favreau et Dufleau, 11 février 1732, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/360569/2"
                                         },
@@ -11753,7 +11753,7 @@
                                       "sexe": "F",
                                       "sources": [
                                         {
-                                          "type": "releve",
+                                          "type": "acte",
                                           "titre": "Mariage Favreau et Dufleau, 11 février 1732, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/360569/2"
                                         },
@@ -11783,7 +11783,7 @@
                                           "sexe": "M",
                                           "sources": [
                                             {
-                                              "type": "releve",
+                                              "type": "acte",
                                               "titre": "Mariage Favreau et Dufleau, 11 février 1732, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/360569/2"
                                             },
@@ -11825,7 +11825,7 @@
                                           "sexe": "F",
                                           "sources": [
                                             {
-                                              "type": "releve",
+                                              "type": "acte",
                                               "titre": "Mariage Favreau et Dufleau, 11 février 1732, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/360569/2"
                                             },
@@ -11913,6 +11913,11 @@
                                       "sources": [
                                         {
                                           "type": "acte",
+                                          "titre": "Baptême de Magdelaine Elisabeth Seveaux, avril 1731, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/359747/3"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Sépulture d’Elisabeth Seveaux, 25 février 1763, La Désirade",
                                           "url": "https://www.geneanet.org/registres/view/361871/4"
                                         },
@@ -11920,11 +11925,6 @@
                                           "type": "acte",
                                           "titre": "Mariage Robin et Seveaux, 4 octobre 1750, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/363840/12"
-                                        },
-                                        {
-                                          "type": "releve",
-                                          "titre": "Baptême de Magdelaine Elisabeth Seveaux, 26 mars 1731, Saint-François",
-                                          "url": "https://www.geneanet.org/registres/view/359747/3"
                                         },
                                         {
                                           "type": "arbre",
@@ -11970,9 +11970,14 @@
                                               "url": "https://www.geneanet.org/registres/view/362940/7"
                                             },
                                             {
-                                              "type": "releve",
-                                              "titre": "Mariage Seveaux et Fauchon, 13 mai 1727, Saint-François",
+                                              "type": "acte",
+                                              "titre": "Mariage de Jean Baptiste Seveaux et Marie Madelaine Fauchon, 13 mai 1727, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/360206/6"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Jean Baptiste Seveaux, le cadet, et Marie Magdelaine Sablon, 8 mai 1731, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/359747/4"
                                             },
                                             {
                                               "type": "arbre",
@@ -11985,6 +11990,71 @@
                                               "date": "13/05/1727",
                                               "lieu": "Saint-François",
                                               "avec": "Marie Madelaine FAUCHON"
+                                            }
+                                          ],
+                                          "fratrie": "jean-seveaux-jeanne-saunier",
+                                          "histoire": [
+                                            {
+                                              "titre": "Deux frères, un seul prénom",
+                                              "texte": "En 1727, le curé écrit « Jean Baptiste Seveaux l’aîné ». Quatre ans plus tard, un autre Jean Baptiste Seveaux se marie dans la même église, avec les mêmes parents. Les deux frères portaient le même prénom.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Mariage de l’aîné, 1727",
+                                                  "url": "https://www.geneanet.org/registres/view/360206/6"
+                                                },
+                                                {
+                                                  "titre": "Mariage du cadet, 1731",
+                                                  "url": "https://www.geneanet.org/registres/view/359747/4"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "id": "jean-seveaux",
+                                              "nom": "Jean SEVEAUX",
+                                              "sexe": "M",
+                                              "note": "encore en vie en 1731 : il est parrain de sa petite-fille",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Jean Baptiste Seveaux et Marie Madelaine Fauchon, 13 mai 1727, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/360206/6"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Jean Baptiste Seveaux, le cadet, et Marie Magdelaine Sablon, 8 mai 1731, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/359747/4"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Magdelaine Elisabeth Seveaux, avril 1731, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/359747/3"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "id": "jeanne-saunier",
+                                              "nom": "Jeanne SAUNIER",
+                                              "sexe": "F",
+                                              "note": "encore en vie en 1733 : elle est marraine et signe d’une croix",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Jean Baptiste Seveaux et Marie Madelaine Fauchon, 13 mai 1727, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/360206/6"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Jean Baptiste Seveaux, le cadet, et Marie Magdelaine Sablon, 8 mai 1731, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/359747/4"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême d’une petite-fille, 2 mai 1733, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/362244/5"
+                                                }
+                                              ]
                                             }
                                           ]
                                         },
@@ -12002,8 +12072,8 @@
                                               "url": "https://www.geneanet.org/registres/view/362649/6"
                                             },
                                             {
-                                              "type": "releve",
-                                              "titre": "Mariage Seveaux et Fauchon, 13 mai 1727, Saint-François",
+                                              "type": "acte",
+                                              "titre": "Mariage de Jean Baptiste Seveaux et Marie Madelaine Fauchon, 13 mai 1727, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/360206/6"
                                             },
                                             {
@@ -12026,9 +12096,47 @@
                                               "sexe": "M",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Jean Baptiste Seveaux et Marie Madelaine Fauchon, 13 mai 1727, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/360206/6"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture du sieur Fauchon, mars 1726, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/363057/5"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de François Fauchon, 18 novembre 1715, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/360796/5"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Marie Magdelaine Devarieux, 27 novembre 1704 : il est parrain, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/363618/3"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "deces": "mars 1726",
+                                              "lieuDeces": "Saint-François",
+                                              "histoire": [
+                                                {
+                                                  "titre": "Fauchon, un surnom",
+                                                  "texte": "Au mariage de sa fille, en 1727, le curé l’appelle « Jean Laplume dit Fauchon ». Fauchon était donc un surnom, devenu le nom de ses enfants. Jean ne savait pas écrire : en 1704, parrain d’une petite Devarieux, il signe d’une croix.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Mariage de 1727",
+                                                      "url": "https://www.geneanet.org/registres/view/360206/6"
+                                                    },
+                                                    {
+                                                      "titre": "Baptême de 1704",
+                                                      "url": "https://www.geneanet.org/registres/view/363618/3"
+                                                    }
+                                                  ]
                                                 }
                                               ]
                                             },
@@ -12037,11 +12145,22 @@
                                               "sexe": "F",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Jean Baptiste Seveaux et Marie Madelaine Fauchon, 13 mai 1727, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/360206/6"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de François Fauchon, 18 novembre 1715, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/360796/5"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
-                                              ]
+                                              ],
+                                              "note": "son nom est difficile à lire et change d’un acte à l’autre"
                                             }
                                           ]
                                         }
@@ -12901,7 +13020,7 @@
                                       "naissance": "vers 1703",
                                       "deces": "20/01/1773",
                                       "lieuDeces": "Saint-François",
-                                      "note": "remarié le 30 novembre 1752",
+                                      "note": "marié d’abord, le 1er août 1730, à Marie Catherine Augé",
                                       "sources": [
                                         {
                                           "type": "releve",
@@ -12909,9 +13028,19 @@
                                           "url": "https://www.geneanet.org/registres/view/359603/21"
                                         },
                                         {
-                                          "type": "releve",
-                                          "titre": "Mariage Fortin et Duval, 30 novembre 1752, Saint-François",
+                                          "type": "acte",
+                                          "titre": "Mariage de Pierre Fortin et Catherine Duval, 30 novembre 1752, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/359690/17"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Pierre Fortin et Marie Catherine Augé, 1er août 1730, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/359948/7"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Marie Augé, 12 avril 1752, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/359690/6"
                                         },
                                         {
                                           "type": "arbre",
@@ -12927,6 +13056,26 @@
                                         }
                                       ],
                                       "fratrie": "charles-fortin-elizabeth-bourgeois",
+                                      "histoire": [
+                                        {
+                                          "titre": "À 49 ans, ses parents s’opposent",
+                                          "texte": "En avril 1752, sa première femme, Marie Augé, meurt noyée en mer. Pierre veut se remarier avec Catherine Duval, veuve elle aussi. Ses vieux parents s’y opposent. Le juge de Sainte-Anne déclare leur opposition « non valable ». Le mariage a lieu le 30 novembre. Quatre mois plus tard naît un fils, qui vit six jours.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1752",
+                                              "url": "https://www.geneanet.org/registres/view/359690/17"
+                                            },
+                                            {
+                                              "titre": "Sépulture de Marie Augé, 1752",
+                                              "url": "https://www.geneanet.org/registres/view/359690/6"
+                                            },
+                                            {
+                                              "titre": "Baptême de Michel, 1753",
+                                              "url": "https://www.geneanet.org/registres/view/359119/5"
+                                            }
+                                          ]
+                                        }
+                                      ],
                                       "parents": [
                                         {
                                           "id": "fortinC",
@@ -12936,8 +13085,13 @@
                                           "lieuNaissance": "Capesterre-Belle-Eau",
                                           "sources": [
                                             {
-                                              "type": "releve",
-                                              "titre": "Mariage Fortin et Duval, 30 novembre 1752, Saint-François",
+                                              "type": "acte",
+                                              "titre": "Sépulture de Jean Charles Fortin, 9 juin 1753, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/359119/7"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Pierre Fortin et Catherine Duval, 30 novembre 1752, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/359690/17"
                                             },
                                             {
@@ -12953,6 +13107,9 @@
                                             }
                                           ],
                                           "fratrie": "jacques-fortin-marie-colin",
+                                          "deces": "juin 1753",
+                                          "lieuDeces": "Saint-François",
+                                          "note": "enterré dans l’église, à environ 86 ans",
                                           "parents": [
                                             {
                                               "nom": "Jacques FORTIN",
@@ -13017,8 +13174,18 @@
                                           "sexe": "F",
                                           "sources": [
                                             {
-                                              "type": "releve",
-                                              "titre": "Mariage Fortin et Duval, 30 novembre 1752, Saint-François",
+                                              "type": "acte",
+                                              "titre": "Baptême de Jean Martigny, 28 janvier 1721 : elle est marraine et grand-mère, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/363456/7"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Michel Fortin, 28 juillet 1736, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/361902/5"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Pierre Fortin et Catherine Duval, 30 novembre 1752, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/359690/17"
                                             },
                                             {
@@ -13034,6 +13201,7 @@
                                             }
                                           ],
                                           "fratrie": "jean-bourgeois-marguerite-rodriguez",
+                                          "note": "marraine de son petit-fils Michel en 1736 ; encore en vie en 1752",
                                           "parents": [
                                             {
                                               "nom": "Jean BOURGEOIS",
@@ -13098,7 +13266,7 @@
                                       "id": "duvalC",
                                       "nom": "Catherine DUVAL",
                                       "sexe": "F",
-                                      "naissance": "vers 1719",
+                                      "naissance": "vers 1717",
                                       "deces": "13/01/1787",
                                       "lieuDeces": "Saint-François",
                                       "sources": [
@@ -13108,8 +13276,13 @@
                                           "url": "https://www.geneanet.org/registres/view/360921/1"
                                         },
                                         {
-                                          "type": "releve",
-                                          "titre": "Mariage Fortin et Duval, 30 novembre 1752, Saint-François",
+                                          "type": "acte",
+                                          "titre": "Mariage de Jean Baptiste Simon et Catherine Duval, 28 avril 1739, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/363746/5"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Pierre Fortin et Catherine Duval, 30 novembre 1752, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/359690/17"
                                         },
                                         {
@@ -13126,6 +13299,23 @@
                                         }
                                       ],
                                       "fratrie": "louis-duval-anne-guenon",
+                                      "note": "veuve de Jean Baptiste Simon, épousé le 28 avril 1739",
+                                      "histoire": [
+                                        {
+                                          "titre": "Un mariage contesté",
+                                          "texte": "Catherine est veuve, avec des enfants, quand elle épouse Pierre Fortin en 1752. Les parents de Pierre s’y opposent, mais un juge leur donne tort. Elle ne sait pas signer.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1752",
+                                              "url": "https://www.geneanet.org/registres/view/359690/17"
+                                            },
+                                            {
+                                              "titre": "Premier mariage, 1739",
+                                              "url": "https://www.geneanet.org/registres/view/363746/5"
+                                            }
+                                          ]
+                                        }
+                                      ],
                                       "parents": [
                                         {
                                           "id": "duvalL",
@@ -13134,9 +13324,14 @@
                                           "lieuNaissance": "Montmorency",
                                           "sources": [
                                             {
-                                              "type": "releve",
+                                              "type": "acte",
                                               "titre": "Mariage Duval et Guenon, 14 juin 1700, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/361572/2"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture du sieur Duval, 14 juillet 1729, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/362132/11"
                                             },
                                             {
                                               "type": "arbre",
@@ -13150,7 +13345,10 @@
                                               "lieu": "Saint-François",
                                               "avec": "Anne GUENON"
                                             }
-                                          ]
+                                          ],
+                                          "deces": "juillet 1729",
+                                          "lieuDeces": "Saint-François",
+                                          "note": "l’acte de sépulture dit seulement « le sieur Duval »"
                                         },
                                         {
                                           "id": "guenon",
@@ -13178,7 +13376,7 @@
                                               "url": "https://www.geneanet.org/registres/view/359603/18"
                                             },
                                             {
-                                              "type": "releve",
+                                              "type": "acte",
                                               "titre": "Mariage Duval et Guenon, 14 juin 1700, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/361572/2"
                                             },
@@ -13932,7 +14130,7 @@
                                   "id": "devP24",
                                   "nom": "Pierre DEVARIEUX",
                                   "sexe": "M",
-                                  "naissance": "1724",
+                                  "naissance": "06/03/1724",
                                   "lieuNaissance": "Saint-François",
                                   "deces": "11/11/1768",
                                   "lieuDeces": "La Désirade",
@@ -13943,14 +14141,14 @@
                                       "url": "https://www.geneanet.org/registres/view/363996/7"
                                     },
                                     {
-                                      "type": "releve",
-                                      "titre": "Mariage Devarieux et Robin, 8 février 1741, Saint-François",
-                                      "url": "https://www.geneanet.org/registres/view/360606/4"
+                                      "type": "acte",
+                                      "titre": "Baptême de Pierre Devarieux, 26 mars 1724, Saint-François",
+                                      "url": "https://www.geneanet.org/registres/view/359791/11"
                                     },
                                     {
-                                      "type": "releve",
-                                      "titre": "Baptême de Pierre Devarieux, 16 mars 1724, Saint-François",
-                                      "url": "https://www.geneanet.org/registres/view/359791/11"
+                                      "type": "acte",
+                                      "titre": "Mariage Devarieux et Robin, 8 février 1741, Saint-François",
+                                      "url": "https://www.geneanet.org/registres/view/360606/4"
                                     },
                                     {
                                       "type": "acte",
@@ -13981,8 +14179,8 @@
                                       "lieuDeces": "Anse-Bertrand",
                                       "sources": [
                                         {
-                                          "type": "releve",
-                                          "titre": "Baptême de Pierre Devarieux, 16 mars 1724, Saint-François",
+                                          "type": "acte",
+                                          "titre": "Baptême de Pierre Devarieux, 26 mars 1724, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/359791/11"
                                         },
                                         {
@@ -14001,7 +14199,7 @@
                                       "lieuDeces": "Anse-Bertrand",
                                       "sources": [
                                         {
-                                          "type": "releve",
+                                          "type": "acte",
                                           "titre": "Baptême de Pierre Devarieux, 16 mars 1724, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/359791/11"
                                         },
@@ -14024,7 +14222,7 @@
                                   "lieuDeces": "La Désirade",
                                   "sources": [
                                     {
-                                      "type": "releve",
+                                      "type": "acte",
                                       "titre": "Mariage Devarieux et Robin, 8 février 1741, Saint-François",
                                       "url": "https://www.geneanet.org/registres/view/360606/4"
                                     },
@@ -14853,7 +15051,7 @@
                                       "id": "gollinL",
                                       "nom": "Louis GOLLIN",
                                       "sexe": "M",
-                                      "naissance": "vers 1723",
+                                      "naissance": "novembre 1721",
                                       "deces": "02/09/1788",
                                       "lieuDeces": "La Désirade",
                                       "sources": [
@@ -14863,7 +15061,12 @@
                                           "url": "https://www.geneanet.org/registres/view/363093/4"
                                         },
                                         {
-                                          "type": "releve",
+                                          "type": "acte",
+                                          "titre": "Baptême des jumeaux Gaulin, 30 novembre 1721, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/363456/15"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Mariage Gollin et Baillancourt, septembre 1746, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/360919/6"
                                         },
@@ -14889,15 +15092,30 @@
                                       "histoire": [
                                         {
                                           "titre": "Trente-cinq ans sur l’île",
-                                          "texte": "Louis est enterré le 3 septembre 1788, à environ 65 ans. L’acte précise qu’il vivait à La Désirade depuis environ trente-cinq ans, donc depuis 1753. La paroisse de l’île est créée l’année suivante.",
+                                          "texte": "Louis est enterré le 3 septembre 1788, à environ 65 ans. L’acte précise qu’il vivait à La Désirade depuis environ trente-cinq ans, donc depuis 1753. Il y était même plus tôt : sa fille Marie Anne y naît en 1747. La paroisse de l’île est créée l’année suivante.",
                                           "liens": [
                                             {
                                               "titre": "Sépulture, 3 septembre 1788",
                                               "url": "https://www.geneanet.org/registres/view/363093/4"
+                                            },
+                                            {
+                                              "titre": "Baptême de Marie Anne, 1747",
+                                              "url": "https://www.geneanet.org/registres/view/361580/11"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "titre": "Un jumeau",
+                                          "texte": "Le 30 novembre 1721, le curé baptise deux garçons de Michel Gollin et de Marie Anne Maugin. Louis est le second. Le prénom de son frère est caché dans la reliure du registre : sans doute Toussaint, comme son parrain.",
+                                          "liens": [
+                                            {
+                                              "titre": "Baptême des jumeaux, 1721",
+                                              "url": "https://www.geneanet.org/registres/view/363456/15"
                                             }
                                           ]
                                         }
                                       ],
+                                      "lieuNaissance": "Saint-François",
                                       "parents": [
                                         {
                                           "voir": "gollinM"
@@ -14911,13 +15129,23 @@
                                       "id": "baillancourt",
                                       "nom": "Marie Anne BAILLANCOURT",
                                       "sexe": "F",
-                                      "naissance": "vers 1721",
+                                      "naissance": "10/09/1721",
                                       "lieuNaissance": "Saint-François",
                                       "sources": [
                                         {
-                                          "type": "releve",
-                                          "titre": "Mariage Gollin et Baillancourt, septembre 1746, Saint-François",
+                                          "type": "acte",
+                                          "titre": "Baptême de Marie Anne Baillancourt, 11 septembre 1721, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/363456/12"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Louis Gollin et Marie Anne Baillancourt, 13 septembre 1746, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/360919/6"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Jacques Léanville, 11 janvier 1744, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/362066/2"
                                         },
                                         {
                                           "type": "acte",
@@ -14938,6 +15166,26 @@
                                         }
                                       ],
                                       "fratrie": "pierre-baillancourt-catherine-larmony",
+                                      "histoire": [
+                                        {
+                                          "titre": "Veuve à 21 ans",
+                                          "texte": "Marie Anne épouse Jacques Léanville en février 1743. Il meurt quatre mois plus tard. Leur fils naît le lendemain de Noël et reçoit le prénom de son père. En 1746, elle se remarie avec Louis Gollin. À ce mariage, elle signe ; lui ne sait pas écrire.",
+                                          "liens": [
+                                            {
+                                              "titre": "Sépulture de Jacques, 1743",
+                                              "url": "https://www.geneanet.org/registres/view/363223/10"
+                                            },
+                                            {
+                                              "titre": "Baptême de leur fils, 1744",
+                                              "url": "https://www.geneanet.org/registres/view/362066/2"
+                                            },
+                                            {
+                                              "titre": "Remariage de 1746",
+                                              "url": "https://www.geneanet.org/registres/view/360919/6"
+                                            }
+                                          ]
+                                        }
+                                      ],
                                       "parents": [
                                         {
                                           "id": "baillP",
@@ -14945,7 +15193,12 @@
                                           "sexe": "M",
                                           "sources": [
                                             {
-                                              "type": "releve",
+                                              "type": "acte",
+                                              "titre": "Mariage de Pierre Baillancourt et Catherine Larmony, 29 août 1719, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/361156/12"
+                                            },
+                                            {
+                                              "type": "acte",
                                               "titre": "Mariage Gollin et Baillancourt, septembre 1746, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/360919/6"
                                             },
@@ -14953,6 +15206,58 @@
                                               "type": "arbre",
                                               "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ],
+                                          "lieuNaissance": "Paris",
+                                          "mariages": [
+                                            {
+                                              "date": "29/08/1719",
+                                              "lieu": "Saint-François",
+                                              "avec": "Catherine LARMONY"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Un Parisien disparu",
+                                              "texte": "Pierre vient de Paris, paroisse Saint-Eustache. Il se marie à Saint-François en 1719 et a trois filles. Puis on perd sa trace. En 1736, le curé le dit « absent depuis plusieurs années ». Ni son départ ni sa mort n’ont été trouvés.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Mariage de 1719",
+                                                  "url": "https://www.geneanet.org/registres/view/361156/12"
+                                                },
+                                                {
+                                                  "titre": "Acte de 1736",
+                                                  "url": "https://www.geneanet.org/registres/view/361902/7"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "id": "louis-baillancourt",
+                                              "nom": "Louis BAILLANCOURT",
+                                              "sexe": "M",
+                                              "note": "de Paris, paroisse Saint-Eustache",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Pierre Baillancourt et Catherine Larmony, 29 août 1719, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/361156/12"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "id": "anne-marechal",
+                                              "nom": "Anne MARÉCHAL",
+                                              "sexe": "F",
+                                              "note": "de Paris, paroisse Saint-Eustache",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Pierre Baillancourt et Catherine Larmony, 29 août 1719, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/361156/12"
+                                                }
+                                              ]
                                             }
                                           ]
                                         },
@@ -14962,7 +15267,22 @@
                                           "sexe": "F",
                                           "sources": [
                                             {
-                                              "type": "releve",
+                                              "type": "acte",
+                                              "titre": "Mariage de Pierre Baillancourt et Catherine Larmony, 29 août 1719, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/361156/12"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Nicolas, fils de Catherine Larmony, 4 janvier 1731, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/359747/1"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture d’un enfant de Catherine Larmony, 4 octobre 1736, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/361902/7"
+                                            },
+                                            {
+                                              "type": "acte",
                                               "titre": "Mariage Gollin et Baillancourt, septembre 1746, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/360919/6"
                                             },
@@ -14970,6 +15290,83 @@
                                               "type": "arbre",
                                               "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                            }
+                                          ],
+                                          "mariages": [
+                                            {
+                                              "date": "29/08/1719",
+                                              "lieu": "Saint-François",
+                                              "avec": "Pierre BAILLANCOURT"
+                                            }
+                                          ],
+                                          "fratrie": "pierre-larmony-jeanne-boyer",
+                                          "histoire": [
+                                            {
+                                              "titre": "Veuve, ou pas ?",
+                                              "texte": "Son mari a disparu. En décembre 1730, Catherine a un fils de Nicolas Reveste. Le curé l’appelle alors « soi-disante veuve » de Baillancourt. En 1736, elle perd un nouveau-né du même homme. Cette fois, le curé écrit que son mari est seulement « absent ». Sans preuve de sa mort, elle ne pouvait pas se remarier.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Baptême de 1731",
+                                                  "url": "https://www.geneanet.org/registres/view/359747/1"
+                                                },
+                                                {
+                                                  "titre": "Sépulture de 1736",
+                                                  "url": "https://www.geneanet.org/registres/view/361902/7"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "id": "pierre-larmony",
+                                              "nom": "Pierre LARMONY",
+                                              "sexe": "M",
+                                              "note": "mort avant juillet 1724",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Pierre Baillancourt et Catherine Larmony, 29 août 1719, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/361156/12"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Charles Laillault et Pauline Larmony, 23 novembre 1717, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/361219/15"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Jean Silet et Marie Thérèse Larmony, 18 juillet 1724, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/359791/17"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "id": "jeanne-boyer",
+                                              "nom": "Jeanne BOYER",
+                                              "sexe": "F",
+                                              "note": "encore en vie en 1736",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Pierre Baillancourt et Catherine Larmony, 29 août 1719, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/361156/12"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de sa petite-fille Marie Catherine Baillancourt, 1720, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/360301/12"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Charles Laillault et Pauline Larmony, 23 novembre 1717, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/361219/15"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture d’un petit-enfant, 4 octobre 1736, Saint-François : « la dame veuve Larmony »",
+                                                  "url": "https://www.geneanet.org/registres/view/361902/7"
+                                                }
+                                              ]
                                             }
                                           ]
                                         }
@@ -15018,7 +15415,7 @@
                                   "lieuDeces": "La Désirade",
                                   "sources": [
                                     {
-                                      "type": "releve",
+                                      "type": "acte",
                                       "titre": "Baptême de Louis Poullin, 7 septembre 1740, Saint-François",
                                       "url": "https://www.geneanet.org/registres/view/362842/11"
                                     },
@@ -15079,7 +15476,7 @@
                                       "id": "leanvilleF",
                                       "nom": "François LÉANVILLE",
                                       "sexe": "M",
-                                      "naissance": "vers 1721",
+                                      "naissance": "septembre 1721",
                                       "lieuNaissance": "Saint-François",
                                       "deces": "04/05/1786",
                                       "lieuDeces": "Approuague (Guyane)",
@@ -15112,8 +15509,13 @@
                                       ],
                                       "sources": [
                                         {
-                                          "type": "releve",
-                                          "titre": "Mariage Léanville et Reveste, 16 novembre 1745, Saint-François",
+                                          "type": "acte",
+                                          "titre": "Baptême de François Léanville, 14 septembre 1721, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/363456/13"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de François Léanville et Marie Reveste, 16 novembre 1745, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/362317/10"
                                         },
                                         {
@@ -15152,7 +15554,7 @@
                                           "sexe": "M",
                                           "sources": [
                                             {
-                                              "type": "releve",
+                                              "type": "acte",
                                               "titre": "Mariage Léanville et Reveste, 16 novembre 1745, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/362317/10"
                                             },
@@ -15178,13 +15580,39 @@
                                               "nom": "Elisabeth NORMANDIE",
                                               "sexe": "F",
                                               "naissance": "vers 1654",
-                                              "deces": "1740",
+                                              "deces": "28/10/1740",
                                               "lieuDeces": "Saint-François",
                                               "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture d’Elisabeth Normandie, 28 octobre 1740, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/362842/12"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de son petit-fils Jacques, septembre 1717, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/361219/14"
+                                                },
                                                 {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "Marraine en 1717",
+                                                  "texte": "En 1717, Elisabeth est marraine de son petit-fils Jacques. Elle est alors remariée à Louis Letellier. Elle meurt un matin d’octobre 1740, chez son fils François, à environ 86 ans. Elle serait donc née vers 1654.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Baptême de 1717",
+                                                      "url": "https://www.geneanet.org/registres/view/361219/14"
+                                                    },
+                                                    {
+                                                      "titre": "Sépulture de 1740",
+                                                      "url": "https://www.geneanet.org/registres/view/362842/12"
+                                                    }
+                                                  ]
                                                 }
                                               ]
                                             }
@@ -15216,7 +15644,17 @@
                                               "url": "https://www.geneanet.org/registres/view/363092/2"
                                             },
                                             {
-                                              "type": "releve",
+                                              "type": "acte",
+                                              "titre": "Baptême de Jean Baptiste Léanville, 17 septembre 1719, Saint-François : elle y est nommée « Lamotagne »",
+                                              "url": "https://www.geneanet.org/registres/view/361156/12"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de François Nicolas Léanville, janvier 1726, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/363057/2"
+                                            },
+                                            {
+                                              "type": "acte",
                                               "titre": "Mariage Léanville et Reveste, 16 novembre 1745, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/362317/10"
                                             },
@@ -15230,7 +15668,8 @@
                                               "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
-                                          ]
+                                          ],
+                                          "note": "dite « la Montagne »"
                                         }
                                       ]
                                     },
@@ -15260,7 +15699,7 @@
                                       ],
                                       "sources": [
                                         {
-                                          "type": "releve",
+                                          "type": "acte",
                                           "titre": "Mariage Léanville et Reveste, 16 novembre 1745, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/362317/10"
                                         },
@@ -15295,8 +15734,13 @@
                                           "sexe": "M",
                                           "sources": [
                                             {
-                                              "type": "releve",
-                                              "titre": "Mariage Revestre et Roussel, 1729, Saint-François",
+                                              "type": "acte",
+                                              "titre": "Baptême de Jacques Reveste, 18 septembre 1701, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/361987/5"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Jacques Reveste et Jeanne Roussel, 12 juillet 1729, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/362132/10"
                                             },
                                             {
@@ -15307,12 +15751,22 @@
                                           ],
                                           "mariages": [
                                             {
-                                              "date": "1729",
+                                              "date": "12/07/1729",
                                               "lieu": "Saint-François",
                                               "avec": "Jeanne ROUSSEL"
                                             }
                                           ],
-                                          "fratrie": "thomas-revestre-marguerite-hullin"
+                                          "fratrie": "thomas-revestre-marguerite-hullin",
+                                          "naissance": "vers 1695",
+                                          "note": "baptisé à 6 ans",
+                                          "parents": [
+                                            {
+                                              "voir": "thomas-revestre"
+                                            },
+                                            {
+                                              "voir": "marguerite-hullin"
+                                            }
+                                          ]
                                         },
                                         {
                                           "voir": "rousselJe"
@@ -15762,13 +16216,13 @@
                                         },
                                         {
                                           "type": "acte",
-                                          "titre": "Mariage Martineau et Roussel, 29 octobre 1738, Saint-François",
-                                          "url": "https://www.geneanet.org/registres/view/361272/8"
+                                          "titre": "Mariage de Jacques Reveste et Jeanne Roussel, 12 juillet 1729, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/362132/10"
                                         },
                                         {
-                                          "type": "releve",
-                                          "titre": "Mariage Revestre et Roussel, 1729, Saint-François",
-                                          "url": "https://www.geneanet.org/registres/view/362132/10"
+                                          "type": "acte",
+                                          "titre": "Mariage Martineau et Roussel, 29 octobre 1738, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/361272/8"
                                         },
                                         {
                                           "type": "acte",
@@ -15783,7 +16237,7 @@
                                       ],
                                       "mariages": [
                                         {
-                                          "date": "1729",
+                                          "date": "12/07/1729",
                                           "lieu": "Saint-François",
                                           "avec": "Jacques REVESTRE"
                                         },
@@ -15802,15 +16256,26 @@
                                           "sources": [
                                             {
                                               "type": "acte",
-                                              "titre": "Mariage Revestre et Roussel, 13 janvier 1722, Saint-François",
+                                              "titre": "Mariage de Louis Reveste et Anne Roussel, 13 janvier 1722, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/361209/7"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de son petit-fils Louis Reveste, 14 novembre 1723, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/360242/16"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Jacques Roussel et Anne Reveste, 25 août 1734, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/360981/6"
                                             },
                                             {
                                               "type": "arbre",
                                               "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
-                                          ]
+                                          ],
+                                          "note": "encore en vie en août 1734, mort avant août 1742"
                                         },
                                         {
                                           "id": "copieux",
@@ -15820,8 +16285,18 @@
                                           "sources": [
                                             {
                                               "type": "acte",
-                                              "titre": "Mariage Revestre et Roussel, 13 janvier 1722, Saint-François",
+                                              "titre": "Mariage de Louis Reveste et Anne Roussel, 13 janvier 1722, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/361209/7"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Thomas Reveste et Marguerite Roussel, 16 octobre 1725, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/361053/16"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Jacques Reveste et Jeanne Roussel, 12 juillet 1729, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/362132/10"
                                             },
                                             {
                                               "type": "arbre",
@@ -15989,13 +16464,13 @@
                                         },
                                         {
                                           "type": "acte",
-                                          "titre": "Mariage Robert et Roussel, 15 juillet 1755, Saint-François",
-                                          "url": "https://www.geneanet.org/registres/view/362916/5"
+                                          "titre": "Baptême de Pierre David Robert, 6 juillet 1729, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/362132/10"
                                         },
                                         {
-                                          "type": "releve",
-                                          "titre": "Baptême de Pierre David Robert, 26 juin 1729, Saint-François",
-                                          "url": "https://www.geneanet.org/registres/view/362132/10"
+                                          "type": "acte",
+                                          "titre": "Mariage Robert et Roussel, 15 juillet 1755, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/362916/5"
                                         },
                                         {
                                           "type": "arbre",
@@ -16036,13 +16511,13 @@
                                         },
                                         {
                                           "type": "acte",
-                                          "titre": "Mariage Robert et Roussel, 15 juillet 1755, Saint-François",
-                                          "url": "https://www.geneanet.org/registres/view/362916/5"
+                                          "titre": "Baptême de Jeanne Louise Roussel, 28 avril 1737, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/362602/4"
                                         },
                                         {
-                                          "type": "releve",
-                                          "titre": "Baptême de Jeanne Louise Roussel, 19 avril 1737, Saint-François",
-                                          "url": "https://www.geneanet.org/registres/view/362602/4"
+                                          "type": "acte",
+                                          "titre": "Mariage Robert et Roussel, 15 juillet 1755, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/362916/5"
                                         },
                                         {
                                           "type": "arbre",
@@ -16079,9 +16554,14 @@
                                           "sexe": "M",
                                           "sources": [
                                             {
-                                              "type": "releve",
-                                              "titre": "Mariage Roussel et Revestre, août 1734, Saint-François",
+                                              "type": "acte",
+                                              "titre": "Mariage de Jacques Roussel et Anne Reveste, 25 août 1734, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/360981/6"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture de Jacques Roussel, décembre 1753, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/359119/16"
                                             },
                                             {
                                               "type": "arbre",
@@ -16095,6 +16575,34 @@
                                               "lieu": "Saint-François",
                                               "avec": "Anne REVESTRE"
                                             }
+                                          ],
+                                          "naissance": "vers 1713",
+                                          "deces": "décembre 1753",
+                                          "lieuDeces": "Saint-François",
+                                          "fratrie": "jacques-roussel-jeanne-copieux",
+                                          "histoire": [
+                                            {
+                                              "titre": "Le parrain épouse la mère",
+                                              "texte": "En octobre 1733, Jacques est parrain d’Anne Rose, fille d’Anne Reveste et de Joseph Louis Auzannet. Le père meurt à Noël. Huit mois plus tard, Jacques veut épouser la veuve. L’Église l’interdit : un parrain est un parent spirituel. Le supérieur des capucins accorde une dispense.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Baptême d’Anne Rose Auzannet, 1733",
+                                                  "url": "https://www.geneanet.org/registres/view/362244/11"
+                                                },
+                                                {
+                                                  "titre": "Mariage de 1734",
+                                                  "url": "https://www.geneanet.org/registres/view/360981/6"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "voir": "rousselJ"
+                                            },
+                                            {
+                                              "voir": "copieux"
+                                            }
                                           ]
                                         },
                                         {
@@ -16103,9 +16611,14 @@
                                           "sexe": "F",
                                           "sources": [
                                             {
-                                              "type": "releve",
-                                              "titre": "Mariage Roussel et Revestre, août 1734, Saint-François",
+                                              "type": "acte",
+                                              "titre": "Mariage de Jacques Roussel et Anne Reveste, 25 août 1734, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/360981/6"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage d’Anne Reveste et Joseph Louis Auzannet, 10 février 1721, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/363456/8"
                                             },
                                             {
                                               "type": "arbre",
@@ -16120,7 +16633,32 @@
                                               "avec": "Jacques ROUSSEL"
                                             }
                                           ],
-                                          "fratrie": "thomas-revestre-marguerite-hullin"
+                                          "fratrie": "thomas-revestre-marguerite-hullin",
+                                          "note": "veuve de Joseph Louis Auzannet, épousé en 1721",
+                                          "histoire": [
+                                            {
+                                              "titre": "Le parrain épouse la mère",
+                                              "texte": "Veuve à la Noël 1733, Anne se remarie en août 1734 avec Jacques Roussel, le parrain de sa dernière fille. Il faut une dispense, car l’Église voit un parrain comme un parent de la mère.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Baptême d’Anne Rose Auzannet, 1733",
+                                                  "url": "https://www.geneanet.org/registres/view/362244/11"
+                                                },
+                                                {
+                                                  "titre": "Mariage de 1734",
+                                                  "url": "https://www.geneanet.org/registres/view/360981/6"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "parents": [
+                                            {
+                                              "voir": "thomas-revestre"
+                                            },
+                                            {
+                                              "voir": "marguerite-hullin"
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
@@ -17812,11 +18350,16 @@
                                       "id": "gauder",
                                       "nom": "Gertrude GAUDER",
                                       "sexe": "F",
-                                      "naissance": "vers 1739",
-                                      "lieuNaissance": "Trois-Rivières",
+                                      "naissance": "26/01/1743",
+                                      "lieuNaissance": "La Désirade",
                                       "deces": "26/11/1786",
                                       "lieuDeces": "Capesterre-Belle-Eau",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Gertrude Gauder, 11 avril 1743, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/363223/7"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Mariage Siminiaty et Gauder, 31 janvier 1769, Capesterre",
@@ -17836,6 +18379,18 @@
                                         }
                                       ],
                                       "fratrie": "simon-gauder-marie-robin",
+                                      "histoire": [
+                                        {
+                                          "titre": "Née à La Désirade",
+                                          "texte": "Ses frères et sœurs naissent presque tous à Trois-Rivières. Gertrude, elle, naît à La Désirade le 26 janvier 1743. L’île n’a pas encore d’église : ses parents la font baptiser à Saint-François, le 11 avril.",
+                                          "liens": [
+                                            {
+                                              "titre": "Baptême de 1743",
+                                              "url": "https://www.geneanet.org/registres/view/363223/7"
+                                            }
+                                          ]
+                                        }
+                                      ],
                                       "parents": [
                                         {
                                           "id": "gauderS",
@@ -18844,6 +19399,11 @@
                                       "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_171.jpg/full/1500,/0/default.jpg"
                                     },
                                     {
+                                      "type": "acte",
+                                      "titre": "Baptême de Jean Baptiste Poullin, 22 avril 1750, à La Désirade, Saint-François",
+                                      "url": "https://www.geneanet.org/registres/view/363840/7"
+                                    },
+                                    {
                                       "type": "arbre",
                                       "titre": "Ancêtres de Aimée Saint-Auret, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -18856,6 +19416,22 @@
                                     }
                                   ],
                                   "fratrie": "louis-poullin-marie-jeanne-gollin",
+                                  "histoire": [
+                                    {
+                                      "titre": "Dix mois sans baptême",
+                                      "texte": "La Désirade n’a pas de curé. En avril 1750, celui de Saint-François passe cinq jours sur l’île et baptise les enfants qui attendent. Jean Baptiste a déjà dix mois. Le curé baptise aussi Mathieu Robert, autre ancêtre de Stéphane.",
+                                      "liens": [
+                                        {
+                                          "titre": "Baptêmes du 21 au 23 avril 1750",
+                                          "url": "https://www.geneanet.org/registres/view/363840/7"
+                                        },
+                                        {
+                                          "titre": "Baptême de Mathieu Robert, 25 avril",
+                                          "url": "https://www.geneanet.org/registres/view/363840/8"
+                                        }
+                                      ]
+                                    }
+                                  ],
                                   "parents": [
                                     {
                                       "id": "pouL02",
@@ -19181,7 +19757,7 @@
                                       "id": "gollinMJ",
                                       "nom": "Marie Jeanne GOLLIN",
                                       "sexe": "F",
-                                      "naissance": "vers 1719",
+                                      "naissance": "31/03/1719",
                                       "lieuNaissance": "Saint-François",
                                       "deces": "09/12/1791",
                                       "lieuDeces": "La Désirade",
@@ -19190,6 +19766,11 @@
                                           "type": "acte",
                                           "titre": "Sépulture de Marie Jeanne Gollin, 72 ans, 10 décembre 1791, La Désirade",
                                           "url": "https://www.geneanet.org/registres/view/359945/4"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Jeanne Gaulin, 9 avril 1719, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/361156/8"
                                         },
                                         {
                                           "type": "acte",
@@ -19229,7 +19810,7 @@
                                               "url": "https://www.geneanet.org/registres/view/363746/12"
                                             },
                                             {
-                                              "type": "releve",
+                                              "type": "acte",
                                               "titre": "Décès de Michel Gollin, 4 janvier 1726, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/363057/1"
                                             },
@@ -19325,14 +19906,14 @@
                                           "url": "https://www.geneanet.org/registres/view/363245/9"
                                         },
                                         {
-                                          "type": "releve",
-                                          "titre": "Mariage Devarieux et Reveste, 6 novembre 1754, Saint-François",
-                                          "url": "https://www.geneanet.org/registres/view/362129/16"
-                                        },
-                                        {
-                                          "type": "releve",
+                                          "type": "acte",
                                           "titre": "Baptême de Pierre Charles Devarieux, 17 janvier 1722, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/361209/7"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage Devarieux et Reveste, 6 novembre 1754, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/362129/16"
                                         },
                                         {
                                           "type": "arbre",
@@ -19357,9 +19938,19 @@
                                           "lieuDeces": "Saint-François",
                                           "sources": [
                                             {
-                                              "type": "releve",
-                                              "titre": "Décès de Charles François Devarieux, 23 décembre 1748, Saint-François",
+                                              "type": "acte",
+                                              "titre": "Sépulture de Charles François Devarieux, 23 décembre 1748, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/360372/7"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Charles François Devarieux et Françoise Langlois, 17 juillet 1725, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/361053/12"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Pierre Charles Devarieux, 17 janvier 1722, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/361209/7"
                                             },
                                             {
                                               "type": "arbre",
@@ -19368,6 +19959,21 @@
                                             }
                                           ],
                                           "fratrie": "charles-devarieux-jeanne-legros",
+                                          "naissance": "vers 1698",
+                                          "lieuNaissance": "Saint-François",
+                                          "note": "marié le 17 juillet 1725 à Françoise Langlois",
+                                          "histoire": [
+                                            {
+                                              "titre": "Le curé arrive trop tard",
+                                              "texte": "Charles François meurt le 23 décembre 1748, à trois heures du matin, à 50 ans. On a envoyé chercher le curé, mais trop tard. Le curé l’écrit dans l’acte et le dit « honnête homme ». Il l’enterre dans l’église.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Sépulture de 1748",
+                                                  "url": "https://www.geneanet.org/registres/view/360372/7"
+                                                }
+                                              ]
+                                            }
+                                          ],
                                           "parents": [
                                             {
                                               "id": "charles-devarieux-1667",
@@ -19376,6 +19982,16 @@
                                               "naissance": "1667",
                                               "lieuNaissance": "Capesterre-Belle-Eau",
                                               "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Marie Magdelaine Devarieux, 27 novembre 1704, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/363618/3"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Charles François Devarieux et Françoise Langlois, 17 juillet 1725, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/361053/12"
+                                                },
                                                 {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
@@ -19446,6 +20062,16 @@
                                               "sexe": "F",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Marie Magdelaine Devarieux, 27 novembre 1704, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/363618/3"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Charles François Devarieux et Françoise Langlois, 17 juillet 1725, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/361053/12"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -19458,23 +20084,23 @@
                                           "id": "desbonnes",
                                           "nom": "Marie Catherine DESBONNES",
                                           "sexe": "F",
-                                          "deces": "1735",
+                                          "deces": "juin 1735",
                                           "lieuDeces": "Saint-François",
                                           "sources": [
                                             {
-                                              "type": "releve",
-                                              "titre": "Décès de Catherine Desbonnes, 1735, Saint-François",
+                                              "type": "acte",
+                                              "titre": "Sépulture de Catherine Desbonnes, épouse Robert, 10 juin 1735, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/359269/6"
                                             },
                                             {
-                                              "type": "releve",
-                                              "titre": "Baptême de Pierre David Robert, 26 juin 1729, Saint-François",
-                                              "url": "https://www.geneanet.org/registres/view/362132/10"
-                                            },
-                                            {
-                                              "type": "releve",
+                                              "type": "acte",
                                               "titre": "Baptême de Pierre Charles Devarieux, 17 janvier 1722, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/361209/7"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Pierre David Robert, 6 juillet 1729, Saint-François",
+                                              "url": "https://www.geneanet.org/registres/view/362132/10"
                                             },
                                             {
                                               "type": "arbre",
@@ -19496,6 +20122,30 @@
                                                   "url": "https://www.geneanet.org/registres/view/362132/10"
                                                 }
                                               ]
+                                            },
+                                            {
+                                              "titre": "La femme d’un autre",
+                                              "texte": "Au baptême de Pierre Charles, en janvier 1722, le curé écrit en latin que Catherine est l’épouse de Richard Dailin, et que l’enfant est né d’une « union illégitime » avec Charles François Devarieux. En 1729, on la retrouve mariée à Jean Robert.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Baptême de 1722",
+                                                  "url": "https://www.geneanet.org/registres/view/361209/7"
+                                                },
+                                                {
+                                                  "titre": "Baptême de 1729",
+                                                  "url": "https://www.geneanet.org/registres/view/362132/10"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "titre": "Morte avant le baptême",
+                                              "texte": "Sa dernière fille naît le 28 mai 1735. Catherine est enterrée le 10 juin. Le baptême a lieu deux jours plus tard.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Sépulture et naissance, 1735",
+                                                  "url": "https://www.geneanet.org/registres/view/359269/6"
+                                                }
+                                              ]
                                             }
                                           ]
                                         }
@@ -19510,8 +20160,13 @@
                                       "lieuDeces": "La Désirade",
                                       "sources": [
                                         {
-                                          "type": "releve",
-                                          "titre": "Mariage Devarieux et Reveste, 6 novembre 1754, Saint-François",
+                                          "type": "acte",
+                                          "titre": "Baptême d’Elisabeth Louise Reveste, 25 mars 1733, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/362244/4"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Pierre Charles Devarieux et Marie Elisabeth Reveste, 6 novembre 1754, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/362129/16"
                                         },
                                         {
@@ -19533,6 +20188,7 @@
                                         }
                                       ],
                                       "fratrie": "louis-revestre-anne-roussel",
+                                      "naissance": "21/03/1733",
                                       "parents": [
                                         {
                                           "id": "revestreL",
@@ -19585,9 +20241,50 @@
                                               "sexe": "M",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Jacques Reveste, 18 septembre 1701, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/361987/5"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage d’Anne Reveste et Joseph Louis Auzannet, 10 février 1721, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/363456/8"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Louis Reveste et Anne Roussel, 13 janvier 1722, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/361209/7"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "id": "thomas-revestre",
+                                              "note": "mort avant février 1721",
+                                              "histoire": [
+                                                {
+                                                  "titre": "Quatre mariages avec les Roussel",
+                                                  "texte": "Quatre enfants de Thomas et de Marguerite Hullin épousent quatre enfants de Jacques Roussel et de Jeanne Copieux : Louis avec Anne en 1722, Thomas avec Marguerite en 1725, Jacques avec Jeanne en 1729, Anne avec Jacques en 1734. Stéphane descend de trois de ces quatre couples.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Mariage de 1722",
+                                                      "url": "https://www.geneanet.org/registres/view/361209/7"
+                                                    },
+                                                    {
+                                                      "titre": "Mariage de 1725",
+                                                      "url": "https://www.geneanet.org/registres/view/361053/16"
+                                                    },
+                                                    {
+                                                      "titre": "Mariage de 1729",
+                                                      "url": "https://www.geneanet.org/registres/view/362132/10"
+                                                    },
+                                                    {
+                                                      "titre": "Mariage de 1734",
+                                                      "url": "https://www.geneanet.org/registres/view/360981/6"
+                                                    }
+                                                  ]
                                                 }
                                               ]
                                             },
@@ -19596,9 +20293,50 @@
                                               "sexe": "F",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Jacques Reveste, 18 septembre 1701, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/361987/5"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Louis Reveste et Anne Roussel, 13 janvier 1722, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/361209/7"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de sa petite-fille Marguerite Françoise, 29 mai 1740, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/362842/7"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "id": "marguerite-hullin",
+                                              "note": "remariée, puis veuve une seconde fois ; encore en vie en 1740",
+                                              "histoire": [
+                                                {
+                                                  "titre": "Marraine de ses petits-enfants",
+                                                  "texte": "Marguerite est marraine d’au moins quatre petits-enfants : Louis en 1723, Anne Marguerite en 1724, Thomas en 1727 et Marguerite Françoise en 1740. Elle ne sait pas écrire et signe d’une croix.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Baptême de 1723",
+                                                      "url": "https://www.geneanet.org/registres/view/360242/16"
+                                                    },
+                                                    {
+                                                      "titre": "Baptême de 1724",
+                                                      "url": "https://www.geneanet.org/registres/view/359791/19"
+                                                    },
+                                                    {
+                                                      "titre": "Baptême de 1727",
+                                                      "url": "https://www.geneanet.org/registres/view/360206/1"
+                                                    },
+                                                    {
+                                                      "titre": "Baptême de 1740",
+                                                      "url": "https://www.geneanet.org/registres/view/362842/7"
+                                                    }
+                                                  ]
                                                 }
                                               ]
                                             }
@@ -19696,6 +20434,11 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Baptême de Mathieu Robert, 25 avril 1750, à La Désirade, Saint-François",
+                                      "url": "https://www.geneanet.org/registres/view/363840/8"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Baptême de Marie Anne Francillette Robert, 29 novembre 1789",
                                       "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_077.jpg/full/1500,/0/default.jpg"
                                     },
@@ -19728,7 +20471,7 @@
                                           "url": "https://www.geneanet.org/registres/view/360447/4"
                                         },
                                         {
-                                          "type": "releve",
+                                          "type": "acte",
                                           "titre": "Mariage Robert et Gollin, 2 juin 1739, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/363746/7"
                                         },
@@ -19753,7 +20496,7 @@
                                           "sexe": "M",
                                           "sources": [
                                             {
-                                              "type": "releve",
+                                              "type": "acte",
                                               "titre": "Mariage Robert et Gollin, 2 juin 1739, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/363746/7"
                                             },
@@ -19772,7 +20515,12 @@
                                       "sexe": "F",
                                       "sources": [
                                         {
-                                          "type": "releve",
+                                          "type": "acte",
+                                          "titre": "Baptême de Marie Anne Rose Gaulin, 10 octobre 1716, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/360673/12"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Mariage Robert et Gollin, 2 juin 1739, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/363746/7"
                                         },
@@ -19790,6 +20538,8 @@
                                         }
                                       ],
                                       "fratrie": "michel-gollin-marie-anne-maugin",
+                                      "naissance": "05/10/1716",
+                                      "lieuNaissance": "Saint-François",
                                       "parents": [
                                         {
                                           "voir": "gollinM"

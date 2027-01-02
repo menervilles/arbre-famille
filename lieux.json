@@ -25,6 +25,7 @@
   "Pointe-à-Pitre": {"nom": "Pointe-à-Pitre", "carte": "guadeloupe", "lon": -61.5336, "lat": 16.2411, "commune": "97120"},
   "Grand-Bourg": {"nom": "Grand-Bourg", "carte": "guadeloupe", "lon": -61.3137, "lat": 15.8833, "commune": "97112"},
   "Marie-Galante": {"nom": "Marie-Galante", "carte": "guadeloupe", "lon": -61.27, "lat": 15.94},
+  "Paris": {"nom": "Paris", "carte": "france", "lon": 2.345, "lat": 48.8633, "commune": "75056"},
   "Bordeaux": {"nom": "Bordeaux", "carte": "france", "lon": -0.5734, "lat": 44.8576, "commune": "33063"},
   "Libourne": {"nom": "Libourne", "carte": "france", "lon": -0.2348, "lat": 44.9129, "commune": "33243"},
   "Castres": {"nom": "Castres", "carte": "france", "lon": 2.2382, "lat": 43.6156, "commune": "81065"},

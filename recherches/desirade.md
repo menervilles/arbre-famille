@@ -20,7 +20,7 @@ Liste par commune : https://www.geneanet.org/registres/ puis la recherche.
 - **1754 à 1803** : noms en marge lus sur toutes les vues (pas de table). 1802 est très pâle, quelques noms y restent illisibles. Ces registres sont des copies : celui de 1763 est certifié « conforme à l'original » en 1777. Une erreur de copie est donc possible (dans l'acte de 1781, le père de Pierre David Robert est nommé François, comme son grand-père).
 - **Naissances, 1804 à 1900** : tout est lu, relevé ci-dessous.
 - **Décès** : 1804 à 1837, 1839, 1841 à 1848, 1850, 1857, 1859, 1865 (sauf la vue 109), 1885, 1886, 1888, 1896, 1899, 1901, 1903, 1904.
-- **Reste à lire** : Saint-François avant 1754, pour les couples mariés entre 1738 et 1753.
+- Saint-François avant 1754 est lu : voir `recherches/saint-francois.md`.
 
 ## Presse et études
 

@@ -21,7 +21,9 @@ Homonyme : dans la liste des Léanville, « Jacques × Anne Le Blanc » est le f
 
 ## Reste
 
-Ménerville : voir `recherches/abymes.md`. Beautiran : voir `recherches/beautiran.md`.
+Ménerville : voir `recherches/abymes.md`. Beautiran : voir `recherches/beautiran.md`. Saint-François avant 1754 : voir `recherches/saint-francois.md`.
+
+Registres pas encore lus pour vérifier les listes venues d'arbres : Terre-de-Haut et Terre-de-Bas (Robin × Millard, Foy, L'Eau), Trois-Rivières (Gauder), Capesterre-Belle-Eau (Fortin, Bourgeois), Grand-Bourg et Capesterre de Marie-Galante (Desbonnes, Ricou).
 
 ## Natendal (grand-père paternel, piste)
 
