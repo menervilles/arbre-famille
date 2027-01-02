@@ -39,7 +39,7 @@ Lettre R lue : naissances de 1863 à 1882 et de 1893 à 1912 ; mariages de 1869 
 
 ## Castera, de Castelnaudary à Lectoure (lu le 01/01/2027 pour le récit, à reporter dans les fiches)
 
-- Georgette Yvonne Jeanne Castéra, née à Gimont le 21/04/1901 à trois heures du matin, acte n° 11 du 22/04 (5 E 38407, vue 65). Père : François, 32 ans, **représentant de commerce**. Mère : Gabrielle Grateloup, 26 ans, tailleuse. En marge : mariée à Lectoure le 7 juillet 1921 avec un M. Roger (prénom difficile à lire), acte à ouvrir.
+- Georgette Yvonne Jeanne Castéra, née à Gimont le 21/04/1901 à trois heures du matin, acte n° 11 du 22/04 (5 E 38407, vue 65). Père : François, 32 ans, **représentant de commerce**. Mère : Gabrielle Grateloup, 26 ans, tailleuse. En marge : mariée à Lectoure le 7 juillet 1921 avec un M. Roger (prénom difficile à lire), acte à ouvrir. Morte à Auch le 10/06/1972 (Insee). Reporté dans `fratries.json` le 02/01/2027.
 - Recensement de 1911, Lectoure : Georgette y est dite née en 1901 à Gimont.
 - Recensement de 1931, Lectoure : un autre couple, Labirle, employé de La Ruche méridionale, habite la maison de l'avocat Durrieux, celle des Castera en 1911 et 1926. Gabrielle, veuve, vit seule dans la maison suivante, sans profession.
 - Naissance de François, Castelnaudary, 23/06/1868 : Pierre sait signer.

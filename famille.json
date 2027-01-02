@@ -178,6 +178,11 @@
                           "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
                         },
                         {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 11 de sa fille Georgette, 22/04/1901, Gimont (AD32, 5 E 38407, vue 65)",
+                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Auch/Jeu2/FRAD032_5E_38407/1/FRAD032_5E_38407_0001_0065.jpg"
+                        },
+                        {
                           "type": "releve",
                           "titre": "Recensement de 1911, Lectoure, rue Nationale (AD32)",
                           "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_490_0005/FRAD032_6M_490_0005_0031.jpg"
@@ -1699,7 +1704,8 @@
                             }
                           ]
                         }
-                      ]
+                      ],
+                      "metier": "représentant de commerce, puis gérant d’une épicerie"
                     },
                     {
                       "id": "gabrielle-grateloup-1875",
@@ -2308,6 +2314,8 @@
                   "sexe": "F",
                   "naissance": "16/12/1901",
                   "lieuNaissance": "Castres",
+                  "deces": "30/09/1991",
+                  "lieuDeces": "Agen",
                   "sources": [
                     {
                       "type": "acte",
@@ -2317,6 +2325,11 @@
                     {
                       "type": "acte",
                       "titre": "Livret de famille de Pierre et Christiane (extraits des actes de naissance), conservé par la famille"
+                    },
+                    {
+                      "type": "fichier",
+                      "titre": "Fichier des décès de l’Insee : Lucie Gabrielle Marc, née à Castres le 16/12/1901, morte à Agen le 30/09/1991, acte n° 683",
+                      "url": "https://deces.matchid.io/search?q=Marc+Lucie+16%2F12%2F1901"
                     }
                   ],
                   "mariages": [

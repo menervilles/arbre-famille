@@ -3561,20 +3561,37 @@
   "francois-castera-marie-gabrielle-grateloup": {
     "pere": "François CASTERA",
     "mere": "Marie Gabrielle GRATELOUP",
+    "recherche": {
+      "complete": false,
+      "texte": "Jean Pierre et Georgette vivent avec leurs parents en 1911. Les naissances entre 1898 et 1911 n’ont pas été cherchées dans les autres communes où la famille a vécu."
+    },
     "enfants": [
       {
         "voir": "jean-pierre-castera-1898"
       },
       {
-        "nom": "Georgette CASTERA",
+        "nom": "Georgette Yvonne Jeanne CASTERA",
         "sexe": "F",
-        "naissance": "avant 1911",
-        "note": "vit à Lectoure avec ses parents en 1911",
+        "naissance": "21/04/1901",
+        "lieuNaissance": "Gimont",
+        "deces": "10/06/1972",
+        "lieuDeces": "Auch",
+        "note": "mariée à Lectoure le 7 juillet 1921 avec un M. Roger, d’après la marge de son acte de naissance",
         "sources": [
           {
             "type": "acte",
-            "titre": "Recensement de 1911",
+            "titre": "Acte de naissance n° 11 de Georgette Yvonne Jeanne Castéra, 22/04/1901, Gimont (AD32, 5 E 38407, vue 65)",
+            "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Auch/Jeu2/FRAD032_5E_38407/1/FRAD032_5E_38407_0001_0065.jpg"
+          },
+          {
+            "type": "releve",
+            "titre": "Recensement de 1911, Lectoure, rue Nationale (AD32)",
             "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_490_0005/FRAD032_6M_490_0005_0031.jpg"
+          },
+          {
+            "type": "fichier",
+            "titre": "Fichier des décès de l’Insee : Georgette Yvonne Jeanne Castera, née à Gimont, morte à Auch le 10/06/1972, acte n° 164",
+            "url": "https://deces.matchid.io/search?q=Castera+Georgette+Gimont"
           }
         ]
       }
