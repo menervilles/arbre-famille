@@ -192,7 +192,7 @@ Enfants morts jeunes : pas de graphique pour l'instant, trop peu de fratries com
 
 #### Roman graphique (demandé par Stéphane le 02/01/2027)
 
-Le récit prend la forme de planches peintes. Maquette : chapitre 1739, **à valider par Stéphane avant publication**. Ensuite, un chapitre à la fois.
+Le récit prend la forme de planches peintes. Chapitre 1739 : validé par Stéphane, publié le 02/01/2027. Ensuite, un chapitre à la fois, 1848 proposé en deuxième. Captures et vidéo montrées avant chaque publication.
 
 - Cases de tailles variées (`planche` dans `js/recit-peintures.js`), une ou deux phrases par cartouche, arrondis et police du site.
 - Bulles : seulement les mots lus dans un acte, jamais de dialogue inventé.
