@@ -615,6 +615,19 @@
   }
 }
 
+/* Chapitres pas encore en planches : texte centré, figures plus larges, pour ne pas laisser la moitié de la page vide */
+@container (min-width: 1000px) {
+  .chap:not(:has(.plc)) section {
+    margin-inline: auto;
+  }
+  .chap:not(:has(.plc)) section.large {
+    max-width: calc(980px + 2 * clamp(20px, 6cqi, 64px));
+  }
+  .chap:not(:has(.plc)) .ouv {
+    padding-inline: max(clamp(20px, 6cqi, 64px), calc((100cqi - 980px) / 2));
+  }
+}
+
 /* Scènes peintes : des plans empilés, qui glissent à des vitesses différentes au défilement */
 .sce {
   position: absolute;
@@ -1052,7 +1065,8 @@
   color: var(--dim);
   font-size: 16px;
 }
-.paie {
+.paie,
+.chap .cle .paie {
   display: inline-block;
   width: 10px;
   height: 10px;
