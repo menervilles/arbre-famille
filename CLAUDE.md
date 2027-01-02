@@ -40,7 +40,7 @@ Pièges connus :
 
 Le site liste lui-même ce qui manque : vue Liste, « Ce qu'il reste à trouver » et « Sans acte pour l'instant ».
 
-Fait : La Désirade de 1754 à 1900 (frères et sœurs) ; Bretagne relue ; Angers ; une grande partie de Beautiran ; Portets (1702, 1715, 1718) ; Saint-François de Guadeloupe de 1697 à 1754 ; les Saintes, Trois-Rivières et Vieux-Fort avant 1758 ; Capesterre-Belle-Eau avant 1792 ; Capesterre de Marie-Galante de 1703 à 1734 ; Goyave de 1767 à 1777 ; Basse-Terre de 1686 à 1716 ; Port-Louis de 1726 à 1739 ; Anse-Bertrand de 1738 à 1771.
+Fait : La Désirade de 1754 à 1900 (frères et sœurs) ; Bretagne relue ; Angers ; une grande partie de Beautiran ; Portets (1702, 1715, 1718) ; Saint-François de Guadeloupe de 1697 à 1788 (relevés vérifiés sur les actes après 1755) ; Le Moule de 1739 à 1763, en partie ; les Saintes, Trois-Rivières et Vieux-Fort avant 1758 ; Capesterre-Belle-Eau avant 1792 ; Capesterre de Marie-Galante de 1703 à 1734 ; Goyave de 1767 à 1777 ; Basse-Terre de 1686 à 1716 ; Port-Louis de 1726 à 1739 ; Anse-Bertrand de 1738 à 1771.
 
 Portraits : deux trouvés, d’après des cartes du combattant. Ce qui a été cherché et ce qui reste est dans `recherches/portraits.md`.
 
@@ -64,6 +64,7 @@ Autres pistes : listes de passagers, pour comprendre les départs vers la Guadel
 Il veut être prévenu pour passer sur un modèle plus puissant quand un acte reste illisible ou que des indices se contredisent. S'arrêter, décrire le point qui bloque, donner la cote et la vue. Cas connus :
 
 - **Mariage de Jean Baptiste Robert et de Catherine Desbonnes** (24/09/1725, Capesterre de Marie-Galante, Geneanet 360437, vues 2 et 3) : l’acte dit « François Robert » et oublie le nom de l’épouse. Arguments dans `recherches/marie-galante.md`.
+- **Jeanne Duval, morte en 1786** : la sœur de Catherine Duval, ou une homonyme dite « mulâtresse » ? Une sœur, pas un ancêtre. Voir `recherches/saint-francois.md`, « À trancher ».
 - **Filiation de Bernard Saint-Auret.** Mieux étayée le 02/01/2027, toujours pas prouvée. Son acte de mariage nomme pour mère « Jeanne Daman ». Marguerite Videau est fille d'Amand Videau et de Jeanne de Puch (baptême du 27/08/1690, 1 Mi EC 211-R2, Geneanet 2287923, vue 119), et « d'Aman » sert de surnom à des Videau (R3, vue 140) : « Jeanne d'Aman » serait sa grand-mère, ou sa tante Jeanne Barreire, femme d'Amand fils (1716). Détail et reste à lire : `recherches/beautiran.md`.
   - **Acte illisible** : mariage d'un Jean « St Orens » à Portets, début 1715 (1 Mi EC 72-R1, Geneanet 2402786, vue 24, page de gauche, premier acte). Le nom de l'épouse est effacé sur l'image : voir l'original aux Archives de la Gironde.
   - Non tranché : Antoine Sentorens, mort le 31/12/1721 (R3, vue 85), a pour mère Marguerite Baillargeau. Aucun autre enfant de ce couple de 1713 à 1731, mais des pages sont tachées.
@@ -172,6 +173,7 @@ Famille de Stéphane :
 
 - [x] 1664, les premiers inscrits (`recit-1664.js`) : validé par Stéphane, publié le 02/01/2027. Notes dans `recherches/stephane.md`. Population totale de l’île (11 347 habitants, dont 6 323 esclaves) vue seulement dans un extrait de recherche : à ajouter si une source s’ouvre
 - [x] 1739, traverser l'océan (`recit-1739.js`, figures dans `recit-traversees.js`) : validé par Stéphane, publié le 02/01/2027. Aucune traversée n'est prouvée : le chapitre donne la dernière trace avant et la première après. À compléter quand l'étape 2 avancera
+- Pour la famille de Stéphane, à garder en tête : La Désirade n’a pas de curé en octobre 1774, janvier 1776 et juin 1784, et trois couples d’ancêtres traversent jusqu’à Saint-François pour se marier (fiche de Mathieu Robert). François Ricou est orphelin avant 3 ans (1785-1787).
 - [x] 1754, une île de cousins (`recit-1754.js`) : ton et longueur validés par Stéphane, publié le 01/01/2027
 - [x] 1794, la liberté reprise (`recit-1794.js`) : validé par Stéphane, publié le 02/01/2027. Sources et reste à faire dans `recherches/desirade.md`, « 1794-1802 »
 - [x] 1848, avec Julie Natendal et ses enfants, en piste

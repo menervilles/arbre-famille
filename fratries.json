@@ -979,6 +979,11 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Mariage de Jean Baptiste Chastan et Anne Judith Robin, 5 mai 1783, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/363174/3"
+          },
+          {
             "type": "registre",
             "titre": "Acte de décès, registre de 1809, La Désirade",
             "url": "https://www.geneanet.org/registres/view/363509/2"
@@ -2752,6 +2757,11 @@
             "url": "https://www.geneanet.org/registres/view/363223/10"
           },
           {
+            "type": "acte",
+            "titre": "Mariage de Jacques Léanville et Marie Anne Baillancourt, 25 février 1743, Le Moule",
+            "url": "https://www.geneanet.org/registres/view/359295/1"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance des Léanville, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=leanville&p=inconnu&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
@@ -3085,6 +3095,11 @@
             "date": "16/09/1743",
             "lieu": "Saint-François",
             "avec": "Louis FORTIN, du Gosier"
+          },
+          {
+            "date": "26/01/1745",
+            "lieu": "Le Moule",
+            "avec": "Pierre POULIN"
           }
         ],
         "sources": [
@@ -3097,6 +3112,30 @@
             "type": "acte",
             "titre": "Mariage avec Louis Fortin, 16 septembre 1743, Saint-François",
             "url": "https://www.geneanet.org/registres/view/363223/12"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Pierre Poulin et Charlotte Roussel, 26 janvier 1745, Le Moule",
+            "url": "https://www.geneanet.org/registres/view/359508/2"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Elisabeth ROUSSEL",
+        "sexe": "F",
+        "mariages": [
+          {
+            "date": "08/05/1742",
+            "lieu": "Le Moule",
+            "avec": "François NEAU"
+          }
+        ],
+        "note": "ses parents sont morts quand elle se marie ; sa sœur Marie Anne épouse un Neau la même année",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage de François Neau et Marie Elisabeth Roussel, 8 mai 1742, Le Moule, vues 5-6",
+            "url": "https://www.geneanet.org/registres/view/362341/5"
           }
         ]
       },
@@ -3128,7 +3167,7 @@
     ],
     "recherche": {
       "complete": false,
-      "texte": "Registres de Saint-François lus de 1716 à 1754. Avant 1716, presque tout est perdu : d’autres enfants ont pu naître entre 1706 et 1716."
+      "texte": "Registres de Saint-François lus de 1716 à 1754, et mariages du Moule de 1739 à 1751. Avant 1716, presque tout est perdu : d’autres enfants ont pu naître entre 1706 et 1716."
     }
   },
   "jean-baptiste-poullin-marie-francoise-devarieux": {
@@ -3335,7 +3374,7 @@
     "mere": "Marie Elisabeth Louise REVESTRE",
     "recherche": {
       "complete": false,
-      "texte": "Liste d’un arbre, retrouvée presque entière dans les registres. Registres de La Désirade lus de 1754 à 1829, sauf ceux de 1770, 1772, 1774 et 1796, absents du site."
+      "texte": "Registres de La Désirade lus de 1754 à 1829, sauf ceux de 1770, 1772, 1774 et 1796, absents du site. À Saint-François, 1755 est lu en entier, et les relevés de 1756 à 1788 ont donné deux garçons que l’arbre ne citait pas."
     },
     "enfants": [
       {
@@ -3486,6 +3525,11 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Mariage de Michel Chastan et Marie Catherine Devarieux, 8 mai 1786, Saint-François, vues 3-4",
+            "url": "https://www.geneanet.org/registres/view/360355/3"
+          },
+          {
             "type": "registre",
             "titre": "Acte de baptême, registre de 1771, La Désirade",
             "url": "https://www.geneanet.org/registres/view/360622/5"
@@ -3553,6 +3597,39 @@
             "type": "arbre",
             "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=marie+dieudonnee"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Baptiste DEVARIEUX",
+        "sexe": "M",
+        "naissance": "août 1762",
+        "deces": "août 1762",
+        "lieuDeces": "Saint-François",
+        "note": "baptisé le 17 août à Saint-François, enterré deux jours après",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jean Baptiste Devarieux, 17 août 1762, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/363201/5"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Jean Baptiste Devarieux, 19 août 1762, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/363201/5"
+          }
+        ]
+      },
+      {
+        "nom": "Alexandre François DEVARIEUX",
+        "sexe": "M",
+        "naissance": "28/02/1764",
+        "note": "baptisé le 11 mai 1764 à Saint-François",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême d’Alexandre François Devarieux, 11 mai 1764, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/359801/5"
           }
         ]
       }
@@ -11440,7 +11517,7 @@
       {
         "nom": "François REVESTRE",
         "sexe": "M",
-        "note": "marguillier en 1745 ; son second mariage vient d’un arbre et reste à vérifier",
+        "note": "marguillier en 1745 ; marié trois fois : en 1761, il est veuf d’Anne Boivin",
         "mariages": [
           {
             "date": "09/02/1733",
@@ -11458,6 +11535,11 @@
             "type": "acte",
             "titre": "Mariage de François Reveste et Catherine Lechaloupe, 9 février 1733, Saint-François",
             "url": "https://www.geneanet.org/registres/view/362244/3"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de François Reveste et Catherine Simon, 10 novembre 1761, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/359882/10"
           },
           {
             "type": "arbre",
@@ -11502,7 +11584,7 @@
     "mere": "Anne ROUSSEL",
     "recherche": {
       "complete": false,
-      "texte": "Registres de Saint-François lus du mariage, en 1722, à 1754."
+      "texte": "Registres de Saint-François lus du mariage, en 1722, à 1755. Les mariages viennent des relevés de Geneanet, actes ouverts."
     },
     "enfants": [
       {
@@ -11617,9 +11699,21 @@
             "url": "https://www.geneanet.org/registres/view/359269/9"
           },
           {
+            "type": "acte",
+            "titre": "Mariage d’Etienne Reveste et Marie Charlotte Boisjoly, 4 août 1756, Saint-François, vues 7-8",
+            "url": "https://www.geneanet.org/registres/view/362137/7"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de Thomas Revestre, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=revestre&p=thomas&oc=2&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ],
+        "mariages": [
+          {
+            "date": "04/08/1756",
+            "lieu": "Saint-François",
+            "avec": "Marie Charlotte LOISILLON BOISJOLY"
           }
         ]
       },
@@ -11633,8 +11727,21 @@
             "type": "acte",
             "titre": "Baptême de Philippe Reveste, 17 novembre 1737, Saint-François",
             "url": "https://www.geneanet.org/registres/view/362602/7"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Philippe Reveste et Madelaine Marrous, 10 septembre 1771, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/362028/18"
           }
-        ]
+        ],
+        "mariages": [
+          {
+            "date": "10/09/1771",
+            "lieu": "Saint-François",
+            "avec": "Madelaine MARROUS"
+          }
+        ],
+        "note": "remarié avant septembre 1774 avec Marie Anne Boutigny"
       },
       {
         "nom": "François REVESTRE",
@@ -12849,7 +12956,7 @@
         "nom": "Marie FORTIN",
         "sexe": "F",
         "naissance": "vers 1701",
-        "deces": "1761",
+        "deces": "juin 1761",
         "lieuDeces": "Saint-François",
         "mariages": [
           {
@@ -12865,6 +12972,11 @@
             "url": "https://www.geneanet.org/registres/view/359948/9"
           },
           {
+            "type": "acte",
+            "titre": "Sépulture de Marie Fortin, veuve Babin, 15 juin 1761, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/359882/5"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de Jacques Fortin, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fortin&p=jacques&oc=1&m=D&t=I&v=4&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
@@ -12878,11 +12990,24 @@
         "lieuNaissance": "Saint-François",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Mariage de Charles Fortin et Agnès Normandie, 25 août 1739, Le Moule",
+            "url": "https://www.geneanet.org/registres/view/360843/4"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de Jacques Fortin, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fortin&p=jacques&oc=1&m=D&t=I&v=4&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
-        ]
+        ],
+        "mariages": [
+          {
+            "date": "25/08/1739",
+            "lieu": "Le Moule",
+            "avec": "Agnès NORMANDIE"
+          }
+        ],
+        "note": "il épouse la veuve de Dominique Depré, avec une dispense du pape"
       },
       {
         "nom": "Louis FORTIN",
@@ -12940,7 +13065,7 @@
     "mere": "Catherine DUVAL",
     "recherche": {
       "complete": false,
-      "texte": "Registres de Saint-François lus de 1730, premier mariage du père, à 1754. Les années suivantes restent à lire."
+      "texte": "Registres de Saint-François lus de 1730, premier mariage du père, à 1755. Ensuite, les relevés de Geneanet de 1756 à 1773, mort du père, et les actes utiles ouverts : aucun autre enfant."
     },
     "enfants": [
       {
@@ -12986,8 +13111,21 @@
             "type": "acte",
             "titre": "Baptême de Marie Catherine Simon, 4 août 1739, Saint-François",
             "url": "https://www.geneanet.org/registres/view/363746/8"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Jean Baptiste Morel et Marie Catherine Simon, 2 juin 1767, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/361432/6"
           }
-        ]
+        ],
+        "mariages": [
+          {
+            "date": "02/06/1767",
+            "lieu": "Saint-François",
+            "avec": "Jean Baptiste MOREL"
+          }
+        ],
+        "note": "son mari, marchand au Gosier, vient de Gainville, en Normandie"
       },
       {
         "nom": "Jean Baptiste SIMON",
@@ -13003,6 +13141,18 @@
             "type": "acte",
             "titre": "Baptême de Jean Baptiste Simon, décembre 1740, Saint-François",
             "url": "https://www.geneanet.org/registres/view/362842/17"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Jean Baptiste Simon et Marie Noël Vangoult, 8 novembre 1774, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/361477/18"
+          }
+        ],
+        "mariages": [
+          {
+            "date": "08/11/1774",
+            "lieu": "Saint-François",
+            "avec": "Marie Noël VANGOULT"
           }
         ]
       },
@@ -13056,8 +13206,15 @@
             "type": "acte",
             "titre": "Baptême de Louis Ollivier Simon, 2 novembre 1749, Saint-François",
             "url": "https://www.geneanet.org/registres/view/360375/10"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture d’Olivier Simon, 20 février 1756, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/362137/2"
           }
-        ]
+        ],
+        "deces": "février 1756",
+        "lieuDeces": "Saint-François"
       },
       {
         "nom": "Pierre FORTIN",
@@ -13283,6 +13440,11 @@
             "type": "acte",
             "titre": "Baptême de Louis Joseph Fortin, 24 mai 1751, Saint-François",
             "url": "https://www.geneanet.org/registres/view/359982/7"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Louis Joseph Fortin et Marie Thérèse Daube, 3 juillet 1775, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/360411/27"
           },
           {
             "type": "arbre",
@@ -13830,6 +13992,11 @@
             "url": "https://www.geneanet.org/registres/view/360569/9"
           },
           {
+            "type": "acte",
+            "titre": "Mariage de Pierre Duval et Marie Renée Philippon, 15 juin 1761, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/359882/5"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de Louis Duval, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=duval&p=louis&oc=3&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
@@ -13887,7 +14054,7 @@
         "nom": "Marie Louise DUVAL",
         "sexe": "F",
         "naissance": "vers 1721",
-        "deces": "1761",
+        "deces": "juin 1761",
         "lieuDeces": "Saint-François",
         "mariages": [
           {
@@ -13901,6 +14068,11 @@
             "type": "acte",
             "titre": "Mariage de Marie Louise Duval et Quentin Rouannès, 30 janvier 1748, Saint-François",
             "url": "https://www.geneanet.org/registres/view/361580/11"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Marie Louise Duval, femme de Quentin Rouanné, juin 1761, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/359882/5"
           },
           {
             "type": "arbre",
@@ -16044,12 +16216,24 @@
         "sexe": "F",
         "naissance": "15/08/1720",
         "lieuNaissance": "Saint-François",
-        "note": "sa grand-mère Jeanne Boyer est marraine",
+        "note": "sa grand-mère Jeanne Boyer est marraine ; à son mariage, elle signe et son mari trace une croix",
         "sources": [
           {
             "type": "acte",
             "titre": "Baptême de Marie Catherine Baillancourt, 1720, Saint-François",
             "url": "https://www.geneanet.org/registres/view/360301/12"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Jean Baptiste Godheu et Catherine Baillancourt, 28 juillet 1739, Le Moule",
+            "url": "https://www.geneanet.org/registres/view/360843/3"
+          }
+        ],
+        "mariages": [
+          {
+            "date": "28/07/1739",
+            "lieu": "Le Moule",
+            "avec": "Jean Baptiste GODHEU"
           }
         ]
       },
@@ -16334,7 +16518,7 @@
     "mere": "Marie Magdelaine GAULIN",
     "recherche": {
       "complete": false,
-      "texte": "Registres de Saint-François lus de 1716 à 1726, mort du père. Avant 1716, presque tout est perdu. Le mariage de François vient de l’arbre de David Quénéhervé."
+      "texte": "Registres de Saint-François lus de 1716 à 1726, mort du père. Avant 1716, presque tout est perdu."
     },
     "enfants": [
       {
@@ -16357,6 +16541,16 @@
             "url": "https://www.geneanet.org/registres/view/360796/5"
           },
           {
+            "type": "acte",
+            "titre": "Mariage de François Fauchon et Marie Françoise Langlois, 26 novembre 1759, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/363273/10"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de sa femme, Marie Françoise Langlois, 16 octobre 1761, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/359882/10"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de Jean Fauchon, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=fauchon&p=jean&oc=1&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
@@ -16364,7 +16558,7 @@
         ],
         "naissance": "10/11/1715",
         "lieuNaissance": "Saint-François",
-        "note": "parrain d’une petite Seveaux, sa nièce, en 1748"
+        "note": "parrain d’une petite Seveaux, sa nièce, en 1748 ; sa femme meurt moins de deux ans après leur mariage"
       }
     ]
   },

@@ -18018,6 +18018,16 @@
                               "lieuDeces": "La Désirade",
                               "histoire": [
                                 {
+                                  "titre": "Baptisée le jour d’un mariage",
+                                  "texte": "Marie Madeleine a déjà sept mois quand on la baptise, le 5 mai 1783. C’est à Saint-François, de l’autre côté de la mer. Le même jour, sa tante Anne Judith Robin y épouse Jean Baptiste Chastan, qui est aussi le parrain du bébé. Sa mère signe l’acte.",
+                                  "liens": [
+                                    {
+                                      "titre": "Baptême et mariage du même jour",
+                                      "url": "https://www.geneanet.org/registres/view/363174/3"
+                                    }
+                                  ]
+                                },
+                                {
                                   "titre": "La veuve Saint-Auret",
                                   "texte": "Les registres d’esclaves de La Désirade citent une « veuve Saint-Auret », propriétaire en 1841. C’est Marie Madeleine ou sa belle-fille : le généalogiste hésite entre les deux.",
                                   "piste": true,
@@ -18040,6 +18050,11 @@
                                 }
                               ],
                               "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Baptême de Marie Madeleine Favreau, née le 23 septembre 1782, 5 mai 1783, Saint-François",
+                                  "url": "https://www.geneanet.org/registres/view/363174/3"
+                                },
                                 {
                                   "type": "acte",
                                   "titre": "Acte de décès n° 42, 23 août 1864, La Désirade",
@@ -18567,12 +18582,17 @@
                                                   "url": "https://www.geneanet.org/registres/view/360796/5"
                                                 },
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de François Fauchon et Marie Françoise Langlois, 26 novembre 1759, Saint-François",
+                                                  "url": "https://www.geneanet.org/registres/view/363273/10"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                                 }
                                               ],
-                                              "note": "son nom est difficile à lire et change d’un acte à l’autre"
+                                              "note": "son nom change d’un acte à l’autre ; le mariage de son fils François, en 1759, l’appelle Marie Magdelaine Gaulain"
                                             }
                                           ]
                                         }
@@ -18659,6 +18679,28 @@
                               "lieuDeces": "La Désirade",
                               "note": "habitant propriétaire au Souffleur",
                               "histoire": [
+                                {
+                                  "titre": "Orphelin avant trois ans",
+                                  "texte": "François n’a que 2 ans quand son père meurt, en décembre 1785. Sa mère Victoire meurt huit mois après, à 30 ans. Sa grand-mère Catherine Duval, qui est aussi sa marraine, la suit en janvier 1787. On ne sait pas qui l’a élevé. Son parrain, Jacques Fortin, signe à l’enterrement de Victoire : c’est sans doute le demi-frère de celle-ci.",
+                                  "liens": [
+                                    {
+                                      "titre": "Décès de son père",
+                                      "url": "https://www.geneanet.org/registres/view/362856/15"
+                                    },
+                                    {
+                                      "titre": "Décès de sa mère",
+                                      "url": "https://www.geneanet.org/registres/view/360355/6"
+                                    },
+                                    {
+                                      "titre": "Décès de sa grand-mère",
+                                      "url": "https://www.geneanet.org/registres/view/360921/1"
+                                    },
+                                    {
+                                      "titre": "Baptême de 1783",
+                                      "url": "https://www.geneanet.org/registres/view/363174/7"
+                                    }
+                                  ]
+                                },
                                 {
                                   "titre": "Il épouse la veuve du commandant",
                                   "texte": "François, habitant propriétaire au Souffleur, épouse en 1812 Marie Thérèse Elisabeth Poullin. Elle était veuve de Jean Christophe Dally, commandant militaire de l’île.",
@@ -18763,13 +18805,13 @@
                                       "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1116a6e/arko_default_6825fb982f56a/image/66511"
                                     },
                                     {
-                                      "type": "releve",
-                                      "titre": "Décès de François Ricou, 17 décembre 1785, Saint-François",
+                                      "type": "acte",
+                                      "titre": "Sépulture de François Ricou, mort la veille à midi, 17 décembre 1785, Saint-François",
                                       "url": "https://www.geneanet.org/registres/view/362856/15"
                                     },
                                     {
-                                      "type": "releve",
-                                      "titre": "Mariage Ricou et Fortin, 15 janvier 1771, Saint-François",
+                                      "type": "acte",
+                                      "titre": "Mariage de François Ricou et Victoire Fortin, 15 janvier 1771, Saint-François, vues 2-3",
                                       "url": "https://www.geneanet.org/registres/view/362028/2"
                                     },
                                     {
@@ -18844,8 +18886,8 @@
                                           "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea1116a6e/arko_default_6825fb982f56a/image/66511"
                                         },
                                         {
-                                          "type": "releve",
-                                          "titre": "Mariage Ricou et Fortin, 15 janvier 1771, Saint-François",
+                                          "type": "acte",
+                                          "titre": "Mariage de leur fils François et de Victoire Fortin, 15 janvier 1771, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/362028/2"
                                         },
                                         {
@@ -19191,8 +19233,8 @@
                                           "url": "https://recherche-archives.maine-et-loire.fr/rechercher-et-consulter/archives-consultables-en-ligne/etat-civil-et-registres-paroissiaux#/_recherche-api/visionneuse-infos/arko_default_6825f9c6950b1/arko_fiche_6822ea111f402/arko_default_6825fb982f56a/image/66515"
                                         },
                                         {
-                                          "type": "releve",
-                                          "titre": "Mariage Ricou et Fortin, 15 janvier 1771, Saint-François",
+                                          "type": "acte",
+                                          "titre": "Mariage de leur fils François et de Victoire Fortin, 15 janvier 1771, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/362028/2"
                                         },
                                         {
@@ -19431,13 +19473,18 @@
                                   "lieuDeces": "Saint-François",
                                   "sources": [
                                     {
-                                      "type": "releve",
-                                      "titre": "Décès de Victoire Fortin, 7 août 1786, Saint-François",
+                                      "type": "acte",
+                                      "titre": "Baptême de Victoire Fortin, née le 9, 20 décembre 1755, Saint-François",
+                                      "url": "https://www.geneanet.org/registres/view/362916/12"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Sépulture de Victoire Fortin, veuve Ricou, 7 août 1786, Saint-François",
                                       "url": "https://www.geneanet.org/registres/view/360355/6"
                                     },
                                     {
-                                      "type": "releve",
-                                      "titre": "Mariage Ricou et Fortin, 15 janvier 1771, Saint-François",
+                                      "type": "acte",
+                                      "titre": "Mariage de François Ricou et Victoire Fortin, 15 janvier 1771, Saint-François, vues 2-3",
                                       "url": "https://www.geneanet.org/registres/view/362028/2"
                                     },
                                     {
@@ -19465,8 +19512,8 @@
                                       "note": "marié d’abord, le 1er août 1730, à Marie Catherine Augé",
                                       "sources": [
                                         {
-                                          "type": "releve",
-                                          "titre": "Décès de Pierre Fortin, 20 janvier 1773, Saint-François",
+                                          "type": "acte",
+                                          "titre": "Sépulture de Pierre Fortin, 20 janvier 1773, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/359603/21"
                                         },
                                         {
@@ -19823,8 +19870,8 @@
                                       "lieuDeces": "Saint-François",
                                       "sources": [
                                         {
-                                          "type": "releve",
-                                          "titre": "Décès de Catherine Duval, 14 janvier 1787, Saint-François",
+                                          "type": "acte",
+                                          "titre": "Sépulture de Catherine Duval, morte la veille, 14 janvier 1787, Saint-François, vues 1-2",
                                           "url": "https://www.geneanet.org/registres/view/360921/1"
                                         },
                                         {
@@ -19923,8 +19970,8 @@
                                           ],
                                           "sources": [
                                             {
-                                              "type": "releve",
-                                              "titre": "Décès d’Anne Guenon, 27 décembre 1772, Saint-François",
+                                              "type": "acte",
+                                              "titre": "Sépulture d’Anne Guenon, 27 décembre 1772, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/359603/18"
                                             },
                                             {
@@ -19945,6 +19992,26 @@
                                               "avec": "Louis DUVAL"
                                             }
                                           ]
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Mariée à quinze ans",
+                                      "texte": "Victoire a 15 ans quand elle épouse François Ricou, le 15 janvier 1771. Il en a 29. Il vient d’Angers, et l’administration de l’île a dû donner son accord au mariage, un mois plus tôt. Victoire signe l’acte, comme son père. Sa mère, elle, ne sait pas écrire.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de 1771",
+                                          "url": "https://www.geneanet.org/registres/view/362028/2"
+                                        },
+                                        {
+                                          "titre": "Baptême de 1755",
+                                          "url": "https://www.geneanet.org/registres/view/362916/12"
+                                        },
+                                        {
+                                          "titre": "Baptême de son fils, signé par le parrain seul",
+                                          "url": "https://www.geneanet.org/registres/view/363174/7"
                                         }
                                       ]
                                     }
@@ -20039,12 +20106,17 @@
                                   "lieuNaissance": "La Désirade",
                                   "deces": "10/07/1791",
                                   "lieuDeces": "La Désirade",
-                                  "note": "remarié le 13 juin 1784",
+                                  "note": "veuf de Marie Devarieux",
                                   "sources": [
                                     {
                                       "type": "acte",
                                       "titre": "Inhumation, 11 juillet 1791, La Désirade",
                                       "url": "https://www.geneanet.org/registres/view/359945/3"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Mariage de François Poullin et Marie Thérèse Bernard, 13 juin 1784, Saint-François",
+                                      "url": "https://www.geneanet.org/registres/view/361438/6"
                                     },
                                     {
                                       "type": "acte",
@@ -20088,6 +20160,13 @@
                                     {
                                       "voir": "gollinMJ"
                                     }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "13/06/1784",
+                                      "lieu": "Saint-François",
+                                      "avec": "Marie Thérèse BERNARD"
+                                    }
                                   ]
                                 },
                                 {
@@ -20108,6 +20187,11 @@
                                       "type": "acte",
                                       "titre": "Baptême de Marie Thérèse Bernard, 30 mars 1758, La Désirade",
                                       "url": "https://www.geneanet.org/registres/view/361757/3"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Mariage de François Poullin et Marie Thérèse Bernard, 13 juin 1784, Saint-François",
+                                      "url": "https://www.geneanet.org/registres/view/361438/6"
                                     },
                                     {
                                       "type": "acte",
@@ -20139,6 +20223,13 @@
                                           "url": "https://www.geneanet.org/registres/view/361723/9"
                                         }
                                       ]
+                                    }
+                                  ],
+                                  "mariages": [
+                                    {
+                                      "date": "13/06/1784",
+                                      "lieu": "Saint-François",
+                                      "avec": "François POULLIN"
                                     }
                                   ]
                                 }
@@ -22027,8 +22118,12 @@
                                       "histoire": [
                                         {
                                           "titre": "Veuve à 21 ans",
-                                          "texte": "Marie Anne épouse Jacques Léanville en février 1743. Il meurt quatre mois plus tard. Leur fils naît le lendemain de Noël et reçoit le prénom de son père. En 1746, elle se remarie avec Louis Gollin. À ce mariage, elle signe ; lui ne sait pas écrire.",
+                                          "texte": "Marie Anne épouse Jacques Léanville en février 1743, au Moule. Il meurt quatre mois plus tard. Leur fils naît le lendemain de Noël et reçoit le prénom de son père. En 1746, elle se remarie avec Louis Gollin. À ce mariage, elle signe ; lui ne sait pas écrire.",
                                           "liens": [
+                                            {
+                                              "titre": "Mariage de 1743, Le Moule",
+                                              "url": "https://www.geneanet.org/registres/view/359295/1"
+                                            },
                                             {
                                               "titre": "Sépulture de Jacques, 1743",
                                               "url": "https://www.geneanet.org/registres/view/363223/10"
@@ -23019,6 +23114,11 @@
                                       "url": "https://www.geneanet.org/registres/view/361658/3"
                                     },
                                     {
+                                      "type": "acte",
+                                      "titre": "Mariage de Jean Pierre Martineau et Marie Rose Robin, 4 janvier 1776, Saint-François",
+                                      "url": "https://www.geneanet.org/registres/view/360867/2"
+                                    },
+                                    {
                                       "type": "arbre",
                                       "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -23027,6 +23127,7 @@
                                   "mariages": [
                                     {
                                       "date": "04/01/1776",
+                                      "lieu": "Saint-François",
                                       "avec": "Marie Rose ROBIN"
                                     }
                                   ],
@@ -23277,7 +23378,8 @@
                                         }
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "note": "mariés à Saint-François, car La Désirade n’avait pas de curé"
                                 },
                                 {
                                   "id": "robinMR58",
@@ -23299,6 +23401,11 @@
                                       "url": "https://www.geneanet.org/registres/view/360277/2"
                                     },
                                     {
+                                      "type": "acte",
+                                      "titre": "Mariage de Jean Pierre Martineau et Marie Rose Robin, 4 janvier 1776, Saint-François",
+                                      "url": "https://www.geneanet.org/registres/view/360867/2"
+                                    },
+                                    {
                                       "type": "arbre",
                                       "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                       "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -23307,6 +23414,7 @@
                                   "mariages": [
                                     {
                                       "date": "04/01/1776",
+                                      "lieu": "Saint-François",
                                       "avec": "Jean Pierre MARTINEAU"
                                     }
                                   ],
@@ -23318,7 +23426,8 @@
                                     {
                                       "voir": "seveaux"
                                     }
-                                  ]
+                                  ],
+                                  "note": "mariés à Saint-François, car La Désirade n’avait pas de curé"
                                 }
                               ]
                             }
@@ -23417,7 +23526,7 @@
                                       "url": "https://www.geneanet.org/registres/view/359583/3"
                                     },
                                     {
-                                      "type": "releve",
+                                      "type": "acte",
                                       "titre": "Baptême de Pierre Robert, 5 octobre 1756, Saint-François",
                                       "url": "https://www.geneanet.org/registres/view/362137/9"
                                     },
@@ -23458,6 +23567,11 @@
                                           "url": "https://www.geneanet.org/registres/view/362916/5"
                                         },
                                         {
+                                          "type": "acte",
+                                          "titre": "Second mariage, avec Marie Françoise Sablon, 11 juin 1765, Saint-François",
+                                          "url": "https://www.geneanet.org/registres/view/360224/5"
+                                        },
+                                        {
                                           "type": "arbre",
                                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
@@ -23480,7 +23594,8 @@
                                         {
                                           "voir": "desbonnes"
                                         }
-                                      ]
+                                      ],
+                                      "note": "remarié le 11 juin 1765, à Saint-François, avec Marie Françoise Sablon, parente de sa première femme"
                                     },
                                     {
                                       "id": "rousselJL",
@@ -27784,7 +27899,7 @@
                                           "nom": "Louis REVESTRE",
                                           "sexe": "M",
                                           "naissance": "vers 1692",
-                                          "deces": "1767",
+                                          "deces": "août 1767",
                                           "lieuDeces": "Saint-François",
                                           "histoire": [
                                             {
@@ -27800,8 +27915,8 @@
                                           ],
                                           "sources": [
                                             {
-                                              "type": "releve",
-                                              "titre": "Décès de Louis Reveste, 17 août 1767, Saint-François",
+                                              "type": "acte",
+                                              "titre": "Sépulture de Louis Reveste, mort dans la nuit, 17 août 1767, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/361432/8"
                                             },
                                             {
@@ -27936,12 +28051,12 @@
                                           "nom": "Anne ROUSSEL",
                                           "sexe": "F",
                                           "naissance": "vers 1708",
-                                          "deces": "07/02/1792",
+                                          "deces": "06/02/1792",
                                           "lieuDeces": "Saint-François",
                                           "sources": [
                                             {
-                                              "type": "releve",
-                                              "titre": "Décès d’Anne Roussel, 7 février 1792, Saint-François",
+                                              "type": "acte",
+                                              "titre": "Sépulture d’Anne Roussel, morte la veille, 7 février 1792, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/362634/3"
                                             },
                                             {
@@ -28050,6 +28165,11 @@
                                     },
                                     {
                                       "type": "acte",
+                                      "titre": "Mariage de Mathieu Robert et Marie Elisabeth Devarieux, 24 octobre 1774, Saint-François",
+                                      "url": "https://www.geneanet.org/registres/view/361477/17"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Baptême de Marie Anne Francillette Robert, 29 novembre 1789",
                                       "url": "https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0975/FRANOM49_1DPPC0975_077.jpg/full/1500,/0/default.jpg"
                                     },
@@ -28062,6 +28182,7 @@
                                   "mariages": [
                                     {
                                       "date": "24/10/1774",
+                                      "lieu": "Saint-François",
                                       "avec": "Marie Elisabeth DEVARIEUX"
                                     }
                                   ],
@@ -28189,6 +28310,16 @@
                                   ],
                                   "histoire": [
                                     {
+                                      "titre": "Un bras de mer pour se marier",
+                                      "texte": "En octobre 1774, La Désirade n’a pas de curé. Mathieu et Marie Elisabeth vivent pourtant tous les deux sur l’île. Pour se marier, ils doivent traverser jusqu’à Saint-François, en Grande-Terre. L’acte le dit : le mariage se fait là, « n’y ayant point de curé en l’île Désirade ». Aucun des deux ne sait signer.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de 1774",
+                                          "url": "https://www.geneanet.org/registres/view/361477/17"
+                                        }
+                                      ]
+                                    },
+                                    {
                                       "titre": "Trois mois après Pierre Robert",
                                       "texte": "Mathieu meurt à la Baie-Mahault le 12 juin 1824, à dix heures. Il a 74 ans. Son fils Jean Mathieu le déclare. Un autre ancêtre, Pierre Robert, est mort dans le même quartier au mois de mars.",
                                       "liens": [
@@ -28211,8 +28342,18 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Baptême d’Elisabeth Devarieux, 17 août 1755, Saint-François",
+                                      "url": "https://www.geneanet.org/registres/view/362916/6"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Acte de décès, 8 nivôse an XI (29 décembre 1802), La Désirade",
                                       "url": "https://www.geneanet.org/registres/view/361723/2"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Mariage de Mathieu Robert et Marie Elisabeth Devarieux, 24 octobre 1774, Saint-François",
+                                      "url": "https://www.geneanet.org/registres/view/361477/17"
                                     },
                                     {
                                       "type": "acte",
@@ -28228,6 +28369,7 @@
                                   "mariages": [
                                     {
                                       "date": "24/10/1774",
+                                      "lieu": "Saint-François",
                                       "avec": "Mathieu ROBERT"
                                     }
                                   ],

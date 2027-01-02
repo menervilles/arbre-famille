@@ -1,4 +1,4 @@
-# Registres de Saint-François (Grande-Terre), avant 1754
+# Registres de Saint-François (Grande-Terre)
 
 La Désirade n'a pas de paroisse avant 1754 : ses habitants se marient et baptisent à Saint-François. Le curé va parfois sur l'île : avril 1750, mai 1751 (« chapelle de la Désirade, quartier de Galette »), octobre 1752.
 
@@ -6,29 +6,40 @@ La Désirade n'a pas de paroisse avant 1754 : ses habitants se marient et baptis
 
 Adresse : `https://www.geneanet.org/registres/view/NUMÉRO/VUE`. Liste : `https://www.geneanet.org/registres/fonds?loc_1=GLP&q=Saint-François&size=50&page=N`.
 
-Année et numéro : 1697:359027 1700:361572 1701:361987 1703:363847 1704:363618 1705:360598 1707:359053 1708:359042 1709:359052 1710:359649 1711:359039 1712:359032 1713:359043 1714:361697 1715:360796 1716:360673 1717:361219 1718:360952 1719:361156 1720:360301 1721:363456 1722:361209 1723:360242 1724:359791 1725:361053 1726:363057 1727:360206 1728:359818 1729:362132 1730:359948 1731:359747 1732:360569 1733:362244 1734:360981 1735:359269 1736:361902 1737:362602 1738:361272 1739:363746 1740:362842 1741:360606 1742:360358 1743:363223 1744:362066 1745:362317 1746:360919 1747:361580 1748:360372 1749:360375 1750:363840 1751:359982 1752:359690 1753:359119 1754:362129. Ensuite : 1755 362916, 1756 362137, 1757 359418, 1758 360164, 1759 363273. Absents : 1698, 1699, 1702, 1706.
+Année et numéro : 1697:359027 1700:361572 1701:361987 1703:363847 1704:363618 1705:360598 1707:359053 1708:359042 1709:359052 1710:359649 1711:359039 1712:359032 1713:359043 1714:361697 1715:360796 1716:360673 1717:361219 1718:360952 1719:361156 1720:360301 1721:363456 1722:361209 1723:360242 1724:359791 1725:361053 1726:363057 1727:360206 1728:359818 1729:362132 1730:359948 1731:359747 1732:360569 1733:362244 1734:360981 1735:359269 1736:361902 1737:362602 1738:361272 1739:363746 1740:362842 1741:360606 1742:360358 1743:363223 1744:362066 1745:362317 1746:360919 1747:361580 1748:360372 1749:360375 1750:363840 1751:359982 1752:359690 1753:359119 1754:362129. Ensuite : 1755:362916 1756:362137 1757:359418 1758:360164 1759:363273 1760:361104 1761:359882 1762:363201 1763:360258 1764:359801 1765:360224 1766:359751 1767:361432 1768:362501 1769:359500 1770:362454 1771:362028 1772:359603 1773:359620 1774:361477 1775:360411 1776:360867 1777:359203 1778:359170 1779:363817 1780:360040 1781:359096 1782:360869 1783:363174 1784:361438 1785:362856 1786:360355 1787:360921 1788:359375 1789:361649 1790:361243 1791:360763 1792:362634 1793:362088 1794:363412 1795:363615 1796:361469 1797:361012 1798:359969 1799:362732. Absents : 1698, 1699, 1702, 1706.
 
 - **Tout est lu de 1697 à 1754**, nos familles seulement.
 - Ce sont des copies certifiées en 1769, très lisibles. Actes en latin jusqu'en 1723.
 - **Avant 1716, presque tout est perdu.** Le père Prosper l'explique dans une préface de 1725 (1709, vue 1) : actes perdus, oubliés ou à l'encre effacée. Il a réuni des baptêmes d'après les papiers des familles, par lettre, de 1693 à 1725. Aucune des nôtres, sauf comme parrains. Ces pages sont rangées au début de presque tous les registres de 1697 à 1725.
 - Images larges de plus de 4 096 points : calculer les niveaux de zoom en arrondissant au-dessus, sinon le site répond 404.
 
+## Après 1754 (lu le 02/01/2027)
+
+1755 est lu en entier. De 1756 à 1788, la recherche s'appuie sur le relevé des bénévoles de Geneanet, page par page : `https://www.geneanet.org/registres/api/tool-panel/noms/view/NUMÉRO/VUE`, lisible quand on est connecté. Chaque acte utile a ensuite été ouvert et relu. Le relevé se trompe parfois : il dit François Ricou né le 6 août 1783, l'acte dit le 26.
+
+- **Actes trouvés pour des ancêtres** : Victoire Fortin (baptême, mariage, sépulture), François Ricou (mariage, sépulture), Pierre Fortin, Catherine Duval, Anne Guenon, Louis Revestre, Anne Roussel (sépultures), Pierre Robert et Marie Elisabeth Devarieux (baptêmes), Marie Madeleine Favreau (baptême, 05/05/1783), mariages Robert × Devarieux (1774), Martineau × Robin (1776), Poullin × Bernard (1784).
+- **Dates corrigées** : Anne Roussel meurt le 6 février 1792, pas le 7. Louis Revestre est enterré le 17 août 1767, à 75 ans, mort dans la nuit.
+- **La Désirade sans curé** en octobre 1774, janvier 1776 et juin 1784 : les couples se marient à Saint-François, et l'acte le dit.
+- **Pas identifié** : Jean Baptiste Robert, « natif et habitant » de La Désirade, enterré à 45 ans environ le 05/09/1765 (360224, vue 7).
+- **Pistes, parents non nommés** : Charles Duval, 46 ans, 14/09/1756 (362137, vue 8) ; Louis Fortin, 16 ans environ, mort neuf jours après sa première communion, 09/05/1761 (359882, vue 3) ; Michel Fortin, 21 ans, 19/09/1761 (vue 9).
+
 ## À trancher
 
+- **Jeanne Duval**, sœur de Catherine, morte en 1786 selon l'arbre `bretoncreole`. L'acte du 10/10/1786 (360355, vue 7) enterre bien une Jeanne Duval, veuve de Pierre François Langlois, mais il la dit « mulâtresse », et son mari « dit Laverdure ». Est-ce elle, ou une homonyme ? Son âge est difficile à lire (70 ans ?). Date laissée telle quelle sur le site.
+
 - **Madame Groux**, grand-mère de Marie Catherine Seveaux, chez qui elle meurt en 1742 : Jeanne Saunier ou la veuve de Jean Fauchon, remariée ?
-- **Nom de la femme de Jean Fauchon** : « Marie Gau… » en 1727 (coupé par la reliure), « Maria Magdalena Cegé » ou « Regé » en 1715, Gaulin dans l'arbre `bretoncreole`.
+- **Nom de la femme de Jean Fauchon** : « Marie Gau… » en 1727, « Cegé » ou « Regé » en 1715. Le mariage de son fils, en 1759, dit « Marie Magdelaine Gaulain » (363273, vue 10) : Gaulin est donc bon.
 - **Charles Devarieux**, 21 ans, enterré le 24/11/1749 (1749, vue 10) : Charles François, né en 1726, ou Melchior, né en 1728 ?
 - **François Devarieux**, enterré le 20/12/1734 (1734, vue 8) : pas identifié. Il y a une autre branche : Etienne Devarieux × Jeanne Fauchon, dont le fils Etienne épouse Marie Magdelaine Simon en 1717.
 - **« Madame Golin »**, enterrée le 10/10/1724 (1724, vue 20) : Marie Anne Maugin ? Une autre famille Goulain vit dans la paroisse (Daniel, François).
 - **Jean Baptiste Reveste**, mort avant décembre 1728, père d'un enfant de Geneviève Loquet : fils de Thomas et de Marguerite Hullin ? Même question pour Thérèse Reveste, témoin en 1721.
-- **François Reveste × Catherine Simon**, 1761 : François fils de Thomas, ou un neveu né en 1737 ou en 1740 ?
 - **Jean Baptiste Léanville** : enterré « fils » à 20 ans le 02/06/1748, mais un autre a un enfant en janvier 1750. Le premier est sans doute le fils de François et d'Anne Simon, né en 1729.
 
 ## Reste
 
-- Saint-François après 1754 : enfants de Pierre Fortin et de Catherine Duval (Victoire), parents morts après cette date.
+- Saint-François de 1789 à 1799 : rien de lu, sauf le début de 1792. 1758 : deux vues lues sur quatorze, et quelques actes signalés par le relevé.
 - Port-Louis et Anse-Bertrand : fait, voir `recherches/grande-terre.md`.
-- Le Moule : Léanville × Baillancourt (25/02/1743), Revestre × Roussel après 1729.
+- Le Moule : voir `recherches/grande-terre.md`.
 - Paris, Saint-Eustache : l'état civil d'avant 1860 a brûlé en 1871. Pour les Baillancourt, chercher dans les actes de notaires (Archives nationales).
 
 ## Relevé

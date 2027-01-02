@@ -6,7 +6,7 @@ Lu le 02/01/2027 sur Geneanet. Famille cherchée : Charles Devarieux et Marie Te
 
 - **Port-Louis** : marges de 1726 à 1739, avec des lacunes (1729 surtout). Encre pâle en 1726.
 - **Anse-Bertrand** : marges de 1738 à 1769 et de mars à août 1771, plus janvier 1774. De 1766 à 1773, ce sont des cahiers à part. 1770 n’est pas lu. Pas de registre avant 1738.
-- **Le Moule** : mariages de 1763 seulement.
+- **Le Moule** : relevé de Geneanet lu de 1739 à 1763, actes utiles ouverts. Il est presque vide de 1747 à 1750, de 1752 à 1760 et en 1762-1763 : ces années restent à lire à l’œil. Numéros : 1739:360843 1740:362862 1741:359210 1742:362341 1743:359295 1744:363627 1745:359508 1746:361921 1747:363468 1748:362241 1749:362849 1750:363580 1751:359977 1752:361135 1753:360093 1754:360582 1755:362572 1756:362782 1757:360820 1758:362573 1759:359657 1760:360914 1761:359248 1762:362827 1763:359576 1764:362882 1765:362605 1766:360280 1767:361136 1768:362044 1769:359729 1770:361808 1771:362964 1772:359781 1773:362954. 1796 n’est pas dans la liste.
 
 Le copiste d’Anse-Bertrand écrit « Desvarieux » et « Tenaux ».
 
@@ -15,7 +15,14 @@ Le copiste d’Anse-Bertrand écrit « Desvarieux » et « Tenaux ».
 - Deux enfants de plus : Anne Françoise (1735) et Jean Baptiste, marié en 1743.
 - Sépultures des parents : Marie Teneau, 80 ans, enterrée le 22/07/1771 ; Charles, 85 ans, mort le 13/01/1774, enterré le 14.
 
+- **Le Moule** : mariages de Catherine Baillancourt (28/07/1739), de Charles Fortin (25/08/1739, avec une dispense du pape), de Marie Elisabeth Roussel (08/05/1742, sœur nouvelle), de Jacques Léanville et Marie Anne Baillancourt (25/02/1743), et second mariage de Charlotte Roussel (26/01/1745 ; le relevé dit le 31).
+
 ## Non tranché
+
+- **Louis Fortin**, 42 ans environ, enterré au Moule le 31/12/1743 (359295, vue 6) : sans doute le premier mari de Charlotte Roussel, épousée en septembre, ou le frère de Pierre Fortin.
+- **Charles Fortin** « du Portland », enterré au Moule le 08/04/1761 (359248, vue 4) : le frère de Pierre ?
+- **Marguerite Baillancourt** : une Marguerite « Bayancours » a une fille, Anne Félix, reconnue par Félix Arsonneau, baptisée au Moule le 30/07/1751 (359977, vue 9). Acte pas ouvert.
+- **Anne Thérèse Roussel**, femme de Jean Baptiste Boucher, au Moule dès 1741 : parents inconnus.
 
 - **Jour de la mort de Marie Teneau** : 20 ou 21 juillet 1771, la lecture est incertaine. L’arbre `bretoncreole` dit le 20.
 - **Parents de Charles Devarieux**, né vers 1689 : toujours inconnus. Un Etienne Devarieux signe au baptême de 1733. En 1749, Pierre Desbonnes se dit « cousin remué germain » d’un fils de Jean Baptiste : les Devarieux et les Desbonnes sont parents.
@@ -23,7 +30,7 @@ Le copiste d’Anse-Bertrand écrit « Desvarieux » et « Tenaux ».
 
 ## Reste à faire
 
-Anse-Bertrand en 1770 ; Le Moule en entier (Devarieux, Gollin, Robin au XIXe siècle).
+Anse-Bertrand en 1770 ; Le Moule après 1763 et les années sans relevé (Devarieux, Gollin, Robin au XIXe siècle).
 
 ## Relevé
 
