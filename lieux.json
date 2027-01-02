@@ -32,6 +32,7 @@
   "Paris": {"nom": "Paris", "carte": "france", "lon": 2.345, "lat": 48.8633, "commune": "75056"},
   "Bordeaux": {"nom": "Bordeaux", "carte": "france", "lon": -0.5734, "lat": 44.8576, "commune": "33063"},
   "Libourne": {"nom": "Libourne", "carte": "france", "lon": -0.2348, "lat": 44.9129, "commune": "33243"},
+  "Béziers": {"nom": "Béziers", "carte": "france", "lon": 3.2158, "lat": 43.3442, "commune": "34032"},
   "Castres": {"nom": "Castres", "carte": "france", "lon": 2.2382, "lat": 43.6156, "commune": "81065"},
   "Toulouse": {"nom": "Toulouse", "carte": "france", "lon": 1.4321, "lat": 43.596, "commune": "31555"},
   "Agen": {"nom": "Agen", "carte": "france", "lon": 0.6258, "lat": 44.2028, "commune": "47001"},

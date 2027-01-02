@@ -3563,9 +3563,51 @@
     "mere": "Laurence GRATELOUP",
     "recherche": {
       "complete": false,
-      "texte": "Jean Pierre et Georgette vivent avec leurs parents en 1911. Tables des naissances lues à Gimont (1894-1912), Lectoure (1903-1922), Auch (1903-1905), Montauban (1904 et début 1905) et Toulouse (avril 1899 à janvier 1900, puis 1903-1912), et actes ouverts : les autres enfants Castéra ont d’autres parents. Le mariage des parents n’est pas trouvé : un enfant né avant 1898 reste possible."
+      "texte": "Jean Pierre et Georgette vivent avec leurs parents en 1911. Tables des naissances lues à Béziers (1893-1902), Gimont (1894-1912), Lectoure (1903-1922), Auch (1903-1905), Montauban (1904 et début 1905) et Toulouse (avril 1899 à janvier 1900, puis 1903-1912), et actes ouverts : les autres enfants Castéra ont d’autres parents. Le mariage des parents n’est pas trouvé : un enfant né avant 1895 reste possible."
     },
     "enfants": [
+      {
+        "nom": "Gabriel Maurice CASTERA",
+        "sexe": "M",
+        "naissance": "01/06/1895",
+        "lieuNaissance": "Béziers",
+        "deces": "12/05/1896",
+        "lieuDeces": "Béziers",
+        "note": "mort à onze mois",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 520 de Gabriel Maurice Castera, 04/06/1895, Béziers, vue 90 (AD34, 5 MI 62/11)",
+            "url": "https://archives-pierresvives.herault.fr/ark:/37279/vtabdaa6e5902c92b8d/daogrp/0/90"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 424 de Gabriel Maurice Castera, 13/05/1896, Béziers, vue 58 (AD34, 5 MI 62/38)",
+            "url": "https://archives-pierresvives.herault.fr/ark:/37279/vta79ff40b1413b3aaa/daogrp/0/58"
+          }
+        ]
+      },
+      {
+        "nom": "Maurice Fernand Marcel Alexandre CASTERA",
+        "sexe": "M",
+        "naissance": "30/01/1897",
+        "lieuNaissance": "Béziers",
+        "deces": "05/06/1897",
+        "lieuDeces": "Béziers",
+        "note": "mort à quatre mois",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance de Maurice Fernand Marcel Alexandre Castera, 30/01/1897, Béziers, vue 21 (AD34, 5 MI 62/12)",
+            "url": "https://archives-pierresvives.herault.fr/ark:/37279/vtacb9ea69b4f647f15/daogrp/0/21"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 511 de Maurice Fernand Marcel Alexandre Castera, 05/06/1897, Béziers, vue 67 (AD34, 5 MI 62/38)",
+            "url": "https://archives-pierresvives.herault.fr/ark:/37279/vta9cb4b607a2fca77a/daogrp/0/67"
+          }
+        ]
+      },
       {
         "voir": "jean-pierre-castera-1898"
       },

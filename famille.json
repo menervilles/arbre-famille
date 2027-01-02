@@ -181,6 +181,21 @@
                           "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
                         },
                         {
+                          "type": "registre",
+                          "titre": "Fiche militaire de François Castera, classe 1888, matricule 97, Montauban (AD82, 1 R 2 58)",
+                          "url": "https://recherche.archives82.fr/matricules/show/FRAD082_01R2%2058_0001648"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 520 de Gabriel Maurice Castera, 04/06/1895, Béziers, vue 90 (AD34, 5 MI 62/11)",
+                          "url": "https://archives-pierresvives.herault.fr/ark:/37279/vtabdaa6e5902c92b8d/daogrp/0/90"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance de Maurice Fernand Marcel Alexandre Castera, 30/01/1897, Béziers, vue 21 (AD34, 5 MI 62/12)",
+                          "url": "https://archives-pierresvives.herault.fr/ark:/37279/vtacb9ea69b4f647f15/daogrp/0/21"
+                        },
+                        {
                           "type": "acte",
                           "titre": "Acte de naissance n° 1347 de son fils Jean Pierre, 25/06/1898, Toulouse, vue 174 (Archives de Toulouse, 1E579)",
                           "url": "https://archivesmunicipales.toulouse.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/266638_1E579/ILUMP999"
@@ -219,6 +234,72 @@
                       "lieuNaissance": "Castelnaudary",
                       "histoire": [
                         {
+                          "titre": "Né au bord des rails",
+                          "texte": "Les recensements le disent né à Souilhanels, dans l’Aude, mais les registres du village ne le citent pas en 1868. Son acte est à Castelnaudary : ses parents vivaient dans la « maisonnette » du chemin de fer de Souilhanels.",
+                          "liens": [
+                            {
+                              "titre": "Naissance de François",
+                              "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
+                            },
+                            {
+                              "titre": "Recensement de 1926",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_542_0005/FRAD032_6M_542_0005_0004.jpg"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Cheminot comme son père",
+                          "texte": "François fait son service au 83e régiment d’infanterie, de 1889 à 1892, et en sort sergent. En août 1893, il entre aux chemins de fer du Midi comme homme d’équipe. Son père travaillait déjà au chemin de fer. En 1895, il habite Béziers, au 71 avenue Gambetta.",
+                          "liens": [
+                            {
+                              "titre": "Fiche militaire",
+                              "url": "https://recherche.archives82.fr/matricules/show/FRAD082_01R2%2058_0001648"
+                            },
+                            {
+                              "titre": "Naissance de son fils Gabriel",
+                              "url": "https://archives-pierresvives.herault.fr/ark:/37279/vtabdaa6e5902c92b8d/daogrp/0/90"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Condamné à Béziers",
+                          "texte": "Le 17 février 1898, selon sa fiche militaire, François quitte la compagnie du Midi. Cinq jours plus tard, le tribunal correctionnel de Béziers le condamne pour vol à quinze jours de prison avec sursis : il n’a donc pas à les faire, sauf nouvelle condamnation. La fiche ne dit pas ce qu’il avait pris. En 1905, il est quand même nommé sergent-major dans l’armée territoriale.",
+                          "liens": [
+                            {
+                              "titre": "Fiche militaire",
+                              "url": "https://recherche.archives82.fr/matricules/show/FRAD082_01R2%2058_0001648"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Un nouveau départ à Toulouse",
+                          "texte": "En mars 1898, François habite Toulouse, 9 rue Arago. Jean Pierre y naît en juin. Ce jour-là, François se dit encore employé au chemin de fer, et ses deux témoins le sont aussi. Gabrielle est tailleuse. Trois ans plus tard, à Gimont, il a changé de métier : il est représentant de commerce. C’est le début du chemin vers l’épicerie.",
+                          "liens": [
+                            {
+                              "titre": "Fiche militaire",
+                              "url": "https://recherche.archives82.fr/matricules/show/FRAD082_01R2%2058_0001648"
+                            },
+                            {
+                              "titre": "Naissance de Jean Pierre",
+                              "url": "https://archivesmunicipales.toulouse.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/266638_1E579/ILUMP999"
+                            },
+                            {
+                              "titre": "Naissance de Georgette",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Auch/Jeu2/FRAD032_5E_38407/1/FRAD032_5E_38407_0001_0065.jpg"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Neuf adresses en quinze ans",
+                          "texte": "De 1892 à 1907, l’armée note tous ses déménagements : Agen, Béziers, deux adresses à Toulouse, Gimont, Auch, Montauban, Revel et enfin Lectoure. À Gimont, en 1900, il habite déjà à l’« épicerie centrale ». À Lectoure, il reste jusqu’à sa mort.",
+                          "liens": [
+                            {
+                              "titre": "Fiche militaire",
+                              "url": "https://recherche.archives82.fr/matricules/show/FRAD082_01R2%2058_0001648"
+                            }
+                          ]
+                        },
+                        {
                           "titre": "Gérant de La Ruche méridionale",
                           "texte": "François tient une épicerie rue Nationale, à Lectoure. En 1911, il y vit avec Gabrielle, tailleuse, et leurs enfants Jean et Georgette. En 1926, le recensement précise l’enseigne : « La Ruche méridionale ». Gabrielle est alors négociante à ses côtés.",
                           "liens": [
@@ -243,34 +324,6 @@
                             {
                               "titre": "Recensement de 1911",
                               "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_490_0005/FRAD032_6M_490_0005_0031.jpg"
-                            }
-                          ]
-                        },
-                        {
-                          "titre": "Né au bord des rails",
-                          "texte": "Les recensements le disent né à Souilhanels, dans l’Aude, mais les registres du village ne le citent pas en 1868. Son acte est à Castelnaudary : ses parents vivaient dans la « maisonnette » du chemin de fer de Souilhanels.",
-                          "liens": [
-                            {
-                              "titre": "Naissance de François",
-                              "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
-                            },
-                            {
-                              "titre": "Recensement de 1926",
-                              "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_542_0005/FRAD032_6M_542_0005_0004.jpg"
-                            }
-                          ]
-                        },
-                        {
-                          "titre": "Le rail, comme son père",
-                          "texte": "En juin 1898, François travaille lui aussi au chemin de fer. Il vit à Toulouse, 9 rue Arago, avec Gabrielle, tailleuse. Quand il déclare la naissance de Jean Pierre, ses deux témoins sont des employés du chemin de fer. Trois ans plus tard, à Gimont, il a changé de métier : il est représentant de commerce. C’est le début du chemin vers l’épicerie.",
-                          "liens": [
-                            {
-                              "titre": "Naissance de Jean Pierre",
-                              "url": "https://archivesmunicipales.toulouse.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/266638_1E579/ILUMP999"
-                            },
-                            {
-                              "titre": "Naissance de Georgette",
-                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Auch/Jeu2/FRAD032_5E_38407/1/FRAD032_5E_38407_0001_0065.jpg"
                             }
                           ]
                         }
@@ -1727,9 +1780,10 @@
                           ]
                         }
                       ],
-                      "metier": "employé au chemin de fer, puis représentant de commerce, puis gérant d’une épicerie",
+                      "metier": "employé au chemin de fer, représentant de commerce, puis gérant d’une épicerie",
                       "deces": "12/04/1928",
-                      "lieuDeces": "Lectoure"
+                      "lieuDeces": "Lectoure",
+                      "note": "Marié avant juin 1895. L’acte n’est pas encore trouvé."
                     },
                     {
                       "id": "laurence-grateloup-1874",
@@ -1747,6 +1801,16 @@
                           "type": "acte",
                           "titre": "Acte de naissance n° 1347 de son fils Jean Pierre, 25/06/1898, Toulouse, vue 174 (Archives de Toulouse, 1E579)",
                           "url": "https://archivesmunicipales.toulouse.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/266638_1E579/ILUMP999"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 520 de Gabriel Maurice Castera, 04/06/1895, Béziers, vue 90 (AD34, 5 MI 62/11)",
+                          "url": "https://archives-pierresvives.herault.fr/ark:/37279/vtabdaa6e5902c92b8d/daogrp/0/90"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance de Maurice Fernand Marcel Alexandre Castera, 30/01/1897, Béziers, vue 21 (AD34, 5 MI 62/12)",
+                          "url": "https://archives-pierresvives.herault.fr/ark:/37279/vtacb9ea69b4f647f15/daogrp/0/21"
                         },
                         {
                           "type": "acte",
@@ -1779,7 +1843,7 @@
                       "histoire": [
                         {
                           "titre": "Laurence, dite Gabrielle",
-                          "texte": "Son acte de naissance ne lui donne qu’un prénom : Laurence. Au quotidien, elle s’appelle Gabrielle : c’est le prénom que donnent les naissances de ses enfants, en 1898 et 1901, et les recensements de Lectoure. Son vrai prénom revient en 1928, dans l’acte de décès de François, « époux de Laurence Grateloup ». Elle meurt à Lectoure en 1954, à 79 ans.",
+                          "texte": "Son acte de naissance ne lui donne qu’un prénom : Laurence. À Béziers, en 1895, on écrit « Marie Laurence ». Ensuite, elle s’appelle Gabrielle : c’est le prénom que donnent les naissances de ses enfants, en 1898 et 1901, et les recensements de Lectoure. Son vrai prénom revient en 1928, dans l’acte de décès de François, « époux de Laurence Grateloup ». Elle meurt à Lectoure en 1954, à 79 ans.",
                           "liens": [
                             {
                               "titre": "Naissance de Laurence",
@@ -1792,6 +1856,20 @@
                             {
                               "titre": "Décès de François",
                               "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/FRAD032_000422/FRAD032_5E_39668/FRAD032_5E_39668_0221.jpg"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Deux petits garçons perdus à Béziers",
+                          "texte": "Avant Jean Pierre, Gabrielle et François ont eu deux fils à Béziers. Gabriel Maurice meurt en mai 1896, à onze mois. Maurice Fernand, qui porte un des prénoms de son frère, naît l’hiver suivant et meurt en juin 1897, à quatre mois. Gabrielle a 22 ans.",
+                          "liens": [
+                            {
+                              "titre": "Décès de Gabriel",
+                              "url": "https://archives-pierresvives.herault.fr/ark:/37279/vta79ff40b1413b3aaa/daogrp/0/58"
+                            },
+                            {
+                              "titre": "Décès de Maurice",
+                              "url": "https://archives-pierresvives.herault.fr/ark:/37279/vta9cb4b607a2fca77a/daogrp/0/67"
                             }
                           ]
                         },
