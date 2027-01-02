@@ -18092,7 +18092,7 @@
     "mere": "Marie LESCURE",
     "recherche": {
       "complete": false,
-      "texte": "Liste de l’arbre d’Annie Araud. Les registres de Gagnac-sur-Cère restent à lire."
+      "texte": "Liste de l’arbre d’Annie Araud. Quatre baptêmes lus à Gagnac-sur-Cère. Le reste des registres, de 1759 à 1785, n’a pas été lu en entier."
     },
     "enfants": [
       {
@@ -18106,6 +18106,16 @@
         "deces": "11/08/1763",
         "lieuDeces": "Gagnac-sur-Cère",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Toinette Audubert, née la veille, 16 décembre 1762, Gagnac-sur-Cère",
+            "url": "https://www.geneanet.org/registres/view/1738459/1287"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Toinette Audubert, août 1763, Gagnac-sur-Cère",
+            "url": "https://www.geneanet.org/registres/view/1738459/1307"
+          },
           {
             "type": "arbre",
             "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
@@ -18144,6 +18154,11 @@
         "lieuDeces": "Gagnac-sur-Cère",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de Pierre Audubert, né la veille, 28 juin 1765, Gagnac-sur-Cère",
+            "url": "https://www.geneanet.org/registres/view/1738459/1352"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
             "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&oc=1&p=pierre"
@@ -18164,6 +18179,11 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de Françoise Audubert, née la veille, 16 mai 1774, Gagnac-sur-Cère",
+            "url": "https://www.geneanet.org/registres/view/1738463/145"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
             "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&oc=1&p=francoise"
@@ -18177,7 +18197,7 @@
     "mere": "Guillaumette FELZINES",
     "recherche": {
       "complete": false,
-      "texte": "Liste de l’arbre d’Annie Araud. Les registres de Gagnac-sur-Cère restent à lire."
+      "texte": "Liste de l’arbre d’Annie Araud. Baptême de François lu. Le reste des registres de Gagnac-sur-Cère, avant 1738, reste à lire."
     },
     "enfants": [
       {
@@ -18187,9 +18207,7 @@
         "nom": "Marie AUDUBERT",
         "sexe": "F",
         "naissance": "1734",
-        "lieuNaissance": "Savigny",
         "deces": "1792",
-        "lieuDeces": "Savigny",
         "sources": [
           {
             "type": "arbre",
@@ -18202,6 +18220,16 @@
         "nom": "Pierre AUDUBERT",
         "sexe": "M",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de sa nièce et filleule Toinette Audubert, 16 décembre 1762, Gagnac-sur-Cère",
+            "url": "https://www.geneanet.org/registres/view/1738459/1287"
+          },
+          {
+            "type": "acte",
+            "titre": "Baptême de sa nièce et filleule Françoise Audubert, 16 mai 1774, Gagnac-sur-Cère",
+            "url": "https://www.geneanet.org/registres/view/1738463/145"
+          },
           {
             "type": "arbre",
             "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
@@ -18216,7 +18244,7 @@
     "mere": "Toinette CANALS",
     "recherche": {
       "complete": false,
-      "texte": "Liste de l’arbre d’Annie Araud. Les registres de Gagnac-sur-Cère restent à lire."
+      "texte": "Liste de l’arbre d’Annie Araud. Baptêmes de Marie et de Pierre lus. Le reste des registres de Gagnac-sur-Cère reste à lire."
     },
     "enfants": [
       {
@@ -18237,6 +18265,11 @@
           }
         ],
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Pierre Lescure, né le même jour, 17 août 1739, Gagnac-sur-Cère",
+            "url": "https://www.geneanet.org/registres/view/1738459/708"
+          },
           {
             "type": "arbre",
             "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
@@ -18365,7 +18398,7 @@
     "mere": "Antoinette NOËL",
     "recherche": {
       "complete": false,
-      "texte": "Liste de l’arbre d’Annie Araud. Les registres de la paroisse Saint-Seurin, à Bordeaux, restent à lire."
+      "texte": "Tables et registres de Saint-Seurin, à Bordeaux, lus de 1781 à 1792. Les mariages et la suite viennent de l’arbre d’Annie Araud. Après 1792, les registres de la ville restent à lire."
     },
     "enfants": [
       {
@@ -18374,7 +18407,7 @@
       {
         "nom": "Jeanne TREMOULET",
         "sexe": "F",
-        "naissance": "08/07/1781",
+        "naissance": "06/07/1781",
         "lieuNaissance": "Bordeaux",
         "mariages": [
           {
@@ -18385,6 +18418,11 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de Jeanne Trémoulet, née le 6, 8 juillet 1781, Bordeaux (Saint-Seurin)",
+            "url": "https://www.geneanet.org/registres/view/1442991/163"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
             "url": "https://gw.geneanet.org/aaraud?lang=fr&n=tremoulet+ou+trimoulet&p=jeanne"
@@ -18394,7 +18432,7 @@
       {
         "nom": "Jeanne TREMOULET",
         "sexe": "F",
-        "naissance": "20/08/1782",
+        "naissance": "18/08/1782",
         "lieuNaissance": "Bordeaux",
         "deces": "27/10/1860",
         "lieuDeces": "Bordeaux",
@@ -18412,6 +18450,11 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de Jeanne Trémoulet, née le dimanche, 20 août 1782, Bordeaux (Saint-Seurin)",
+            "url": "https://www.geneanet.org/registres/view/1442992/64"
+          },
+          {
             "type": "arbre",
             "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
             "url": "https://gw.geneanet.org/aaraud?lang=fr&n=tremoulet&p=jeanne"
@@ -18419,15 +18462,64 @@
         ]
       },
       {
+        "nom": "Bertrand TREMOULET",
+        "sexe": "M",
+        "naissance": "04/01/1785",
+        "lieuNaissance": "Bordeaux",
+        "deces": "13/09/1785",
+        "lieuDeces": "Bordeaux",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Bertrand Trémolet, né le 4, 6 janvier 1785, Bordeaux (Saint-Seurin)",
+            "url": "https://www.geneanet.org/registres/view/1442994/5"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Bertrand Trémoulet, 14 septembre 1785, Bordeaux (Saint-Seurin)",
+            "url": "https://www.geneanet.org/registres/view/1440798/34"
+          }
+        ]
+      },
+      {
         "nom": "Jean TREMOULET",
         "sexe": "M",
-        "naissance": "13/04/1789",
+        "naissance": "11/04/1789",
         "lieuNaissance": "Bordeaux",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jean Trémoulet, né le 11, 13 avril 1789, Bordeaux (Saint-Seurin)",
+            "url": "https://www.geneanet.org/registres/view/1442997/52"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Jean Trémoulet, 17 mois, 20 septembre 1790, Bordeaux (Saint-Seurin)",
+            "url": "https://www.geneanet.org/registres/view/1440799/122"
+          },
           {
             "type": "arbre",
             "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
             "url": "https://gw.geneanet.org/aaraud?lang=fr&n=tremoulet&oc=1&p=jean"
+          }
+        ],
+        "deces": "19/09/1790",
+        "lieuDeces": "Bordeaux"
+      },
+      {
+        "nom": "Jacques TREMOULET",
+        "sexe": "M",
+        "naissance": "25/11/1791",
+        "lieuNaissance": "Bordeaux",
+        "demi": {
+          "par": "pere",
+          "avec": "Marie LACOMBE"
+        },
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jacques Trémolet, né la veille, 26 novembre 1791, Bordeaux (Saint-Seurin)",
+            "url": "https://www.geneanet.org/registres/view/1442999/129"
           }
         ]
       },
@@ -18465,7 +18557,7 @@
     "mere": "Marie CHAMBAUDET",
     "recherche": {
       "complete": false,
-      "texte": "Liste de l’arbre d’Annie Araud. Les registres de Hure restent à lire."
+      "texte": "Arbre d’Annie Araud et actes de Bordeaux. Les registres de Hure, de 1753 à 1775, restent à lire pour les autres enfants."
     },
     "enfants": [
       {
@@ -18475,12 +18567,23 @@
         "nom": "Guillaume NOËL",
         "sexe": "M",
         "naissance": "1772",
-        "lieuNaissance": "Savigny",
         "sources": [
           {
             "type": "arbre",
             "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
             "url": "https://gw.geneanet.org/aaraud?lang=fr&n=noel&p=antoinette"
+          }
+        ]
+      },
+      {
+        "nom": "Marie NOËL",
+        "sexe": "F",
+        "note": "vivante en 1789",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de son neveu et filleul Jean Trémoulet, 13 avril 1789, Bordeaux (Saint-Seurin)",
+            "url": "https://www.geneanet.org/registres/view/1442997/52"
           }
         ]
       }
@@ -20336,6 +20439,57 @@
             "type": "acte",
             "titre": "Acte de naissance n° 4, 02/06/1881, Pergain-Taillac, vue 33 (AD32, 5 E 18028)",
             "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0033.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "francois-noel-jeanne-cazade": {
+    "pere": "François NOËL",
+    "mere": "Jeanne CAZADE",
+    "recherche": {
+      "complete": false,
+      "texte": "Connus par le mariage de 1753. Les registres de Hure, de 1712 à 1752, restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "guillaume-noel-1725"
+      },
+      {
+        "nom": "Pierre NOËL",
+        "sexe": "M",
+        "note": "il signe au mariage de son frère Guillaume, en 1753",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage de son frère Guillaume, 3 février 1753, Hure, vues 4-5",
+            "url": "https://www.geneanet.org/registres/view/2348581/4"
+          }
+        ]
+      }
+    ]
+  },
+  "jean-francois-chambaudet-jeanne-nouguey": {
+    "pere": "Jean François CHAMBAUDET",
+    "mere": "Jeanne NOUGUEY",
+    "recherche": {
+      "complete": false,
+      "texte": "Connus par le mariage de 1753. Les registres de Hure, de 1725 à 1752, restent à lire."
+    },
+    "enfants": [
+      {
+        "voir": "marie-chambaudet-1733"
+      },
+      {
+        "nom": "François CHAMBAUDET",
+        "sexe": "M",
+        "metier": "maître chirurgien",
+        "note": "parrain de sa sœur Marie, il signe à son mariage en 1753",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage de sa sœur Marie, 3 février 1753, Hure, vues 4-5",
+            "url": "https://www.geneanet.org/registres/view/2348581/4"
           }
         ]
       }

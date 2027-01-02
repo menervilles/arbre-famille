@@ -4794,6 +4794,16 @@
                               "sources": [
                                 {
                                   "type": "acte",
+                                  "titre": "Table décennale de Libourne, 1833-1842 : naissance de Jeanne Thibaud, acte du 15 octobre 1838",
+                                  "url": "https://www.geneanet.org/registres/view/2371014/67"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Premier mariage, avec Jean Jourdan, 17 février 1859, Moulon, n° 2, vues 3-4",
+                                  "url": "https://www.geneanet.org/registres/view/2391618/3"
+                                },
+                                {
+                                  "type": "acte",
                                   "titre": "Acte de mariage n° 400, 12/09/1863, Bordeaux (AD33), cité par l’arbre",
                                   "url": "https://archives.gironde.fr/ark:/25651/vtae48568d2f873bff0/daogrp/0/141"
                                 },
@@ -4853,6 +4863,22 @@
                                       "type": "arbre",
                                       "titre": "Arbre Geneanet de jeanphi07, qui cite les actes",
                                       "url": "https://gw.geneanet.org/jeanphi07?lang=fr&n=forgeron&p=catherine"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "La seule à signer",
+                                  "texte": "Le 17 février 1859, à cinq heures du soir, Jeanne épouse Jean Jourdan à la mairie de Moulon. Elle a 20 ans, lui 21. Il est vigneron. Ses parents à elle cultivent la terre au même hameau, Pantin. Ni le marié ni aucun des quatre parents ne sait écrire. Jeanne, elle, signe : « janne thibaux ». Quatre ans plus tard, veuve, elle se remarie à Bordeaux.",
+                                  "liens": [
+                                    {
+                                      "titre": "Mariage de 1859",
+                                      "url": "https://www.geneanet.org/registres/view/2391618/3"
+                                    },
+                                    {
+                                      "titre": "Second mariage, 1863",
+                                      "url": "https://www.geneanet.org/registres/view/2297376/92"
                                     }
                                   ]
                                 }
@@ -5202,6 +5228,11 @@
                               "sources": [
                                 {
                                   "type": "acte",
+                                  "titre": "Acte de naissance n° 21 de François Audubert, 14 mai 1812, Gagnac-sur-Cère",
+                                  "url": "https://www.geneanet.org/registres/view/1738504/7"
+                                },
+                                {
+                                  "type": "acte",
                                   "titre": "Acte de mariage n° 313, 1840, Bordeaux (AD33), cité par l’arbre",
                                   "url": "https://archives.gironde.fr/ark:/25651/vtab9017308e7051560/daogrp/0/113"
                                 },
@@ -5240,7 +5271,7 @@
                                   "id": "jean-pierre-audubert-1778",
                                   "nom": "Jean Pierre AUDUBERT",
                                   "sexe": "M",
-                                  "naissance": "01/07/1778",
+                                  "naissance": "01/07/1779",
                                   "lieuNaissance": "Gagnac-sur-Cère",
                                   "deces": "18/09/1855",
                                   "lieuDeces": "Bordeaux",
@@ -5282,6 +5313,16 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Baptême de Jean Pierre Audubert, né le même jour, 1er juillet 1779, Gagnac-sur-Cère",
+                                      "url": "https://www.geneanet.org/registres/view/1738463/283"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Mariage de Jean Pierre Audubert et Jeanne Moutin, 22 frimaire an XIII (13 décembre 1804), Gagnac-sur-Cère, vues 9-10",
+                                      "url": "https://www.geneanet.org/registres/view/1738484/9"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Acte de décès n° 1731, 19 septembre 1855, Bordeaux",
                                       "url": "https://www.geneanet.org/registres/view/1441156/193"
                                     },
@@ -5313,6 +5354,26 @@
                                       ],
                                       "sources": [
                                         {
+                                          "type": "acte",
+                                          "titre": "Baptême de Jean François Audubert, né la veille, 20 novembre 1738, Gagnac-sur-Cère",
+                                          "url": "https://www.geneanet.org/registres/view/1738459/689"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de François Audubert et Marie Lescure, 8 février 1759, Gagnac-sur-Cère, vues 1193-1194",
+                                          "url": "https://www.geneanet.org/registres/view/1738459/1193"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de son fils Jean Pierre, 1er juillet 1779, Gagnac-sur-Cère",
+                                          "url": "https://www.geneanet.org/registres/view/1738463/283"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de son fils Jean Pierre, 22 frimaire an XIII (13 décembre 1804), Gagnac-sur-Cère",
+                                          "url": "https://www.geneanet.org/registres/view/1738484/9"
+                                        },
+                                        {
                                           "type": "arbre",
                                           "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
                                           "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&oc=1&p=francois"
@@ -5323,13 +5384,23 @@
                                         {
                                           "nom": "Jean Baptiste AUDUBERT",
                                           "sexe": "M",
-                                          "deces": "14/07/1767",
+                                          "deces": "15/07/1767",
                                           "lieuDeces": "Gagnac-sur-Cère",
                                           "sources": [
                                             {
                                               "type": "acte",
-                                              "titre": "Sépulture, 15 juillet 1767, Gagnac-sur-Cère",
+                                              "titre": "Sépulture de Baptiste Audubert, du village de Felzines, 16 juillet 1767, Gagnac-sur-Cère",
                                               "url": "https://www.geneanet.org/registres/view/1738459/1404"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de leur fils Jean François, 20 novembre 1738, Gagnac-sur-Cère",
+                                              "url": "https://www.geneanet.org/registres/view/1738459/689"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de leur fils François, 8 février 1759, Gagnac-sur-Cère",
+                                              "url": "https://www.geneanet.org/registres/view/1738459/1193"
                                             },
                                             {
                                               "type": "arbre",
@@ -5337,29 +5408,82 @@
                                               "url": "https://gw.geneanet.org/aaraud?lang=fr&n=audubert&p=jean+baptiste"
                                             }
                                           ],
-                                          "metier": "brassier (ouvrier agricole)",
+                                          "metier": "brassier (ouvrier agricole) et vigneron",
                                           "histoire": [
                                             {
-                                              "titre": "Brassier au Verdier",
-                                              "texte": "Jean Baptiste est brassier : il loue ses bras dans les champs. Il vit au village du Verdier, à Gagnac. Il y meurt le 14 juillet 1767, à environ 50 ans. Le curé l’appelle simplement Jean.",
+                                              "titre": "Brassier à Felzines",
+                                              "texte": "Jean Baptiste est brassier : il loue ses bras dans les champs. L’acte de mariage de son fils, en 1759, le dit aussi vigneron. Il vit au village de Felzines, à Gagnac, qui porte le même nom que sa femme. Il y meurt le 15 juillet 1767. Le curé lui donne environ 80 ans. Guillaumette lui survit six ans et demi.",
                                               "liens": [
                                                 {
-                                                  "titre": "Sépulture",
+                                                  "titre": "Sépulture de 1767",
                                                   "url": "https://www.geneanet.org/registres/view/1738459/1404"
+                                                },
+                                                {
+                                                  "titre": "Mariage de son fils",
+                                                  "url": "https://www.geneanet.org/registres/view/1738459/1193"
+                                                },
+                                                {
+                                                  "titre": "Sépulture de Guillaumette",
+                                                  "url": "https://www.geneanet.org/registres/view/1738463/140"
                                                 }
                                               ]
                                             }
-                                          ]
+                                          ],
+                                          "naissance": "vers 1687"
                                         },
                                         {
                                           "nom": "Guillaumette FELZINES",
                                           "sexe": "F",
-                                          "note": "Encore en vie en 1774. Fille de Jean Felzines et Peyronne Moules.",
+                                          "note": "Son âge à son décès, 85 ans environ, est sans doute trop élevé : elle aurait eu 49 ans à la naissance de François. D’après un arbre, fille de Jean Felzines et Peyronne Moules.",
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture, 27 février 1774, Gagnac-sur-Cère",
+                                              "url": "https://www.geneanet.org/registres/view/1738463/140"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de leur fils Jean François, 20 novembre 1738, Gagnac-sur-Cère",
+                                              "url": "https://www.geneanet.org/registres/view/1738459/689"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de leur fils François, 8 février 1759, Gagnac-sur-Cère",
+                                              "url": "https://www.geneanet.org/registres/view/1738459/1193"
+                                            },
                                             {
                                               "type": "arbre",
                                               "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
                                               "url": "https://gw.geneanet.org/aaraud?lang=fr&n=felzines&p=guillaumette"
+                                            }
+                                          ],
+                                          "naissance": "vers 1689",
+                                          "deces": "26/02/1774",
+                                          "lieuDeces": "Gagnac-sur-Cère"
+                                        }
+                                      ],
+                                      "metier": "tailleur d’habits, puis vigneron",
+                                      "note": "Baptisé Jean François. Encore en vie en décembre 1804.",
+                                      "histoire": [
+                                        {
+                                          "titre": "Du fil à la vigne",
+                                          "texte": "Fils de brassier, François devient tailleur d’habits. Il l’est à son mariage, en 1759, et le curé l’appelle maître tailleur en 1765. Mais en 1779, au baptême de Jean Pierre, il est vigneron, comme l’était le père de sa femme. En décembre 1804, à 66 ans, il vient consentir au mariage de ce fils.",
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1759",
+                                              "url": "https://www.geneanet.org/registres/view/1738459/1193"
+                                            },
+                                            {
+                                              "titre": "Maître tailleur en 1765",
+                                              "url": "https://www.geneanet.org/registres/view/1738459/1352"
+                                            },
+                                            {
+                                              "titre": "Vigneron en 1779",
+                                              "url": "https://www.geneanet.org/registres/view/1738463/283"
+                                            },
+                                            {
+                                              "titre": "Mariage de 1804",
+                                              "url": "https://www.geneanet.org/registres/view/1738484/9"
                                             }
                                           ]
                                         }
@@ -5369,7 +5493,7 @@
                                       "id": "marie-lescure-1737",
                                       "nom": "Marie LESCURE",
                                       "sexe": "F",
-                                      "naissance": "20/07/1737",
+                                      "naissance": "23/04/1737",
                                       "lieuNaissance": "Gagnac-sur-Cère",
                                       "mariages": [
                                         {
@@ -5379,6 +5503,16 @@
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Marie Lescure, née le même jour, 23 avril 1737, Gagnac-sur-Cère",
+                                          "url": "https://www.geneanet.org/registres/view/1738459/649"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de François Audubert et Marie Lescure, 8 février 1759, Gagnac-sur-Cère, vues 1193-1194",
+                                          "url": "https://www.geneanet.org/registres/view/1738459/1193"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
@@ -5400,6 +5534,16 @@
                                               "url": "https://www.geneanet.org/registres/view/1738459/909"
                                             },
                                             {
+                                              "type": "acte",
+                                              "titre": "Baptême de sa fille Marie, 23 avril 1737, Gagnac-sur-Cère",
+                                              "url": "https://www.geneanet.org/registres/view/1738459/649"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de sa fille Marie, 8 février 1759, Gagnac-sur-Cère",
+                                              "url": "https://www.geneanet.org/registres/view/1738459/1193"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
                                               "url": "https://gw.geneanet.org/aaraud?lang=fr&n=lescure&p=hugues"
@@ -5416,18 +5560,30 @@
                                                 }
                                               ]
                                             }
-                                          ]
+                                          ],
+                                          "metier": "vigneron"
                                         },
                                         {
                                           "nom": "Toinette CANALS",
                                           "sexe": "F",
                                           "sources": [
                                             {
+                                              "type": "acte",
+                                              "titre": "Baptême de sa fille Marie, 23 avril 1737, Gagnac-sur-Cère",
+                                              "url": "https://www.geneanet.org/registres/view/1738459/649"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de sa fille Marie, 8 février 1759, Gagnac-sur-Cère",
+                                              "url": "https://www.geneanet.org/registres/view/1738459/1193"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
                                               "url": "https://gw.geneanet.org/aaraud?lang=fr&n=canals&p=toinette"
                                             }
-                                          ]
+                                          ],
+                                          "note": "Encore en vie en février 1759."
                                         }
                                       ]
                                     }
@@ -5436,7 +5592,7 @@
                                 {
                                   "nom": "Jeanne MARTIN",
                                   "sexe": "F",
-                                  "naissance": "20/07/1787",
+                                  "naissance": "20/05/1787",
                                   "lieuNaissance": "Gagnac-sur-Cère",
                                   "deces": "13/03/1859",
                                   "lieuDeces": "Bordeaux",
@@ -5447,8 +5603,18 @@
                                       "avec": "Jean Pierre AUDUBERT"
                                     }
                                   ],
-                                  "note": "Son nom est aussi écrit Montin ou Moutin.",
+                                  "note": "Son nom est Moutin dans les actes de Gagnac. Son acte de mariage la dit née le 20 juillet 1787, mais elle est baptisée en mai.",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Jeanne Moutin, née le même jour, 20 mai 1787, Gagnac-sur-Cère",
+                                      "url": "https://www.geneanet.org/registres/view/1738465/20"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Mariage de Jean Pierre Audubert et Jeanne Moutin, 22 frimaire an XIII (13 décembre 1804), Gagnac-sur-Cère, vues 9-10",
+                                      "url": "https://www.geneanet.org/registres/view/1738484/9"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Acte de mariage n° 313 de François Audubert et Jeanne Irma Trémoulet, 06/08/1840, Bordeaux (AD33)",
@@ -5464,23 +5630,66 @@
                                     {
                                       "nom": "Jean MARTIN",
                                       "sexe": "M",
-                                      "note": "Son nom est aussi écrit Moutin.",
+                                      "note": "Son nom est Moutin dans les actes de Gagnac. Il a un frère, François, cultivateur, et une sœur, Jeanne.",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de leur fille Jeanne, 20 mai 1787, Gagnac-sur-Cère",
+                                          "url": "https://www.geneanet.org/registres/view/1738465/20"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de leur fille Jeanne, 22 frimaire an XIII (13 décembre 1804), Gagnac-sur-Cère",
+                                          "url": "https://www.geneanet.org/registres/view/1738484/9"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
                                           "url": "https://gw.geneanet.org/aaraud?lang=fr&n=martin+ou+moutin&p=jean"
                                         }
-                                      ]
+                                      ],
+                                      "metier": "brassier (ouvrier agricole)",
+                                      "deces": "avant décembre 1804"
                                     },
                                     {
-                                      "nom": "Marguerite THIEL",
+                                      "nom": "Marguerite THEIL",
                                       "sexe": "F",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de leur fille Jeanne, 20 mai 1787, Gagnac-sur-Cère",
+                                          "url": "https://www.geneanet.org/registres/view/1738465/20"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de leur fille Jeanne, 22 frimaire an XIII (13 décembre 1804), Gagnac-sur-Cère",
+                                          "url": "https://www.geneanet.org/registres/view/1738484/9"
+                                        },
                                         {
                                           "type": "arbre",
                                           "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
                                           "url": "https://gw.geneanet.org/aaraud?lang=fr&n=thiel&p=marguerite"
+                                        }
+                                      ],
+                                      "note": "Son nom est aussi écrit Teil. Son frère Jean vit dans la paroisse de Teyssieu en 1787. Encore en vie en décembre 1804."
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Mariée à dix-sept ans",
+                                      "texte": "Jeanne a 17 ans quand elle épouse Jean Pierre, le 13 décembre 1804. Son père, ouvrier agricole, est déjà mort. Sa mère Marguerite donne son accord, et son oncle François Moutin est témoin. Jeanne est née au faubourg de La Fon, celui où vivaient aussi les grands-parents Lescure de son mari.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de 1804",
+                                          "url": "https://www.geneanet.org/registres/view/1738484/9"
+                                        },
+                                        {
+                                          "titre": "Baptême de 1787",
+                                          "url": "https://www.geneanet.org/registres/view/1738465/20"
+                                        },
+                                        {
+                                          "titre": "Les Lescure à La Fon, 1737",
+                                          "url": "https://www.geneanet.org/registres/view/1738459/649"
                                         }
                                       ]
                                     }
@@ -5600,6 +5809,11 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Baptême de Guillaume Trémoulet, né la veille, 1er septembre 1786, Bordeaux (Saint-Seurin)",
+                                      "url": "https://www.geneanet.org/registres/view/1442995/26"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Acte de décès n° 2185, 24 décembre 1877, Bordeaux",
                                       "url": "https://www.geneanet.org/registres/view/1441277/279"
                                     },
@@ -5625,7 +5839,7 @@
                                       "nom": "Jean Pierre TREMOULET",
                                       "sexe": "M",
                                       "lieuNaissance": "Montégut-Lauragais",
-                                      "metier": "tourneur",
+                                      "metier": "tourneur, un temps cabaretier",
                                       "mariages": [
                                         {
                                           "date": "18/01/1780",
@@ -5633,8 +5847,23 @@
                                           "avec": "Antoinette NOËL"
                                         }
                                       ],
-                                      "note": "Veuf en décembre 1790, il se remarie deux mois plus tard, le 16/02/1791, avec Marie Lacombe. Mort avant mai 1817.",
+                                      "note": "Les actes l’appellent souvent Pierre. En 1791, il est dit natif de « Montégut près Toulouse » : un arbre y voit Montégut-Lauragais. Mort avant mai 1817. Son mariage de 1780 vient d’un arbre, et l’acte n’est pas dans la paroisse indiquée, Saint-Seurin.",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Second mariage de Pierre Trémoulet, veuf d’Antoinette Noël, avec Marie Lacombe, 16 février 1791, Bordeaux (Saint-Seurin)",
+                                          "url": "https://www.geneanet.org/registres/view/1442999/41"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de son fils Guillaume, 1er septembre 1786, Bordeaux (Saint-Seurin)",
+                                          "url": "https://www.geneanet.org/registres/view/1442995/26"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de son fils Bertrand, 14 septembre 1785, Bordeaux (Saint-Seurin)",
+                                          "url": "https://www.geneanet.org/registres/view/1440798/34"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Acte de mariage n° 154 de Guillaume Trémoulet et Jeanne Labarbe, 05/05/1817, Bordeaux (AD33)",
@@ -5645,13 +5874,67 @@
                                           "titre": "Arbre Geneanet d’Annie Araud (aaraud)",
                                           "url": "https://gw.geneanet.org/aaraud?lang=fr&n=tremoulet&p=jean+pierre"
                                         }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Deux deuils et un remariage",
+                                          "texte": "Jean Pierre tourne le bois près du Palais Gallien, à Bordeaux. En 1785, un acte le dit cabaretier : c’est celui de l’enterrement de Bertrand, son fils de 8 mois. En septembre 1790, il perd Jean, 17 mois. Antoinette meurt à son tour, en décembre d’après un arbre. Le 16 février 1791, il se remarie avec Marie Lacombe. Leur fils Jacques naît en novembre. Jean Pierre ne sait pas écrire.",
+                                          "liens": [
+                                            {
+                                              "titre": "Sépulture de Bertrand, 1785",
+                                              "url": "https://www.geneanet.org/registres/view/1440798/34"
+                                            },
+                                            {
+                                              "titre": "Sépulture de Jean, 1790",
+                                              "url": "https://www.geneanet.org/registres/view/1440799/122"
+                                            },
+                                            {
+                                              "titre": "Remariage de 1791",
+                                              "url": "https://www.geneanet.org/registres/view/1442999/41"
+                                            },
+                                            {
+                                              "titre": "Baptême de Jacques, 1791",
+                                              "url": "https://www.geneanet.org/registres/view/1442999/129"
+                                            },
+                                            {
+                                              "titre": "Il ne sait pas écrire, 1789",
+                                              "url": "https://www.geneanet.org/registres/view/1442997/52"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Jean TREMOULET",
+                                          "sexe": "M",
+                                          "deces": "avant février 1791",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Second mariage de leur fils Pierre, 16 février 1791, Bordeaux (Saint-Seurin)",
+                                              "url": "https://www.geneanet.org/registres/view/1442999/41"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Jeanne TAVERNE",
+                                          "sexe": "F",
+                                          "deces": "avant février 1791",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Second mariage de leur fils Pierre, 16 février 1791, Bordeaux (Saint-Seurin)",
+                                              "url": "https://www.geneanet.org/registres/view/1442999/41"
+                                            }
+                                          ]
+                                        }
                                       ]
                                     },
                                     {
                                       "id": "antoinette-noel-1756",
                                       "nom": "Antoinette NOËL",
                                       "sexe": "F",
-                                      "naissance": "12/08/1756",
+                                      "naissance": "26/07/1756",
                                       "lieuNaissance": "Hure",
                                       "deces": "07/12/1790",
                                       "lieuDeces": "Bordeaux",
@@ -5663,6 +5946,16 @@
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême d’Antoinette Noël, née la veille, 27 juillet 1756, Hure",
+                                          "url": "https://www.geneanet.org/registres/view/2348581/45"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Second mariage de son mari, veuf d’elle, 16 février 1791, Bordeaux (Saint-Seurin)",
+                                          "url": "https://www.geneanet.org/registres/view/1442999/41"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Acte de mariage n° 154 de Guillaume Trémoulet et Jeanne Labarbe, 05/05/1817, Bordeaux (AD33)",
@@ -5693,6 +5986,16 @@
                                           "sources": [
                                             {
                                               "type": "acte",
+                                              "titre": "Baptême de Guillaume Noël, né le 4, 8 avril 1725, Hure",
+                                              "url": "https://www.geneanet.org/registres/view/2348579/94"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Guillaume Noël et Marie Chambaudet, 3 février 1753, Hure, vues 4-5",
+                                              "url": "https://www.geneanet.org/registres/view/2348581/4"
+                                            },
+                                            {
+                                              "type": "acte",
                                               "titre": "Sépulture, 5 novembre 1789, Hure",
                                               "url": "https://www.geneanet.org/registres/view/2348593/179"
                                             },
@@ -5713,7 +6016,65 @@
                                                 }
                                               ]
                                             }
-                                          ]
+                                          ],
+                                          "id": "guillaume-noel-1725",
+                                          "metier": "laboureur",
+                                          "parents": [
+                                            {
+                                              "nom": "François NOËL",
+                                              "sexe": "M",
+                                              "deces": "avant février 1753",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de leur fils Guillaume, 8 avril 1725, Hure",
+                                                  "url": "https://www.geneanet.org/registres/view/2348579/94"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de leur fils Guillaume, 3 février 1753, Hure",
+                                                  "url": "https://www.geneanet.org/registres/view/2348581/4"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Jeanne CAZADE",
+                                              "sexe": "F",
+                                              "note": "Encore en vie en février 1753. Son frère Claude assiste au mariage de Guillaume.",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de leur fils Guillaume, 8 avril 1725, Hure",
+                                                  "url": "https://www.geneanet.org/registres/view/2348579/94"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de leur fils Guillaume, 3 février 1753, Hure",
+                                                  "url": "https://www.geneanet.org/registres/view/2348581/4"
+                                                }
+                                              ],
+                                              "parents": [
+                                                {
+                                                  "nom": "Guillaume CAZADE",
+                                                  "sexe": "M",
+                                                  "note": "Parrain de son petit-fils Guillaume en 1725, et présent à son mariage en 1753. Il sait signer.",
+                                                  "sources": [
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Mariage de son petit-fils Guillaume Noël, 3 février 1753, Hure, vues 4-5",
+                                                      "url": "https://www.geneanet.org/registres/view/2348581/4"
+                                                    },
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Baptême de son petit-fils Guillaume Noël, 8 avril 1725, Hure",
+                                                      "url": "https://www.geneanet.org/registres/view/2348579/94"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "fratrie": "francois-noel-jeanne-cazade"
                                         },
                                         {
                                           "nom": "Marie CHAMBAUDET",
@@ -5730,6 +6091,16 @@
                                             }
                                           ],
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Marie Chambaudet, née la veille, 4 janvier 1733, Hure, vues 146-147",
+                                              "url": "https://www.geneanet.org/registres/view/2348579/146"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Guillaume Noël et Marie Chambaudet, 3 février 1753, Hure, vues 4-5",
+                                              "url": "https://www.geneanet.org/registres/view/2348581/4"
+                                            },
                                             {
                                               "type": "acte",
                                               "titre": "Acte de décès, 13 décembre 1810, Hure",
@@ -5751,10 +6122,140 @@
                                                   "url": "https://www.geneanet.org/registres/view/2348822/5"
                                                 }
                                               ]
+                                            },
+                                            {
+                                              "titre": "La fille du chirurgien",
+                                              "texte": "Marie est la fille de François Chambaudet, maître chirurgien à Hure. Elle a 20 ans quand elle épouse un laboureur, Guillaume Noël, en 1753. Un avocat de Bordeaux assiste à la noce. Son frère François, son parrain, est lui aussi maître chirurgien. Le marié signe l’acte. Marie, la fille du chirurgien, ne sait pas écrire.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Mariage de 1753",
+                                                  "url": "https://www.geneanet.org/registres/view/2348581/4"
+                                                },
+                                                {
+                                                  "titre": "Baptême de 1733",
+                                                  "url": "https://www.geneanet.org/registres/view/2348579/146"
+                                                }
+                                              ]
                                             }
-                                          ]
+                                          ],
+                                          "id": "marie-chambaudet-1733",
+                                          "parents": [
+                                            {
+                                              "nom": "Jean François CHAMBAUDET",
+                                              "sexe": "M",
+                                              "mariages": [
+                                                {
+                                                  "date": "11/04/1725",
+                                                  "lieu": "Hure",
+                                                  "avec": "Jeanne NOUGUEY"
+                                                }
+                                              ],
+                                              "metier": "maître chirurgien",
+                                              "note": "Encore en vie en février 1753.",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Jean François Chambaudet et Jeanne Nouguey, 11 avril 1725, Hure, vues 94-95",
+                                                  "url": "https://www.geneanet.org/registres/view/2348579/94"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de leur fille Marie, 4 janvier 1733, Hure",
+                                                  "url": "https://www.geneanet.org/registres/view/2348579/146"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de leur fille Marie, 3 février 1753, Hure",
+                                                  "url": "https://www.geneanet.org/registres/view/2348581/4"
+                                                }
+                                              ],
+                                              "parents": [
+                                                {
+                                                  "nom": "François CHAMBAUDET",
+                                                  "sexe": "M",
+                                                  "note": "Il signe au mariage de son fils, en 1725.",
+                                                  "sources": [
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Mariage de son fils Jean François, 11 avril 1725, Hure",
+                                                      "url": "https://www.geneanet.org/registres/view/2348579/94"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "nom": "Jeanne DANOS",
+                                                  "sexe": "F",
+                                                  "note": "La lecture de son nom reste à confirmer.",
+                                                  "sources": [
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Mariage de son fils Jean François, 11 avril 1725, Hure",
+                                                      "url": "https://www.geneanet.org/registres/view/2348579/94"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Jeanne NOUGUEY",
+                                              "sexe": "F",
+                                              "mariages": [
+                                                {
+                                                  "date": "11/04/1725",
+                                                  "lieu": "Hure",
+                                                  "avec": "Jean François CHAMBAUDET"
+                                                }
+                                              ],
+                                              "note": "Son nom est aussi écrit Nougey et Noguey. Encore en vie en février 1753.",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de Jean François Chambaudet et Jeanne Nouguey, 11 avril 1725, Hure, vues 94-95",
+                                                  "url": "https://www.geneanet.org/registres/view/2348579/94"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de leur fille Marie, 4 janvier 1733, Hure",
+                                                  "url": "https://www.geneanet.org/registres/view/2348579/146"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de leur fille Marie, 3 février 1753, Hure",
+                                                  "url": "https://www.geneanet.org/registres/view/2348581/4"
+                                                }
+                                              ],
+                                              "parents": [
+                                                {
+                                                  "nom": "Menaud NOUGUEY",
+                                                  "sexe": "M",
+                                                  "note": "Il signe « Dunouguey » au mariage de sa fille, en 1725.",
+                                                  "sources": [
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Mariage de sa fille Jeanne, 11 avril 1725, Hure",
+                                                      "url": "https://www.geneanet.org/registres/view/2348579/94"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "nom": "Marie GOUTERON",
+                                                  "sexe": "F",
+                                                  "note": "Le bord de la page est abîmé : la lecture de son nom reste à confirmer.",
+                                                  "sources": [
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Mariage de sa fille Jeanne, 11 avril 1725, Hure",
+                                                      "url": "https://www.geneanet.org/registres/view/2348579/94"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "fratrie": "jean-francois-chambaudet-jeanne-nouguey"
                                         }
-                                      ]
+                                      ],
+                                      "note": "Morte avant février 1791 : son mari est alors veuf. La date exacte vient d’un arbre, et l’acte n’est pas dans la paroisse indiquée, Saint-Seurin."
                                     }
                                   ]
                                 },
@@ -5774,6 +6275,11 @@
                                   ],
                                   "note": "Elle ne sait pas écrire.",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Jeanne Labarbe, née le même jour, 4 juin 1785, Langon",
+                                      "url": "https://www.geneanet.org/registres/view/2357907/126"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Acte de décès n° 1131, 27 septembre 1857, Bordeaux",
@@ -5812,6 +6318,11 @@
                                       "sources": [
                                         {
                                           "type": "acte",
+                                          "titre": "Mariage de Raimond Labarbe et Jeanne Laborde, 20 novembre 1762, Langon",
+                                          "url": "https://www.geneanet.org/registres/view/2357905/126"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Acte de décès, 26 messidor an XIII (15 juillet 1805), Langon",
                                           "url": "https://www.geneanet.org/registres/view/2358061/45"
                                         },
@@ -5829,6 +6340,21 @@
                                             {
                                               "titre": "Acte de décès",
                                               "url": "https://www.geneanet.org/registres/view/2358061/45"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "metier": "vigneron",
+                                      "parents": [
+                                        {
+                                          "nom": "Jean LABARBE",
+                                          "sexe": "M",
+                                          "note": "Présent au mariage de son fils, en 1762. Sa femme, encore en vie, n’est pas nommée.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de son fils Raimond, 20 novembre 1762, Langon",
+                                              "url": "https://www.geneanet.org/registres/view/2357905/126"
                                             }
                                           ]
                                         }
@@ -5850,6 +6376,11 @@
                                       ],
                                       "note": "L’âge donné à son décès est sans doute trop élevé : elle aurait eu 49 ans à la naissance de sa fille.",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Raimond Labarbe et Jeanne Laborde, 20 novembre 1762, Langon",
+                                          "url": "https://www.geneanet.org/registres/view/2357905/126"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Acte de décès, 12 septembre 1809, Langon",
@@ -5882,8 +6413,13 @@
                                         {
                                           "nom": "Etienne LABORDE",
                                           "sexe": "M",
-                                          "note": "Connu par l’acte de décès de sa fille, en 1809.",
+                                          "note": "Présent au mariage de sa fille, en 1762.",
                                           "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de sa fille Jeanne, 20 novembre 1762, Langon",
+                                              "url": "https://www.geneanet.org/registres/view/2357905/126"
+                                            },
                                             {
                                               "type": "acte",
                                               "titre": "Acte de décès de Jeanne Laborde, 12 septembre 1809, Langon",

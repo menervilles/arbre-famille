@@ -32,9 +32,9 @@ Lettre R lue : naissances de 1863 à 1882 et de 1893 à 1912 ; mariages de 1869 
 - Castañeta, de Garos : Magdeleine Marie, femme de Sébastien Turmo (enfants à Bordeaux en 1877), et Léontine (1869-1945), femme Bergeot, sont peut-être des sœurs de Pilar. Lien non prouvé.
 - Enfants morts jeunes : Esteyries et Thibaud (1864-1884), Lesouple et Dausset (1851-1875), Lesouple et Audubert (1874-1895), Bocheron et Esteyries (1885-1897). Aucun n'apparaît dans les index de Geneanet.
 - Audubert : l'arbre `aaraud` donne une Louise née en 1867, quand la mère aurait eu 52 ans. Non reprise.
-- Registres de Gagnac-sur-Cère (AD46), Laroquebrou et Montvert (AD15), Hure et Langon (AD33), La Rochelle, Saint-Sulpice-les-Champs : rien de lu, les listes viennent des arbres.
+- Laroquebrou et Montvert (AD15, le site demande une vérification anti-robot), La Rochelle, Saint-Sulpice-les-Champs : rien de lu, les listes viennent des arbres. Gagnac, Hure, Langon et Saint-Seurin : voir « Lot et Gironde, avant 1813 ».
 - Registre des décrotteurs de Bordeaux, 1834-1839 (Archives de Bordeaux, 802 I 1 ; article de Monique Lambert, cahiersdarchives.fr, rubrique Migrations) : 1 298 noms, dont 428 du Cantal et 291 du Val d'Aran, de Catalogne ou d'Espagne. Y chercher Esteyries, Dausset, Castañeta, Boya : la base de noms annoncée par le site ne s'ouvre pas (erreur 404 le 01/01/2027).
-- Origines connues seulement par un arbre ou un index, acte à lire : Jean Pierre Trémoulet (Montégut-Lauragais), Antoinette Noël (Hure), Julien Guillaume Bocheron (Brest), Marie Ballarin (Benasque).
+- Origines connues seulement par un arbre ou un index, acte à lire : Jean Pierre Trémoulet (l’acte de 1791 dit « Montégut près Toulouse », l’arbre Montégut-Lauragais), Julien Guillaume Bocheron (Brest), Marie Ballarin (Benasque).
 - Auguste Yves Bocheron, mort à Gorée le 09/09/1883 : marin, soldat ou civil ?
 
 ## Castera, de Castelnaudary à Lectoure (lu le 01/01/2027 pour le récit, à reporter dans les fiches)
@@ -153,4 +153,48 @@ Né le « 25 juin 1898 » à Toulouse (le mariage dit le 24), étudiant puis com
 - **Laroquebrou** (AD15, 8 actes lus le 02/01/2027) : décès an IX-1822 `5 Mi 170/6`, 1823-1872 `5 Mi 171/1`, 1873-1906 `5 Mi 171/2`. Conditions du site : licence ouverte, citer les Archives départementales du Cantal et la cote. Le site demande une vérification anti-robot, à faire par Stéphane. Lien d’une vue : volet « … », onglet Partager, « Permalien ». Dates corrigées : Marianne Crouzille 07/07/1814 (l’arbre disait 29/06), Gabrielle Belmont nuit du 14 au 15/03/1820 (11/03), Géraud Courboules 13/06/1824 (14/06).
 - À vérifier : Marie Esteyries, femme de Jean Bac, cordonnier, morte le 10/04/1839 à 50 ans environ (`5 Mi 171/1`, vue 101, n° 9) : parente ?
 - **Astaffort** : décès 1853-1862, `4E15-25`, visionneuse prismia, manifeste 470034633, vue 180.
-- **Reste** : Brest (Bocheron 14/04/1885, Hébert 16/11/1884) (site archives.mairie-brest.fr en panne le 02/01/2027), Antoinette Noël (Bordeaux, 07/12/1790).
+- **Reste** : Brest (Bocheron 14/04/1885, Hébert 16/11/1884) (site archives.mairie-brest.fr en panne le 02/01/2027).
+
+## Lot et Gironde, avant 1813 (lu le 02/01/2027)
+
+Tout est sur Geneanet, adresse `https://www.geneanet.org/registres/view/ID/VUE`.
+
+### Gagnac-sur-Cère
+
+| Registre | Années | Repères |
+|---|---|---|
+| 1738459 | 1622-1768, 1 449 vues, années dans le désordre | avril 1737 vue 649 ; nov. 1738 vue 689 ; août 1739 vue 708 ; févr. 1759 vue 1193 ; déc. 1762 vue 1287 ; août 1763 vue 1307 ; juin 1765 vue 1352 ; juillet 1767 vue 1404 |
+| 1738463 | 1769-1791 | févr. 1774 vue 140 ; mai 1774 vue 145 ; juillet 1779 vue 283 |
+| 1738465 | 1787-1793 | mai 1787 vue 20 |
+| 1738484 | an XIII | mariages, vue 9 |
+| 1738504 | naissances 1812 | vue 7 |
+| 1738477 | table des mariages 1802-1812 | 3 vues |
+
+- **Sépulture publiée à tort, corrigée** : l’acte du 15/07/1767 (vue 1404, 3e acte) est celui de **Jean** Audubert, du Verdier, 50 ans, un homonyme. Le nôtre est deux actes plus bas : **Baptiste** Audubert, du village de Felzines, environ 80 ans, mort le 15, enterré le 16. Felzines est bien son village en 1738, en 1759, et celui de sa veuve en 1774.
+- **Dates corrigées** : Marie Lescure, 23/04/1737 (l’arbre disait 20/07) ; Jean Pierre Audubert, 01/07/1779 (1778) ; Jeanne Moutin, 20/05/1787. Son acte de mariage dit le 20 juillet, mais aucune Moutin n’est baptisée autour de cette date.
+- **Jeanne « Martin » s’appelle Moutin** à Gagnac, en 1787, en 1804 et en 1812. Le nom affiché n’a pas été changé : le récit s’en sert (`js/recit-arrivees.js`). Sa mère est Marguerite Theil, pas Thiel.
+- Pas de mariage Moutin et Theil à Teyssieu (1824785, noms en marge, d’environ 1773 à 1790). À essayer : Gagnac de 1769 à 1787.
+- À lire : frères et sœurs Audubert (1759-1785), Lescure et Audubert avant 1759, parents de Hugues Lescure, Toinette Canals, Jean Baptiste Audubert et Guillaumette Felzines.
+
+### Hure
+
+Registres : 2348579 (1712-1733), 2348580 (1733-1752), 2348581 (1753-1772), 2348582 (1773-1791). Pas de noms en marge.
+
+- Mariage Noël et Chambaudet (2348581, vues 4-5) : il donne les quatre parents, d’où une génération de plus. Le mariage Chambaudet et Nouguey du 11/04/1725 (2348579, vues 94-95) en donne une autre. Deux noms à confirmer : Jeanne **Danos** et Marie **Gouteron** (bord abîmé).
+- Antoinette Noël est née le 26/07/1756. L’arbre disait le 12 août : c’est la date de l’acte suivant, un décès.
+- Autres Noël à Bordeaux, frères ou sœurs possibles d’Antoinette (parrains et marraines, lien non dit) : Bertrand (1781, 1785), Guillaume et Marguerite (1786), Jeanne (1780, 1781). Marie est dite tante maternelle en 1789.
+- À lire : enfants Noël et Chambaudet de 1753 à 1775 ; mariage de François Noël et Jeanne Cazade, avant avril 1725.
+
+### Langon
+
+Registres : 2357903 (1745-1751), 2357904 (1752-1758), 2357905 (1760-1768), 2357906 (1768-1779), 2357907 (1780-1791). Lus : mariage de 1762 et baptême de 1785, tous deux vue 126. À lire : enfants Labarbe et Laborde de 1763 à 1784.
+
+### Bordeaux, paroisse Saint-Seurin
+
+- Tables 1668-1792 : baptêmes 1442400, 1442401, 1442402 (lettre T, vues 154 à 157), mariages 1441482 (T, vues 286 à 288), sépultures 1440803 et 1440802 (N, vue 109 ; T, vues 187 et 188).
+- Registres : baptêmes et mariages 1442991 (1780-82), 1442992 (1782-83), 1442993 (1783-84), 1442994 (1785-86), 1442995 (1786-87), 1442996 (1788), 1442997 (1789), 1442998 (1790), 1442999 (1791) ; sépultures 1440798 (1785-87), 1440799 (1788-91).
+- **Pas trouvés**, ni dans les tables ni dans les actes des jours voisins : le mariage Trémoulet et Noël (18/01/1780) et le décès d’Antoinette (07/12/1790). L’arbre les place à Saint-Seurin. Essayer les autres paroisses. Première trace de Jean Pierre Trémoulet à Bordeaux : parrain à Saint-Seurin le 23/01/1780, avec Jeanne Noël pour marraine (1442991, vue 10, n° 53).
+
+### Libourne et Moulon
+
+- Jeanne Thibaud : table décennale de Libourne (2371014, vue 67). Le registre de 1838 n’est pas sur Geneanet. Premier mariage à Moulon (2391618, vues 3-4).
