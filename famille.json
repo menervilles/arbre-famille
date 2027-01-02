@@ -5616,7 +5616,7 @@
                         },
                         {
                           "titre": "Mort pendant que son fils est au front",
-                          "texte": "Auguste meurt chez lui le 7 mai 1915, à 15 heures. Il a 55 ans. Son fils Adrien est parti au front depuis moins de sept semaines. C’est un neveu, Célestin Sourdais, et un cousin, François Sigonneau, tous deux cultivateurs, qui déclarent le décès le lendemain matin. L’acte le dit cultivateur, dans un lieu-dit qui se lit « la Minotière ».",
+                          "texte": "Auguste meurt chez lui le 7 mai 1915, à 15 heures. Il a 55 ans. Son fils Adrien est parti au front depuis moins de sept semaines. C’est un neveu, Célestin Sourdais, et un cousin, François Sigonneau, tous deux cultivateurs, qui déclarent le décès le lendemain matin. L’acte le dit cultivateur, au hameau de la Minotière.",
                           "liens": [
                             {
                               "titre": "Acte de décès",
@@ -6222,6 +6222,11 @@
                           "type": "arbre",
                           "titre": "Fiche Geneanet, arbre de Valerie M.",
                           "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=page&p=francois+louis"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de décès n° 5, 11/04/1942, Savigny-en-Véron (AD37, vue 136)",
+                          "url": "https://archives.touraine.fr/ark:/37621/p78cltx3n0qr/9ebd6c84-6fb7-4de9-832d-a43b61cc5c56"
                         }
                       ],
                       "lieuNaissance": "Savigny",
@@ -6233,6 +6238,16 @@
                             {
                               "titre": "Mariage de 1893",
                               "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Mort sous l’Occupation",
+                          "texte": "François Louis meurt à Bertignolles le 11 avril 1942, à trois heures, un mois avant ses 80 ans. Son fils Marcel, cultivateur, vient le déclarer. Sa femme, Marie Louise Mexmain, est toujours en vie.",
+                          "liens": [
+                            {
+                              "titre": "Acte de décès",
+                              "url": "https://archives.touraine.fr/ark:/37621/p78cltx3n0qr/9ebd6c84-6fb7-4de9-832d-a43b61cc5c56"
                             }
                           ]
                         }
@@ -6267,6 +6282,11 @@
                               "type": "acte",
                               "titre": "Acte de naissance n° 16 de François Page, 20/03/1829, Savigny-en-Véron, vue 185 (AD37)",
                               "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/249b799a-9e26-499c-8e8d-620d08ad1757"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 18, 21/08/1903, Savigny-en-Véron (AD37, vue 110)",
+                              "url": "https://archives.touraine.fr/ark:/37621/chjvq0tzp9g2/679f5a7b-1404-4832-8e2f-94398606e07b"
                             }
                           ],
                           "histoire": [
@@ -6295,6 +6315,16 @@
                                 {
                                   "titre": "Repères de crue de Bertignolles",
                                   "url": "https://www.reperesdecrues.developpement-durable.gouv.fr/site/bertignolles-poteau-avec-echelle-et-reperes-de-crues"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Mort avant Marie",
+                              "texte": "François meurt le 21 août 1903, à trois heures du matin. Il a 74 ans et il est toujours cultivateur. Marie Babouard, sa femme depuis près de cinquante ans, lui survit.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://archives.touraine.fr/ark:/37621/chjvq0tzp9g2/679f5a7b-1404-4832-8e2f-94398606e07b"
                                 }
                               ]
                             }
@@ -6330,13 +6360,22 @@
                                   "type": "acte",
                                   "titre": "Acte de naissance n° 16 de François Page, 20/03/1829, Savigny-en-Véron, vue 185 (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/249b799a-9e26-499c-8e8d-620d08ad1757"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 10, 21/06/1851, Savigny-en-Véron (AD37, vue 187)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/904022a6-8cc5-4e02-8790-38c549aa4335"
                                 }
                               ],
                               "histoire": [
                                 {
                                   "titre": "Mort avant la noce",
-                                  "texte": "Jean meurt à Savigny le 21 juin 1851, deux ans avant le mariage de son fils. Son frère François, 58 ans, est témoin à sa place.",
+                                  "texte": "Jean meurt à Bertignolles le 21 juin 1851, à dix heures du matin. Son gendre et son frère François le déclarent. Deux ans plus tard, au mariage de son fils, François est témoin à sa place.",
                                   "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/904022a6-8cc5-4e02-8790-38c549aa4335"
+                                    },
                                     {
                                       "titre": "Mariage de 1853",
                                       "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
@@ -6402,6 +6441,11 @@
                                   "type": "acte",
                                   "titre": "Acte de naissance n° 16 de François Page, 20/03/1829, Savigny-en-Véron, vue 185 (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/249b799a-9e26-499c-8e8d-620d08ad1757"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 2, 20/01/1858, Savigny-en-Véron (AD37, vue 253)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/9ab43173-79e7-4930-a753-9c49c8e48d42"
                                 }
                               ],
                               "histoire": [
@@ -6417,8 +6461,7 @@
                                 },
                                 {
                                   "titre": "Une famille deux fois dans l’arbre",
-                                  "texte": "Louise est la fille de Michel Babouard et de Louise Duchesne. Sa belle-fille Marie descend d’un Michel Babouard marié à Marguerite Buisson. Louise Duchesne meurt en mars 1794, et un fils naît de Marguerite en août 1795. C’est sans doute le même Michel, marié deux fois : François et Marie auraient alors eu le même grand-père.",
-                                  "piste": true,
+                                  "texte": "Louise est la fille de Michel Babouard et de Louise Duchesne. Sa belle-fille Marie descend d’un Michel Babouard marié à Marguerite Buisson. C’est le même homme, marié deux fois : Jacques Babouard, du hameau de Fougère, est dit frère de Louise en 1858, et frère du père de Marie en 1852. François et Marie ont donc le même grand-père.",
                                   "liens": [
                                     {
                                       "titre": "Mariage de 1813",
@@ -6427,6 +6470,24 @@
                                     {
                                       "titre": "Mariage de 1816",
                                       "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/6999c4e7-2624-4a68-913a-49d639cd76c9"
+                                    },
+                                    {
+                                      "titre": "Décès de Louise, 1858",
+                                      "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/9ab43173-79e7-4930-a753-9c49c8e48d42"
+                                    },
+                                    {
+                                      "titre": "Décès de Jeanne Gallé, 1852",
+                                      "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/5c195f8c-8dd5-4398-b81f-fdb464897eee"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Morte à Bertignolles",
+                                  "texte": "Louise meurt à Bertignolles le 20 janvier 1858, à une heure du matin. Elle a 68 ans. Son fils François et son frère Jacques la déclarent.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/9ab43173-79e7-4930-a753-9c49c8e48d42"
                                     }
                                   ]
                                 }
@@ -6468,9 +6529,14 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "deces": "20/01/1858",
+                              "lieuDeces": "Savigny",
+                              "metier": "rentière"
                             }
-                          ]
+                          ],
+                          "deces": "21/08/1903",
+                          "lieuDeces": "Savigny"
                         },
                         {
                           "id": "marie-babouard-1827",
@@ -6551,6 +6617,11 @@
                                   "type": "acte",
                                   "titre": "Acte de naissance n° 58 de Marie Babouard, 04/12/1827, Savigny-en-Véron, vue 146 (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/dce23b79-ab29-4a22-b384-3913ac3119ee"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 31, 30/12/1879, Savigny-en-Véron (AD37, vue 187)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/01b92f9e-1ffc-469e-8abb-3296ed12566a"
                                 }
                               ],
                               "histoire": [
@@ -6561,6 +6632,16 @@
                                     {
                                       "titre": "Mariage de 1853",
                                       "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/3c8b5bdd-9b20-4b6e-9b54-9ae5398957ea"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Remarié, il vit jusqu’à 84 ans",
+                                  "texte": "Michel s’est remarié avec Louise Bouilly. Il meurt chez lui, au hameau de Fougère, le 30 décembre 1879, à onze heures du soir. Un neveu, facteur rural à Avoine, vient le déclarer.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/01b92f9e-1ffc-469e-8abb-3296ed12566a"
                                     }
                                   ]
                                 }
@@ -6604,7 +6685,9 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "deces": "30/12/1879",
+                              "lieuDeces": "Savigny"
                             },
                             {
                               "nom": "Jeanne GALLÉ",
@@ -6626,6 +6709,11 @@
                                   "type": "acte",
                                   "titre": "Acte de naissance n° 58 de Marie Babouard, 04/12/1827, Savigny-en-Véron, vue 146 (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/dce23b79-ab29-4a22-b384-3913ac3119ee"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 13, 21/04/1852, Savigny-en-Véron (AD37, vue 195)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/5c195f8c-8dd5-4398-b81f-fdb464897eee"
                                 }
                               ],
                               "histoire": [
@@ -6640,6 +6728,16 @@
                                     {
                                       "titre": "Mariage de 1870",
                                       "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Au hameau de Fougère",
+                                  "texte": "Jeanne meurt chez elle, à Fougère, le mercredi 21 avril 1852, à quatre heures de l’après-midi. Jacques Babouard, le frère de son mari, la déclare deux heures plus tard. Il lui donne 68 ans ; elle en a 66.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/5c195f8c-8dd5-4398-b81f-fdb464897eee"
                                     }
                                   ]
                                 }
@@ -6684,7 +6782,10 @@
                             }
                           ]
                         }
-                      ]
+                      ],
+                      "deces": "11/04/1942",
+                      "lieuDeces": "Savigny",
+                      "metier": "cultivateur"
                     },
                     {
                       "id": "marie-louise-mexmain-1872",
@@ -6751,6 +6852,11 @@
                               "type": "arbre",
                               "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
                               "url": "https://gw.geneanet.org/mexmain?lang=fr&n=mexmain&p=jean"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 2, 29/01/1905, Savigny-en-Véron (AD37, vue 122)",
+                              "url": "https://archives.touraine.fr/ark:/37621/chjvq0tzp9g2/28786dd8-5792-4332-8b34-ec6e6e5aa423"
                             }
                           ],
                           "histoire": [
@@ -6771,6 +6877,16 @@
                                 {
                                   "titre": "Arbre de Dominique Mexmain",
                                   "url": "https://gw.geneanet.org/mexmain?lang=fr&n=mexmain&p=jean"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Veuf pendant vingt-six ans",
+                              "texte": "Jean meurt le 29 janvier 1905, à trois heures de l’après-midi. Il a 60 ans. Le cantonnier et l’instituteur de Savigny le déclarent. Il était veuf de Marie Louise depuis 1878.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://archives.touraine.fr/ark:/37621/chjvq0tzp9g2/28786dd8-5792-4332-8b34-ec6e6e5aa423"
                                 }
                               ]
                             }
@@ -6802,6 +6918,11 @@
                                   "type": "arbre",
                                   "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
                                   "url": "https://gw.geneanet.org/mexmain?lang=fr&n=mexmain&oc=1&p=jean"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 11, 10/05/1892, Savigny-en-Véron (AD37, vue 312)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/96a25b55-1a91-4c9d-b6cf-6d710793d7bb"
                                 }
                               ],
                               "histoire": [
@@ -6826,6 +6947,16 @@
                                     {
                                       "titre": "Arbre de Dominique Mexmain",
                                       "url": "https://gw.geneanet.org/mexmain?lang=fr&n=mexmain&oc=1&p=jean"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Deux ans après Marie",
+                                  "texte": "Jean meurt le 10 mai 1892, à sept heures et demie du matin. Il a 75 ans. Le tourneur Jean Gallé et le tailleur Joseph Obligy, ses voisins, le déclarent, comme ils l’avaient fait pour sa femme.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/96a25b55-1a91-4c9d-b6cf-6d710793d7bb"
                                     }
                                   ]
                                 }
@@ -6858,6 +6989,11 @@
                                   "type": "arbre",
                                   "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
                                   "url": "https://gw.geneanet.org/mexmain?lang=fr&n=plouzeau&p=marie"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 6, 05/03/1890, Savigny-en-Véron (AD37, vue 288)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/94603aca-4351-43ba-beb8-f3a59f0a8dd3"
                                 }
                               ],
                               "histoire": [
@@ -6873,6 +7009,16 @@
                                     {
                                       "titre": "Mariage de 1916",
                                       "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/a87ce291-cecb-4a5d-b78b-a840cf54a6a8"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Déclarée par le tourneur et le tailleur",
+                                  "texte": "Marie meurt le 5 mars 1890, à onze heures du soir. Elle a 72 ans. Deux voisins la déclarent : Jean Gallé, tourneur, et Joseph Obligy, tailleur. Les mêmes reviendront pour son mari, deux ans plus tard.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/94603aca-4351-43ba-beb8-f3a59f0a8dd3"
                                     }
                                   ]
                                 }
@@ -6909,6 +7055,11 @@
                               "type": "acte",
                               "titre": "Acte de mariage n° 8 de François Louis Page et Marie Louise Mexmain, 24/10/1893, Savigny-en-Véron (AD37)",
                               "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 26, 11/12/1878, Savigny-en-Véron (AD37, vue 176)",
+                              "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/c5d23dee-ba27-41a7-91d7-75a256196ed9"
                             }
                           ],
                           "histoire": [
@@ -6924,8 +7075,12 @@
                             },
                             {
                               "titre": "Morte à 27 ans",
-                              "texte": "Elle meurt le 11 décembre 1878. Sa fille, prénommée Marie Louise comme elle, a 6 ans.",
+                              "texte": "Elle meurt chez elle, à Bertignolles, le 11 décembre 1878 à huit heures du matin. Ses beaux-frères Louis et François Mexmain la déclarent. Sa fille, prénommée Marie Louise comme elle, a 6 ans.",
                               "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/c5d23dee-ba27-41a7-91d7-75a256196ed9"
+                                },
                                 {
                                   "titre": "Mariage de 1893",
                                   "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/8a9f3d67-28e0-493a-9721-303cab2f1132"
@@ -6956,6 +7111,11 @@
                                   "type": "arbre",
                                   "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
                                   "url": "https://gw.geneanet.org/mexmain?lang=fr&n=dupuy&p=francois"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 30, 30/09/1887, Savigny-en-Véron (AD37, vue 266)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/ea7c15c6-f67a-453e-a079-43867d2ed02a"
                                 }
                               ],
                               "histoire": [
@@ -7009,6 +7169,11 @@
                                   "type": "arbre",
                                   "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
                                   "url": "https://gw.geneanet.org/mexmain?lang=fr&n=fouquet&p=marie"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 24, 28/08/1894, Savigny-en-Véron (AD37, vue 17)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/chjvq0tzp9g2/8c73f20c-e6d0-44d4-b71a-573104faa497"
                                 }
                               ],
                               "histoire": [
@@ -7023,6 +7188,16 @@
                                     {
                                       "titre": "Bertignolles, hameau marinier",
                                       "url": "https://parc-loire-anjou-touraine.fr/print/2767"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Le 26 ou le 28 ?",
+                                  "texte": "L’acte dit que Marie meurt le 28 août 1894, à quatre heures du soir. Dans la marge, le maire a écrit « 26 août ». Le texte de l’acte fait foi. Elle a 70 ans, et ce sont deux voisins, un tailleur et un tourneur, qui la déclarent.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/chjvq0tzp9g2/8c73f20c-e6d0-44d4-b71a-573104faa497"
                                     }
                                   ]
                                 }
@@ -7041,7 +7216,8 @@
                               ],
                               "fratrie": "pierre-fouquet-marie-menier"
                             }
-                          ]
+                          ],
+                          "metier": "cultivatrice"
                         }
                       ]
                     }
@@ -7133,6 +7309,11 @@
                           "type": "arbre",
                           "titre": "Fiche Geneanet, arbre de Valerie M.",
                           "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=plouzeau&p=louis&oc=2"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de décès n° 18, 09/09/1918, Savigny-en-Véron (AD37, 6NUM8/242/018, vue 115)",
+                          "url": "https://archives.touraine.fr/ark:/37621/jp2hzdnrkw6c/3292dd81-2798-4ce9-90d8-b78859ca3927"
                         }
                       ],
                       "histoire": [
@@ -7147,6 +7328,16 @@
                             {
                               "titre": "Fiche militaire de Louis",
                               "url": "https://archives.touraine.fr/ark:/37621/k4fbph7g8rz1/f5acb642-f394-4070-b138-7afa6aecc7c1"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Son père lui survit dix ans",
+                          "texte": "Louis meurt à trois heures de l’après-midi. Son beau-père, Louis Taveau, 62 ans, vient le déclarer le soir même. Son père vivra encore dix ans.",
+                          "liens": [
+                            {
+                              "titre": "Acte de décès",
+                              "url": "https://archives.touraine.fr/ark:/37621/jp2hzdnrkw6c/3292dd81-2798-4ce9-90d8-b78859ca3927"
                             }
                           ]
                         }
@@ -7186,6 +7377,11 @@
                               "type": "acte",
                               "titre": "Acte de naissance n° 1 de Simon Plouzeau, 04/01/1844, Beaumont-en-Véron (AD37)",
                               "url": "https://archives.touraine.fr/ark:/37621/qnp456xfwz7h/00633a8e-50e9-4244-9e37-13725f01e625"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 14, 30/10/1928, Savigny-en-Véron (AD37, vue 46)",
+                              "url": "https://archives.touraine.fr/ark:/37621/p78cltx3n0qr/3ad7bff8-7186-498e-9e1a-5a5626ca81bd"
                             }
                           ],
                           "lieuNaissance": "Beaumont",
@@ -7206,6 +7402,16 @@
                                 {
                                   "titre": "Mariage de 1894",
                                   "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/3a288b46-b568-43f9-9483-b327a90765c3"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Redevenu Simon",
+                              "texte": "Il meurt au Puy-Rigault le 30 octobre 1928, à six heures, chez son petit-fils Emile. Il a 84 ans. L’acte l’appelle Simon, avec sa vraie date de naissance et le nom de sa femme, Marie Léon : Louis et Simon sont bien un seul homme. Il a enterré son fils dix ans plus tôt.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://archives.touraine.fr/ark:/37621/p78cltx3n0qr/3ad7bff8-7186-498e-9e1a-5a5626ca81bd"
                                 }
                               ]
                             }
@@ -7307,7 +7513,10 @@
                               "metier": "cultivatrice",
                               "naissance": "vers 1824"
                             }
-                          ]
+                          ],
+                          "deces": "30/10/1928",
+                          "lieuDeces": "Savigny",
+                          "metier": "cultivateur"
                         },
                         {
                           "id": "marie-leon-1845",
@@ -7387,6 +7596,11 @@
                                   "type": "acte",
                                   "titre": "Acte de naissance n° 21 de Marie Léon, 26/07/1845, Huismes (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/x35mhnvjg6wq/5bbc852e-801a-4f02-8735-3c366ced42b7"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 30, 30/07/1877, Savigny-en-Véron (AD37, vue 165)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/c5a81b87-27d2-4668-911a-0e5e87d3c9af"
                                 }
                               ],
                               "note": "marchand de vaches en 1867",
@@ -7400,10 +7614,23 @@
                                       "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/93da0526-e1d1-40db-b071-1336c2a1ef2c"
                                     }
                                   ]
+                                },
+                                {
+                                  "titre": "Mort à la Minotière",
+                                  "texte": "François meurt le 30 juillet 1877, à quatre heures du matin, dans sa maison du hameau de la Minotière. Il a 62 ans et vend toujours des vaches. Ses frères Louis et Joseph, cultivateurs au bourg, le déclarent. En 1915, Auguste Sourdais mourra dans le même hameau.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/c5a81b87-27d2-4668-911a-0e5e87d3c9af"
+                                    }
+                                  ]
                                 }
                               ],
                               "metier": "marchand de vaches",
-                              "fratrie": "fratrie-francois-leon-1815"
+                              "fratrie": "fratrie-francois-leon-1815",
+                              "lieuNaissance": "Savigny",
+                              "deces": "30/07/1877",
+                              "lieuDeces": "Savigny"
                             },
                             {
                               "nom": "Marie ROUZIER",
@@ -7444,7 +7671,8 @@
                             }
                           ]
                         }
-                      ]
+                      ],
+                      "metier": "cultivateur"
                     },
                     {
                       "id": "emilie-taveau-1878",
@@ -7533,6 +7761,11 @@
                               "type": "arbre",
                               "titre": "Fiche Geneanet, arbre de Valerie M.",
                               "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=taveau&p=louis&oc=2"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Transcription de l’acte de décès n° 10, 12/04/1923, Savigny-en-Véron (AD37, vue 4)",
+                              "url": "https://archives.touraine.fr/ark:/37621/p78cltx3n0qr/cd3efde7-fa3f-4c2c-b291-762d3016aab5"
                             }
                           ],
                           "histoire": [
@@ -7543,6 +7776,16 @@
                                 {
                                   "titre": "Mariage de 1876",
                                   "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "Mort à l’hôpital de Bourgueil",
+                              "texte": "Louis meurt à l’hôpital de Bourgueil le 10 avril 1923, à 13 heures. Il a 67 ans. Son acte est recopié deux jours plus tard à Savigny, où il habitait.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://archives.touraine.fr/ark:/37621/p78cltx3n0qr/cd3efde7-fa3f-4c2c-b291-762d3016aab5"
                                 }
                               ]
                             }
@@ -7578,6 +7821,11 @@
                                   "type": "arbre",
                                   "titre": "Fiche Geneanet, arbre de Valerie M.",
                                   "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=taveau&p=louis&oc=1"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 9, 07/03/1908, Savigny-en-Véron (AD37, 6NUM8/242/018, vue 23)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/jp2hzdnrkw6c/08f358c8-802e-442f-8e2e-aeb3b134407b"
                                 }
                               ],
                               "histoire": [
@@ -7592,6 +7840,16 @@
                                     {
                                       "titre": "Savigny sur Geneawiki",
                                       "url": "https://fr.geneawiki.com/wiki/37242_-_Savigny-en-Véron"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Déclaré par son fils",
+                                  "texte": "Louis meurt le 7 mars 1908, à six heures du soir. Il a 74 ans. Son fils Louis, cultivateur comme lui, vient le déclarer le lendemain matin et signe l’acte.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/jp2hzdnrkw6c/08f358c8-802e-442f-8e2e-aeb3b134407b"
                                     }
                                   ]
                                 }
@@ -7620,6 +7878,11 @@
                                       "type": "arbre",
                                       "titre": "Fiche Geneanet, arbre de Valerie M.",
                                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=taveau&p=francois&oc=1"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 14, 14/03/1866, Savigny-en-Véron (AD37, vue 35)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/3db393ed-6560-40e4-b949-0b0e9b9507fc"
                                     }
                                   ],
                                   "note": "cultivateur en 1854",
@@ -7633,9 +7896,22 @@
                                           "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "titre": "Mort hors de chez lui",
+                                      "texte": "François vit au Puy-Rigault. Mais c’est au lieu-dit le Champ-Chenin qu’il meurt le 14 mars 1866, à huit heures du soir. Il a 63 ans. Le lendemain, deux voisins, un journalier et un tisserand, viennent le déclarer. L’acte ne dit pas ce qui s’est passé.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/3db393ed-6560-40e4-b949-0b0e9b9507fc"
+                                        }
+                                      ]
                                     }
                                   ],
-                                  "metier": "cultivateur"
+                                  "metier": "cultivateur",
+                                  "lieuNaissance": "Avoine",
+                                  "deces": "14/03/1866",
+                                  "lieuDeces": "Savigny"
                                 },
                                 {
                                   "nom": "Marie MORAIS",
@@ -7666,7 +7942,8 @@
                                   ],
                                   "metier": "cultivatrice"
                                 }
-                              ]
+                              ],
+                              "metier": "cultivateur"
                             },
                             {
                               "id": "anne-emilie-mureau-1833",
@@ -7690,6 +7967,11 @@
                                   "type": "arbre",
                                   "titre": "Fiche Geneanet, arbre de Valerie M.",
                                   "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=mureau&p=anne+emilie"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 27, 31/12/1914, Savigny-en-Véron (AD37, 6NUM8/242/018, vue 78)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/jp2hzdnrkw6c/aef6ceab-0a2d-4604-8bc2-c53ce1b68302"
                                 }
                               ],
                               "histoire": [
@@ -7700,6 +7982,16 @@
                                     {
                                       "titre": "Mariage de novembre 1854",
                                       "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/49649a92-19a6-4630-8115-f25b4a1b9780"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Le dernier acte de 1914",
+                                  "texte": "Anne Emilie meurt chez elle, au Puy-Rigault, le 31 décembre 1914 à 17 heures. Une heure plus tard, Louis Plouzeau, le mari de sa petite-fille, la déclare. Le maire clôt ensuite le registre de l’année : c’est le dernier décès écrit.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/jp2hzdnrkw6c/aef6ceab-0a2d-4604-8bc2-c53ce1b68302"
                                     }
                                   ]
                                 }
@@ -8024,6 +8316,11 @@
                                       "type": "acte",
                                       "titre": "Acte de naissance n° 13 de Marie Mureau, 15/03/1841, Savigny-en-Véron, vue 83 (AD37)",
                                       "url": "https://archives.touraine.fr/ark:/37621/8gwnl56j49cf/e8f5c508-7f0e-41f4-ba0c-16d55f79471c"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 1, 05/01/1877, Savigny-en-Véron (AD37, vue 157)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/c6632a78-b74d-42d6-abe8-71ebfc79c1c1"
                                     }
                                   ],
                                   "histoire": [
@@ -8052,6 +8349,16 @@
                                         {
                                           "titre": "Naissance de Marie",
                                           "url": "https://archives.touraine.fr/ark:/37621/8gwnl56j49cf/e8f5c508-7f0e-41f4-ba0c-16d55f79471c"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Deux mois après la noce",
+                                      "texte": "Anne Emilie meurt au bourg de Savigny le 5 janvier 1877, à trois heures de l’après-midi. Elle a 63 ans. Deux mois plus tôt, son petit-fils Louis Taveau épousait Emilie Boucher.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/c6632a78-b74d-42d6-abe8-71ebfc79c1c1"
                                         }
                                       ]
                                     }
@@ -8091,12 +8398,17 @@
                                         }
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "lieuNaissance": "Savigny",
+                                  "deces": "05/01/1877",
+                                  "lieuDeces": "Savigny"
                                 }
-                              ]
+                              ],
+                              "metier": "cultivatrice"
                             }
                           ],
-                          "fratrie": "louis-taveau-anne-emilie-mureau"
+                          "fratrie": "louis-taveau-anne-emilie-mureau",
+                          "metier": "cultivateur"
                         },
                         {
                           "id": "emilie-boucher-1859",
@@ -8125,6 +8437,11 @@
                               "type": "arbre",
                               "titre": "Fiche Geneanet, arbre de Valerie M.",
                               "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=boucher&p=emilie"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de décès n° 14, 19/12/1926, Savigny-en-Véron (AD37, vue 32)",
+                              "url": "https://archives.touraine.fr/ark:/37621/p78cltx3n0qr/7514d88f-3a90-4f0e-9e32-f7691062bf49"
                             }
                           ],
                           "histoire": [
@@ -8163,6 +8480,16 @@
                                 {
                                   "titre": "Mariage de 1876",
                                   "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                }
+                              ]
+                            },
+                            {
+                              "titre": "L’erreur la suit jusqu’au bout",
+                              "texte": "Emilie meurt chez elle, à la Croix, le 19 décembre 1926. Elle a 67 ans. Son acte de décès la fait naître le 16 septembre 1859, comme son acte de mariage cinquante ans plus tôt. Elle était née le 9.",
+                              "liens": [
+                                {
+                                  "titre": "Acte de décès",
+                                  "url": "https://archives.touraine.fr/ark:/37621/p78cltx3n0qr/7514d88f-3a90-4f0e-9e32-f7691062bf49"
                                 }
                               ]
                             }
@@ -8204,6 +8531,11 @@
                                   "type": "acte",
                                   "titre": "Acte de naissance n° 27 de Jean Boucher, 04/07/1825, Avoine, vue 48 (AD37)",
                                   "url": "https://archives.touraine.fr/ark:/37621/5wgnbx3f8m1s/d2505e5d-f364-4213-a3de-0d265d7dd99b"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 22, 27/10/1863, Savigny-en-Véron (AD37, vue 7)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/75c7eeb6-120f-435e-a89c-6aa145ce66c9"
                                 }
                               ],
                               "lieuDeces": "Savigny",
@@ -8219,6 +8551,16 @@
                                     {
                                       "titre": "Mariage de 1876",
                                       "url": "https://archives.touraine.fr/ark:/37621/0khv5d9bgz76/60fe595a-f0d9-4c0c-865f-56f1c3a0d73b"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Deux beaux-frères à la mairie",
+                                  "texte": "Jean meurt au Puy-Rigault le mardi 27 octobre 1863, à onze heures du matin. Les deux frères de Jeanne, Charles et Antoine Jacques Moreau, sont à la mairie trois heures plus tard. Ni l’un ni l’autre ne sait signer.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/75c7eeb6-120f-435e-a89c-6aa145ce66c9"
                                     }
                                   ]
                                 }
@@ -8259,6 +8601,11 @@
                                       "type": "acte",
                                       "titre": "Acte de mariage de Pierre Boucher et Magdelaine Mureau, 16/06/1820, Avoine, vue 279-280 (AD37)",
                                       "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/dcec4bbc-3e99-4150-b3eb-004bcb123ed6"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 5, 15/02/1854, Savigny-en-Véron (AD37, vue 214)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/305cd608-576f-4828-96d6-3bb1fbf9f5c4"
                                     }
                                   ],
                                   "lieuDeces": "Savigny",
@@ -8274,6 +8621,16 @@
                                         {
                                           "titre": "Mariage de septembre 1854",
                                           "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/88c94786-3edf-4c69-a6fa-358bd6d2634e"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Six semaines après son beau-père",
+                                      "texte": "Le 3 janvier 1854, Pierre déclare à la mairie la mort de son beau-père, Pierre Mureau. Il meurt lui-même à Roguinet le 14 février, à sept heures du soir. Il a 55 ans.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/305cd608-576f-4828-96d6-3bb1fbf9f5c4"
                                         }
                                       ]
                                     }
@@ -8422,6 +8779,11 @@
                                       "type": "acte",
                                       "titre": "Acte de mariage de Pierre Boucher et Magdelaine Mureau, 16/06/1820, Avoine, vue 279-280 (AD37)",
                                       "url": "https://archives.touraine.fr/ark:/37621/25rhs1mdfn7x/dcec4bbc-3e99-4150-b3eb-004bcb123ed6"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 33, 10/06/1871, Savigny-en-Véron (AD37, vue 94)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/32692252-0b6c-46b1-8fab-3e8f498d2630"
                                     }
                                   ],
                                   "histoire": [
@@ -8454,6 +8816,16 @@
                                         {
                                           "titre": "Repères de crue de Roguinet",
                                           "url": "https://www.reperesdecrues.developpement-durable.gouv.fr/export/407281/site"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Trois jours après ses 74 ans",
+                                      "texte": "Madeleine meurt au Puy-Rigault le samedi 10 juin 1871, à six heures du soir. Elle vient d’avoir 74 ans, mais ses fils Pierre et Louis lui en donnent 77.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/32692252-0b6c-46b1-8fab-3e8f498d2630"
                                         }
                                       ]
                                     }
@@ -8500,6 +8872,26 @@
                                           "type": "acte",
                                           "titre": "Acte de naissance n° 44 de Louis Bouché, 17/10/1831, Avoine, vue 189-190 (AD37)",
                                           "url": "https://archives.touraine.fr/ark:/37621/5wgnbx3f8m1s/83ebe5d5-70e1-4d72-960b-2b8b482d56cd"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 1, 03/01/1854, Savigny-en-Véron (AD37, vue 213)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/36b27e02-0561-4e3e-bda6-621521253c8e"
+                                        }
+                                      ],
+                                      "lieuNaissance": "Avoine",
+                                      "deces": "03/01/1854",
+                                      "lieuDeces": "Savigny",
+                                      "histoire": [
+                                        {
+                                          "titre": "Le beau-père, puis le gendre",
+                                          "texte": "Pierre meurt à Roguinet le 3 janvier 1854, à trois heures de l’après-midi. Il a 88 ans et il est veuf d’une autre femme, Marie Boisnier. Son gendre Pierre Boucher le déclare. Six semaines plus tard, le gendre meurt à son tour, dans le même hameau.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/36b27e02-0561-4e3e-bda6-621521253c8e"
+                                            }
+                                          ]
                                         }
                                       ]
                                     },
@@ -8588,9 +8980,11 @@
                                         }
                                       ]
                                     }
-                                  ]
+                                  ],
+                                  "metier": "rentière"
                                 }
-                              ]
+                              ],
+                              "metier": "cultivateur"
                             },
                             {
                               "id": "jeanne-moreau-1832",
@@ -8614,6 +9008,11 @@
                                   "type": "arbre",
                                   "titre": "Fiche Geneanet, arbre de Valerie M.",
                                   "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=moreau&p=jeanne"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 14, 05/06/1913, Savigny-en-Véron (AD37, 6NUM8/242/018, vue 67)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/jp2hzdnrkw6c/1818863a-8d72-4b39-80d7-1b7ff5637fbd"
                                 }
                               ],
                               "histoire": [
@@ -8632,6 +9031,16 @@
                                     {
                                       "titre": "Arbre de Valerie M.",
                                       "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=moreau&p=jeanne"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Morte à six heures du matin",
+                                  "texte": "Jeanne meurt le 5 juin 1913, à 80 ans. L’acte la dit encore cultivatrice. C’est Louis Juet, 46 ans, né de son second mariage, qui la déclare.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/jp2hzdnrkw6c/1818863a-8d72-4b39-80d7-1b7ff5637fbd"
                                     }
                                   ]
                                 }
@@ -8727,8 +9136,14 @@
                                           "type": "acte",
                                           "titre": "Table des mariages, 9 pluviôse an IX (29/01/1801), Savigny-en-Véron, vue 11 (AD37)",
                                           "url": "https://archives.touraine.fr/ark:/37621/2rnxhc4f73jl/df4bedc0-ab75-4f5b-a7d4-7906437490ef"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 27 de sa femme Marie Moutardier, 26/11/1863, Savigny-en-Véron (AD37, vue 8)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/634f1677-4903-4d70-bafd-0f06e77f615d"
                                         }
-                                      ]
+                                      ],
+                                      "metier": "maçon"
                                     },
                                     {
                                       "nom": "Marie MOUTARDIER",
@@ -8751,6 +9166,28 @@
                                           "type": "acte",
                                           "titre": "Table des mariages, 9 pluviôse an IX (29/01/1801), Savigny-en-Véron, vue 11 (AD37)",
                                           "url": "https://archives.touraine.fr/ark:/37621/2rnxhc4f73jl/df4bedc0-ab75-4f5b-a7d4-7906437490ef"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 27, 26/11/1863, Savigny-en-Véron (AD37, vue 8)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/634f1677-4903-4d70-bafd-0f06e77f615d"
+                                        }
+                                      ],
+                                      "naissance": "vers 1777",
+                                      "lieuNaissance": "Savigny",
+                                      "deces": "26/11/1863",
+                                      "lieuDeces": "Savigny",
+                                      "metier": "rentière",
+                                      "histoire": [
+                                        {
+                                          "titre": "Un mois après Jean Boucher",
+                                          "texte": "Marie meurt au Puy-Rigault le 26 novembre 1863, à deux heures du matin. Elle a 86 ans. Un mois plus tôt, le mari de sa petite-fille Jeanne est mort dans le même hameau. Son fils Antoine Jacques et son petit-fils Charles la déclarent.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/634f1677-4903-4d70-bafd-0f06e77f615d"
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
@@ -8832,9 +9269,11 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "metier": "cultivatrice"
                             }
-                          ]
+                          ],
+                          "metier": "cultivatrice"
                         }
                       ]
                     }

@@ -45,13 +45,26 @@ Actes Boucher de Savigny écartés : Marie 1840 et Jean Baptiste 1844 (× Anne G
 
 Actes ouverts et écartés (autres parents) : Anne Page 1858, Louis François Page 1867, François Page 1868 et 1870, Marie Louise Mexmain 1848, Jean Mexmain 1855, Louis Pierre Mexmain 1875, Germaine Sourdais 1899.
 
+## Actes de décès (lus le 02/01/2027)
+
+27 actes ajoutés aux fiches, de 1851 à 1942, plus celui d’Auguste Sourdais. Tables de décès lues de 1853 à 1942.
+
+- **Méthode** : l’adresse `/visualizer/api?arkName=REGISTRE&start=0&end=49&group=0` donne la liste des vues. Les images sont à `/images/IDENTIFIANT.jpg`. On peut ainsi afficher les marges de six vues côte à côte.
+- **« La Minotière » est bien un hameau** : François Léon y meurt en 1877, Auguste Sourdais en 1915.
+- **Parents nommés dans ces actes, pas encore dans l’arbre** : François Taveau (né à Avoine) : Luc Taveau et Louise Auvray, morts à Beaumont-en-Véron. François Léon : Pierre Léon et Anne Richardin, morts à Savigny. Pierre Mureau (né à Avoine) : Jean Mureau et Anne Lemaître. Marie Moutardier : Urbain Moutardier et Marie Jaquelin, morts à Savigny. Et, déjà donnés par l’arbre de Dominique Mexmain : François Dupuy (Louis Dupuy et Anne Page), Marie Fouquet (Pierre Fouquet et Marie Ménier), Jean Mexmain 1817 (Louis Mexmain et Marie Dupuy), Marie Plouzeau (François Plouzeau et Marie Benoist).
+- **Michel Babouard** : les deux fiches (mari de Louise Duchesne, mari de Marguerite Buisson) sont le même homme. À réunir avec `voir`.
+- **Erreur d’acte** : le décès de Jean Page (1851) nomme sa mère « Renée Ménier ». Celui de son frère François (18/03/1870, `bs36wq1hnzj7`, vue 77) dit bien Renée Dufresne.
+- **Écartés, homonymes** : Marie Morais (17/01/1878, veuve Loiseau ; 01/02/1858, femme Mahiet), Marie Rouzier (07/03/1879, veuve Barré), Jean Mureau (31/03/1880, veuf Beugnet), Jeanne Dupuy (01/05/1868, veuve Brémard), Marie Babouard (05/01/1906, veuve Clémenceau), François Page (18/01/1888), Désiré Martin (28/08/1937, célibataire), Marie Léon (15/05/1893, 79 ans).
+- **Sans résultat dans les tables de Savigny** : Marie Babouard (après 1903), Marie Louise Mexmain (après 1942), Marie Léon (avant 1928), Marie Morais (après 1866), Jean Mureau (après 1877), Antoine Jacques Moreau (après 1876), Jeanne Dupuy, Simon Plouzeau, Jeanne Rouzier, Marie Rouzier (après 1877).
+- **À lire ensuite** : Pierre Page (1812), Marguerite Buisson (1800), Louise Duchesne (1794), Jean Gallé (1789). Frères d’Auguste Sourdais : Léon (14/05/1926), Jean (23/10/1932).
+
 ## Reste à faire
 
 - Enfants Mureau × Blandin de 1853 à 1861, et Moreau × Dupuy de 1853 à 1856 : table `8dzmnhb6pgq1` vues 5-6. Moreau et Mureau s’y ressemblent, une vingtaine d’actes à ouvrir.
 - Naissances Moreau de 1801 à 1822 (Moreau × Moutardier) et Babouard de 1795 à 1805 (Babouard × Buisson).
 - Michel Babouard, père de Louise (mère Duchesne) et de Michel (mère Buisson) : prouver que c’est le même, par son remariage (1794-1795, registres an II à an III).
 - Tables de 1913 à 1922 pour Page et Plouzeau ; actes de 1883 à 1892 pour Taveau.
-- Décès d’Auguste Sourdais, 07/05/1915 : acte n° 18 lu (`jp2hzdnrkw6c`, vue 85). Il demeure à « la Minotière » (lecture à confirmer). Déclarants : son neveu Célestin Sourdais, 38 ans, cultivateur à Savigny, et son cousin François Sigonneau, 66 ans, cultivateur à Cravant. À chercher : la naissance de Célestin, vers 1877, pour savoir de quel frère il est le fils.
+- Décès d’Auguste Sourdais, 07/05/1915 : acte n° 18 lu (`jp2hzdnrkw6c`, vue 85). Déclarants : son neveu Célestin Sourdais, 38 ans, cultivateur à Savigny, et son cousin François Sigonneau, 66 ans, cultivateur à Cravant. Célestin épouse Marie Fournier à Savigny le 06/06/1905. À chercher : cet acte, pour savoir de quel frère il est le fils.
 - Sourdais × Devant : rien à Anché de 1883 à 1902. Restent 1890-1892 à Champigny et autour.
 - Auguste Léon Sourdais : la marge de l'acte de naissance de Berthe Bourguignon (16/03/1895) la dit mariée à Savigny « le 28 avril 1894 » avec « Sourdais Léon Auguste ». L'année est impossible, et ce mariage n'est ni dans la table de 1913-1922, ni parmi les actes n° 1, 2, 3, 5, 7 et 9 de 1924. À chercher après 1924. Ce n’est pas lui : il est mort en 1917 (voir « Fiches militaires »). Un autre Léon Auguste Sourdais est de la classe 1908.
 - Transcription du décès d’Auguste Léon Sourdais : rien dans les décès de Savigny de juin à décembre 1917 (`jp2hzdnrkw6c`, vues 105 à 108). À chercher en 1918, et à Parthenay (Deux-Sèvres).
