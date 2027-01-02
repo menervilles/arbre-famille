@@ -1,50 +1,66 @@
-// Recherche par nom, prénom, prénom d'usage, lieu ou année, dans la famille affichée.
+// Recherche par nom, prénom, prénom d'usage, lieu, année ou métier, puis dans les histoires de la famille affichée.
 // Un bouton signale les résultats de l'autre famille.
 import { cartePersonne } from './composants.js';
 import { $, esc, pluriel } from './dom.js';
 import { personnes, racines } from './donnees.js';
 import { etat } from './etat.js';
 import { freres, ouvrirFrere } from './fratrie.js';
-import { afficherFamille, choisir, ecrireAdresse } from './navigation.js';
-import { de, estATrouver, majuscule, prenom, separerNom } from './personnes.js';
+import { ouvrirFeuille } from './panneau.js';
+import { afficherFamille, choisir, lireHistoires } from './navigation.js';
+import { de, estATrouver, majuscule, prenom, separerNom, simplifier } from './personnes.js';
 
 /** @typedef {import('./donnees.js').Fiche} Fiche */
 
-/** `frere` : le résultat est un frère ou une sœur de `personne`. @typedef {{ famille: string, personne: import('./donnees.js').Personne, frere?: { enfant: import('./donnees.js').EnfantFratrie, rang: number } }} Resultat */
+/**
+ * `frere` : le résultat est un frère ou une sœur de `personne`.
+ * `histoire` : rang de l'histoire qui contient les mots cherchés, quand le reste de la fiche ne les a pas.
+ * @typedef {{ famille: string, personne: import('./donnees.js').Personne, frere?: { enfant: import('./donnees.js').EnfantFratrie, rang: number }, histoire?: number }} Resultat
+ */
 
 const MAXIMUM = 60;
 
 /** Montre-t-on aussi les résultats de l'autre famille ? */
 let partout = false;
 
-/** Enlève accents, majuscules et ponctuation. @param {string} texte */
-const simplifier = (texte) =>
-  texte
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/œ/g, 'oe')
-    .replace(/[^a-z0-9]+/g, ' ')
-    .trim();
+/** En dessous, presque toutes les histoires répondraient. */
+const LETTRES_HISTOIRES = 4;
+
+/** Textes déjà simplifiés : les histoires sont longues, et chaque lettre tapée relance la recherche. @type {WeakMap<object, string>} */
+const textes = new WeakMap();
+
+/** @param {Fiche['histoire'][number]} histoire */
+function texteDe(histoire) {
+  if (!textes.has(histoire)) {
+    textes.set(histoire, ` ${simplifier(`${histoire.titre} ${histoire.texte}`)}`);
+  }
+  return textes.get(histoire);
+}
 
 const nomFamille = (/** @type {string} */ famille) => `la famille ${de(prenom(racines[famille]))}`;
 
-/** Personnes trouvées : d'abord par le nom, puis dans la famille affichée, puis les plus proches. @param {string} demande @returns {Resultat[]} */
+/** Personnes trouvées : d'abord par le nom, puis par le reste de la fiche, puis dans les histoires. @param {string} demande @returns {Resultat[]} */
 function trouver(demande) {
   const mots = simplifier(demande).split(' ').filter(Boolean);
   if (!mots.length) return [];
   const sontDans = (/** @type {string} */ texte) => mots.every((mot) => texte.includes(` ${mot}`));
+  const dansHistoires = mots.join('').length >= LETTRES_HISTOIRES;
   const autres = Object.keys(personnes).filter((famille) => famille !== etat.famille);
   /** @type {(Resultat & { parNom: boolean, ici: boolean })[]} */
   const trouvees = [];
   const dejaVus = new Set(); // une fratrie peut compter plusieurs ancêtres
   for (const famille of [etat.famille, ...autres]) {
     const essayer = (/** @type {Fiche} */ fiche, /** @type {Resultat} */ resultat) => {
-      const { nom: complet, usage = '', lieuNaissance, lieuDeces, naissance, deces } = fiche;
-      const details = [lieuNaissance, lieuDeces, naissance, deces].filter(Boolean).join(' ');
+      const { nom: complet, usage = '', naissance, deces, metier, note } = fiche;
+      const champs = [fiche.lieuNaissance, fiche.lieuDeces, naissance, deces, metier, note];
       const nom = ` ${simplifier(`${complet} ${usage}`)}`;
-      if (!sontDans(`${nom} ${simplifier(details)}`)) return;
-      trouvees.push({ ...resultat, parNom: sontDans(nom), ici: famille === etat.famille });
+      const ici = famille === etat.famille;
+      if (sontDans(`${nom} ${simplifier(champs.filter(Boolean).join(' '))}`)) {
+        trouvees.push({ ...resultat, parNom: sontDans(nom), ici });
+        return;
+      }
+      if (!dansHistoires || fiche.masque) return;
+      const histoire = (fiche.histoire ?? []).findIndex((h) => sontDans(nom + texteDe(h)));
+      if (histoire >= 0) trouvees.push({ ...resultat, histoire, parNom: false, ici });
     };
     for (const personne of personnes[famille]) {
       if (personne.doublon) continue;
@@ -59,6 +75,7 @@ function trouver(demande) {
   return trouvees.sort(
     (a, b) =>
       Number(b.parNom) - Number(a.parNom) ||
+      Number('histoire' in a) - Number('histoire' in b) ||
       Number(b.ici) - Number(a.ici) ||
       Number(Boolean(a.frere)) - Number(Boolean(b.frere)) ||
       a.personne.generation - b.personne.generation,
@@ -67,36 +84,47 @@ function trouver(demande) {
 
 /** @param {string} famille @param {Resultat['personne']} personne @param {Resultat['frere']} frere */
 function carteFrere(famille, personne, { enfant, rang }) {
-  const { nom, sexe, naissance, deces } = enfant;
+  const { nom, sexe, naissance, deces, metier, note } = enfant;
   const lien = `${enfant.demi ? 'demi-' : ''}${sexe === 'F' ? 'sœur' : 'frère'}`;
   const proche = estATrouver(personne) ? personne.nom : prenom(personne);
   const dates = [naissance && `${sexe === 'F' ? 'Née' : 'Né'} ${naissance}`, deces && `† ${deces}`];
-  const lignes = [`${majuscule(lien)} ${de(proche)}`, ...dates].filter(Boolean);
+  const lignes = [`${majuscule(lien)} ${de(proche)}`, ...dates, metier, note].filter(Boolean);
   const initiales = separerNom(/** @type {any} */ ({ nom, usage: '' }))
     .map((mot) => mot[0] ?? '')
     .join('');
   return `<button class="p frere" data-q="${famille}:${personne.id}:${rang}"><i>${initiales}</i><span><b>${esc(nom)}</b>${lignes.map(esc).join('<br>')}</span></button>`;
 }
 
-/** @param {Resultat[]} resultats */
-const boutons = (resultats) =>
-  resultats
-    .slice(0, MAXIMUM)
-    .map(({ famille, personne, frere }) =>
-      frere
-        ? carteFrere(famille, personne, frere)
-        : cartePersonne(personne).replace('data-id="', `data-q="${famille}:`),
-    )
-    .join('');
+/** @param {Resultat} resultat */
+function carte({ famille, personne, frere, histoire }) {
+  const bouton = frere
+    ? carteFrere(famille, personne, frere)
+    : cartePersonne(personne).replace('data-id="', `data-q="${famille}:`);
+  if (histoire === undefined) return bouton;
+  const { titre } = (frere?.enfant ?? personne.fiche).histoire[histoire];
+  return bouton
+    .replace('data-q=', `data-h="${histoire}" data-q=`)
+    .replace('</span>', `<br><em>Histoire : ${esc(titre)}</em></span>`);
+}
+
+/** Les fiches, puis les histoires sous leur propre titre. @param {Resultat[]} resultats */
+function boutons(resultats) {
+  const affiches = resultats.slice(0, MAXIMUM);
+  const fiches = affiches.filter(({ histoire }) => histoire === undefined);
+  const histoires = affiches.slice(fiches.length);
+  const titre = histoires.length ? '<h3>Dans leurs histoires</h3>' : '';
+  return [...fiches.map(carte), titre, ...histoires.map(carte)].join('');
+}
 
 const compter = (/** @type {number} */ nombre) => `${nombre} personne${pluriel(nombre)}`;
 
 /** Phrase lue au-dessus des résultats. @param {string} demande @param {Resultat[]} ici @param {Resultat[]} ailleurs */
 function resumer(demande, ici, ailleurs) {
   const famille = nomFamille(etat.famille);
-  if (!simplifier(demande)) return `Un nom, un prénom ou un lieu de ${famille}.`;
+  if (!simplifier(demande))
+    return `Un nom, un lieu, un métier, ou un mot d’une histoire de ${famille}.`;
   if (!ici.length) {
-    const conseil = ailleurs.length ? '' : ' Essayez un autre nom, ou un lieu.';
+    const conseil = ailleurs.length ? '' : ' Essayez un autre mot.';
     return `Personne ne correspond dans ${famille}.${conseil}`;
   }
   const limite = ici.length > MAXIMUM ? `, les ${MAXIMUM} premières sont affichées` : '';
@@ -125,7 +153,7 @@ export function ouvrir() {
   partout = false;
   const titre = `Chercher dans ${nomFamille(etat.famille)}`;
   $('q').placeholder = titre;
-  $('q').setAttribute('aria-label', `${titre}, par nom, prénom ou lieu`);
+  $('q').setAttribute('aria-label', `${titre}, par nom, lieu, métier ou histoire`);
   $('rech').showModal();
   $('q').select();
   afficherResultats();
@@ -149,12 +177,12 @@ function cliquer(e) {
   if (!bouton) return;
   const [famille, id, rang] = bouton.dataset.q.split(':');
   fenetre.close();
-  if (famille !== etat.famille) {
-    ecrireAdresse(famille);
-    afficherFamille(famille);
-  }
+  if (famille !== etat.famille) afficherFamille(famille);
   choisir(Number(id), { montrer: true });
-  if (rang) ouvrirFrere(Number(rang));
+  if (rang) {
+    if (etat.feuille) ouvrirFeuille('plein'); // sur téléphone, l'aperçu s'arrête avant les frères et sœurs
+    ouvrirFrere(Number(rang));
+  } else if (bouton.dataset.h) lireHistoires(Number(bouton.dataset.h));
 }
 
 export function initialiserRecherche() {

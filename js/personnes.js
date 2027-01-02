@@ -7,6 +7,16 @@ import { preuve } from './preuve.js';
 const GENERATIONS = ['', 'Parents', 'Grands-parents', 'Arrière-grands-parents'];
 export const nomGeneration = (/** @type {number} */ n) => GENERATIONS[n] || `${n}e génération`;
 
+/** Enlève accents, majuscules et ponctuation. @param {string} texte */
+export const simplifier = (texte) =>
+  texte
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/œ/g, 'oe')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+
 /** @param {string} texte */
 export const majuscule = (texte) => texte[0].toUpperCase() + texte.slice(1);
 

@@ -30,6 +30,8 @@ Pièges connus :
 - Un module ne fait rien à l'import : il exporte une fonction `initialiser…`, appelée par `js/main.js` une fois l'arbre chargé, ou par `js/differe.js`.
 - Le style de base et de l'en-tête est dans `index.html`, pour que la page s'affiche sans attendre `style.css`, chargé juste après l'en-tête.
 - GitHub Pages garde les fichiers 10 minutes en cache : après une publication, recharger sans cache avant de conclure à un bug.
+- L'adresse d'une fiche vient du nom : `#stephane/reine-menerville`, avec l'année de naissance pour des homonymes (`js/adresse.js`). Corriger un nom change son lien, et un ancien lien mène alors au départ. Une date corrigée ne casse rien.
+- Chaque fiche, vue ou famille ouverte passe par `ecrireAdresse()`, qui l'ajoute à l'historique du bouton Retour. L'appeler avant de faire défiler la page.
 - La liste des lieux (`#cl`) change de place entre la carte et le panneau de droite : `actualiserPanneau()` doit passer avant toute mesure de la carte.
 
 ## État des recherches

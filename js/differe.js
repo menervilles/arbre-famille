@@ -15,6 +15,8 @@ const aide = differer(async () => {
   return module;
 });
 
+const partage = differer(() => import('./partager.js'));
+
 const livret = differer(async () => {
   const [module] = await Promise.all([
     import('./livret.js'),
@@ -31,13 +33,17 @@ async function ouvrir(fenetre) {
   montrer();
 }
 
-/** Boutons et raccourci clavier des fenêtres de recherche et d'aide. */
+/** Boutons dont le code arrive plus tard, et raccourci clavier de la recherche. */
 export function initialiserFenetres() {
   $('cher').addEventListener('click', () => ouvrir(recherche));
   $('aide').addEventListener('click', () => ouvrir(aide));
   $('imprimer').addEventListener('click', async () => {
     const { imprimer } = livret.module ?? (await livret.charger());
     imprimer();
+  });
+  $('partager').addEventListener('click', async () => {
+    const { partager } = partage.module ?? (await partage.charger());
+    partager();
   });
   addEventListener('keydown', (e) => {
     const { tagName } = /** @type {Element} */ (e.target);
@@ -70,6 +76,7 @@ export function prechargerLeReste() {
     Promise.allSettled([
       recherche.charger(),
       aide.charger(),
+      partage.charger(),
       livret.charger(),
       prechargerCarte(),
       prechargerRecit(),

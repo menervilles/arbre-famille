@@ -76,11 +76,12 @@ Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie,
 | Module | Rôle |
 |---|---|
 | `main.js` | Démarrage : charge l'arbre, l'affiche, puis ajoute les histoires |
-| `differe.js` | Charge plus tard ce qui ne sert pas au départ : carte, récit, recherche, aide |
+| `differe.js` | Charge plus tard ce qui ne sert pas au départ : carte, récit, recherche, aide, partage |
 | `etat.js` | Ce qui est affiché en ce moment : famille, vue, personne choisie |
 | `donnees.js`, `preuve.js` | Lecture des JSON, niveau de preuve |
 | `personnes.js`, `couleurs.js`, `composants.js`, `dom.js`, `gestes.js` | Outils communs aux vues |
 | `navigation.js` | Passer d'une famille, d'une vue ou d'une personne à l'autre |
+| `adresse.js`, `partager.js` | Adresse de chaque fiche (`#stephane/reine-menerville`), bouton Retour, bouton Partager |
 | `eventail.js`, `eventail-repere.js`, `eventail-textes.js`, `remonter-temps.js`, `decor.js` | Vue éventail |
 | `arbre.js`, `liste.js` | Vues arbre et liste |
 | `carte-acces.js`, `carte.js`, `carte-donnees.js`, `carte-dessin.js`, `carte-liste.js` | Vue carte |

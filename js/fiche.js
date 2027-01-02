@@ -32,6 +32,7 @@ export function afficherFiche() {
   $('ini').textContent = initiales(p);
   $('blob').setAttribute('d', forme(p.generation));
   $('info').innerHTML = prenomUsage(p) + resume(p) + sceau(p);
+  $('partager').hidden = Boolean(p.fiche.masque) || estATrouver(p);
   $('dr').innerHTML = dansLeRecit(p);
   $('path').innerHTML = chemin(p);
   $('back').hidden = !p.generation;

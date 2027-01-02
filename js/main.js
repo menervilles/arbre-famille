@@ -76,7 +76,7 @@ async function ajouterEpoque() {
 
 async function demarrer() {
   // Arrivée directe sur la carte : son code arrive en même temps que l'arbre
-  if (location.hash.endsWith('-carte')) prechargerCarte().catch(() => {}); // échec traité à l'ouverture
+  if (/-carte(\/|$)/.test(location.hash)) prechargerCarte().catch(() => {}); // échec traité à l'ouverture
   try {
     await chargerArbre();
   } catch {

@@ -1,0 +1,89 @@
+// Adresse de la page : #famille, puis -vue, puis /personne. Exemples : #line, #stephane-liste, #stephane/reine-menerville.
+// Chaque fiche, vue ou famille ouverte s'ajoute à l'historique : le bouton Retour repasse par elles.
+import { personnes, racines } from './donnees.js';
+import { etat } from './etat.js';
+import { anneeDe, simplifier } from './personnes.js';
+
+/** @typedef {import('./donnees.js').Personne} Personne */
+/** @typedef {import('./etat.js').Vue} Vue */
+/** Ce que l'adresse ne dit pas : la branche, si la personne est dans plusieurs, et la fiche ouverte ou non. @typedef {{ id: number, feuille: boolean }} Trace */
+
+/** Sans suite dans l'adresse, c'est l'éventail. @type {Vue[]} */
+export const VUES = ['arbre', 'fan', 'carte', 'recit', 'liste'];
+
+const TITRE = document.title;
+
+/** Noms d'adresse d'une famille, refaits si ses données changent. @type {WeakMap<Personne[], Map<string, Personne>>} */
+const nomsConnus = new WeakMap();
+
+/** @param {Personne} p */
+const nomSimple = (p) => simplifier(p.nom).replaceAll(' ', '-');
+
+/** Un nom par personne : « reine-menerville », et « michel-robin-1634 » pour des homonymes. @param {string} famille */
+function nomsDe(famille) {
+  const liste = personnes[famille];
+  const connus = nomsConnus.get(liste);
+  if (connus) return connus;
+  const uniques = liste.filter((p) => !p.doublon);
+  const homonymes = Map.groupBy(uniques, nomSimple);
+  /** @type {Map<string, Personne>} */
+  const noms = new Map();
+  for (const p of uniques) {
+    const simple = nomSimple(p);
+    const annee = anneeDe(p.fiche.naissance) || anneeDe(p.fiche.deces);
+    const seul = homonymes.get(simple).length === 1;
+    const debut = seul || !annee ? simple : `${simple}-${annee}`;
+    let nom = debut;
+    for (let n = 2; noms.has(nom); n++) nom = `${debut}-${n}`;
+    noms.set(nom, p);
+  }
+  nomsConnus.set(liste, noms);
+  return noms;
+}
+
+/** La personne d'une adresse. Une date corrigée depuis ne casse pas un ancien lien. @param {string} famille @param {string} nom */
+export function personneNommee(famille, nom) {
+  const noms = nomsDe(famille);
+  const simple = nom.replace(/-\d+$/, '');
+  return noms.get(nom) ?? [...noms.values()].find((p) => nomSimple(p) === simple);
+}
+
+/** @param {string} famille @param {Vue} vue @param {Personne} p */
+export function adresseDe(famille, vue, p) {
+  const suite = vue === 'fan' ? '' : `-${vue}`;
+  const nom = p.generation
+    ? [...nomsDe(famille)].find(([, { fiche }]) => fiche === p.fiche)?.[0]
+    : '';
+  return `#${famille}${suite}${nom ? `/${nom}` : ''}`;
+}
+
+/** Accorde l'adresse avec ce qui est affiché. @param {{ remplacer?: boolean }} [options] remplacer : sans étape de plus dans l'historique */
+export function ecrireAdresse({ remplacer = false } = {}) {
+  const adresse = adresseDe(etat.famille, etat.vue, etat.choisie);
+  /** @type {Trace} */
+  const trace = { id: etat.choisie.id, feuille: Boolean(etat.feuille) };
+  try {
+    if (remplacer || adresse === location.hash) history.replaceState(trace, '', adresse);
+    else history.pushState(trace, '', adresse);
+  } catch {
+    // Trop de changements en quelques secondes : certains navigateurs refusent, la page marche quand même
+  }
+  nommerPage();
+}
+
+/** Le titre nomme la personne : il sert dans l'historique du navigateur et dans les favoris. */
+export function nommerPage() {
+  document.title = etat.choisie.generation ? `${etat.choisie.nom}, ${TITRE}` : TITRE;
+}
+
+/** Ce que l'adresse demande d'afficher. Une adresse inconnue mène au départ. @param {Trace | null} [trace] */
+export function lireAdresse(trace) {
+  const [debut, nom] = location.hash.slice(1).split('/');
+  const [demandee, suite] = debut.split('-');
+  const famille = racines[demandee] ? demandee : 'line';
+  const vue = racines[demandee] && VUES.includes(/** @type {any} */ (suite)) ? suite : 'fan';
+  const nommee = (racines[demandee] && nom && personneNommee(famille, nom)) || racines[famille];
+  const retenue = personnes[famille][trace?.id];
+  const personne = retenue?.fiche === nommee.fiche ? retenue : nommee;
+  return { famille, vue: /** @type {Vue} */ (vue), personne };
+}

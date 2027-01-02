@@ -1,5 +1,5 @@
-// Passer d'une famille, d'une vue ou d'une personne à l'autre, et garder l'adresse de la page à jour.
-// Adresses : #line, #stephane, puis -arbre, -carte, -recit ou -liste. Sans suite, c'est l'éventail.
+// Passer d'une famille, d'une vue ou d'une personne à l'autre, et y revenir avec le bouton Retour.
+import { VUES, ecrireAdresse, lireAdresse, nommerPage } from './adresse.js';
 import {
   LARGEUR_COLONNES,
   basculer,
@@ -10,7 +10,7 @@ import {
 import { afficherCarte, changerLieux, oublierCadrage } from './carte-acces.js';
 import { dessinerDecor } from './decor.js';
 import { $, avecTransition, cocher, defilementDoux, grandEcran, pageFixe } from './dom.js';
-import { notes, personnesAffichees, profondeur, racine, racines } from './donnees.js';
+import { notes, personnesAffichees, profondeur, racine } from './donnees.js';
 import { etat } from './etat.js';
 import { afficherLegende, basDeLaCase, dessinerEventail, oublierZoom, viser } from './eventail.js';
 import { afficherFiche, animerFiche } from './fiche.js';
@@ -21,31 +21,11 @@ import { arreterLecture } from './remonter-temps.js';
 
 /** @typedef {import('./donnees.js').Personne} Personne */
 
-/** @type {import('./etat.js').Vue[]} */
-const VUES = ['arbre', 'fan', 'carte', 'recit', 'liste'];
-
 /** Village d'où vient une grande partie de chaque famille. @type {Record<string, { nom: string, complet: string }>} */
 const BERCEAUX = {
   line: { nom: 'Savigny', complet: 'Savigny-en-Véron, en Touraine' },
   stephane: { nom: 'La Désirade', complet: 'La Désirade, en Guadeloupe' },
 };
-
-// ---------- Adresse de la page
-
-/** @param {string} famille */
-export function ecrireAdresse(famille) {
-  const suite = etat.vue === 'fan' ? '' : `-${etat.vue}`;
-  history.replaceState(null, '', `#${famille}${suite}`);
-}
-
-/** Lit la vue et la famille dans l'adresse. @returns {string | null} la famille, si elle existe */
-function lireAdresse() {
-  const [famille, vue] = location.hash.slice(1).split('-');
-  if (vue !== 'fan' && VUES.includes(/** @type {any} */ (vue))) {
-    etat.vue = /** @type {import('./etat.js').Vue} */ (vue);
-  } else if (racines[famille]) etat.vue = 'fan';
-  return racines[famille] ? famille : null;
-}
 
 // ---------- Familles et vues
 
@@ -99,10 +79,9 @@ function afficherVue() {
 }
 
 /** @param {import('./etat.js').Vue} vue */
-function changerVue(vue) {
+function ouvrirVue(vue) {
   const aChoisi = etat.choisie.generation > 0;
   etat.vue = vue;
-  ecrireAdresse(etat.famille);
   arreterLecture();
   if (grandEcran.matches) ouvrirFeuille('');
   else if (etat.feuille === 'plein') ouvrirFeuille('peek');
@@ -116,21 +95,51 @@ function changerVue(vue) {
   if (aChoisi || (pageFixe.matches && vue === 'arbre')) montrer(etat.choisie, true);
 }
 
+/** @param {import('./etat.js').Vue} vue */
+function changerVue(vue) {
+  ouvrirVue(vue);
+  ecrireAdresse();
+}
+
 /** Ouvre le récit à un chapitre, à l'endroit qui nomme la personne si le lien vient de sa fiche. @param {HTMLElement} bouton */
 function ouvrirChapitre({ dataset: { chap, vers } }) {
-  if (etat.vue !== 'recit') changerVue('recit');
   if (etat.feuille) ouvrirFeuille(''); // sur téléphone, la fiche cacherait le texte
+  if (etat.vue !== 'recit') changerVue('recit');
   allerAuChapitre(chap, vers && personnesAffichees()[Number(vers)]);
 }
 
 /** @param {HTMLElement} bouton */
 function changerFamille(bouton) {
   const famille = bouton.dataset.f;
-  ecrireAdresse(famille);
-  if (famille !== etat.famille) avecTransition(bouton, () => afficherFamille(famille));
+  if (famille === etat.famille) return;
+  avecTransition(bouton, () => {
+    afficherFamille(famille);
+    ecrireAdresse();
+  });
 }
 
 // ---------- Personnes
+
+/** Retient la personne, et déplie l'arbre jusqu'à elle. @param {Personne} p */
+function retenir(p) {
+  etat.choisie = p;
+  // Toute sa lignée doit être visible. En colonnes, ses parents aussi.
+  const depuis = innerWidth < LARGEUR_COLONNES ? p.enfant : p;
+  for (let d = depuis; d; d = d.enfant) etat.repliees.delete(d);
+}
+
+/** Sa lignée s'allume et sa fiche s'écrit. @param {Personne} p */
+function afficherPersonne(p) {
+  arreterLecture();
+  retenir(p);
+  if (etat.vue === 'fan') {
+    dessinerEventail('lit');
+    viser(p);
+  }
+  animerFiche();
+  afficherVue();
+  afficherFiche();
+}
 
 /**
  * Choisit une personne : sa lignée s'allume et sa fiche s'ouvre.
@@ -140,24 +149,41 @@ function changerFamille(bouton) {
 export function choisir(id, { montrer: aMontrer = false } = {}) {
   const p = personnesAffichees()[id];
   if (!p) return;
-  arreterLecture();
-  etat.choisie = p;
-  // Toute sa lignée doit être visible. En colonnes, ses parents aussi.
-  const depuis = innerWidth < LARGEUR_COLONNES ? p.enfant : p;
-  for (let d = depuis; d; d = d.enfant) etat.repliees.delete(d);
-
-  if (etat.vue === 'fan') {
-    dessinerEventail('lit');
-    viser(p);
-  }
-  animerFiche();
-  afficherVue();
-  afficherFiche();
+  afficherPersonne(p);
   const petitEcran = !grandEcran.matches;
   if ((petitEcran || etat.vue === 'recit') && !etat.feuille) ouvrirFeuille('peek');
   else actualiserPanneau();
+  ecrireAdresse(); // avant de défiler : le navigateur retient ici la place où revenir
   if (aMontrer) montrer(p);
   if (petitEcran && (etat.vue === 'fan' || !aMontrer)) degager(p);
+}
+
+/** Affiche ce que dit l'adresse : à l'arrivée, puis avec les boutons Retour et Suivant. @param {import('./adresse.js').Trace | null} trace */
+function suivreAdresse(trace) {
+  const { famille, vue, personne } = lireAdresse(trace);
+  const autreFamille = famille !== etat.famille;
+  const autreVue = vue !== etat.vue;
+  for (const fenetre of document.querySelectorAll('dialog[open]')) {
+    /** @type {HTMLDialogElement} */ (fenetre).close();
+  }
+  if (autreFamille) {
+    etat.vue = vue;
+    afficherFamille(famille);
+  }
+  const autrePersonne = personne !== etat.choisie;
+  if (autreVue && !autreFamille) {
+    retenir(personne);
+    ouvrirVue(vue);
+  } else if (autrePersonne) afficherPersonne(personne);
+
+  // La fiche cache une partie de l'écran : elle revient comme elle était
+  if (!grandEcran.matches || vue === 'recit') {
+    ouvrirFeuille((trace?.feuille ?? personne.generation > 0) ? 'peek' : '');
+  }
+  if (personne.generation && autreFamille) montrer(personne, true);
+  // Sur téléphone, le navigateur remet lui-même la page à sa place
+  else if (autrePersonne && pageFixe.matches) rapprocher(personne);
+  nommerPage();
 }
 
 /** Case d'une personne dans l'arbre ou la liste. @param {Personne} p @returns {HTMLElement | null} */
@@ -199,11 +225,23 @@ function degager(p) {
   if (cache > 0) scrollBy({ top: cache, behavior: defilementDoux() });
 }
 
-function lireHistoires() {
+/** Fait défiler la vue juste assez pour voir la personne. @param {Personne} p */
+function rapprocher(p) {
+  const element = caseDe(p);
+  const groupe = element?.closest('details');
+  if (groupe) groupe.open = true;
+  element?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+}
+
+/** Va aux histoires de la fiche ouverte, ou à l'une d'elles. @param {number} [rang] */
+export function lireHistoires(rang = 0) {
   const surPetitEcran = !grandEcran.matches;
   if (surPetitEcran) ouvrirFeuille('plein');
   const entete = surPetitEcran ? $('tete').offsetHeight : 0;
-  $('pan').scrollTo({ top: $('hist').offsetTop - entete - 8, behavior: defilementDoux() });
+  const but = rang ? $('hist').querySelectorAll('article')[rang] : null;
+  const haut =
+    (but ?? $('hist')).getBoundingClientRect().top - $('pan').getBoundingClientRect().top;
+  $('pan').scrollTo({ top: $('pan').scrollTop + haut - entete - 8, behavior: defilementDoux() });
 }
 
 // ---------- Clics et fenêtre
@@ -270,11 +308,9 @@ export function initialiserNavigation() {
     $('fan').querySelector(`[data-id="${id}"]`)?.focus();
   });
   surveillerTaille();
-  addEventListener('hashchange', () => {
-    const famille = lireAdresse();
-    if (famille) afficherFamille(famille);
-  });
-  afficherFamille(lireAdresse() || 'line');
+  addEventListener('popstate', ({ state }) => suivreAdresse(state));
+  suivreAdresse(history.state);
+  ecrireAdresse({ remplacer: true });
 }
 
 /** Reprend l'affichage après l'arrivée de données différentes, sans perdre la personne choisie. @param {() => void} changer */
