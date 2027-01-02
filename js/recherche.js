@@ -100,7 +100,7 @@ function corriger(demande) {
 const nomFamille = (/** @type {string} */ famille) => `la famille ${de(prenom(racines[famille]))}`;
 
 /** Personnes trouvées : d'abord par le nom, puis par le reste de la fiche, puis dans les histoires. @param {string} demande @returns {Resultat[]} */
-function trouver(demande) {
+export function trouver(demande) {
   const mots = simplifier(demande).split(' ').filter(Boolean);
   if (!mots.length) return [];
   const sontDans = (/** @type {string} */ texte) => mots.every((mot) => texte.includes(` ${mot}`));
@@ -159,7 +159,7 @@ function carteFrere(famille, personne, { enfant, rang }) {
 }
 
 /** @param {Resultat} resultat */
-function carte({ famille, personne, frere, histoire }) {
+export function carte({ famille, personne, frere, histoire }) {
   const bouton = frere
     ? carteFrere(famille, personne, frere)
     : cartePersonne(personne).replace('data-id="', `data-q="${famille}:`);

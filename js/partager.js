@@ -16,7 +16,7 @@ function annoncer(ou, message) {
 }
 
 /** @param {string} title @param {string} adresse @param {HTMLElement} message */
-async function envoyer(title, adresse, message) {
+export async function envoyer(title, adresse, message) {
   const url = new URL(adresse, location.href).href;
   // Sur ordinateur, le menu du système est moins pratique qu'un lien à coller
   if (navigator.share && matchMedia('(pointer:coarse)').matches) {

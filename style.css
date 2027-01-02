@@ -2418,9 +2418,25 @@ main {
   font-weight: 650;
   text-decoration: none;
 }
-.sortie button {
+.sortie #imprimer {
   background: var(--pri);
   color: var(--onpri);
+}
+#quel {
+  margin-top: 10px;
+  padding: 0 18px;
+  border-radius: 24px;
+  background: var(--bg);
+  color: var(--ink);
+  font-weight: 650;
+}
+#quel:hover {
+  background: var(--pri);
+  color: var(--onpri);
+}
+.sortie #cousins:hover {
+  background: var(--sec);
+  color: var(--onsec);
 }
 .sortie button:disabled {
   opacity: 0.5;

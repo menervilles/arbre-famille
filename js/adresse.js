@@ -60,6 +60,13 @@ export function adresseDe(famille, vue, p) {
   return `#${famille}${suite}${chapitre}${nom ? `/${nom}` : ''}`;
 }
 
+/** Adresse du lien entre deux ancêtres : #stephane-lien/firmin-saint-auret/louise-saint-auret. @param {string} famille @param {Personne} a @param {Personne} b */
+export function adresseDuLien(famille, a, b) {
+  const nom = (/** @type {Personne} */ p) =>
+    [...nomsDe(famille)].find(([, { fiche }]) => fiche === p.fiche)[0];
+  return `#${famille}-lien/${nom(a)}/${nom(b)}`;
+}
+
 /** Accorde l'adresse avec ce qui est affiché. @param {{ remplacer?: boolean }} [options] remplacer : sans étape de plus dans l'historique */
 export function ecrireAdresse({ remplacer = false } = {}) {
   const adresse = adresseDe(etat.famille, etat.vue, etat.choisie);
@@ -90,5 +97,6 @@ export function lireAdresse(trace) {
   const nommee = (racines[demandee] && nom && personneNommee(famille, nom)) || racines[famille];
   const retenue = personnes[famille][trace?.id];
   const personne = retenue?.fiche === nommee.fiche ? retenue : nommee;
-  return { famille, vue: /** @type {Vue} */ (vue), personne, chapitre };
+  const autre = suite === 'lien' && restes[1] ? personneNommee(famille, restes[1]) : undefined;
+  return { famille, vue: /** @type {Vue} */ (vue), personne, chapitre, autre };
 }

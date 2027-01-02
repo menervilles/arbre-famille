@@ -1,0 +1,256 @@
+/* Fenêtre « Quel lien entre ces deux personnes ? », chargée à la demande */
+#par {
+  border: 0;
+  padding: 16px;
+  width: min(680px, calc(100vw - 16px));
+  height: min(860px, calc(100dvh - 16px));
+  margin: auto;
+  border-radius: 32px;
+  background: var(--box);
+  color: var(--ink);
+  box-shadow: 0 20px 60px #0006;
+  overflow: hidden;
+}
+#par[open] {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#par::backdrop {
+  background: #0008;
+}
+#par header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-left: 8px;
+}
+#pt {
+  outline: none;
+  font-size: clamp(19px, 3vw, 26px);
+}
+#px {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 24px;
+  background: var(--box2);
+  font-size: 24px;
+}
+#pc {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+#pc button {
+  display: grid;
+  align-content: center;
+  min-width: 0;
+  padding: 10px 16px;
+  background: var(--bg);
+  border: 2px solid transparent;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+#pc button:first-child {
+  border-radius: 24px 10px 10px 24px;
+}
+#pc button:last-child {
+  border-radius: 10px 24px 24px 10px;
+}
+#pc [aria-pressed='true'] {
+  border-color: var(--pri);
+}
+#pc small,
+.et0 small {
+  color: var(--dim);
+  font-size: 14px;
+  font-weight: 500;
+}
+#pq {
+  box-sizing: border-box;
+  width: 100%;
+  height: 52px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 26px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+  font-size: 17px;
+}
+#pr {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+#pr > p {
+  margin: 0 8px 10px;
+  line-height: 1.45;
+}
+#pr .ph {
+  margin-top: 8px;
+  font-size: clamp(19px, 2.6vw, 23px);
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+#pr h3 {
+  margin: 16px 8px 8px;
+  font-size: 17px;
+}
+.doute b {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 10px;
+  border: 2px dashed currentColor;
+  border-radius: 10px;
+  font-size: 14px;
+}
+.aut {
+  display: grid;
+  gap: 2px;
+  border-radius: 24px;
+  overflow: hidden;
+}
+.aut button {
+  display: grid;
+  gap: 2px;
+  padding: 10px 16px;
+  background: var(--bg);
+  font-size: 15px;
+  line-height: 1.35;
+}
+.aut button:hover {
+  background: var(--box2);
+}
+.aut [aria-pressed='true'] {
+  background: var(--sun);
+  color: #2b0d1a;
+}
+.plus {
+  margin: 10px 0 0 8px;
+  padding: 0 20px;
+  border-radius: 24px;
+  background: var(--box2);
+  font-weight: 650;
+}
+/* Schéma : les ancêtres communs, puis une colonne par personne */
+.sch {
+  margin: 14px 0 6px;
+}
+.communs {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+.communs .et0 {
+  flex: 0 1 260px;
+  background: var(--pri);
+  color: var(--onpri);
+}
+.communs small {
+  color: inherit;
+}
+.cols {
+  display: grid;
+  gap: 12px;
+  position: relative;
+  padding-top: 26px;
+}
+.cols.n1 {
+  justify-content: center;
+  grid-template-columns: minmax(0, 340px);
+}
+.cols.n2 {
+  grid-template-columns: 1fr 1fr;
+}
+/* Trait qui descend des ancêtres communs, puis se sépare vers les deux colonnes */
+.cols::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  height: 26px;
+  border-left: 2px solid var(--dim);
+}
+.cols.n2::before {
+  height: 13px;
+}
+.cols.n2::after {
+  content: '';
+  position: absolute;
+  top: 13px;
+  left: 25%;
+  right: 25%;
+  height: 13px;
+  border: solid var(--dim);
+  border-width: 2px 2px 0;
+  border-radius: 10px 10px 0 0;
+}
+.sch ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  align-content: start;
+  gap: 18px;
+}
+.sch li {
+  position: relative;
+  display: grid;
+}
+.sch li + li::before {
+  content: '';
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  height: 18px;
+  border-left: 2px solid var(--dim);
+}
+.seul {
+  max-width: 340px;
+  margin-inline: auto !important;
+}
+.et0 {
+  box-sizing: border-box;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  min-width: 0;
+  min-height: 48px;
+  padding: 8px 12px;
+  border-radius: 18px;
+  background: var(--bg);
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+button.et0:hover {
+  background: var(--sec);
+  color: var(--onsec);
+}
+.et0.sel {
+  background: var(--sun);
+  color: #2b0d1a;
+}
+.et0.sel small {
+  color: inherit;
+}
+#par footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+#pp {
+  padding: 0 22px;
+  border-radius: 24px;
+  background: var(--pri);
+  color: var(--onpri);
+  font-weight: 650;
+}

@@ -607,6 +607,28 @@
       <p id="rn" role="status"></p>
       <div id="rl" class="grp"></div>
     </dialog>
+    <dialog id="par" aria-labelledby="pt">
+      <header>
+        <h2 id="pt" tabindex="-1" autofocus>Quel lien entre ces deux personnes ?</h2>
+        <button id="px" aria-label="Fermer">×</button>
+      </header>
+      <div id="pc"></div>
+      <form method="dialog">
+        <input
+          id="pq"
+          type="search"
+          autocomplete="off"
+          enterkeyhint="search"
+          placeholder="Chercher un nom"
+          aria-label="Chercher un nom"
+        />
+      </form>
+      <div id="pr"></div>
+      <footer>
+        <button id="pp" hidden>Partager ce lien</button>
+        <span id="pm" role="status"></span>
+      </footer>
+    </dialog>
     <main>
       <div id="vue">
         <div class="pane" id="v-arbre" hidden>
@@ -695,6 +717,7 @@
           <h2>Génération par génération</h2>
           <div class="sortie">
             <button id="imprimer" type="button" disabled>Imprimer ou enregistrer en PDF</button>
+            <button id="cousins" type="button">Quel lien entre deux personnes ?</button>
             <a
               id="donnees"
               href="famille.json"
@@ -742,6 +765,7 @@
         <button id="lire" hidden></button>
         <div id="dr"></div>
         <div id="nav" role="group" aria-label="Aller à un proche"></div>
+        <button id="quel">Quel lien avec une autre personne ?</button>
         <div class="lien" id="lien"></div>
         <section id="hist" hidden aria-labelledby="ht">
           <h3 id="ht">Son histoire</h3>

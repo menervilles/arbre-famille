@@ -1,6 +1,7 @@
 // Modules inutiles au premier affichage : chargés au premier usage, ou dès que la page est au calme.
 import { prechargerCarte } from './carte-acces.js';
 import { $, differer } from './dom.js';
+import { etat } from './etat.js';
 import { chargerStyle, prechargerRecit } from './recit-acces.js';
 
 const recherche = differer(async () => {
@@ -12,6 +13,12 @@ const recherche = differer(async () => {
 const aide = differer(async () => {
   const module = await import('./aide.js');
   module.initialiserAide();
+  return module;
+});
+
+const lien = differer(async () => {
+  const [module] = await Promise.all([import('./lien.js'), chargerStyle('lien.css')]);
+  module.initialiserLien();
   return module;
 });
 
@@ -33,10 +40,19 @@ async function ouvrir(fenetre) {
   montrer();
 }
 
+/** Fenêtre « Quel lien ? », avec les personnes déjà choisies. @param {import('./donnees.js').Personne[]} deja */
+async function ouvrirLien(deja) {
+  const { ouvrir: montrer } = lien.module ?? (await lien.charger());
+  montrer(deja);
+}
+
 /** Boutons dont le code arrive plus tard, et raccourci clavier de la recherche. */
 export function initialiserFenetres() {
   $('cher').addEventListener('click', () => ouvrir(recherche));
   $('aide').addEventListener('click', () => ouvrir(aide));
+  $('quel').addEventListener('click', () => ouvrirLien([etat.choisie]));
+  $('cousins').addEventListener('click', () => ouvrirLien([]));
+  document.addEventListener('lien', (e) => ouvrirLien(/** @type {CustomEvent} */ (e).detail));
   $('imprimer').addEventListener('click', async () => {
     const { imprimer } = livret.module ?? (await livret.charger());
     imprimer();
@@ -77,6 +93,7 @@ export function prechargerLeReste() {
       recherche.charger(),
       aide.charger(),
       partage.charger(),
+      lien.charger(),
       livret.charger(),
       prechargerCarte(),
       prechargerRecit(),

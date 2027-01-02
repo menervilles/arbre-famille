@@ -36,6 +36,7 @@ export function afficherFiche() {
   $('info').innerHTML = prenomUsage(p) + figurePortrait(p.fiche) + resume(p) + sceau(p);
   $('partager').hidden = Boolean(p.fiche.masque) || estATrouver(p);
   $('dr').innerHTML = dansLeRecit(p);
+  $('quel').hidden = estATrouver(p);
   $('path').innerHTML = chemin(p);
   $('back').hidden = !p.generation;
   $('back').textContent = etat.vue === 'carte' ? '← Tous les lieux' : `← Revenir à ${racine().nom}`;

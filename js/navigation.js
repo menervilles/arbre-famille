@@ -161,7 +161,7 @@ export function choisir(id, { montrer: aMontrer = false } = {}) {
 
 /** Affiche ce que dit l'adresse : à l'arrivée, puis avec les boutons Retour et Suivant. @param {import('./adresse.js').Trace | null} trace @param {boolean} [arrivee] */
 function suivreAdresse(trace, arrivee = !trace) {
-  const { famille, vue, personne, chapitre } = lireAdresse(trace);
+  const { famille, vue, personne, chapitre, autre } = lireAdresse(trace);
   etat.chapitre = chapitre;
   const autreFamille = famille !== etat.famille;
   const autreVue = vue !== etat.vue;
@@ -186,6 +186,7 @@ function suivreAdresse(trace, arrivee = !trace) {
   // Sur téléphone, le navigateur remet lui-même la page à sa place
   else if (autrePersonne && pageFixe.matches) rapprocher(personne);
   nommerPage();
+  if (autre) document.dispatchEvent(new CustomEvent('lien', { detail: [personne, autre] }));
   // Avec Retour, le navigateur remet la lecture à sa place exacte
   if (vue === 'recit' && chapitre && arrivee) rejoindreChapitre(chapitre);
 }
