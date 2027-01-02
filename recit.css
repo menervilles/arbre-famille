@@ -615,6 +615,189 @@
   }
 }
 
+/* Scènes peintes : des plans empilés, qui glissent à des vitesses différentes au défilement */
+.sce {
+  position: absolute;
+  overflow: clip;
+}
+.plan {
+  position: absolute;
+  transform-origin: 50% 62%;
+}
+.plan img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+/* Sous le premier plan, jamais de vide */
+.plan:has(.sol)::after {
+  content: '';
+  position: absolute;
+  inset: 99.6% 0 auto;
+  height: 60%;
+  background: var(--sol, #0c1b20);
+}
+.peinte {
+  --sol: #0c1b20;
+  background: var(--sol);
+}
+.toile {
+  /* La scène couvre toujours le cadre : --ws est sa largeur, --g ce qui dépasse à gauche */
+  --h: clamp(400px, 52cqi, max(400px, min(74vh, 780px)));
+  --ws: max(100cqi, 1.611 * var(--h));
+  --g: calc((100cqi - var(--ws)) * 0.74);
+  position: relative;
+  height: var(--h);
+  margin: 0 calc(-1 * clamp(20px, 6cqi, 64px));
+  overflow: clip;
+  view-timeline: --vue;
+}
+.toile .sce {
+  bottom: 0;
+  left: var(--g);
+  width: var(--ws);
+  aspect-ratio: 1900 / 1180;
+}
+.chap .toile .an1 {
+  position: absolute;
+  top: calc(var(--ws) / 1.611 - var(--h));
+  left: calc(clamp(16px, 5cqi, 56px) - var(--g));
+  margin: 0;
+  font-size: min(27cqi, 0.44 * var(--h));
+  color: #f6e3bd;
+}
+.peinte h2 {
+  margin-top: 20px;
+}
+.volet {
+  padding-top: 32px;
+}
+.ill {
+  margin: 0;
+}
+.tache {
+  --encre: url('images/encre.webp');
+  position: relative;
+  height: min(118cqi, 520px);
+  overflow: clip;
+  view-timeline: --vue;
+  mask: var(--encre) 50% 50% / 100% 100% no-repeat;
+}
+.tache .sce {
+  inset: auto 0 0;
+  aspect-ratio: 1000 / 1400;
+}
+.inv .tache {
+  --encre: url("images/encre-2.webp");
+}
+.ill figcaption {
+  padding: 4px clamp(20px, 6cqi, 64px) 0;
+  font-size: 14.5px;
+  color: var(--dim);
+}
+@container (min-width: 820px) {
+  .volet {
+    display: grid;
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+    gap: 0 12px;
+    view-timeline: --vue;
+  }
+  .volet.inv {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr);
+  }
+  .volet:not(.inv) .ill {
+    order: 1;
+  }
+  .ill {
+    position: sticky;
+    top: 20px;
+    align-self: start;
+    padding: 0 20px;
+  }
+  .tache {
+    height: auto;
+    max-height: 84vh;
+    aspect-ratio: 1000 / 1280;
+    view-timeline: none;
+  }
+  .ill figcaption {
+    padding: 4px 24px 0;
+  }
+  .volet section {
+    padding-right: 20px;
+  }
+  .volet.inv section {
+    padding: 0 clamp(20px, 6cqi, 64px) 0 20px;
+  }
+  .volet section:first-child h3 {
+    margin-top: 28px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tangue {
+    transform-origin: 50% 88%;
+    animation: tangue 7s ease-in-out infinite alternate;
+  }
+  .houle {
+    animation: houle 9s ease-in-out infinite alternate;
+  }
+  .derive {
+    animation: derive 38s ease-in-out infinite alternate;
+  }
+  @supports (animation-timeline: view()) {
+    .plan {
+      animation: plan linear both;
+      animation-timeline: --vue;
+    }
+    .tache {
+      animation: encre linear both;
+      animation-timeline: --vue;
+      animation-range: entry 10% cover 32%;
+    }
+  }
+}
+@keyframes plan {
+  from {
+    transform: translateY(calc(-1 * var(--p)));
+  }
+  to {
+    transform: translateY(var(--p)) scale(var(--z));
+  }
+}
+@keyframes tangue {
+  from {
+    transform: rotate(-1.1deg) translateY(-0.5%);
+  }
+  to {
+    transform: rotate(1.3deg) translateY(0.7%);
+  }
+}
+@keyframes houle {
+  from {
+    transform: rotate(-0.5deg);
+  }
+  to {
+    transform: rotate(0.5deg) translateY(0.6%);
+  }
+}
+@keyframes derive {
+  from {
+    transform: translateX(-6%);
+  }
+  to {
+    transform: translateX(6%);
+  }
+}
+/* La peinture naît comme une tache d'encre sur le papier */
+@keyframes encre {
+  from {
+    mask-size: 62% 58%;
+  }
+  to {
+    mask-size: 100% 100%;
+  }
+}
+
 /* La case de Léger Millard : dix-neuf personnes en 1664, puis vingt et une places sans nom en 1671 */
 .rol {
   margin: 20px 0 16px;
