@@ -148,13 +148,13 @@ with site() as (nav, url):
               ...b.flatMap(([n, r], i) => b.slice(i + 1).filter(([, s]) => r.left < s.right && s.left < r.right && r.top + 3 < s.bottom && s.top + 3 < r.bottom).map(([m]) => n + '/' + m)),
             ];
           });
-          const barres = [...document.querySelectorAll('#chap-1739 .bar .fe')].filter((f) => {
+          const barres = [...document.querySelectorAll('#chap-1739 .fen .fe')].filter((f) => {
             const c = f.getBoundingClientRect();
             const i = f.querySelector('i')?.getBoundingClientRect();
             const p = f.querySelector('b').getBoundingClientRect();
             return (i && (i.left < c.left - 1 || Math.abs(i.right - (p.left + p.width / 2)) > 2)) || p.right > c.right + 8;
           }).length;
-          return [document.documentElement.scrollWidth - innerWidth, faux, document.querySelectorAll('#chap-1739 .bar li').length, barres];
+          return [document.documentElement.scrollWidth - innerWidth, faux, document.querySelectorAll('#chap-1739 .fen li').length, barres];
         }""")
         b(x[0] <= 0 and not x[1] and x[2] == 14 and not x[3], f'{l} : lieux lisibles, quatorze voyageurs, barres justes', x)
         if l == 1400:

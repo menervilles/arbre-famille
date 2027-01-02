@@ -126,5 +126,5 @@ export function quelquePartDansLaBarre() {
   const ans = [1700, 1750, 1800, 1850]
     .map((an) => `<span style="left:${place(an).toFixed(1)}%">${an}</span>`)
     .join('');
-  return `<figure class="bar"><p class="ans" aria-hidden="true">${ans}</p><ol>${rangs}</ol></figure>`;
+  return `<figure class="fen"><p class="ans" aria-hidden="true">${ans}</p><ol>${rangs}</ol></figure>`;
 }

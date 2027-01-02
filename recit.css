@@ -531,60 +531,60 @@
 }
 
 /* Fenêtre de la traversée : de la naissance à la première trace */
-.bar {
+.fen {
   margin: 20px 0 16px;
   padding: 18px clamp(14px, 3cqi, 28px) 8px;
   border-radius: 24px;
   background: var(--bg);
 }
-.bar .ans {
+.fen .ans {
   position: relative;
   height: 24px;
   margin: 0 12px 4px;
   color: var(--dim);
   font-size: 14px;
 }
-.bar .ans span {
+.fen .ans span {
   position: absolute;
   translate: -50%;
 }
-.bar ol {
+.fen ol {
   list-style: none;
   margin: 0;
   padding: 0;
 }
-.bar li {
+.fen li {
   padding: 9px 0 11px;
   border-top: 1px solid color-mix(in srgb, var(--dim) 22%, transparent);
 }
-.bar li p {
+.fen li p {
   margin: 0;
   font-size: 16px;
   line-height: 1.35;
 }
-.bar li p span,
-.bar small {
+.fen li p span,
+.fen small {
   color: var(--dim);
   font-size: 15px;
 }
-.bar .fe {
+.fen .fe {
   position: relative;
   height: 14px;
   margin: 6px 12px 4px;
 }
-.bar .fe i {
+.fen .fe i {
   position: absolute;
   inset-block: 2px;
   border-radius: 5px;
   background: color-mix(in srgb, var(--lib) 45%, var(--bg));
 }
-.bar .fe .fl {
+.fen .fe .fl {
   background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--lib) 45%, var(--bg)));
 }
-.bar .fe i.for {
+.fen .fe i.for {
   background: color-mix(in srgb, var(--pro) 45%, var(--bg));
 }
-.bar .fe b {
+.fen .fe b {
   position: absolute;
   top: 0;
   width: 14px;
@@ -593,24 +593,24 @@
   border-radius: 50%;
   background: var(--lib);
 }
-.bar .fe b.for {
+.fen .fe b.for {
   background: var(--pro);
 }
 @container (min-width: 700px) {
-  .bar {
+  .fen {
     --g: 210px;
     --d: 190px;
   }
-  .bar .ans {
+  .fen .ans {
     margin: 0 calc(var(--d) + 12px) 4px calc(var(--g) + 12px);
   }
-  .bar li {
+  .fen li {
     display: grid;
     grid-template-columns: var(--g) minmax(0, 1fr) var(--d);
     align-items: center;
     padding: 8px 0;
   }
-  .bar li p span {
+  .fen li p span {
     display: block;
   }
 }
