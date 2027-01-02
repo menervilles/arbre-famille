@@ -154,7 +154,7 @@ const comptoir = () =>
         cadre: '48% 76%',
         dit: 'Peinture : un homme de dos, sa valise à la main, sur une route de campagne',
         haut: recitatif(
-          `<h3>Sur les routes, puis au comptoir</h3><p>Avril 1901, à Gimont. François a 32 ans, et il est représentant de commerce. Sa femme, ${nom('gabrielle-grateloup-1875', 'Gabrielle')}, est tailleuse. Leur fille Georgette vient de naître.</p>`,
+          `<h3>Sur les routes, puis au comptoir</h3><p>Avril 1901, à Gimont. François a 32 ans, et il est représentant de commerce. Sa femme, ${nom('laurence-grateloup-1874', 'Gabrielle')}, est tailleuse. Leur fille Georgette vient de naître.</p>`,
         ),
       },
       {

@@ -164,13 +164,12 @@
                       "avec": "Lucie Gabrielle MARC"
                     }
                   ],
-                  "fratrie": "francois-castera-marie-gabrielle-grateloup",
+                  "fratrie": "francois-castera-laurence-grateloup",
                   "parents": [
                     {
                       "nom": "François CASTERA",
                       "sexe": "M",
                       "naissance": "22/06/1868",
-                      "note": "Mort entre 1926 et 1931, sans doute à Lectoure le 12 avril 1928 : la table des décès y cite un François Castéra.",
                       "sources": [
                         {
                           "type": "acte",
@@ -198,9 +197,9 @@
                           "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_571_0005/FRAD032_6M_571_0005_0004.jpg"
                         },
                         {
-                          "type": "releve",
-                          "titre": "Table des décès de Lectoure, 1923-1932 (AD32)",
-                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/TD/5E_TD/Part2/FRAD032_5E_39885_0001_0025.jpg"
+                          "type": "acte",
+                          "titre": "Acte de décès n° 28 de François Castéra, 12/04/1928, Lectoure, vue 221 (AD32, 5 E 39668)",
+                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/FRAD032_000422/FRAD032_5E_39668/FRAD032_5E_39668_0221.jpg"
                         },
                         {
                           "type": "acte",
@@ -1705,19 +1704,26 @@
                           ]
                         }
                       ],
-                      "metier": "représentant de commerce, puis gérant d’une épicerie"
+                      "metier": "représentant de commerce, puis gérant d’une épicerie",
+                      "deces": "12/04/1928",
+                      "lieuDeces": "Lectoure"
                     },
                     {
-                      "id": "gabrielle-grateloup-1875",
-                      "nom": "Marie Gabrielle GRATELOUP",
+                      "id": "laurence-grateloup-1874",
+                      "nom": "Laurence GRATELOUP",
                       "sexe": "F",
-                      "naissance": "08/01/1875",
+                      "naissance": "30/09/1874",
                       "note": "Veuve en 1931, elle vit toujours rue Nationale à Lectoure.",
                       "sources": [
                         {
                           "type": "acte",
-                          "titre": "Acte de naissance n° 2 de Marie Gabrielle Grateloup, 08/01/1875, Pergain-Taillac (AD32)",
-                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0005.jpg"
+                          "titre": "Acte de naissance n° 10 de Laurence Grateloup, 01/10/1874, Pergain-Taillac, avec son décès en marge, vue 3 (AD32, 5 E 18028)",
+                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0003.jpg"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de décès n° 28 de François Castéra, 12/04/1928, Lectoure, vue 221 (AD32, 5 E 39668)",
+                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/FRAD032_000422/FRAD032_5E_39668/FRAD032_5E_39668_0221.jpg"
                         },
                         {
                           "type": "releve",
@@ -1744,6 +1750,20 @@
                       "lieuNaissance": "Pergain-Taillac",
                       "histoire": [
                         {
+                          "titre": "Laurence, dite Gabrielle",
+                          "texte": "Son acte de naissance ne lui donne qu’un prénom : Laurence. Au quotidien, elle s’appelle Gabrielle : c’est le prénom que donnent la naissance de sa fille, en 1901, et les recensements de Lectoure. Son vrai prénom revient en 1928, dans l’acte de décès de François, « époux de Laurence Grateloup ». Elle meurt à Lectoure en 1954, à 79 ans.",
+                          "liens": [
+                            {
+                              "titre": "Naissance de Laurence",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0003.jpg"
+                            },
+                            {
+                              "titre": "Décès de François",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/FRAD032_000422/FRAD032_5E_39668/FRAD032_5E_39668_0221.jpg"
+                            }
+                          ]
+                        },
+                        {
                           "titre": "De la couture au commerce",
                           "texte": "En 1911, Gabrielle est tailleuse à son compte, rue Nationale à Lectoure, pendant que François tient le magasin. En 1926, elle est négociante. En 1931, veuve, elle vit seule dans la même rue.",
                           "liens": [
@@ -1763,38 +1783,55 @@
                         }
                       ],
                       "metier": "tailleuse, puis négociante",
-                      "fratrie": "philippe-grateloup-marie-cadeillan",
+                      "fratrie": "urbain-grateloup-jeanne-felicite-lagarrigue",
                       "parents": [
                         {
-                          "id": "philippe-grateloup-1849",
-                          "nom": "Philippe Thomas GRATELOUP",
+                          "id": "urbain-grateloup-1847",
+                          "nom": "Urbain Valentin GRATELOUP",
                           "sexe": "M",
-                          "naissance": "21/12/1849",
+                          "naissance": "14/02/1847",
                           "lieuNaissance": "Pergain-Taillac",
-                          "note": "Maçon à Pergain-Taillac.",
+                          "note": "Encore en vie en janvier 1897.",
+                          "metier": "sabotier",
                           "sources": [
                             {
                               "type": "acte",
-                              "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
-                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                              "titre": "Acte de naissance, 15/02/1847, Pergain-Taillac, vue 23 (AD32)",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu1/FRAD032_5E_1212/FRAD032_5E_1212_0023.jpg"
                             },
                             {
                               "type": "acte",
-                              "titre": "Acte de naissance n° 2 de Marie Gabrielle Grateloup, 08/01/1875, Pergain-Taillac (AD32)",
-                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0005.jpg"
+                              "titre": "Acte de mariage n° 5 d’Urbain Valentin Grateloup et Jeanne Félicité Lagarrigue, 22/08/1869, Pergain-Taillac, vue 79 (AD32, 5 E 37584)",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0079.jpg"
                             },
                             {
                               "type": "acte",
-                              "titre": "Acte de naissance de Philippe Thomas Grateloup, décembre 1849, Pergain-Taillac, vue 36 (AD32)",
-                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu1/FRAD032_5E_1212/FRAD032_5E_1212_0036.jpg"
+                              "titre": "Acte de naissance n° 10 de Laurence Grateloup, 01/10/1874, Pergain-Taillac, avec son décès en marge, vue 3 (AD32, 5 E 18028)",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0003.jpg"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Publication du mariage de sa fille Abdonie, 10/01/1897, Pergain-Taillac, vue 201 (AD32, 5 E 38271)",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu3/FRAD032_5E_38271/FRAD032_5E_38271_0201.jpg"
                             }
                           ],
-                          "metier": "maçon",
                           "mariages": [
                             {
-                              "date": "23/10/1873",
+                              "date": "22/08/1869",
                               "lieu": "Pergain-Taillac",
-                              "avec": "Marie CADEILLAN"
+                              "avec": "Jeanne Félicité LAGARRIGUE"
+                            }
+                          ],
+                          "histoire": [
+                            {
+                              "titre": "Un dimanche soir d’août",
+                              "texte": "Le dimanche 22 août 1869, à sept heures du soir, Urbain épouse Jeanne Félicité à la mairie du Pergain. Il a 22 ans et il est sabotier. Elle en a 17. Le contrat de mariage a été signé le jour même chez maître Duplan, le notaire du village. Les parents d’Urbain sont là, et la mère de Jeanne Félicité aussi.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1869",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0079.jpg"
+                                }
+                              ]
                             }
                           ],
                           "fratrie": "guillaume-grateloup-marie-dubezy",
@@ -1803,12 +1840,12 @@
                               "id": "guillaume-grateloup-1814",
                               "nom": "Guillaume GRATELOUP",
                               "sexe": "M",
-                              "note": "Il vit au village de Pergain.",
+                              "note": "Il vit au village de Pergain, et meurt rue Maubec.",
                               "sources": [
                                 {
                                   "type": "acte",
-                                  "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
-                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                                  "titre": "Acte de mariage n° 5 d’Urbain Valentin Grateloup et Jeanne Félicité Lagarrigue, 22/08/1869, Pergain-Taillac, vue 79 (AD32, 5 E 37584)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0079.jpg"
                                 },
                                 {
                                   "type": "acte",
@@ -1819,6 +1856,11 @@
                                   "type": "acte",
                                   "titre": "Acte de naissance n° 11 de Guillaume Grateloup, 17/07/1814, Pergain, vue 59 (AD32)",
                                   "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1208_1/FRAD032_5E_1208_1_0059.jpg"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 13 de Guillaume Grateloup, 10/10/1884, Pergain-Taillac, vue 96 (AD32, 5 E 37943)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu3/FRAD032_5E_37943/FRAD032_5E_37943_0096.jpg"
                                 }
                               ],
                               "metier": "cordonnier, puis cultivateur",
@@ -1901,7 +1943,9 @@
                                     }
                                   ]
                                 }
-                              ]
+                              ],
+                              "deces": "09/10/1884",
+                              "lieuDeces": "Pergain-Taillac"
                             },
                             {
                               "id": "marie-dubezy-1822",
@@ -1990,330 +2034,155 @@
                           ]
                         },
                         {
-                          "id": "marie-cadeillan-1854",
-                          "nom": "Marie CADEILLAN",
+                          "nom": "Jeanne Félicité LAGARRIGUE",
                           "sexe": "F",
-                          "naissance": "26/09/1854",
-                          "lieuNaissance": "Astaffort",
+                          "naissance": "15/03/1852",
+                          "lieuNaissance": "Pergain-Taillac",
+                          "note": "Encore en vie en janvier 1897.",
                           "sources": [
                             {
                               "type": "acte",
-                              "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
-                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+                              "titre": "Acte de mariage n° 5 d’Urbain Valentin Grateloup et Jeanne Félicité Lagarrigue, 22/08/1869, Pergain-Taillac, vue 79 (AD32, 5 E 37584)",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0079.jpg"
                             },
                             {
                               "type": "acte",
-                              "titre": "Acte de naissance n° 2 de Marie Gabrielle Grateloup, 08/01/1875, Pergain-Taillac (AD32)",
-                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0005.jpg"
-                            }
-                          ],
-                          "histoire": [
+                              "titre": "Acte de naissance n° 10 de Laurence Grateloup, 01/10/1874, Pergain-Taillac, avec son décès en marge, vue 3 (AD32, 5 E 18028)",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0003.jpg"
+                            },
                             {
-                              "titre": "Orpheline, chez son grand-père Castera",
-                              "texte": "Marie a 18 mois quand sa mère, Marie Castera, meurt à Astaffort. À 13 ans, elle perd son père Arnaud, boulanger, mort à Bordeaux. En 1873, c’est donc son grand-père Bernard Castera, chez qui elle vit à Saint-Mézard, qui donne son accord au mariage. Une génération plus tard, sa fille Gabrielle épouse à son tour un Castera, sans parenté connue.",
-                              "liens": [
-                                {
-                                  "titre": "Mariage de 1873",
-                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
-                                }
-                              ]
+                              "type": "acte",
+                              "titre": "Publication du mariage de sa fille Abdonie, 10/01/1897, Pergain-Taillac, vue 201 (AD32, 5 E 38271)",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu3/FRAD032_5E_38271/FRAD032_5E_38271_0201.jpg"
                             }
                           ],
                           "mariages": [
                             {
-                              "date": "23/10/1873",
+                              "date": "22/08/1869",
                               "lieu": "Pergain-Taillac",
-                              "avec": "Philippe Thomas GRATELOUP"
+                              "avec": "Urbain Valentin GRATELOUP"
                             }
                           ],
-                          "fratrie": "arnaud-cadeillan-marie-castera",
                           "parents": [
                             {
-                              "id": "arnaud-cadeillan-1823",
-                              "nom": "Arnaud CADEILLAN",
+                              "nom": "François LAGARRIGUE",
                               "sexe": "M",
-                              "deces": "03/06/1868",
-                              "lieuDeces": "Bordeaux",
+                              "naissance": "27/06/1828",
+                              "lieuNaissance": "Pergain-Taillac",
+                              "deces": "25/02/1861",
+                              "lieuDeces": "Saint-Mézard",
+                              "metier": "cultivateur",
                               "sources": [
                                 {
                                   "type": "acte",
-                                  "titre": "Acte de décès n° 799, 4 juin 1868, Bordeaux",
-                                  "url": "https://www.geneanet.org/registres/view/1441216/104"
+                                  "titre": "Acte de mariage n° 1 de François Lagarrigue et Marguerite Bistor, 20/02/1850, Pergain-Taillac, vue 99 (AD32, 5 E 1212)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu1/FRAD032_5E_1212/FRAD032_5E_1212_0099.jpg"
                                 },
                                 {
                                   "type": "acte",
-                                  "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
-                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
-                                },
-                                {
-                                  "type": "acte",
-                                  "titre": "Acte de naissance n° 39 d’Arnaud Cadeillan, 13/10/1823, Astaffort, vue 53 (AD47)",
-                                  "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034626%2Fmanifest"
-                                },
-                                {
-                                  "type": "acte",
-                                  "titre": "Acte de mariage n° 4 d’Arnaud Cadeillan et Marie Castera, 06/02/1851, Astaffort, vues 77-78 (AD47)",
-                                  "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034631%2Fmanifest"
-                                },
-                                {
-                                  "type": "acte",
-                                  "titre": "Acte de naissance n° 5 de Jean Cadeillan, 06/02/1852, Astaffort, vue 207 (AD47)",
-                                  "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034630%2Fmanifest"
+                                  "titre": "Acte de mariage n° 5 d’Urbain Valentin Grateloup et Jeanne Félicité Lagarrigue, 22/08/1869, Pergain-Taillac, vue 79 (AD32, 5 E 37584)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0079.jpg"
                                 }
                               ],
-                              "metier": "boulanger",
-                              "naissance": "12/10/1823",
-                              "lieuNaissance": "Astaffort",
                               "mariages": [
                                 {
-                                  "date": "06/02/1851",
-                                  "lieu": "Astaffort",
-                                  "avec": "Marie CASTERA"
+                                  "date": "20/02/1850",
+                                  "lieu": "Pergain-Taillac",
+                                  "avec": "Marguerite BISTOR"
                                 }
                               ],
                               "histoire": [
                                 {
-                                  "titre": "Une famille de boulangers",
-                                  "texte": "À Astaffort, Arnaud est boulanger comme son père Jean. En février 1851, libéré du service militaire, il épouse la fille d’un autre boulanger, Bernard Castera, de Saint-Mézard. Leur fils Jean naît le 6 février 1852, un an après le mariage, jour pour jour. La famille habite alors la Grande Rue.",
+                                  "titre": "Deux orphelins de père",
+                                  "texte": "Le 20 février 1850, François a 21 ans et Marguerite 16. Il a perdu son père en 1845, elle en 1844. Ce sont donc leurs mères, Jeanne Chapoulié et Marguerite Virginie Roussel, qui donnent leur accord au mariage. François meurt à son tour à 32 ans : sa fille Jeanne Félicité n’a pas encore 9 ans.",
                                   "liens": [
                                     {
-                                      "titre": "Mariage de 1851",
-                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034631%2Fmanifest"
+                                      "titre": "Mariage de 1850",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu1/FRAD032_5E_1212/FRAD032_5E_1212_0099.jpg"
                                     },
                                     {
-                                      "titre": "Naissance de Jean, 1852",
-                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034630%2Fmanifest"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "titre": "Mort seul à l’hôpital",
-                                  "texte": "Arnaud meurt à l’hôpital Saint-André de Bordeaux le 3 juin 1868. Il a 44 ans. Deux frotteurs de parquet le déclarent. Ils ne connaissent pas ses parents et le disent célibataire. Il était veuf, avec une fille de 13 ans restée au pays.",
-                                  "liens": [
-                                    {
-                                      "titre": "Acte de décès",
-                                      "url": "https://www.geneanet.org/registres/view/1441216/104"
+                                      "titre": "Mariage de Jeanne Félicité",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0079.jpg"
                                     }
                                   ]
                                 }
                               ],
-                              "fratrie": "jean-cadeillan-rose-lapeyronnie",
                               "parents": [
                                 {
-                                  "nom": "Jean CADEILLAN",
+                                  "nom": "Guillaume LAGARRIGUE",
                                   "sexe": "M",
-                                  "naissance": "vers 1788",
-                                  "metier": "boulanger",
-                                  "note": "Boulanger à Astaffort. L’acte de mariage de son fils lui donne 63 ans en février 1851.",
+                                  "deces": "22/11/1845",
+                                  "lieuDeces": "Pergain-Taillac",
                                   "sources": [
                                     {
                                       "type": "acte",
-                                      "titre": "Acte de naissance n° 39 d’Arnaud Cadeillan, 13/10/1823, Astaffort, vue 53 (AD47)",
-                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034626%2Fmanifest"
-                                    },
-                                    {
-                                      "type": "acte",
-                                      "titre": "Acte de mariage n° 4 d’Arnaud Cadeillan et Marie Castera, 06/02/1851, Astaffort, vues 77-78 (AD47)",
-                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034631%2Fmanifest"
+                                      "titre": "Acte de mariage n° 1 de François Lagarrigue et Marguerite Bistor, 20/02/1850, Pergain-Taillac, vue 99 (AD32, 5 E 1212)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu1/FRAD032_5E_1212/FRAD032_5E_1212_0099.jpg"
                                     }
                                   ]
                                 },
                                 {
-                                  "nom": "Rose LAPEYRONNIE",
+                                  "nom": "Jeanne CHAPOULIÉ",
                                   "sexe": "F",
-                                  "naissance": "vers 1798",
-                                  "note": "Elle vit à Astaffort en février 1851, à 52 ans.",
+                                  "note": "Veuve, elle vit avec son fils à Monplaisir, au Pergain, en 1850.",
                                   "sources": [
                                     {
                                       "type": "acte",
-                                      "titre": "Acte de naissance n° 39 d’Arnaud Cadeillan, 13/10/1823, Astaffort, vue 53 (AD47)",
-                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034626%2Fmanifest"
-                                    },
-                                    {
-                                      "type": "acte",
-                                      "titre": "Acte de mariage n° 4 d’Arnaud Cadeillan et Marie Castera, 06/02/1851, Astaffort, vues 77-78 (AD47)",
-                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034631%2Fmanifest"
+                                      "titre": "Acte de mariage n° 1 de François Lagarrigue et Marguerite Bistor, 20/02/1850, Pergain-Taillac, vue 99 (AD32, 5 E 1212)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu1/FRAD032_5E_1212/FRAD032_5E_1212_0099.jpg"
                                     }
                                   ]
                                 }
                               ]
                             },
                             {
-                              "id": "marie-castera-1826",
-                              "nom": "Marie CASTERA",
+                              "nom": "Marguerite BISTOR",
                               "sexe": "F",
-                              "deces": "23/03/1856",
-                              "lieuDeces": "Astaffort",
+                              "naissance": "15/05/1833",
+                              "lieuNaissance": "Pergain-Taillac",
+                              "note": "Veuve, elle vit au village du Pergain avec sa fille en 1869.",
                               "sources": [
                                 {
                                   "type": "acte",
-                                  "titre": "Acte de décès n° 14, 23/03/1856, Astaffort, vue 180 (AD47)",
-                                  "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034633%2Fmanifest"
+                                  "titre": "Acte de mariage n° 1 de François Lagarrigue et Marguerite Bistor, 20/02/1850, Pergain-Taillac, vue 99 (AD32, 5 E 1212)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu1/FRAD032_5E_1212/FRAD032_5E_1212_0099.jpg"
                                 },
                                 {
                                   "type": "acte",
-                                  "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
-                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
-                                },
-                                {
-                                  "type": "acte",
-                                  "titre": "Acte de naissance n° 7 de Marie Castera, 18/03/1826, Saint-Mézard, vue 97 (AD32)",
-                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1302/FRAD032_5E_1302_0097.jpg"
-                                },
-                                {
-                                  "type": "acte",
-                                  "titre": "Acte de mariage n° 4 d’Arnaud Cadeillan et Marie Castera, 06/02/1851, Astaffort, vues 77-78 (AD47)",
-                                  "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034631%2Fmanifest"
-                                },
-                                {
-                                  "type": "acte",
-                                  "titre": "Acte de naissance n° 5 de Jean Cadeillan, 06/02/1852, Astaffort, vue 207 (AD47)",
-                                  "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034630%2Fmanifest"
+                                  "titre": "Acte de mariage n° 5 d’Urbain Valentin Grateloup et Jeanne Félicité Lagarrigue, 22/08/1869, Pergain-Taillac, vue 79 (AD32, 5 E 37584)",
+                                  "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0079.jpg"
                                 }
                               ],
-                              "naissance": "18/03/1826",
-                              "lieuNaissance": "Saint-Mézard",
                               "mariages": [
                                 {
-                                  "date": "06/02/1851",
-                                  "lieu": "Astaffort",
-                                  "avec": "Arnaud CADEILLAN"
+                                  "date": "20/02/1850",
+                                  "lieu": "Pergain-Taillac",
+                                  "avec": "François LAGARRIGUE"
                                 }
                               ],
-                              "fratrie": "bernard-castera-marie-bonnefont",
                               "parents": [
                                 {
-                                  "id": "bernard-castera-1801",
-                                  "nom": "Bernard CASTERA",
+                                  "nom": "Jean BISTOR",
                                   "sexe": "M",
-                                  "note": "Boulanger au village de Saint-Mézard, propriétaire en 1873.",
+                                  "deces": "08/01/1844",
+                                  "lieuDeces": "Pergain-Taillac",
                                   "sources": [
                                     {
                                       "type": "acte",
-                                      "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
-                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
-                                    },
-                                    {
-                                      "type": "acte",
-                                      "titre": "Acte de mariage n° 4 de Bernard Castera et Marie Bonnefont, 08/02/1825, Saint-Mézard, vues 78-79 (AD32)",
-                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1303/FRAD032_5E_1303_0078.jpg"
-                                    },
-                                    {
-                                      "type": "acte",
-                                      "titre": "Acte de naissance n° 7 de Marie Castera, 18/03/1826, Saint-Mézard, vue 97 (AD32)",
-                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1302/FRAD032_5E_1302_0097.jpg"
-                                    },
-                                    {
-                                      "type": "acte",
-                                      "titre": "Acte de mariage n° 4 d’Arnaud Cadeillan et Marie Castera, 06/02/1851, Astaffort, vues 77-78 (AD47)",
-                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034631%2Fmanifest"
-                                    }
-                                  ],
-                                  "naissance": "vers 1801",
-                                  "lieuNaissance": "Saint-Mézard",
-                                  "metier": "boulanger",
-                                  "mariages": [
-                                    {
-                                      "date": "08/02/1825",
-                                      "lieu": "Saint-Mézard",
-                                      "avec": "Marie BONNEFONT"
-                                    }
-                                  ],
-                                  "parents": [
-                                    {
-                                      "nom": "Jean CASTERA",
-                                      "sexe": "M",
-                                      "metier": "propriétaire",
-                                      "note": "Il vit à Saint-Mézard en février 1825.",
-                                      "sources": [
-                                        {
-                                          "type": "acte",
-                                          "titre": "Acte de mariage n° 4 de Bernard Castera et Marie Bonnefont, 08/02/1825, Saint-Mézard, vues 78-79 (AD32)",
-                                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1303/FRAD032_5E_1303_0078.jpg"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "nom": "Louise LAFFARGUE",
-                                      "sexe": "F",
-                                      "note": "Elle vit à Saint-Mézard en février 1825.",
-                                      "sources": [
-                                        {
-                                          "type": "acte",
-                                          "titre": "Acte de mariage n° 4 de Bernard Castera et Marie Bonnefont, 08/02/1825, Saint-Mézard, vues 78-79 (AD32)",
-                                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1303/FRAD032_5E_1303_0078.jpg"
-                                        }
-                                      ]
+                                      "titre": "Acte de mariage n° 1 de François Lagarrigue et Marguerite Bistor, 20/02/1850, Pergain-Taillac, vue 99 (AD32, 5 E 1212)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu1/FRAD032_5E_1212/FRAD032_5E_1212_0099.jpg"
                                     }
                                   ]
                                 },
                                 {
-                                  "nom": "Marie BONNEFONT",
+                                  "nom": "Marguerite Virginie ROUSSEL",
                                   "sexe": "F",
-                                  "naissance": "21/09/1800",
-                                  "lieuNaissance": "Lagarde",
-                                  "note": "Née le quatrième jour complémentaire de l’an VIII, d’après son acte de mariage. Encore en vie en février 1851.",
-                                  "mariages": [
-                                    {
-                                      "date": "08/02/1825",
-                                      "lieu": "Saint-Mézard",
-                                      "avec": "Bernard CASTERA"
-                                    }
-                                  ],
+                                  "note": "Veuve, elle vit avec sa fille à Castaing, au Pergain, en 1850.",
                                   "sources": [
                                     {
                                       "type": "acte",
-                                      "titre": "Acte de mariage n° 4 de Bernard Castera et Marie Bonnefont, 08/02/1825, Saint-Mézard, vues 78-79 (AD32)",
-                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1303/FRAD032_5E_1303_0078.jpg"
-                                    },
-                                    {
-                                      "type": "acte",
-                                      "titre": "Acte de naissance n° 7 de Marie Castera, 18/03/1826, Saint-Mézard, vue 97 (AD32)",
-                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1302/FRAD032_5E_1302_0097.jpg"
-                                    },
-                                    {
-                                      "type": "acte",
-                                      "titre": "Acte de mariage n° 4 d’Arnaud Cadeillan et Marie Castera, 06/02/1851, Astaffort, vues 77-78 (AD47)",
-                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034631%2Fmanifest"
-                                    }
-                                  ],
-                                  "parents": [
-                                    {
-                                      "nom": "Joseph BONNEFONT",
-                                      "sexe": "M",
-                                      "metier": "propriétaire",
-                                      "note": "Il vit à Saint-Mézard en février 1825.",
-                                      "sources": [
-                                        {
-                                          "type": "acte",
-                                          "titre": "Acte de mariage n° 4 de Bernard Castera et Marie Bonnefont, 08/02/1825, Saint-Mézard, vues 78-79 (AD32)",
-                                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1303/FRAD032_5E_1303_0078.jpg"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "nom": "Marie DARROUS",
-                                      "sexe": "F",
-                                      "note": "Elle vit à Saint-Mézard en février 1825.",
-                                      "sources": [
-                                        {
-                                          "type": "acte",
-                                          "titre": "Acte de mariage n° 4 de Bernard Castera et Marie Bonnefont, 08/02/1825, Saint-Mézard, vues 78-79 (AD32)",
-                                          "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1303/FRAD032_5E_1303_0078.jpg"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ],
-                              "histoire": [
-                                {
-                                  "titre": "Cinq jours après ses 30 ans",
-                                  "texte": "Marie meurt à midi, le 23 mars 1856, dans sa maison de la grande rue d’Astaffort. L’acte lui donne 28 ans ; elle vient d’en avoir 30. Un tourneur et l’appariteur de la mairie, ses voisins, déclarent sa mort. Sa fille Marie a 18 mois.",
-                                  "liens": [
-                                    {
-                                      "titre": "Acte de décès",
-                                      "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034633%2Fmanifest"
+                                      "titre": "Acte de mariage n° 1 de François Lagarrigue et Marguerite Bistor, 20/02/1850, Pergain-Taillac, vue 99 (AD32, 5 E 1212)",
+                                      "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu1/FRAD032_5E_1212/FRAD032_5E_1212_0099.jpg"
                                     }
                                   ]
                                 }
@@ -2321,7 +2190,9 @@
                             }
                           ]
                         }
-                      ]
+                      ],
+                      "deces": "06/03/1954",
+                      "lieuDeces": "Lectoure"
                     }
                   ]
                 },

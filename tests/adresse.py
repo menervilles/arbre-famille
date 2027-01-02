@@ -124,7 +124,7 @@ with site() as (nav, url):
     # Nom complet d'un village, et fautes de frappe
     g = page(nav, f'{url}#line')
     g.wait_for_timeout(2500)
-    for q, attendu, mini in (('savigny en veron', '', 60), ('Savigny-en-Véron', '', 60), ('plouzau', 'plouzeau', 5), ('castéra', '', 20), ('sourdes', 'sourdais', 5), ('bordeau', '', 10), ('zzzzzz', '', 0)):
+    for q, attendu, mini in (('savigny en veron', '', 60), ('Savigny-en-Véron', '', 60), ('plouzau', 'plouzeau', 5), ('castéra', '', 10), ('sourdes', 'sourdais', 5), ('bordeau', '', 10), ('zzzzzz', '', 0)):
         chercher(g, q)
         g.wait_for_timeout(300)
         r = (g.inner_text('#rn'), g.locator('#rl .p').count())

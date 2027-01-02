@@ -39,11 +39,19 @@ Lettre R lue : naissances de 1863 à 1882 et de 1893 à 1912 ; mariages de 1869 
 
 ## Castera, de Castelnaudary à Lectoure (lu le 01/01/2027 pour le récit, à reporter dans les fiches)
 
-- Georgette Yvonne Jeanne Castéra, née à Gimont le 21/04/1901 à trois heures du matin, acte n° 11 du 22/04 (5 E 38407, vue 65). Père : François, 32 ans, **représentant de commerce**. Mère : Gabrielle Grateloup, 26 ans, tailleuse. En marge : mariée à Lectoure le 7 juillet 1921 avec un M. Roger (prénom difficile à lire), acte à ouvrir. Morte à Auch le 10/06/1972 (Insee). Reporté dans `fratries.json` le 02/01/2027.
+- Georgette Yvonne Jeanne Castéra, née à Gimont le 21/04/1901 à trois heures du matin, acte n° 11 du 22/04 (5 E 38407, vue 65). Père : François, 32 ans, **représentant de commerce**. Mère : Gabrielle Grateloup, 26 ans, tailleuse. En marge : mariée à Lectoure le 7 juillet 1921 avec Roger Sentis, charpentier (5 E 39184, vue 161). Morte à Auch le 10/06/1972 (Insee). Reporté dans `fratries.json` le 02/01/2027.
 - Recensement de 1911, Lectoure : Georgette y est dite née en 1901 à Gimont.
 - Recensement de 1931, Lectoure : un autre couple, Labirle, employé de La Ruche méridionale, habite la maison de l'avocat Durrieux, celle des Castera en 1911 et 1926. Gabrielle, veuve, vit seule dans la maison suivante, sans profession.
 - Naissance de François, Castelnaudary, 23/06/1868 : Pierre sait signer.
-- Reste : naissance de Jean Pierre à Toulouse, 24/06/1898 ; mariage de François et Gabrielle ; commune de résidence de Pierre et Magdelaine après 1868.
+- **Filiation de Gabrielle corrigée le 02/01/2027.** L’arbre la disait fille de Philippe Thomas Grateloup et de Marie Cadeillan, née le 08/01/1875. Cette Marie Gabrielle est morte à deux jours (Pergain, décès n° 2 du 10/01/1875, 5 E 18028, vue 109). La femme de François est **Laurence** Grateloup, née au Pergain le 30/09/1874, fille d’Urbain Valentin et de Jeanne Félicité Lagarrigue :
+  - l’acte de décès de François (Lectoure, 12/04/1928, n° 28, 5 E 39668, vue 221) le dit époux de « Laurence Grateloup », négociante rue Nationale, celle que le recensement de 1926 appelle Gabrielle ;
+  - les recensements de 1926 et 1931 donnent 1874, et elle a 26 ans en avril 1901. Seules trois Grateloup naissent au Pergain de 1873 à 1876 : Catherine (mars 1874), Laurence, et l’enfant morte à deux jours ;
+  - en marge de la naissance de Laurence : décédée à Lectoure le 6 mars 1954.
+- **Sortis de l’arbre avec cette correction** (actes dans l’historique de `famille.json`, avant la v0.31.1) : Marie Cadeillan (1854), Arnaud Cadeillan (1823-1868), Jean Cadeillan, Rose Lapeyronnie, Marie Castera (1826-1856), Bernard Castera, Jean Castera, Louise Laffargue, Marie Bonnefont, Joseph Bonnefont, Marie Darrous. Ce sont des parents par alliance de l’oncle de Laurence.
+- Mariage de François et Laurence : ni au Pergain (table 1893-1902 et publications de 1893 à 1898), ni à Agen (table 1893-1898, 5 E 1-15, prismia 470023791). Essayer Béziers (table 1893-1902, 6 M 2091, `ark:/37279/vtaf4aa0fcc0c136ec3`, 689 vues) puis Toulouse.
+- **Homonyme à Lectoure** : François Castéra, boulanger rue Alsace-Lorraine, du même âge, marié à Marie Moulès (enfants en 1908 et 1909). À Gimont : Auguste Firmin × Jeanne Cazaubon. À Auch : Henri Jacques, peintre, et Joseph Henri, employé de préfecture.
+- Gers : l’état civil est en ligne jusqu’en 1932-1934, plus loin que les autres départements.
+- Reste : naissance de Jean Pierre à Toulouse, 24/06/1898 (base des Archives de Toulouse toujours en panne, erreur 503, le 02/01/2027) ; mariage de François et Laurence ; parents de Guillaume Lagarrigue, Jeanne Chapoulié, Jean Bistor et Marguerite Virginie Roussel au Pergain ; décès d’Urbain Valentin et de Jeanne Félicité, après janvier 1897.
 
 ## Bessens (Tarn-et-Garonne), famille Labelle
 
@@ -86,7 +94,7 @@ Reste : Jeanne Salamon, morte en août 1792 ; Savenès après 1792 et avant 1771
 - Lot-et-Garonne : `https://lotetgaronne.archives.prismia.fr/`. Les images ne s'ouvrent que dans la visionneuse du site, avec le champ « Aller au numéro de page ». Astaffort : tables 1802-1892 `470023871`, naissances 1823-1832 `470034626`, 1833-1842 `470034628`, 1843-1852 `470034630`, mariages 1843-1852 `470034631`.
 - **Homonymes au Pergain** : Joseph Grateloup × Jeanne Cazes, François Grateloup × Foy Cazes, Pierre × Antoinette Cazaubon, Clair, Jean × Marie Boué, tous cordonniers ou voisins. À Saint-Mézard : Jacques Castera × Marie Lalon.
 
-Reste : Marie Grateloup (19/10/1811, naissances de 1811 reliées par erreur avec les mariages) ; Joseph Pascal Grateloup (04/1864, images de `1213` qui ne s'ouvraient pas le 01/01/2027) ; Anne Cadeillan (vers 1821) et Joseph Cadeillan (04/1834) ; Castera de Saint-Mézard, 1847 à 1849 ; frères et sœurs de Bernard Castera et de Marie Bonnefont (née à Lagarde) ; frères et sœurs de Gabrielle Grateloup hors du Pergain ; Georgette Castera.
+Reste : Marie Grateloup (19/10/1811, naissances de 1811 reliées par erreur avec les mariages) ; Joseph Pascal Grateloup (04/1864, images de `1213` qui ne s'ouvraient pas le 01/01/2027) ; frères et sœurs de Jeanne Félicité Lagarrigue, de François Lagarrigue et de Marguerite Bistor. Les Cadeillan et les Castera d’Astaffort et de Saint-Mézard ne sont plus dans l’arbre.
 
 ## Tarn : Castres, Roquecourbe, Viane
 

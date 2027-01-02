@@ -3558,12 +3558,12 @@
       }
     ]
   },
-  "francois-castera-marie-gabrielle-grateloup": {
+  "francois-castera-laurence-grateloup": {
     "pere": "François CASTERA",
-    "mere": "Marie Gabrielle GRATELOUP",
+    "mere": "Laurence GRATELOUP",
     "recherche": {
       "complete": false,
-      "texte": "Jean Pierre et Georgette vivent avec leurs parents en 1911. Les naissances entre 1898 et 1911 n’ont pas été cherchées dans les autres communes où la famille a vécu."
+      "texte": "Jean Pierre et Georgette vivent avec leurs parents en 1911. Tables des naissances lues à Gimont (1894-1905) et à Lectoure (1903-1912), et actes ouverts : les autres enfants Castéra ont d’autres parents. Toulouse reste à lire."
     },
     "enfants": [
       {
@@ -3576,12 +3576,17 @@
         "lieuNaissance": "Gimont",
         "deces": "10/06/1972",
         "lieuDeces": "Auch",
-        "note": "mariée à Lectoure le 7 juillet 1921 avec un M. Roger, d’après la marge de son acte de naissance",
+        "note": "mariée à Lectoure le 7 juillet 1921 avec Roger Jean Marie Sentis, charpentier",
         "sources": [
           {
             "type": "acte",
             "titre": "Acte de naissance n° 11 de Georgette Yvonne Jeanne Castéra, 22/04/1901, Gimont (AD32, 5 E 38407, vue 65)",
             "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Auch/Jeu2/FRAD032_5E_38407/1/FRAD032_5E_38407_0001_0065.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de mariage n° 15 de Roger Jean Marie Sentis et Georgette Castéra, 07/07/1921, Lectoure, vue 161 (AD32, 5 E 39184)",
+            "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/FRAD032_000422/FRAD032_5E_39184/FRAD032_5E_39184_0161.jpg"
           },
           {
             "type": "releve",
@@ -14748,7 +14753,7 @@
     },
     "enfants": [
       {
-        "voir": "philippe-grateloup-1849"
+        "voir": "urbain-grateloup-1847"
       },
       {
         "nom": "Antoinette GRATELOUP",
@@ -14764,22 +14769,34 @@
         ]
       },
       {
-        "nom": "Urbain Valentin GRATELOUP",
+        "nom": "Philippe Thomas GRATELOUP",
         "sexe": "M",
-        "naissance": "14/02/1847",
+        "naissance": "21/12/1849",
         "lieuNaissance": "Pergain-Taillac",
-        "metier": "sabotier",
-        "note": "marié à Jeanne Félicité Lagarrigue, au village de Pergain",
+        "deces": "15/07/1895",
+        "lieuDeces": "Pergain-Taillac",
+        "metier": "maçon, puis carillonneur",
+        "note": "marié à Marie Cadeillan le 23 octobre 1873. Leur fille Marie Gabrielle est morte à deux jours, en janvier 1875",
         "sources": [
           {
             "type": "acte",
-            "titre": "Acte de naissance, 15/02/1847, Pergain-Taillac, vue 23 (AD32)",
-            "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu1/FRAD032_5E_1212/FRAD032_5E_1212_0023.jpg"
+            "titre": "Acte de naissance de Philippe Thomas Grateloup, décembre 1849, Pergain-Taillac, vue 36 (AD32)",
+            "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu1/FRAD032_5E_1212/FRAD032_5E_1212_0036.jpg"
           },
           {
             "type": "acte",
-            "titre": "Acte de naissance n° 4 de son fils Fernand, 02/06/1881, Pergain-Taillac, vue 33 (AD32)",
-            "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0033.jpg"
+            "titre": "Acte de mariage n° 6 de Philippe Grateloup et Marie Cadeillan, 23/10/1873, Pergain-Taillac (AD32)",
+            "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0111.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 2 de sa fille Marie Gabrielle Grateloup, âgée de deux jours, 10/01/1875, Pergain-Taillac, vue 109 (AD32, 5 E 18028)",
+            "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0109.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Acte de décès n° 6 de Philippe Thomas Grateloup, 15/07/1895, Pergain-Taillac, vue 124 (AD32, 5 E 38271)",
+            "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu3/FRAD032_5E_38271/FRAD032_5E_38271_0124.jpg"
           }
         ]
       }
@@ -14820,149 +14837,6 @@
             "type": "acte",
             "titre": "Acte de naissance n° 5 d’Urbain Dubezy, 25/05/1828, Pergain-Taillac, vue 31 (AD32)",
             "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu_lots1/FRAD032_5E_1208_2/FRAD032_5E_1208_2_0031.jpg"
-          }
-        ]
-      }
-    ]
-  },
-  "philippe-grateloup-marie-cadeillan": {
-    "pere": "Philippe Thomas GRATELOUP",
-    "mere": "Marie CADEILLAN",
-    "recherche": {
-      "complete": false,
-      "texte": "Aucun frère ni sœur trouvé. Tables du Pergain lues de 1873 à 1892, et actes ouverts : les autres enfants Grateloup ont d’autres parents. Rien non plus à Lectoure dans les pages lues. La famille a pu vivre ailleurs."
-    },
-    "enfants": [
-      {
-        "voir": "gabrielle-grateloup-1875"
-      }
-    ]
-  },
-  "arnaud-cadeillan-marie-castera": {
-    "pere": "Arnaud CADEILLAN",
-    "mere": "Marie CASTERA",
-    "recherche": {
-      "complete": true,
-      "texte": "Tables des naissances d’Astaffort lues du mariage de 1851 à 1862. La mère est morte en 1856."
-    },
-    "enfants": [
-      {
-        "voir": "marie-cadeillan-1854"
-      },
-      {
-        "nom": "Jean CADEILLAN",
-        "sexe": "M",
-        "naissance": "06/02/1852",
-        "lieuNaissance": "Astaffort",
-        "sources": [
-          {
-            "type": "acte",
-            "titre": "Acte de naissance n° 5 de Jean Cadeillan, 06/02/1852, Astaffort, vue 207 (AD47)",
-            "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034630%2Fmanifest"
-          }
-        ]
-      }
-    ]
-  },
-  "jean-cadeillan-rose-lapeyronnie": {
-    "pere": "Jean CADEILLAN",
-    "mere": "Rose LAPEYRONNIE",
-    "recherche": {
-      "complete": false,
-      "texte": "Tables des naissances d’Astaffort lues de 1813 à 1842. Deux actes restent à ouvrir : Anne, vers 1821, et Joseph, avril 1834."
-    },
-    "enfants": [
-      {
-        "voir": "arnaud-cadeillan-1823"
-      },
-      {
-        "nom": "Joseph Alphonse CADEILLAN",
-        "sexe": "M",
-        "naissance": "27/08/1826",
-        "lieuNaissance": "Astaffort",
-        "sources": [
-          {
-            "type": "acte",
-            "titre": "Acte de naissance n° 26, 27/08/1826, Astaffort, vue 117 (AD47)",
-            "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034626%2Fmanifest"
-          }
-        ]
-      },
-      {
-        "nom": "Jean CADEILLAN",
-        "sexe": "M",
-        "naissance": "26/08/1827",
-        "lieuNaissance": "Astaffort",
-        "sources": [
-          {
-            "type": "acte",
-            "titre": "Acte de naissance n° 25, 26/08/1827, Astaffort, vue 134 (AD47)",
-            "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034626%2Fmanifest"
-          }
-        ]
-      },
-      {
-        "nom": "Marie CADEILLAN",
-        "sexe": "F",
-        "naissance": "14/09/1830",
-        "lieuNaissance": "Astaffort",
-        "sources": [
-          {
-            "type": "acte",
-            "titre": "Acte de naissance n° 39, 15/09/1830, Astaffort, vues 191-192 (AD47)",
-            "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034626%2Fmanifest"
-          }
-        ]
-      },
-      {
-        "nom": "Marie CADEILLAN",
-        "sexe": "F",
-        "naissance": "23/04/1832",
-        "lieuNaissance": "Astaffort",
-        "sources": [
-          {
-            "type": "acte",
-            "titre": "Acte de naissance n° 10, 23/04/1832, Astaffort, vue 223 (AD47)",
-            "url": "https://lotetgaronne.archives.prismia.fr/viewer/https%3A%2F%2Fad47.backend.archives.prismia.fr%2Fapi%2Fiiif%2Fpresentation%2Fv3%2F470034626%2Fmanifest"
-          }
-        ]
-      }
-    ]
-  },
-  "bernard-castera-marie-bonnefont": {
-    "pere": "Bernard CASTERA",
-    "mere": "Marie BONNEFONT",
-    "recherche": {
-      "complete": false,
-      "texte": "Tables de Saint-Mézard lues du mariage de 1825 à 1852, et actes ouverts jusqu’en 1844. Les autres enfants Castera de ces années ont d’autres parents. Restent à ouvrir ceux de 1847 à 1849."
-    },
-    "enfants": [
-      {
-        "voir": "marie-castera-1826"
-      },
-      {
-        "nom": "Jean CASTERA",
-        "sexe": "M",
-        "naissance": "15/07/1827",
-        "lieuNaissance": "Saint-Mézard",
-        "sources": [
-          {
-            "type": "acte",
-            "titre": "Acte de naissance n° 13, 15/07/1827, Saint-Mézard, vue 102 (AD32)",
-            "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1302/FRAD032_5E_1302_0102.jpg"
-          }
-        ]
-      },
-      {
-        "nom": "Marie Victorine CASTERA",
-        "sexe": "F",
-        "naissance": "28/03/1835",
-        "lieuNaissance": "Saint-Mézard",
-        "sources": [
-          {
-            "type": "acte",
-            "titre": "Acte de naissance n° 3 de Marie Victorine Castera, 28/03/1835, Saint-Mézard, vue 133 (AD32)",
-            "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/EC/Integration_livraison_per_revol/Lectoure/Jeu3/FRAD032_5E_1302/FRAD032_5E_1302_0133.jpg"
           }
         ]
       }
@@ -20165,6 +20039,67 @@
             "type": "acte",
             "titre": "Acte de naissance de Louis Sourdais, 18 floréal an XII (08/05/1804), Cravant-les-Côteaux, vue 195 (AD37)",
             "url": "https://archives.touraine.fr/ark:/37621/lfjnvtk1g3m6/8b8b6581-74ff-4207-bacb-9a754dee0b66"
+          }
+        ]
+      }
+    ]
+  },
+  "urbain-grateloup-jeanne-felicite-lagarrigue": {
+    "pere": "Urbain Valentin GRATELOUP",
+    "mere": "Jeanne Félicité LAGARRIGUE",
+    "recherche": {
+      "complete": true,
+      "texte": "Tables du Pergain lues du mariage de 1869 à 1892, et actes ouverts. Les autres enfants Grateloup de ces années ont d’autres parents."
+    },
+    "enfants": [
+      {
+        "nom": "Philippe Fernand GRATELOUP",
+        "sexe": "M",
+        "naissance": "21/10/1871",
+        "lieuNaissance": "Pergain-Taillac",
+        "note": "marié à Allauch, dans les Bouches-du-Rhône, en 1930, d’après la marge de son acte",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 6, 21/10/1871, Pergain-Taillac, vue 36 (AD32, 5 E 37584)",
+            "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_37584/FRAD032_5E_37584_0036.jpg"
+          }
+        ]
+      },
+      {
+        "voir": "laurence-grateloup-1874"
+      },
+      {
+        "nom": "Abdonie GRATELOUP",
+        "sexe": "F",
+        "naissance": "02/03/1877",
+        "lieuNaissance": "Pergain-Taillac",
+        "deces": "06/05/1948",
+        "lieuDeces": "Agen",
+        "note": "elle vit à Agen en janvier 1897, quand son mariage est annoncé avec Raoul Etienne David, représentant de commerce",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 2, 02/03/1877, Pergain-Taillac, avec son décès en marge, vues 13-14 (AD32, 5 E 18028)",
+            "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0014.jpg"
+          },
+          {
+            "type": "acte",
+            "titre": "Publication de son mariage, 10/01/1897, Pergain-Taillac, vue 201 (AD32, 5 E 38271)",
+            "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu3/FRAD032_5E_38271/FRAD032_5E_38271_0201.jpg"
+          }
+        ]
+      },
+      {
+        "nom": "Fernand Louis Georges Clair GRATELOUP",
+        "sexe": "M",
+        "naissance": "01/06/1881",
+        "lieuNaissance": "Pergain-Taillac",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Acte de naissance n° 4, 02/06/1881, Pergain-Taillac, vue 33 (AD32, 5 E 18028)",
+            "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0033.jpg"
           }
         ]
       }
