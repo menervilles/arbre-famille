@@ -65,7 +65,7 @@ function presenter(famille) {
   const nombre = personnesAffichees().filter(
     (p) => !p.doublon && p.lignes[0] && neAuVillage.test(p.lignes[0]),
   ).length;
-  return `${profondeur()} générations d'ancêtres, dont ${nombre} personnes nées à ${complet}.`;
+  return `${profondeur()} générations d’ancêtres, dont ${nombre} personnes nées à ${complet}.`;
 }
 
 /** Montre la vue ouverte. L'éventail se dessine à part, avec son animation. */

@@ -39,6 +39,16 @@ b(not x, 'renvois « voir » valides', x)
 x = [(n['nom'], m['date'], n['deces']) for n in ancetres for m in n.get('mariages', []) if annee(n.get('deces')) and annee(m['date']) > annee(n['deces'])]
 b(not x, 'aucun mariage après un décès', x)
 
+conjoint = lambda n, nom: next((c for c in couples.get(id(n), []) if c['nom'] == nom), None)
+couples = {}
+for n in tous:
+    p = [ids.get(x.get('voir'), x) for x in n.get('parents', [])]
+    for x in p:
+        couples.setdefault(id(x), []).extend(y for y in p if y is not x and y.get('nom'))
+x = [(n['nom'], m['date'], m['avec']) for n in ancetres for m in n.get('mariages', []) if (c := conjoint(n, m['avec']))
+     and {'date': m['date'], 'lieu': m.get('lieu')} not in [{'date': k['date'], 'lieu': k.get('lieu')} for k in c.get('mariages', []) if k['avec'] == n['nom']]]
+b(not x, 'mariages : écrits de la même façon chez les deux époux', x)
+
 # Frères et sœurs
 S = json.loads((RACINE / 'fratries.json').read_text())
 siens = {}

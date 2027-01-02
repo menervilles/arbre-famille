@@ -1,5 +1,6 @@
 // Recherche par nom, prénom, prénom d'usage, lieu, année ou métier, puis dans les histoires de la famille affichée.
 // Un bouton signale les résultats de l'autre famille.
+import { chargerFonds, fonds } from './carte-donnees.js';
 import { cartePersonne } from './composants.js';
 import { $, esc, pluriel } from './dom.js';
 import { personnes, racines } from './donnees.js';
@@ -36,6 +37,66 @@ function texteDe(histoire) {
   return textes.get(histoire);
 }
 
+/** Nom complet d'un lieu : « Savigny » s'appelle aussi « Savigny-en-Véron ». @param {string} [lieu] */
+const autreNom = (lieu) => fonds.lieux?.[lieu]?.nom;
+
+/** Mots des noms et des lieux, pour corriger une faute de frappe. Refaits quand les noms complets des lieux arrivent. */
+const connus = { mots: /** @type {Set<string>} */ (new Set()), lieux: fonds.lieux };
+
+function motsConnus() {
+  if (connus.mots.size && connus.lieux === fonds.lieux) return connus.mots;
+  connus.lieux = fonds.lieux;
+  connus.mots.clear();
+  const noter = (/** @type {Fiche} */ fiche) => {
+    const { nom, usage = '', lieuNaissance = '', lieuDeces = '' } = fiche;
+    const lieux = [lieuNaissance, lieuDeces].flatMap((lieu) => [lieu, autreNom(lieu) ?? '']);
+    for (const mot of simplifier([nom, usage, ...lieux].join(' ')).split(' ')) {
+      if (mot.length > 2) connus.mots.add(mot);
+    }
+  };
+  for (const personne of Object.values(personnes).flat()) {
+    if (estATrouver(personne)) continue;
+    noter(personne.fiche);
+    for (const { enfant } of freres(personne)) if (!enfant.voir) noter(enfant);
+  }
+  return connus.mots;
+}
+
+/** Nombre de lettres à changer, ajouter ou enlever pour passer d'un mot à l'autre. @param {string} a @param {string} b */
+function ecart(a, b) {
+  let ligne = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const suivante = [i];
+    for (let j = 1; j <= b.length; j++) {
+      const change = ligne[j - 1] + Number(a[i - 1] !== b[j - 1]);
+      suivante.push(Math.min(change, ligne[j] + 1, suivante[j - 1] + 1));
+    }
+    ligne = suivante;
+  }
+  return ligne[b.length];
+}
+
+/** La demande avec ses fautes de frappe corrigées, ou '' si un mot ne ressemble à rien. @param {string} demande */
+function corriger(demande) {
+  const mots = simplifier(demande).split(' ').filter(Boolean);
+  const corriges = mots.map((mot) => {
+    if (/\d/.test(mot) || mot.length < 4) return mot;
+    const permis = mot.length < 7 ? 1 : 2;
+    let meilleur = '';
+    let reste = permis + 1;
+    for (const connu of motsConnus()) {
+      if (connu.startsWith(mot)) return mot;
+      // La première lettre est rarement fausse : sans cela, « sourdes » donnerait « Lourdes »
+      if (connu[0] !== mot[0] || Math.abs(connu.length - mot.length) >= reste) continue;
+      const e = ecart(mot, connu);
+      if (e < reste) [meilleur, reste] = [connu, e];
+    }
+    return meilleur;
+  });
+  const propose = corriges.every(Boolean) ? corriges.join(' ') : '';
+  return propose === mots.join(' ') ? '' : propose;
+}
+
 const nomFamille = (/** @type {string} */ famille) => `la famille ${de(prenom(racines[famille]))}`;
 
 /** Personnes trouvées : d'abord par le nom, puis par le reste de la fiche, puis dans les histoires. @param {string} demande @returns {Resultat[]} */
@@ -51,7 +112,9 @@ function trouver(demande) {
   for (const famille of [etat.famille, ...autres]) {
     const essayer = (/** @type {Fiche} */ fiche, /** @type {Resultat} */ resultat) => {
       const { nom: complet, usage = '', naissance, deces, metier, note } = fiche;
-      const champs = [fiche.lieuNaissance, fiche.lieuDeces, naissance, deces, metier, note];
+      const { lieuNaissance, lieuDeces } = fiche;
+      const lieux = [lieuNaissance, lieuDeces, autreNom(lieuNaissance), autreNom(lieuDeces)];
+      const champs = [...lieux, naissance, deces, metier, note];
       const nom = ` ${simplifier(`${complet} ${usage}`)}`;
       const ici = famille === etat.famille;
       if (sontDans(`${nom} ${simplifier(champs.filter(Boolean).join(' '))}`)) {
@@ -132,11 +195,19 @@ function resumer(demande, ici, ailleurs) {
 }
 
 function afficherResultats() {
-  const demande = $('q').value;
-  const resultats = trouver(demande);
+  const saisie = $('q').value;
+  let demande = saisie;
+  let resultats = trouver(demande);
+  const corrigee = resultats.length ? '' : corriger(saisie);
+  if (corrigee) {
+    const trouves = trouver(corrigee);
+    if (trouves.length) [demande, resultats] = [corrigee, trouves];
+  }
   const ici = resultats.filter(({ famille }) => famille === etat.famille);
   const ailleurs = resultats.filter(({ famille }) => famille !== etat.famille);
-  $('rn').textContent = resumer(demande, ici, ailleurs);
+  const correction =
+    demande === saisie ? '' : `Rien pour « ${saisie.trim()} ». Voici « ${demande} » : `;
+  $('rn').textContent = correction + resumer(demande, ici, ailleurs);
 
   let suite = '';
   if (ailleurs.length) {
@@ -157,6 +228,8 @@ export function ouvrir() {
   $('rech').showModal();
   $('q').select();
   afficherResultats();
+  // Les noms complets des lieux arrivent avec la carte. Sans eux, le reste de la recherche marche
+  if (!fonds.lieux) chargerFonds().then(afficherResultats, () => {});
 }
 
 /** @param {MouseEvent} e */

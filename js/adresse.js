@@ -1,5 +1,6 @@
 // Adresse de la page : #famille, puis -vue, puis /personne. Exemples : #line, #stephane-liste, #stephane/reine-menerville.
 // Chaque fiche, vue ou famille ouverte s'ajoute à l'historique : le bouton Retour repasse par elles.
+import { regrouper } from './dom.js';
 import { personnes, racines } from './donnees.js';
 import { etat } from './etat.js';
 import { anneeDe, simplifier } from './personnes.js';
@@ -25,7 +26,7 @@ function nomsDe(famille) {
   const connus = nomsConnus.get(liste);
   if (connus) return connus;
   const uniques = liste.filter((p) => !p.doublon);
-  const homonymes = Map.groupBy(uniques, nomSimple);
+  const homonymes = regrouper(uniques, nomSimple);
   /** @type {Map<string, Personne>} */
   const noms = new Map();
   for (const p of uniques) {

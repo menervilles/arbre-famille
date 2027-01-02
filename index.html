@@ -438,6 +438,15 @@
           width: 100%;
         }
       }
+      @media (max-width: 374px) {
+        .top h1 {
+          font-size: 17px;
+        }
+        .fams button {
+          font-size: 14px;
+          padding-inline: 4px !important;
+        }
+      }
       .att #vue > *,
       .att #pan {
         visibility: hidden;
@@ -681,7 +690,14 @@
           <h2>Génération par génération</h2>
           <div class="sortie">
             <button id="imprimer" type="button" disabled>Imprimer ou enregistrer en PDF</button>
-            <a id="donnees" href="famille.json" download="arbre-famille.json">Données (JSON)</a>
+            <a
+              id="donnees"
+              href="famille.json"
+              download="arbre-famille.json"
+              title="Fichier technique (JSON), pour une sauvegarde"
+            >
+              Télécharger les données
+            </a>
           </div>
           <div id="gens"></div>
           <section class="quete">

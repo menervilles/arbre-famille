@@ -1638,6 +1638,15 @@
     font-size: 14px;
   }
 }
+@media (max-width: 374px) {
+  .tps input {
+    min-width: 30px;
+  }
+  .tps output {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+}
 @media (max-width: 720px) {
   #v-arbre {
     padding: 12px;

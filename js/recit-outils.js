@@ -40,7 +40,7 @@ export function frere(cle, prenom, texte = prenom) {
 
 /** Évite un guillemet, un deux-points ou « 1er » seul en bout de ligne. @param {string} html */
 export const insecables = (html) =>
-  html.replace(/« | (?=[»:;?!])|(?<=\b1er|n°) /g, (signe) => signe.replace(' ', '\u00a0'));
+  html.replace(/« | (?=[»:;?!])|(?:\b1er|n°) /g, (signe) => signe.replace(' ', '\u00a0'));
 
 /** @param {Lien[]} liens */
 export const sources = (...liens) =>

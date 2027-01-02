@@ -162,6 +162,11 @@ function placeurDeNoms(groupes, [x, y, largeur, hauteur], pixel) {
   return { estLibre, poser };
 }
 
+// Cadre de l'Europe, pour nommer un groupe qui mêle la France et un pays voisin
+const COIN_SUD_OUEST = projeter(-12, 35);
+const estEnEurope = (/** @type {Lieu} */ { x, y }) =>
+  x > COIN_SUD_OUEST.x && x < 4000 && y < COIN_SUD_OUEST.y;
+
 /** Nom d'un groupe de lieux, selon le zoom. @param {Point[]} lieux @param {number} largeur @param {Point[]} tous */
 function nommerGroupe(lieux, largeur, tous) {
   if (lieux.length === 1) return lieux[0].court;
@@ -170,12 +175,14 @@ function nommerGroupe(lieux, largeur, tous) {
   if (largeur > 900 && auxAntilles) {
     return regions.size > 1 ? 'Antilles' : NOMS_REGIONS[lieux[0].region];
   }
-  if (largeur > 4500 && regions.size === 1 && regions.has('france')) {
+  // Un grand nom seulement si le groupe réunit presque tout le monde, sinon le village principal est plus parlant
+  const reunit = (/** @type {(lieu: Point) => boolean} */ dedans) => {
     const compter = (/** @type {Point[]} */ liste) =>
       liste.reduce((somme, { personnes }) => somme + personnes.length, 0);
-    const enFrance = tous.filter(({ region }) => region === 'france');
-    if (compter(lieux) >= 0.8 * compter(enFrance)) return 'France';
-  }
+    return lieux.every(dedans) && compter(lieux) >= 0.8 * compter(tous.filter(dedans));
+  };
+  if (largeur > 4500 && reunit(({ region }) => region === 'france')) return 'France';
+  if (largeur > 4500 && reunit(estEnEurope)) return 'Europe';
   return `Autour ${de(lieux[0].court)}`;
 }
 

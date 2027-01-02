@@ -12,6 +12,23 @@ export const esc = (texte) => texte.replace(/[&<>"]/g, (c) => ENTITES[c]);
 /** Marque d'un pluriel : 2 → « s ». @param {number} nombre */
 export const pluriel = (nombre) => (nombre > 1 ? 's' : '');
 
+/**
+ * Regroupe une liste par clé, dans l'ordre. Remplace Map.groupBy, que les iPhone restés à iOS 16 n'ont pas.
+ * @template T, C
+ * @param {Iterable<T>} liste
+ * @param {(element: T) => C} cle
+ */
+export function regrouper(liste, cle) {
+  /** @type {Map<C, T[]>} */
+  const groupes = new Map();
+  for (const element of liste) {
+    const c = cle(element);
+    if (groupes.has(c)) groupes.get(c).push(element);
+    else groupes.set(c, [element]);
+  }
+  return groupes;
+}
+
 /** La fiche est une colonne à droite. En dessous, c'est une feuille qui monte du bas. */
 export const grandEcran = matchMedia('(min-width:1100px)');
 

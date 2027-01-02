@@ -20,7 +20,7 @@ export async function chargerVersion() {
     const { version: numero, date } = await reponse.json();
     const miseAJour = new Date(date);
     version.texte = `v${numero}, mise à jour le ${jour(miseAJour)}`;
-    court = `v${numero} · MAJ ${jourCourt(miseAJour)}`;
+    court = `v${numero} du ${jourCourt(miseAJour)}`;
   } catch {
     return; // sans elle, le reste marche
   }

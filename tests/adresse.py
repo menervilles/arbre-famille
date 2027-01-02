@@ -121,6 +121,18 @@ with site() as (nav, url):
     b(g.locator('#partager').is_hidden(), 'pas de partage pour une personne vivante')
     c.close()
 
+    # Nom complet d'un village, et fautes de frappe
+    g = page(nav, f'{url}#line')
+    g.wait_for_timeout(2500)
+    for q, attendu, mini in (('savigny en veron', '', 60), ('Savigny-en-Véron', '', 60), ('plouzau', 'plouzeau', 5), ('castéra', '', 20), ('sourdes', 'sourdais', 5), ('bordeau', '', 10), ('zzzzzz', '', 0)):
+        chercher(g, q)
+        g.wait_for_timeout(300)
+        r = (g.inner_text('#rn'), g.locator('#rl .p').count())
+        b(r[1] >= mini and (f'Voici « {attendu} »' in r[0] if attendu else 'Voici' not in r[0]) and (mini or not r[1]), f'recherche « {q} »', r)
+        g.keyboard.press('Escape')
+    b(not g.erreurs, 'recherche : sans erreur', g.erreurs)
+    g.close()
+
     # Recherche par métier, dans les notes et dans les histoires
     for l, h in ((1400, 900), (390, 800)):
         g = page(nav, f'{url}#stephane', l, h)

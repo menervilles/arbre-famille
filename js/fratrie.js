@@ -1,7 +1,7 @@
 // Frères et sœurs, dans la fiche d'un ancêtre et dans celles de ses parents.
 // Une fratrie est écrite une seule fois dans fratries.json, même si plusieurs de ses enfants sont des ancêtres.
 import { figurePortrait } from './composants.js';
-import { $, esc, pluriel } from './dom.js';
+import { $, esc, pluriel, regrouper } from './dom.js';
 import { fratries, personnesAffichees } from './donnees.js';
 import { estATrouver, estFemme, majuscule, separerNom } from './personnes.js';
 import { preuve } from './preuve.js';
@@ -122,7 +122,7 @@ function etatRecherche({ recherche }) {
 
 /** Demi-frères et demi-sœurs, regroupés par autre parent. @param {Ligne[]} lignes @param {(lignes: Ligne[], avec: string) => string} nommer @param {Personne} [lui] */
 function groupesDemi(lignes, nommer, lui) {
-  const parParent = Map.groupBy(lignes, ({ enfant }) => enfant.demi.avec);
+  const parParent = regrouper(lignes, ({ enfant }) => enfant.demi.avec);
   return [...parParent]
     .map(([avec, groupe]) => `<h3>${esc(nommer(groupe, avec))}</h3>${liste(groupe, lui)}`)
     .join('');
