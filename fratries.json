@@ -954,7 +954,7 @@
     "mere": "Marie Magdelaine Elisabeth SEVEAUX",
     "recherche": {
       "complete": false,
-      "texte": "Registres de La Désirade lus de 1754 à la mort de la mère en 1763 : tous les enfants nés dans ces années y sont. Ceux de Saint-François et des Saintes, avant 1754, restent à lire. Huit autres enfants sont nés du mariage suivant, avec Marie Magdeleine Elisabeth Gollin."
+      "texte": "Registres de La Désirade lus de 1754 à la mort de la mère en 1763 : tous les enfants nés dans ces années y sont. Ceux de Saint-François et de Terre-de-Haut sont lus avant 1754. Huit autres enfants sont nés du mariage suivant, avec Marie Magdeleine Elisabeth Gollin."
     },
     "enfants": [
       {
@@ -1132,9 +1132,14 @@
         ],
         "demi": {
           "par": "pere",
-          "avec": "Geneviève ALEXANDRE"
+          "avec": "Geneviève GRESSANT"
         },
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jean Baptiste Robin, 16 juin 1743, Terre-de-Haut",
+            "url": "https://www.geneanet.org/registres/view/360645/2"
+          },
           {
             "type": "registre",
             "titre": "Acte de mariage, registre de 1765, La Désirade",
@@ -1168,7 +1173,7 @@
         ],
         "demi": {
           "par": "pere",
-          "avec": "Geneviève ALEXANDRE"
+          "avec": "Geneviève GRESSANT"
         },
         "sources": [
           {
@@ -1203,7 +1208,7 @@
         ],
         "demi": {
           "par": "pere",
-          "avec": "Geneviève ALEXANDRE"
+          "avec": "Geneviève GRESSANT"
         },
         "sources": [
           {
@@ -2173,10 +2178,10 @@
   },
   "louis-robin-marie-anne-millard": {
     "pere": "Louis ROBIN",
-    "mere": "Marie Anne MILLARD",
+    "mere": "Marie MILLARD",
     "recherche": {
       "complete": false,
-      "texte": "Liste donnée par un arbre. Les registres de Terre-de-Haut et de Terre-de-Bas restent à lire."
+      "texte": "Registres lus : Terre-de-Bas de 1710 à 1740, Trois-Rivières de 1724 à 1741, Terre-de-Haut à partir de 1734. Il manque aux Saintes les années 1712 à 1715 et 1722 à 1726 : le baptême de Magdeleine y est peut-être."
     },
     "enfants": [
       {
@@ -2192,31 +2197,6 @@
         "voir": "robinMa"
       },
       {
-        "nom": "Marie Rose ROBIN",
-        "sexe": "F",
-        "mariages": [
-          {
-            "date": "02/05/1752",
-            "lieu": "Saint-François",
-            "avec": "François BRUNARD"
-          }
-        ],
-        "note": "mère de huit enfants",
-        "sources": [
-          {
-            "type": "acte",
-            "titre": "Mariage de Marie Rose Robin et François Brunard, 2 mai 1752, Saint-François",
-            "url": "https://www.geneanet.org/registres/view/359690/8"
-          },
-          {
-            "type": "arbre",
-            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
-            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=marie+rose"
-          }
-        ],
-        "lieuNaissance": "Trois-Rivières"
-      },
-      {
         "nom": "Marie Thérèse ROBIN",
         "sexe": "F",
         "mariages": [
@@ -2227,6 +2207,11 @@
           }
         ],
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Marie Thérèse Robin, 12 mars 1724, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/360957/2"
+          },
           {
             "type": "acte",
             "titre": "Mariage de Thérèse Robin et Antoine Larmony, 30 juillet 1742, Saint-François",
@@ -2245,7 +2230,39 @@
         ],
         "lieuNaissance": "Trois-Rivières",
         "deces": "avril 1747",
-        "lieuDeces": "Saint-François"
+        "lieuDeces": "Saint-François",
+        "naissance": "vers mars 1724"
+      },
+      {
+        "nom": "Marie Rose ROBIN",
+        "sexe": "F",
+        "mariages": [
+          {
+            "date": "02/05/1752",
+            "lieu": "Saint-François",
+            "avec": "François BRUNARD"
+          }
+        ],
+        "note": "mère de huit enfants",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Rose Robin, 16 novembre 1727, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/361678/3"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Marie Rose Robin et François Brunard, 2 mai 1752, Saint-François",
+            "url": "https://www.geneanet.org/registres/view/359690/8"
+          },
+          {
+            "type": "arbre",
+            "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=marie+rose"
+          }
+        ],
+        "lieuNaissance": "Trois-Rivières",
+        "naissance": "26/10/1727"
       }
     ]
   },
@@ -4120,6 +4137,58 @@
         "voir": "anne-lechelle-1663"
       },
       {
+        "nom": "Marie LÉCHELLE",
+        "sexe": "F",
+        "naissance": "vers 1656",
+        "note": "8 ans au recensement de 1664, à Vieux-Fort",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Recensement de 1664",
+            "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+          }
+        ]
+      },
+      {
+        "nom": "Antoine LÉCHELLE",
+        "sexe": "M",
+        "naissance": "vers 1658",
+        "note": "6 ans au recensement de 1664, à Vieux-Fort",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Recensement de 1664",
+            "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+          }
+        ]
+      },
+      {
+        "nom": "Vincent LÉCHELLE",
+        "sexe": "M",
+        "naissance": "vers 1660",
+        "note": "4 ans au recensement de 1664, à Vieux-Fort",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Recensement de 1664",
+            "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+          }
+        ]
+      },
+      {
+        "nom": "Jeanne LÉCHELLE",
+        "sexe": "F",
+        "naissance": "vers 1661",
+        "note": "3 ans au recensement de 1664, à Vieux-Fort",
+        "sources": [
+          {
+            "type": "registre",
+            "titre": "Recensement de 1664",
+            "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+          }
+        ]
+      },
+      {
         "nom": "Catherine LÉCHELLE",
         "sexe": "F",
         "naissance": "vers 1663",
@@ -4133,7 +4202,11 @@
           }
         ]
       }
-    ]
+    ],
+    "recherche": {
+      "complete": false,
+      "texte": "Les six enfants inscrits au recensement de 1664. Les registres de Vieux-Fort d’avant 1716 sont perdus : d’autres enfants sont possibles."
+    }
   },
   "jean-saint-auret-ou-sentourens-marguerite-videau": {
     "pere": "Jean SAINT-AURET ou SENTOURENS",
@@ -11690,11 +11763,125 @@
     "mere": "Rose TOQUINY",
     "recherche": {
       "complete": false,
-      "texte": "Aucun autre enfant connu dans l’arbre de David Quénéhervé."
+      "texte": "Registres de Trois-Rivières lus du mariage, en 1698, à 1757. Plusieurs années manquent ou sont incomplètes : d’autres enfants sont possibles entre 1705 et 1716."
     },
     "enfants": [
       {
         "voir": "gauderS"
+      },
+      {
+        "nom": "Marie GAUDER",
+        "sexe": "F",
+        "naissance": "02/03/1700",
+        "lieuNaissance": "Trois-Rivières",
+        "mariages": [
+          {
+            "date": "15/09/1733",
+            "lieu": "Trois-Rivières",
+            "avec": "Thomas PATY"
+          }
+        ],
+        "note": "son mari vient de Dinan, en Bretagne",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Marie Gauder, 3 mars 1700, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/359719/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Thomas Paty et Marie Gauder, 15 septembre 1733, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/361287/2"
+          }
+        ]
+      },
+      {
+        "nom": "Rose GAUDER",
+        "sexe": "F",
+        "naissance": "vers janvier 1702",
+        "deces": "août 1702",
+        "lieuDeces": "Trois-Rivières",
+        "note": "morte à sept mois",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Sépulture de Rose Gauder, 16 août 1702, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/361207/2"
+          }
+        ]
+      },
+      {
+        "nom": "Jean GAUDER",
+        "sexe": "M",
+        "naissance": "vers mars 1704",
+        "lieuNaissance": "Trois-Rivières",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jean Gauder, 14 mars 1704, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/360418/3"
+          }
+        ]
+      },
+      {
+        "nom": "Magdelaine GAUDER",
+        "sexe": "F",
+        "naissance": "29/10/1710",
+        "lieuNaissance": "Trois-Rivières",
+        "deces": "décembre 1748",
+        "lieuDeces": "Trois-Rivières",
+        "note": "mariée à Pierre Lulé, dit Gros Pierre ; morte en couches à 38 ans",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Magdelaine Gauder, 31 octobre 1710, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/362491/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Magdelaine Gauder, 8 décembre 1748, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/360153/3"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre François GAUDER",
+        "sexe": "M",
+        "naissance": "13/06/1716",
+        "lieuNaissance": "Trois-Rivières",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Pierre François Gauder, 18 juin 1716, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/360122/2"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Baptiste GAUDER",
+        "sexe": "M",
+        "naissance": "13/09/1718",
+        "lieuNaissance": "Trois-Rivières",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jean Baptiste Gauder, 27 septembre 1718, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/360281/5"
+          }
+        ]
+      },
+      {
+        "nom": "Henry GAUDER",
+        "sexe": "M",
+        "naissance": "18/02/1721",
+        "lieuNaissance": "Trois-Rivières",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême d’Henry Gauder, 24 février 1721, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/360966/4"
+          }
+        ]
       }
     ]
   },
@@ -11702,8 +11889,8 @@
     "pere": "Simon GAUDER",
     "mere": "Marie ROBIN",
     "recherche": {
-      "complete": false,
-      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier."
+      "complete": true,
+      "texte": "Registres de Trois-Rivières lus du mariage, en 1738, à la mort de la mère, en 1756, et ceux de Saint-François de 1740 à 1743, quand la famille vit à La Désirade. Les enfants du premier mariage viennent des registres de Vieux-Fort, lus de 1716 à 1746."
     },
     "enfants": [
       {
@@ -11715,6 +11902,11 @@
         "naissance": "09/08/1738",
         "lieuNaissance": "Trois-Rivières",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Marie Thérèse Gauder, 19 août 1738, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/360792/3"
+          },
           {
             "type": "arbre",
             "titre": "Descendance d’Henry Gauder, arbre de David Quénéhervé (Geneanet)",
@@ -11748,6 +11940,11 @@
         "lieuNaissance": "Trois-Rivières",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de Simon Gauder, 5 juin 1745, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/360819/4"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance d’Henry Gauder, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=gauder&p=henry&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
@@ -11757,12 +11954,17 @@
       {
         "nom": "Enfant sans prénom GAUDER",
         "sexe": "M",
-        "naissance": "1748",
+        "naissance": "juillet 1748",
         "lieuNaissance": "Trois-Rivières",
-        "deces": "1748",
+        "deces": "juillet 1748",
         "lieuDeces": "Trois-Rivières",
-        "note": "sexe inconnu",
+        "note": "sexe inconnu ; ondoyé à la naissance par le sieur Desamis, sans doute son oncle",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Sépulture d’un enfant de Simon Gauder, 4 juillet 1748, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/360153/2"
+          },
           {
             "type": "arbre",
             "titre": "Descendance d’Henry Gauder, arbre de David Quénéhervé (Geneanet)",
@@ -11777,6 +11979,11 @@
         "lieuNaissance": "Trois-Rivières",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de Marie Magdelaine Gauder, 6 septembre 1749, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/363133/3"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance d’Henry Gauder, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=gauder&p=henry&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
@@ -11790,11 +11997,19 @@
         "lieuNaissance": "Trois-Rivières",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême d’Anne Gauder, 7 janvier 1753, et sépulture, 3 mars 1753, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/360248/2"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance d’Henry Gauder, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=gauder&p=henry&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
-        ]
+        ],
+        "deces": "mars 1753",
+        "lieuDeces": "Trois-Rivières",
+        "note": "morte à deux mois ; sa marraine était sa sœur Gertrude, dix ans"
       },
       {
         "nom": "Jean GAUDER",
@@ -11803,9 +12018,51 @@
         "lieuNaissance": "Trois-Rivières",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de Jean Gauder, 6 juillet 1754, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/360788/2"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance d’Henry Gauder, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=gauder&p=henry&oc=0&m=D&t=I&v=3&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Jeanne CONSTANTIN",
+        "sexe": "F",
+        "naissance": "22/02/1733",
+        "lieuNaissance": "Vieux-Fort",
+        "demi": {
+          "par": "mere",
+          "avec": "Pierre CONSTANTIN"
+        },
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Marie Jeanne Constantin, 3 mars 1733, Vieux-Fort",
+            "url": "https://www.geneanet.org/registres/view/360115/2"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre CONSTANTIN",
+        "sexe": "M",
+        "naissance": "30/11/1734",
+        "lieuNaissance": "Vieux-Fort",
+        "deces": "décembre 1734",
+        "lieuDeces": "Vieux-Fort",
+        "note": "mort à quelques jours",
+        "demi": {
+          "par": "mere",
+          "avec": "Pierre CONSTANTIN"
+        },
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême et sépulture de Pierre Constantin, 30 novembre et 6 décembre 1734, Vieux-Fort",
+            "url": "https://www.geneanet.org/registres/view/359211/3"
           }
         ]
       }
@@ -12511,16 +12768,55 @@
     "mere": "Marguerite L’EAU",
     "recherche": {
       "complete": false,
-      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier."
+      "texte": "Registres de Terre-de-Bas lus de 1710 à 1740, et de Terre-de-Haut de 1734 à 1758. Il manque les années 1712 à 1715 et 1722 à 1726 : d’autres enfants sont possibles."
     },
     "enfants": [
       {
         "voir": "foy"
       },
       {
+        "nom": "Etienne FOY",
+        "sexe": "M",
+        "mariages": [
+          {
+            "date": "04/09/1736",
+            "lieu": "Terre-de-Haut",
+            "avec": "Marie VANGOUT"
+          },
+          {
+            "date": "31/08/1745",
+            "lieu": "Terre-de-Haut",
+            "avec": "Marguerite DURON"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage d’Etienne Foy et Marie Vangout, 4 septembre 1736, Terre-de-Haut",
+            "url": "https://www.geneanet.org/registres/view/360240/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Marie Vangout, 13 mai 1742, Terre-de-Haut",
+            "url": "https://www.geneanet.org/registres/view/363475/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage d’Etienne Foy et Marguerite Duron, 31 août 1745, Terre-de-Haut",
+            "url": "https://www.geneanet.org/registres/view/363298/2"
+          },
+          {
+            "type": "arbre",
+            "titre": "Descendance d’Etienne Foy, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=foy&p=etienne&oc=0&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ],
+        "note": "« habitant de la Désirade » en mai 1742, à la mort de sa première femme"
+      },
+      {
         "nom": "Elisabeth FOY",
         "sexe": "F",
-        "naissance": "1719",
+        "naissance": "avril 1719",
         "deces": "1757",
         "lieuDeces": "La Désirade",
         "mariages": [
@@ -12532,27 +12828,116 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême d’Elisabeth Foy, 16 avril 1719, Terre-de-Bas",
+            "url": "https://www.geneanet.org/registres/view/360177/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Jean Vangout et Elisabeth Foy, 23 septembre 1739, Terre-de-Haut",
+            "url": "https://www.geneanet.org/registres/view/363450/2"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance d’Etienne Foy, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=foy&p=etienne&oc=0&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ],
+        "lieuNaissance": "Terre-de-Haut"
+      },
+      {
+        "nom": "Catherine Victoire Etienne FOY",
+        "sexe": "F",
+        "mariages": [
+          {
+            "date": "22/05/1747",
+            "lieu": "Terre-de-Haut",
+            "avec": "Jean DUGAS"
+          }
+        ],
+        "note": "son mari vient de Bordeaux",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage de Jean Dugas et Catherine Victoire Etienne Foy, 22 mai 1747, Terre-de-Haut",
+            "url": "https://www.geneanet.org/registres/view/359225/2"
           }
         ]
       },
       {
-        "nom": "Etienne FOY",
-        "sexe": "M",
+        "nom": "Rose Constance FOY",
+        "sexe": "F",
+        "naissance": "28/08/1727",
+        "lieuNaissance": "Terre-de-Haut",
         "mariages": [
           {
-            "date": "04/09/1736",
+            "date": "20/05/1749",
             "lieu": "Terre-de-Haut",
-            "avec": "Marie VANGOUT"
+            "avec": "Jean Baptiste ROBIN"
+          }
+        ],
+        "note": "son mari est un autre Jean Baptiste Robin, fils d’Antoine, de Terre-de-Bas",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Rose Constance Foy, 14 septembre 1727, Terre-de-Bas",
+            "url": "https://www.geneanet.org/registres/view/362305/3"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Jean Baptiste Robin et Rose Constance Foy, 20 mai 1749, Terre-de-Haut",
+            "url": "https://www.geneanet.org/registres/view/359158/2"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Baptiste FOY",
+        "sexe": "M",
+        "naissance": "19/08/1734",
+        "lieuNaissance": "Terre-de-Haut",
+        "mariages": [
+          {
+            "date": "06/07/1756",
+            "lieu": "Terre-de-Haut",
+            "avec": "Marie Françoise BRIDE"
           }
         ],
         "sources": [
           {
-            "type": "arbre",
-            "titre": "Descendance d’Etienne Foy, arbre de David Quénéhervé (Geneanet)",
-            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=foy&p=etienne&oc=0&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+            "type": "acte",
+            "titre": "Baptême de Jean Baptiste Foy, 7 septembre 1734, Terre-de-Haut",
+            "url": "https://www.geneanet.org/registres/view/359196/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Jean Baptiste Foy et Marie Françoise Bride, 6 juillet 1756, Terre-de-Haut",
+            "url": "https://www.geneanet.org/registres/view/361994/2"
+          }
+        ]
+      },
+      {
+        "nom": "Pierre Olivier FOY",
+        "sexe": "M",
+        "naissance": "31/05/1738",
+        "lieuNaissance": "Terre-de-Haut",
+        "mariages": [
+          {
+            "date": "06/02/1758",
+            "lieu": "Terre-de-Haut",
+            "avec": "Marguerite FOY"
+          }
+        ],
+        "note": "sa femme est sa cousine germaine, fille de Noël Foy : il leur faut une dispense",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Pierre Olivier Foy, 9 juin 1738, Terre-de-Haut",
+            "url": "https://www.geneanet.org/registres/view/363579/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Pierre Olivier Foy et Marguerite Foy, 6 février 1758, Terre-de-Haut",
+            "url": "https://www.geneanet.org/registres/view/361783/2"
           }
         ]
       }
@@ -14905,7 +15290,7 @@
     "mere": "Magdeleine ROBIN",
     "recherche": {
       "complete": false,
-      "texte": "Liste de l’arbre de David Quénéhervé. Les registres restent à lire pour la vérifier. La première femme du père, née à Nantes, meurt en 1730."
+      "texte": "Registres de Trois-Rivières lus du mariage, en 1733, à la mort du père, en 1754. Le baptême de Rose Gertrude n’y est pas : il vient de l’arbre de David Quénéhervé. La première femme du père, née à Nantes, meurt en 1730 ; les registres de Capesterre-Belle-Eau restent à lire."
     },
     "enfants": [
       {
@@ -14972,6 +15357,11 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de Marie Thérèse Desamis, 23 septembre 1736, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/363006/2"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=desamis&p=francois&oc=1&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
@@ -14984,6 +15374,11 @@
         "naissance": "20/08/1741",
         "lieuNaissance": "Trois-Rivières",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Marie Anne Desamis, 4 septembre 1741, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/359994/2"
+          },
           {
             "type": "arbre",
             "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
@@ -15019,6 +15414,11 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de Gertrude Desamis, 7 août 1746, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/363544/4"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=desamis&p=francois&oc=1&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
@@ -15028,7 +15428,7 @@
       {
         "nom": "Joachim DESAMIS",
         "sexe": "M",
-        "naissance": "19/06/1748",
+        "naissance": "19/06/1749",
         "lieuNaissance": "Trois-Rivières",
         "deces": "22/11/1825",
         "lieuDeces": "La Désirade",
@@ -15041,6 +15441,11 @@
           }
         ],
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Joachim Desamis, 28 juin 1749, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/363133/2"
+          },
           {
             "type": "arbre",
             "titre": "Descendance de François Desamis, arbre de David Quénéhervé (Geneanet)",
@@ -15848,7 +16253,7 @@
     "mere": "Marie Cécile JOUSSEAUME",
     "recherche": {
       "complete": false,
-      "texte": "Liste d’un arbre Geneanet (« m658 »). Les registres restent à lire pour la vérifier. L’arbre donne à Jean et à Gilles des dates de naissance impossibles, avant les 15 ans de leur mère : elles ne sont pas reprises."
+      "texte": "Liste d’un arbre Geneanet (« m658 »), en partie vérifiée dans les registres de Terre-de-Bas. Ils manquent presque tous avant 1700. L’arbre donne à Jean et à Gilles des dates de naissance impossibles, avant les 15 ans de leur mère : elles ne sont pas reprises."
     },
     "enfants": [
       {
@@ -15896,6 +16301,11 @@
           }
         ],
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage de François Lemire et Cécile Foy, 4 avril 1701, Terre-de-Bas",
+            "url": "https://www.geneanet.org/registres/view/359484/3"
+          },
           {
             "type": "etude",
             "titre": "La famille Lemire des Saintes, revue GHC (2015)",
@@ -15962,7 +16372,7 @@
     "mere": "Jeanne LEMIRE",
     "recherche": {
       "complete": false,
-      "texte": "Liste d’un arbre Geneanet (« m658 »). Les registres restent à lire pour la vérifier. Le décès de François donné par l’arbre est en fait celui de sa sœur Marguerite."
+      "texte": "Registres de Terre-de-Bas lus : ils manquent de 1693 à 1699 et de 1712 à 1715. Le décès de François donné par un arbre est en fait celui de sa sœur Marguerite."
     },
     "enfants": [
       {
@@ -15976,9 +16386,28 @@
         "note": "baptisé le 26 août 1692 à Terre-de-Bas",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de François L’Eau, 26 août 1692, Terre-de-Bas",
+            "url": "https://www.geneanet.org/registres/view/363359/1"
+          },
+          {
             "type": "arbre",
             "titre": "Fiche de François L’Eau, arbre de « m658 » (Geneanet)",
             "url": "https://gw.geneanet.org/m658?lang=fr&n=l+eau&p=francois"
+          }
+        ]
+      },
+      {
+        "nom": "Marie L’EAU",
+        "sexe": "F",
+        "naissance": "13/07/1702",
+        "lieuNaissance": "Terre-de-Haut",
+        "note": "marraine de sa nièce Marie Jeanne Foy en 1721",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Marie L’Eau, 7 août 1702, Terre-de-Bas",
+            "url": "https://www.geneanet.org/registres/view/363720/3"
           }
         ]
       }
@@ -15989,7 +16418,7 @@
     "mere": "Anne HEBERT",
     "recherche": {
       "complete": false,
-      "texte": "Liste d’une étude publiée dans la revue GHC en 2015, d’après les registres et les recensements. Beaucoup de dates sont approximatives."
+      "texte": "Liste d’une étude publiée dans la revue GHC en 2015, d’après les registres et les recensements. Beaucoup de dates sont approximatives. Plusieurs actes ont été relus à Terre-de-Bas et à Trois-Rivières."
     },
     "enfants": [
       {
@@ -16069,6 +16498,11 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Mariage de François Lemire et Cécile Foy, 4 avril 1701, Terre-de-Bas",
+            "url": "https://www.geneanet.org/registres/view/359484/3"
+          },
+          {
             "type": "etude",
             "titre": "La famille Lemire des Saintes, revue GHC (2015)",
             "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
@@ -16090,6 +16524,11 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Mariage de Gilles Vangout et Marie Lemire, 26 août 1704, Terre-de-Bas",
+            "url": "https://www.geneanet.org/registres/view/362156/2"
+          },
+          {
             "type": "etude",
             "titre": "La famille Lemire des Saintes, revue GHC (2015)",
             "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
@@ -16101,8 +16540,13 @@
         "sexe": "M",
         "deces": "24/05/1687",
         "lieuDeces": "Terre-de-Bas",
-        "note": "mort par accident",
+        "note": "mort par accident, à cinq ou six ans",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Sépulture de Jeannot Lemire, mai 1687, Terre-de-Bas",
+            "url": "https://www.geneanet.org/registres/view/360884/3"
+          },
           {
             "type": "etude",
             "titre": "La famille Lemire des Saintes, revue GHC (2015)",
@@ -16117,7 +16561,7 @@
     "mere": "Anne LÉCHELLE",
     "recherche": {
       "complete": false,
-      "texte": "Liste d’un arbre Geneanet (« m658 »). Les registres restent à lire pour la vérifier. Le lien entre Louis et Michel est lui-même une piste."
+      "texte": "Liste d’un arbre Geneanet (« m658 »), complétée par les registres de Trois-Rivières, lus de 1678 à 1757. Ceux de Basse-Terre restent à lire. Le lien entre Louis et Michel est lui-même une piste."
     },
     "enfants": [
       {
@@ -16178,6 +16622,11 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Mariage de Guillaume Robin et Marie Anne Delanay, 30 juin 1733, Vieux-Fort",
+            "url": "https://www.geneanet.org/registres/view/360115/3"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de Michel Robin, arbre de « m658 » (Geneanet)",
             "url": "https://gw.geneanet.org/m658?lang=fr&n=robin&p=michel&oc=3&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
@@ -16189,9 +16638,55 @@
         "sexe": "M",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de François Robin, 22 août 1704, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/360617/3"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de Michel Robin, arbre de « m658 » (Geneanet)",
             "url": "https://gw.geneanet.org/m658?lang=fr&n=robin&p=michel&oc=3&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ],
+        "naissance": "vers août 1704",
+        "lieuNaissance": "Trois-Rivières"
+      },
+      {
+        "nom": "Marie ROBIN",
+        "sexe": "F",
+        "lieuNaissance": "Trois-Rivières",
+        "mariages": [
+          {
+            "date": "08/07/1728",
+            "lieu": "Trois-Rivières",
+            "avec": "Louis LABROUSSE"
+          }
+        ],
+        "note": "son mari vient du diocèse d’Avranches",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage de Louis Labrousse et Marie Robin, 8 juillet 1728, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/360998/3"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Anne ROBIN",
+        "sexe": "F",
+        "lieuNaissance": "Les Saintes",
+        "mariages": [
+          {
+            "date": "26/04/1729",
+            "lieu": "Trois-Rivières",
+            "avec": "François ETIENNE"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage de François Etienne et Marie Anne Robin, 26 avril 1729, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/362692/3"
           }
         ]
       },
@@ -16203,6 +16698,11 @@
         "deces": "05/01/1735",
         "lieuDeces": "Trois-Rivières",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Sépulture d’Antoine Robin, 5 janvier 1735, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/361545/2"
+          },
           {
             "type": "arbre",
             "titre": "Descendance de Michel Robin, arbre de « m658 » (Geneanet)",
@@ -16217,7 +16717,7 @@
     "mere": "Gertrude RENOU LA TOUR",
     "recherche": {
       "complete": false,
-      "texte": "Liste d’un arbre Geneanet (« m658 »). Les registres restent à lire pour la vérifier. Cet arbre appelle notre ancêtre Marie Gertrude, née en 1689, et non Marie Anne."
+      "texte": "Registres lus : Trois-Rivières de 1687 à 1704 et Terre-de-Bas de 1700 à 1710. Le couple a eu une Marie Gertrude, baptisée le 22 juin 1689 à Trois-Rivières. D’après un arbre, c’est elle la femme de Louis Robin. Aucun acte ne le dit, et ses cousines s’appellent aussi Marie. Marie Anne, née en 1705, est trop jeune pour être notre ancêtre, mère dès 1710."
     },
     "enfants": [
       {
@@ -16229,9 +16729,19 @@
         "naissance": "juin 1691",
         "lieuNaissance": "Trois-Rivières",
         "deces": "09/07/1744",
-        "lieuDeces": "Terre-de-Bas",
-        "note": "mariée à Pierre Bédée",
+        "lieuDeces": "Terre-de-Haut",
+        "note": "ondoyée à la maison, car on la croyait en danger de mort ; mariée à Pierre Bédé",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Marguerite Millard, 23 juin 1691, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/362098/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Sépulture de Marguerite Millard, 9 juillet 1744, Terre-de-Haut",
+            "url": "https://www.geneanet.org/registres/view/363855/2"
+          },
           {
             "type": "arbre",
             "titre": "Descendance de Léger Millard, arbre de « m658 » (Geneanet)",
@@ -16242,12 +16752,17 @@
       {
         "nom": "Jeanne MILLARD",
         "sexe": "F",
-        "naissance": "1693",
+        "naissance": "07/10/1693",
         "lieuNaissance": "Trois-Rivières",
         "deces": "31/01/1772",
         "lieuDeces": "Terre-de-Haut",
         "note": "mariée à Josselin Vanove",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Jeanne Millard, à trois jours, 10 octobre 1693, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/359828/2"
+          },
           {
             "type": "arbre",
             "titre": "Descendance de Léger Millard, arbre de « m658 » (Geneanet)",
@@ -16259,7 +16774,7 @@
         "nom": "Jean Baptiste MILLARD",
         "sexe": "M",
         "naissance": "02/09/1702",
-        "lieuNaissance": "Terre-de-Bas",
+        "lieuNaissance": "Terre-de-Haut",
         "note": "sa femme est de la famille de Jeanne Lemire, autre ancêtre de Stéphane",
         "mariages": [
           {
@@ -16269,6 +16784,11 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de Jean Baptiste Millard, 3 septembre 1702, Terre-de-Bas",
+            "url": "https://www.geneanet.org/registres/view/363720/3"
+          },
+          {
             "type": "etude",
             "titre": "La famille Lemire des Saintes, revue GHC (2015)",
             "url": "https://www.ghcaraibe.org/articles/2015-art25.pdf"
@@ -16277,6 +16797,19 @@
             "type": "arbre",
             "titre": "Descendance de Léger Millard, arbre de « m658 » (Geneanet)",
             "url": "https://gw.geneanet.org/m658?lang=fr&n=millard&p=leger&oc=0&m=D&t=I&v=2&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Marie Anne MILLARD",
+        "sexe": "F",
+        "naissance": "vers décembre 1705",
+        "lieuNaissance": "Terre-de-Haut",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Marie Anne Millard, 9 décembre 1705, Terre-de-Bas",
+            "url": "https://www.geneanet.org/registres/view/359117/2"
           }
         ]
       }

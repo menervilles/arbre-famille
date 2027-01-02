@@ -11184,15 +11184,19 @@
                                       "id": "foy",
                                       "nom": "Marie Jeanne FOY",
                                       "sexe": "F",
-                                      "naissance": "vers 1721",
-                                      "lieuNaissance": "Les Saintes",
+                                      "naissance": "novembre 1721",
+                                      "lieuNaissance": "Terre-de-Haut",
                                       "deces": "30/04/1792",
                                       "lieuDeces": "La Désirade",
                                       "histoire": [
                                         {
                                           "titre": "Deux fois mariée",
-                                          "texte": "Marie Jeanne naît aux Saintes vers 1721. Elle s’y marie en 1742 avec Gilles Vangout. Veuve, elle épouse Bernard Saint-Auret à La Désirade en 1757.",
+                                          "texte": "Marie Jeanne naît à Terre-de-Haut, aux Saintes, en novembre 1721. Elle s’y marie en 1742 avec Gilles Vangout. Les mariés et les parents de Marie Jeanne signent tous d’une croix. Veuve, elle épouse Bernard Saint-Auret à La Désirade en 1757.",
                                           "liens": [
+                                            {
+                                              "titre": "Mariage de 1742",
+                                              "url": "https://www.geneanet.org/registres/view/360645/2"
+                                            },
                                             {
                                               "titre": "Étude sur Bernard Saint-Auret",
                                               "url": "https://famillesdeladesirade.over-blog.com/2015/11/quelle-est-la-filiation-de-bernard-saint-auret.html"
@@ -11208,9 +11212,29 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=foy&p=etienne&oc=0&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ]
+                                        },
+                                        {
+                                          "titre": "Baptisées le même jour",
+                                          "texte": "Le 27 décembre 1721, le curé vient baptiser les enfants de Terre-de-Haut. Il écrit l’acte de Marie Anne Robin, trois semaines, puis juste après celui de Marie Jeanne Foy, six semaines. Les deux petites filles sont des ancêtres de Stéphane. Elles finissent toutes les deux leur vie à La Désirade.",
+                                          "liens": [
+                                            {
+                                              "titre": "Les deux baptêmes, 27 décembre 1721",
+                                              "url": "https://www.geneanet.org/registres/view/360663/3"
+                                            }
+                                          ]
                                         }
                                       ],
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Marie Jeanne Foy, 27 décembre 1721, Terre-de-Bas",
+                                          "url": "https://www.geneanet.org/registres/view/360663/3"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Gilles Vangout et Marie Jeanne Foy, 24 septembre 1742, Terre-de-Haut",
+                                          "url": "https://www.geneanet.org/registres/view/360645/2"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Sépulture de Marie Jeanne Foy, 1er mai 1792, La Désirade",
@@ -11251,6 +11275,16 @@
                                               "url": "https://www.geneanet.org/registres/view/360738/2"
                                             },
                                             {
+                                              "type": "acte",
+                                              "titre": "Sépulture d’Etienne Foy, 28 mars 1751, Terre-de-Haut",
+                                              "url": "https://www.geneanet.org/registres/view/362211/3"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême d’un enfant Foy, prénom en blanc, 11 septembre 1687, Terre-de-Bas",
+                                              "url": "https://www.geneanet.org/registres/view/360884/2"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Arbre Geneanet de m658",
                                               "url": "https://gw.geneanet.org/m658?lang=fr&n=foy&p=etienne"
@@ -11261,11 +11295,10 @@
                                               "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=saint+auret&p=aimmee&m=A&t=Z&v=6&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                             }
                                           ],
-                                          "naissance": "11/09/1687",
-                                          "lieuNaissance": "Terre-de-Bas",
+                                          "naissance": "septembre 1687",
                                           "deces": "28/03/1751",
                                           "lieuDeces": "Terre-de-Haut",
-                                          "note": "habitant de Terre-de-Haut",
+                                          "note": "habitant de Terre-de-Haut. Le curé a laissé le prénom en blanc sur l’acte de baptême du 11 septembre 1687 : c’est probablement le sien.",
                                           "histoire": [
                                             {
                                               "titre": "Une croix en guise de signature",
@@ -11441,6 +11474,11 @@
                                               "url": "https://www.geneanet.org/registres/view/360738/2"
                                             },
                                             {
+                                              "type": "acte",
+                                              "titre": "Sépulture de Marguerite L’Eau, 7 février 1756, Terre-de-Haut",
+                                              "url": "https://www.geneanet.org/registres/view/361994/2"
+                                            },
+                                            {
                                               "type": "arbre",
                                               "titre": "Arbre Geneanet de m658",
                                               "url": "https://gw.geneanet.org/m658?lang=fr&n=l%27eau&p=marguerite"
@@ -11452,7 +11490,7 @@
                                             }
                                           ],
                                           "naissance": "1694",
-                                          "deces": "02/1756",
+                                          "deces": "février 1756",
                                           "lieuDeces": "Terre-de-Haut",
                                           "mariages": [
                                             {
@@ -11462,6 +11500,22 @@
                                             }
                                           ],
                                           "fratrie": "jean-leau-jeanne-lemire",
+                                          "histoire": [
+                                            {
+                                              "titre": "À l’entrée de l’église",
+                                              "texte": "Marguerite et son mari reposent au même endroit : le cimetière, à l’entrée de l’église de Terre-de-Haut. Etienne y est enterré en mars 1751, Marguerite en février 1756.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Sépulture d’Etienne, 1751",
+                                                  "url": "https://www.geneanet.org/registres/view/362211/3"
+                                                },
+                                                {
+                                                  "titre": "Sépulture de Marguerite, 1756",
+                                                  "url": "https://www.geneanet.org/registres/view/361994/2"
+                                                }
+                                              ]
+                                            }
+                                          ],
                                           "parents": [
                                             {
                                               "nom": "Jean L’EAU",
@@ -11472,6 +11526,16 @@
                                                   "type": "acte",
                                                   "titre": "Mariage Foy et L’Eau, 13 novembre 1710, Terre-de-Bas",
                                                   "url": "https://www.geneanet.org/registres/view/360738/2"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de François L’Eau, 26 août 1692, Terre-de-Bas",
+                                                  "url": "https://www.geneanet.org/registres/view/363359/1"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de Marie L’Eau, 7 août 1702, Terre-de-Bas",
+                                                  "url": "https://www.geneanet.org/registres/view/363720/3"
                                                 },
                                                 {
                                                   "type": "etude",
@@ -11498,12 +11562,22 @@
                                               "sexe": "F",
                                               "naissance": "vers 1676",
                                               "lieuNaissance": "Les Saintes",
-                                              "note": "morte peut-être le 12 mai 1760 à Terre-de-Haut",
+                                              "note": "une Jeanne Lemire d’environ 80 ans, née aux Saintes, est enterrée le 12 mai 1760 à Terre-de-Haut : c’est peut-être elle",
                                               "sources": [
                                                 {
                                                   "type": "acte",
                                                   "titre": "Mariage Foy et L’Eau, 13 novembre 1710, Terre-de-Bas",
                                                   "url": "https://www.geneanet.org/registres/view/360738/2"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême de François L’Eau, 26 août 1692, Terre-de-Bas",
+                                                  "url": "https://www.geneanet.org/registres/view/363359/1"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture d’une Jeanne Lemire, 12 mai 1760, Terre-de-Haut",
+                                                  "url": "https://www.geneanet.org/registres/view/363607/2"
                                                 },
                                                 {
                                                   "type": "etude",
@@ -11520,6 +11594,11 @@
                                                   "lieuDeces": "Trois-Rivières",
                                                   "note": "habitant de Terre-de-Haut",
                                                   "sources": [
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Sépulture de François Lemire, 27 juin 1684, Trois-Rivières",
+                                                      "url": "https://www.geneanet.org/registres/view/361789/2"
+                                                    },
                                                     {
                                                       "type": "etude",
                                                       "titre": "La famille Lemire des Saintes (GHC, 2015)",
@@ -14216,11 +14295,16 @@
                                   "id": "robinMA21",
                                   "nom": "Marie Anne ROBIN",
                                   "sexe": "F",
-                                  "naissance": "vers 1721",
-                                  "lieuNaissance": "Les Saintes",
+                                  "naissance": "décembre 1721",
+                                  "lieuNaissance": "Terre-de-Haut",
                                   "deces": "07/01/1791",
                                   "lieuDeces": "La Désirade",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Marie Anne Robin, 27 décembre 1721, Terre-de-Bas",
+                                      "url": "https://www.geneanet.org/registres/view/360663/3"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Mariage Devarieux et Robin, 8 février 1741, Saint-François",
@@ -14254,6 +14338,16 @@
                                           "url": "https://www.geneanet.org/registres/view/363021/4"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "titre": "Baptisées le même jour",
+                                      "texte": "Marie Anne a trois semaines quand le curé la baptise, le 27 décembre 1721. Sa marraine est Madeleine Robin. L’acte suivant est celui de Marie Jeanne Foy, six semaines. Les deux petites filles sont des ancêtres de Stéphane.",
+                                      "liens": [
+                                        {
+                                          "titre": "Les deux baptêmes, 27 décembre 1721",
+                                          "url": "https://www.geneanet.org/registres/view/360663/3"
+                                        }
+                                      ]
                                     }
                                   ],
                                   "parents": [
@@ -14266,15 +14360,23 @@
                                       "histoire": [
                                         {
                                           "titre": "Les Robin viennent des Saintes",
-                                          "texte": "Les enfants de Louis naissent aux Saintes, puis la famille passe à La Désirade. Stéphane descend de quatre d’entre eux : Marie, Jean Baptiste, Marie Anne et Magdeleine.",
+                                          "texte": "Les premiers enfants de Louis naissent aux Saintes. De 1724 à 1733 environ, la famille vit à Trois-Rivières. En 1741, Louis habite La Désirade. Stéphane descend de quatre de ses enfants : Marie, Jean Baptiste, Marie Anne et Magdeleine.",
                                           "liens": [
                                             {
-                                              "titre": "Ancêtres de Michel Archange (D. Quénéhervé)",
-                                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=9&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                              "titre": "Baptême de 1718, aux Saintes",
+                                              "url": "https://www.geneanet.org/registres/view/362379/2"
                                             },
                                             {
-                                              "titre": "Ancêtres de René (D. Quénéhervé)",
-                                              "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                              "titre": "Baptême de 1724, à Trois-Rivières",
+                                              "url": "https://www.geneanet.org/registres/view/360957/2"
+                                            },
+                                            {
+                                              "titre": "Mariage de 1733, à Trois-Rivières",
+                                              "url": "https://www.geneanet.org/registres/view/361287/3"
+                                            },
+                                            {
+                                              "titre": "Mariage de 1741, à Terre-de-Haut",
+                                              "url": "https://www.geneanet.org/registres/view/359291/2"
                                             }
                                           ]
                                         },
@@ -14308,6 +14410,21 @@
                                           "type": "acte",
                                           "titre": "Inhumation de Louis Robin, 13 mai 1756, La Désirade",
                                           "url": "https://www.geneanet.org/registres/view/362229/4"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Baptême de Jean Baptiste Robin, 16 août 1718, Terre-de-Bas",
+                                          "url": "https://www.geneanet.org/registres/view/362379/2"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de Pierre Constantin et Marie Robin, 1er juin 1728, Trois-Rivières",
+                                          "url": "https://www.geneanet.org/registres/view/360998/2"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Mariage de René Desamis et Magdelaine Robin, 20 octobre 1733, Trois-Rivières",
+                                          "url": "https://www.geneanet.org/registres/view/361287/3"
                                         },
                                         {
                                           "type": "acte",
@@ -14386,6 +14503,11 @@
                                           "hypothese": "lien avec Louis donné par un arbre, acte à trouver",
                                           "sources": [
                                             {
+                                              "type": "acte",
+                                              "titre": "Sépulture d’Anne Léchelle, 16 septembre 1757, Trois-Rivières",
+                                              "url": "https://www.geneanet.org/registres/view/360169/4"
+                                            },
+                                            {
                                               "type": "releve",
                                               "titre": "Recensement de la Guadeloupe, 1664 (Archives nationales d’outre-mer, transcrit par GHC)",
                                               "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
@@ -14404,7 +14526,7 @@
                                           "histoire": [
                                             {
                                               "titre": "Une des deux jumelles",
-                                              "texte": "En 1664, l’employé du recensement inscrit deux bébés d’un an à Vieux-Fort : Catherine, « fille besonne », et Anne, « sa sœur aussi besonne ». Besonne veut dire jumelle. Anne épouse Michel Robin vers 1678 et a au moins dix enfants. D’après un arbre, elle meurt à 94 ans.",
+                                              "texte": "En 1664, l’employé du recensement inscrit deux bébés d’un an à Vieux-Fort : Catherine, « fille besonne », et Anne, « sa sœur aussi besonne ». Besonne veut dire jumelle. Anne épouse Michel Robin vers 1678 et a au moins dix enfants.",
                                               "liens": [
                                                 {
                                                   "titre": "Recensement de 1664",
@@ -14413,10 +14535,24 @@
                                                 {
                                                   "titre": "La famille Léchelle (GHC)",
                                                   "url": "https://www.ghcaraibe.org/bul/ghc070/p1323.html"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "titre": "Cent douze ans, d’après le curé",
+                                              "texte": "Anne est enterrée à Trois-Rivières le 16 septembre 1757. Le curé lui donne « environ cent douze ans ». Le recensement de 1664 permet de vérifier : elle avait alors un an. Elle est donc morte vers 94 ans, ce qui est déjà très rare. Son mari Michel, lui, est noté à « plus de cent ans » en 1734.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Sépulture d’Anne, 1757",
+                                                  "url": "https://www.geneanet.org/registres/view/360169/4"
                                                 },
                                                 {
-                                                  "titre": "Arbre de m658",
-                                                  "url": "https://gw.geneanet.org/m658?lang=fr&n=lechelle&p=anne"
+                                                  "titre": "Recensement de 1664",
+                                                  "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+                                                },
+                                                {
+                                                  "titre": "Sépulture de Michel, 1734",
+                                                  "url": "https://www.geneanet.org/registres/view/361545/2"
                                                 }
                                               ]
                                             }
@@ -14467,7 +14603,7 @@
                                     },
                                     {
                                       "id": "millard",
-                                      "nom": "Marie Anne MILLARD",
+                                      "nom": "Marie MILLARD",
                                       "sexe": "F",
                                       "deces": "20/02/1763",
                                       "lieuDeces": "La Désirade",
@@ -14479,8 +14615,8 @@
                                         },
                                         {
                                           "type": "acte",
-                                          "titre": "Inhumation de Marie Millard, 21 février 1763, La Désirade",
-                                          "url": "https://www.geneanet.org/registres/view/361871/4"
+                                          "titre": "Baptême de Marie Robin, sa fille, 28 décembre 1710, Terre-de-Bas",
+                                          "url": "https://www.geneanet.org/registres/view/360738/3"
                                         },
                                         {
                                           "type": "acte",
@@ -14499,6 +14635,7 @@
                                         }
                                       ],
                                       "fratrie": "jean-millard-gertrude-renou-la-tour",
+                                      "note": "nommée « Marie Millard » dans tous les actes lus. Un arbre l’appelle Marie Gertrude, baptisée le 22 juin 1689 à Trois-Rivières.",
                                       "parents": [
                                         {
                                           "id": "jean-millard-1659",
@@ -14879,7 +15016,7 @@
                                   "id": "robinJB18",
                                   "nom": "Jean Baptiste ROBIN",
                                   "sexe": "M",
-                                  "naissance": "1718",
+                                  "naissance": "août 1718",
                                   "lieuNaissance": "Terre-de-Haut",
                                   "deces": "08/10/1788",
                                   "lieuDeces": "La Désirade",
@@ -14901,8 +15038,12 @@
                                     },
                                     {
                                       "titre": "Trois mariages",
-                                      "texte": "Jean Baptiste naît à Terre-de-Haut, aux Saintes, en 1718. Il se marie en 1741, en 1750 et en 1769. Stéphane descend de ses deuxième et troisième mariages.",
+                                      "texte": "Jean Baptiste naît à Terre-de-Haut, aux Saintes, en août 1718. En 1741, il y retourne pour épouser Geneviève Gressant, fille d’un sergent de milice. Il se remarie en 1750, puis en 1769. Stéphane descend de ses deuxième et troisième mariages.",
                                       "liens": [
+                                        {
+                                          "titre": "Acte de 1741",
+                                          "url": "https://www.geneanet.org/registres/view/359291/2"
+                                        },
                                         {
                                           "titre": "Acte de 1750",
                                           "url": "https://www.geneanet.org/registres/view/363840/12"
@@ -14951,6 +15092,16 @@
                                     }
                                   ],
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Baptême de Jean Baptiste Robin, 16 août 1718, Terre-de-Bas",
+                                      "url": "https://www.geneanet.org/registres/view/362379/2"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Mariage de Jean Baptiste Robin et Geneviève Gressant, 6 novembre 1741, Terre-de-Haut",
+                                      "url": "https://www.geneanet.org/registres/view/359291/2"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Mariage Robin et Seveaux, 4 octobre 1750, Saint-François",
@@ -17818,7 +17969,7 @@
                                           "url": "https://www.geneanet.org/registres/view/361342/5"
                                         },
                                         {
-                                          "type": "releve",
+                                          "type": "acte",
                                           "titre": "Baptême de Magdelaine Elisabeth Desamis, 5 août 1739, Trois-Rivières",
                                           "url": "https://www.geneanet.org/registres/view/361203/3"
                                         },
@@ -17846,11 +17997,16 @@
                                           "nom": "René Joachim DESAMIS",
                                           "sexe": "M",
                                           "lieuNaissance": "Grand’Landes",
-                                          "deces": "1754",
+                                          "deces": "mai 1754",
                                           "lieuDeces": "Trois-Rivières",
                                           "sources": [
                                             {
-                                              "type": "releve",
+                                              "type": "acte",
+                                              "titre": "Mariage de René Desamis et Magdelaine Robin, 20 octobre 1733, Trois-Rivières",
+                                              "url": "https://www.geneanet.org/registres/view/361287/3"
+                                            },
+                                            {
+                                              "type": "acte",
                                               "titre": "Décès de René Desamis, 26 mai 1754, Trois-Rivières",
                                               "url": "https://www.geneanet.org/registres/view/360788/2"
                                             },
@@ -17863,6 +18019,7 @@
                                           "mariages": [
                                             {
                                               "date": "20/10/1733",
+                                              "lieu": "Trois-Rivières",
                                               "avec": "Magdeleine ROBIN"
                                             }
                                           ],
@@ -17898,7 +18055,12 @@
                                           "sexe": "F",
                                           "sources": [
                                             {
-                                              "type": "releve",
+                                              "type": "acte",
+                                              "titre": "Mariage de René Desamis et Magdelaine Robin, 20 octobre 1733, Trois-Rivières",
+                                              "url": "https://www.geneanet.org/registres/view/361287/3"
+                                            },
+                                            {
+                                              "type": "acte",
                                               "titre": "Baptême de Magdelaine Elisabeth Desamis, 5 août 1739, Trois-Rivières",
                                               "url": "https://www.geneanet.org/registres/view/361203/3"
                                             },
@@ -17911,10 +18073,13 @@
                                           "mariages": [
                                             {
                                               "date": "20/10/1733",
+                                              "lieu": "Trois-Rivières",
                                               "avec": "René Joachim DESAMIS"
                                             }
                                           ],
                                           "fratrie": "louis-robin-marie-anne-millard",
+                                          "lieuNaissance": "Les Saintes",
+                                          "note": "en 1721, une Madeleine Robin est la marraine de Marie Anne Robin : c’est sans doute elle",
                                           "parents": [
                                             {
                                               "voir": "robinL"
@@ -18398,8 +18563,13 @@
                                           "sexe": "M",
                                           "sources": [
                                             {
-                                              "type": "releve",
-                                              "titre": "Mariage Gauder et Robin, 9 septembre 1738, Trois-Rivières",
+                                              "type": "acte",
+                                              "titre": "Baptême de Simon Gauder, 22 mars 1705, Trois-Rivières",
+                                              "url": "https://www.geneanet.org/registres/view/361752/1"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Simon Gauder et Marie Robin, 9 septembre 1738, Trois-Rivières",
                                               "url": "https://www.geneanet.org/registres/view/360792/3"
                                             },
                                             {
@@ -18414,7 +18584,7 @@
                                               "texte": "En épousant Marie Robin, en septembre 1738, Simon reconnaît avec elle leur fille Marie Thérèse, baptisée trois semaines plus tôt. On le surnomme « Chollet ».",
                                               "liens": [
                                                 {
-                                                  "titre": "Relevé de 1738",
+                                                  "titre": "Mariage de 1738",
                                                   "url": "https://www.geneanet.org/registres/view/360792/3"
                                                 }
                                               ]
@@ -18428,15 +18598,73 @@
                                             }
                                           ],
                                           "fratrie": "henry-gauder-rose-toquiny",
+                                          "naissance": "20/03/1705",
+                                          "lieuNaissance": "Trois-Rivières",
+                                          "note": "dit Chollet, comme son père",
                                           "parents": [
                                             {
                                               "nom": "Henry GAUDER",
                                               "sexe": "M",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Mariage d’Henry Gauder et Rose Toquiny, 10 novembre 1698, Trois-Rivières",
+                                                  "url": "https://www.geneanet.org/registres/view/360231/2"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Baptême d’Henry Gauder, 24 février 1721, Trois-Rivières",
+                                                  "url": "https://www.geneanet.org/registres/view/360966/4"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "metier": "forgeron",
+                                              "note": "dit Chollet ; mort avant avril 1741",
+                                              "mariages": [
+                                                {
+                                                  "date": "10/11/1698",
+                                                  "lieu": "Trois-Rivières",
+                                                  "avec": "Rose TOQUINY"
+                                                }
+                                              ],
+                                              "id": "gauderH",
+                                              "histoire": [
+                                                {
+                                                  "titre": "Henry le machoquet",
+                                                  "texte": "En février 1721, au baptême de son dernier fils, le curé écrit « Henry Gauder machoquet ». C’est un vieux mot créole : en Haïti, « machòkèt » veut encore dire forgeron. Henry sait écrire : il signe son mariage et plusieurs baptêmes de ses enfants.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Baptême de 1721",
+                                                      "url": "https://www.geneanet.org/registres/view/360966/4"
+                                                    },
+                                                    {
+                                                      "titre": "Le mot « machòkèt »",
+                                                      "url": "https://en.wiktionary.org/wiki/mach%C3%B2k%C3%A8t"
+                                                    },
+                                                    {
+                                                      "titre": "Mariage de 1698",
+                                                      "url": "https://www.geneanet.org/registres/view/360231/2"
+                                                    }
+                                                  ]
+                                                }
+                                              ],
+                                              "parents": [
+                                                {
+                                                  "id": "gauderHp",
+                                                  "nom": "Henry GAUDER",
+                                                  "sexe": "M",
+                                                  "note": "nommé au mariage de son fils ; la mère n’est pas indiquée",
+                                                  "sources": [
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Mariage d’Henry Gauder et Rose Toquiny, 10 novembre 1698, Trois-Rivières",
+                                                      "url": "https://www.geneanet.org/registres/view/360231/2"
+                                                    }
+                                                  ]
                                                 }
                                               ]
                                             },
@@ -18448,9 +18676,70 @@
                                               "lieuDeces": "Trois-Rivières",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Mariage d’Henry Gauder et Rose Toquiny, 10 novembre 1698, Trois-Rivières",
+                                                  "url": "https://www.geneanet.org/registres/view/360231/2"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Sépulture de Rose Toquiny, 1er avril 1741, Trois-Rivières",
+                                                  "url": "https://www.geneanet.org/registres/view/359864/3"
+                                                },
+                                                {
                                                   "type": "arbre",
                                                   "titre": "Arbre de David Quénéhervé, d’après les registres (Geneanet)",
                                                   "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=robin&p=michel+archange&m=A&t=Z&v=20&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
+                                                }
+                                              ],
+                                              "mariages": [
+                                                {
+                                                  "date": "10/11/1698",
+                                                  "lieu": "Trois-Rivières",
+                                                  "avec": "Henry GAUDER"
+                                                }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "Enterrée dans l’église",
+                                                  "texte": "Rose est « veuve de feu le sieur Gauder dit Chollet » quand elle meurt, le 31 mars 1741, vers soixante ans. On l’enterre le lendemain dans l’église de Trois-Rivières, du côté de l’évangile.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Sépulture de 1741",
+                                                      "url": "https://www.geneanet.org/registres/view/359864/3"
+                                                    }
+                                                  ]
+                                                }
+                                              ],
+                                              "parents": [
+                                                {
+                                                  "id": "simon-toquiny",
+                                                  "nom": "Simon TOQUINY",
+                                                  "sexe": "M",
+                                                  "note": "encore en vie en mars 1705 : il est parrain de son petit-fils Simon",
+                                                  "sources": [
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Mariage d’Henry Gauder et Rose Toquiny, 10 novembre 1698, Trois-Rivières",
+                                                      "url": "https://www.geneanet.org/registres/view/360231/2"
+                                                    },
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Baptême de Simon Gauder, 22 mars 1705, Trois-Rivières",
+                                                      "url": "https://www.geneanet.org/registres/view/361752/1"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "id": "anne-feret",
+                                                  "nom": "Anne FERET",
+                                                  "sexe": "F",
+                                                  "sources": [
+                                                    {
+                                                      "type": "acte",
+                                                      "titre": "Mariage d’Henry Gauder et Rose Toquiny, 10 novembre 1698, Trois-Rivières",
+                                                      "url": "https://www.geneanet.org/registres/view/360231/2"
+                                                    }
+                                                  ]
                                                 }
                                               ]
                                             }
@@ -18460,15 +18749,30 @@
                                           "id": "robinMa",
                                           "nom": "Marie ROBIN",
                                           "sexe": "F",
-                                          "naissance": "1710",
+                                          "naissance": "novembre 1710",
                                           "lieuNaissance": "Terre-de-Haut",
-                                          "deces": "1756",
+                                          "deces": "août 1756",
                                           "lieuDeces": "Trois-Rivières",
                                           "sources": [
                                             {
-                                              "type": "releve",
-                                              "titre": "Mariage Gauder et Robin, 9 septembre 1738, Trois-Rivières",
+                                              "type": "acte",
+                                              "titre": "Baptême de Marie Robin, 28 décembre 1710, Terre-de-Bas",
+                                              "url": "https://www.geneanet.org/registres/view/360738/3"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Pierre Constantin et Marie Robin, 1er juin 1728, Trois-Rivières",
+                                              "url": "https://www.geneanet.org/registres/view/360998/2"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Mariage de Simon Gauder et Marie Robin, 9 septembre 1738, Trois-Rivières",
                                               "url": "https://www.geneanet.org/registres/view/360792/3"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Sépulture de Marie Robin, 27 août 1756, Trois-Rivières",
+                                              "url": "https://www.geneanet.org/registres/view/360266/4"
                                             },
                                             {
                                               "type": "arbre",
@@ -18484,6 +18788,27 @@
                                             }
                                           ],
                                           "fratrie": "louis-robin-marie-anne-millard",
+                                          "note": "mariée deux fois",
+                                          "histoire": [
+                                            {
+                                              "titre": "Avec la permission du gouverneur",
+                                              "texte": "Marie a 17 ans quand elle épouse Pierre Constantin, né dans le diocèse d’Angoulême. Le gouverneur doit autoriser ce mariage. Ils vivent à Vieux-Fort et ont au moins deux enfants, dont un garçon mort à quelques jours. Veuve, Marie se remarie avec Simon Gauder en 1738.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Mariage de 1728",
+                                                  "url": "https://www.geneanet.org/registres/view/360998/2"
+                                                },
+                                                {
+                                                  "titre": "Sépulture du petit Pierre, 1734",
+                                                  "url": "https://www.geneanet.org/registres/view/359211/3"
+                                                },
+                                                {
+                                                  "titre": "Mariage de 1738",
+                                                  "url": "https://www.geneanet.org/registres/view/360792/3"
+                                                }
+                                              ]
+                                            }
+                                          ],
                                           "parents": [
                                             {
                                               "voir": "robinL"

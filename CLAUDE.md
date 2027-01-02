@@ -36,7 +36,7 @@ Pièges connus :
 
 Le site liste lui-même ce qui manque : vue Liste, « Ce qu'il reste à trouver » et « Sans acte pour l'instant ».
 
-Fait : La Désirade de 1754 à 1900 (frères et sœurs) ; Bretagne relue ; Angers ; une grande partie de Beautiran ; Portets (1702, 1715, 1718) ; Saint-François de Guadeloupe de 1697 à 1754.
+Fait : La Désirade de 1754 à 1900 (frères et sœurs) ; Bretagne relue ; Angers ; une grande partie de Beautiran ; Portets (1702, 1715, 1718) ; Saint-François de Guadeloupe de 1697 à 1754 ; les Saintes, Trois-Rivières et Vieux-Fort avant 1758.
 
 ### Actes à chercher
 
@@ -64,7 +64,7 @@ Il veut être prévenu pour passer sur un modèle plus puissant quand un acte re
 
 ## Prochaines étapes
 
-1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade est faite (méthode, relevé et sources de presse dans `recherches/desirade.md`). Savigny est bien avancée (registres, relevé et reste à faire dans `recherches/savigny.md`). Côté Line, Bordeaux, Bessens, Verdun-sur-Garonne (Savenès), le Pergain-Taillac et Astaffort sont avancés ; le reste à faire est dans `recherches/line.md` (Bordeaux et Brest : restes ; Castres est faite, Montredon commencé). Avoine est faite (`recherches/savigny.md`). Côté Stéphane, le tronc ancien vient des descendances de l'arbre `bretoncreole` ; le détail et le reste à faire sont dans `recherches/stephane.md`. Les Ménerville aux Abymes, avec les Ignan, Brigit et Bellon, sont avancés (`recherches/abymes.md`). Beautiran est bien avancé (`recherches/beautiran.md`). Saint-François est lu de 1697 à 1754 (`recherches/saint-francois.md`). Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
+1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade est faite (méthode, relevé et sources de presse dans `recherches/desirade.md`). Savigny est bien avancée (registres, relevé et reste à faire dans `recherches/savigny.md`). Côté Line, Bordeaux, Bessens, Verdun-sur-Garonne (Savenès), le Pergain-Taillac et Astaffort sont avancés ; le reste à faire est dans `recherches/line.md` (Bordeaux et Brest : restes ; Castres est faite, Montredon commencé). Avoine est faite (`recherches/savigny.md`). Côté Stéphane, le tronc ancien vient des descendances de l'arbre `bretoncreole` ; le détail et le reste à faire sont dans `recherches/stephane.md`. Les Ménerville aux Abymes, avec les Ignan, Brigit et Bellon, sont avancés (`recherches/abymes.md`). Beautiran est bien avancé (`recherches/beautiran.md`). Saint-François est lu de 1697 à 1754 (`recherches/saint-francois.md`). Les Saintes, Trois-Rivières et Vieux-Fort sont lus (`recherches/saintes.md`). Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
 2. Actes de la liste ci-dessus.
 3. Plan « Récit », ci-dessous.
 

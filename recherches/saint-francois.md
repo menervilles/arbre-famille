@@ -92,7 +92,7 @@ Format : année/vue, `g` ou `d` pour la page de gauche ou de droite. N : naissan
 - 1745/5d N 25/03/1745 b 11/4 JEAN BAPTISTE Devarieux, Charles François × M Françoise Langlois ; parrain Melchior, marraine M Rose, frère et soeur
 - 1745/6g S 27/04/1745 Louis Fortin, habitant, mort la veille avant midi, surpris par la mort (Louis fils Charles ou du Gosier : non précisé)
 - 1745/6d S 05/06/1745 François Léanville FILS ~22 ans (dans l'église) 
-- 1745/7g N 03/06/1745 b 12/6 Geneviève Robin, JB × Geneviève ALEXANDRE ; marraine Marie Millier(Millard) => 1re épouse de JB Robin = Geneviève Alexandre
+- 1745/7g N 03/06/1745 b 12/6 Geneviève Robin, JB × Geneviève ALEXANDRE ; marraine Marie Millier(Millard) => 1re épouse de JB Robin : en fait Geneviève GRESSANT, fille d’Alexandre (voir `saintes.md`)
 - 1745/7g-d b 19/06/1745 Marie Thérèse? Simon, Jean × Catherine Duval
 - 1745/8g N 04/07/1745 b 13?/7 Marie Françoise Seveaux, JB × M Magd Fauchon ; parrain François Reveste marguillier
 - 1745/9 Charles Duval × Marie Villeneuve : fils Pierre b 25/09/1745

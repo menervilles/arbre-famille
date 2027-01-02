@@ -28,14 +28,14 @@ Précisions à reporter dans les fiches :
 - **Léger Millard** (f. 37 recto) : 19 personnes, total « 8*11 ». « Victor » est une femme (« Victor negresse »). Nicolas, 11 ans, est dit « mulastre ». En 1671 : 7 hommes, 6 femmes, 4 garçons, 4 filles, plus un « mulâtre » et un « sauvage » dont le statut n'est pas dit.
 - **Jacques Renou** (f. 18 recto, rivière des Habitants) : femme Marie Petit, fils Jacques (9 ans), Prosper (5), Jean Baptiste (2). Esclaves sans prénom : 2 hommes, 2 femmes, un garçon de 18 mois, une fille de 6 jours.
 - **Etienne Devarieux** (f. 49 verso) : avec Guillaume, 3 ans, il y a Mignet et Marye, 16 ans, au statut non dit. Marye compte parmi les payants, donc sans doute esclave.
-- **Pierre Léchelle** (f. 99 recto) : six enfants, Antoine 6 ans, Vincent 4, Marie 8, Jeanne 3, Catherine et Anne 1 (Marie, Antoine, Vincent et Jeanne manquent dans `fratries.json`).
+- **Pierre Léchelle** (f. 99 recto) : six enfants, Antoine 6 ans, Vincent 4, Marie 8, Jeanne 3, Catherine et Anne 1 (reportés dans `fratries.json`).
 - Jean Le Mire et sa famille (f. 18 verso) ont un fils François de 2 ans : trop jeune pour être le nôtre (GHC 2015).
 
 ## Reste
 
-Ménerville : voir `recherches/abymes.md`. Beautiran : voir `recherches/beautiran.md`. Saint-François avant 1754 : voir `recherches/saint-francois.md`.
+Ménerville : voir `recherches/abymes.md`. Beautiran : voir `recherches/beautiran.md`. Saint-François avant 1754 : voir `recherches/saint-francois.md`. Les Saintes, Trois-Rivières et Vieux-Fort : voir `recherches/saintes.md`.
 
-Registres pas encore lus pour vérifier les listes venues d'arbres : Terre-de-Haut et Terre-de-Bas (Robin × Millard, Foy, L'Eau), Trois-Rivières (Gauder), Capesterre-Belle-Eau (Fortin, Bourgeois), Grand-Bourg et Capesterre de Marie-Galante (Desbonnes, Ricou).
+Registres pas encore lus pour vérifier les listes venues d'arbres : Basse-Terre (Robin × Léchelle), Capesterre-Belle-Eau (Fortin, Bourgeois), Grand-Bourg et Capesterre de Marie-Galante (Desbonnes, Ricou).
 
 ## Natendal (grand-père paternel, piste)
 
