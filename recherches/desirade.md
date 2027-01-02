@@ -182,7 +182,15 @@ B : baptême. M : mariage. S : sépulture ou décès. Nos familles seulement.
 - **Corrigé le 02/01/2027** dans les fiches de Pierre Etienne Devarieux et de Marie Madeleine Robin (histoires « Août 1802 : appartenant à ») : le mot « appartenant » est déjà écrit le 7 et le 19 juin 1802. Ce qui disparaît en août, c’est « citoyenne » et « cultivatrice ».
 - Huit naissances de l’an X, relevées par D. Quénéhervé : Lucile (09/02/1802), Anne Victoire (18/04, son article écrit « an VIII » par erreur), Gabriel Thézénasse (19/06), puis Samson, Valentin, Fanchonnette, Jean Pierre et Victorine (29/08). Parrains et marraines de nos familles : Gédéon Saint-Auret et Marie Madeleine Favreau, Jean Baptiste Julien Robin, Marie Françoise Devarieux, Benjamin Robin.
 - Chronologie : médiathèque Caraïbe (lameca.org), dossier « 1802, la rébellion en Guadeloupe ».
-- **Recensements de 1796 et 1797** saisis par D. Quénéhervé, publiés en images : https://famillesdeladesirade.over-blog.com/2016/06/recensement-de-la-desirade-de-1796.html et https://famillesdeladesirade.over-blog.com/2016/05/recensement-de-la-desirade-de-1797.html. À lire : foyers et cultivateurs de nos familles, avec les âges. Overblog refuse le navigateur en ligne de Claude (erreur 429), et les ANOM aussi (403).
+- **Recensement de l’an IV (1796)**, ANOM G1 502, saisi par D. Quénéhervé et publié en images : https://famillesdeladesirade.over-blog.com/2016/06/recensement-de-la-desirade-de-1796.html. Lu le 02/01/2027, images 2 à 31 ; **pas vues : 19, 24 et 32** (erreur 429 : le site bloque après une quinzaine de pages espacées de 7 secondes). Colonnes : âge, métier, puis **blancs, rouges, noirs**. « Rouges » n’est pas expliqué dans la saisie ; sans doute les personnes métissées, à vérifier.
+  - Veuve Robin, 49 ans, habitante cotonnière ; Julien 18 ans, garde national ; Rose 16, Jean Louis 12 : blancs. Cultivatrice Victoire, 15 ans : noire (images 15 et 16).
+  - Veuve Favreau, 48 ans ; Michel son fils 22 ans, garde national ; Magdeleine 14, Louise 13 : blancs. Luce 15 ans et Marianne 11 ans : noires ; Urbin 34 ans, garde national : noir (image 7).
+  - Saint-Auret 40 ans, Victoire Poullin 38, Gédéon 12, « Solande » 8 : blancs (image 11). Gédéon avait 10 ans d’après sa naissance (03/12/1785).
+  - Jean Baptiste Poullin 49 ans, Françoise Devarieux 36 et sept enfants : blancs (image 10). François Bernard 37, Anne Léanville 47 : blancs (image 10). Pierre Bernard 69 ans, Zabeth Desamis 56 : blancs (image 25).
+  - Benjamin Robin 26 ans, garde national et cotonnier : blanc (image 17). Jean Pierre Martineau 41 ans : blanc (image 21). Joachim Desamis 48 ans : blanc (image 13).
+  - Étienne Devarieux 38 ans, marin, Françoise Poullin et six filles, dont Marie Françoise 14 ans : blancs. Chez lui, Ursule 30 ans, Marie 21 ans et Catherine 22 ans, noires : **piste**, sans doute Ressule, Marie et Marie Catherine, les mères de 1802 (image 29).
+  - La garde nationale compte des hommes noirs et des blancs, et quelques « rouges ».
+- **Recensement de 1797**, même auteur, pas lu : https://famillesdeladesirade.over-blog.com/2016/05/recensement-de-la-desirade-de-1797.html. Les ANOM refusent le navigateur en ligne de Claude (403).
 
 ## Actes de décès des ancêtres (lus le 02/01/2027)
 

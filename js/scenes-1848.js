@@ -59,7 +59,7 @@ export const MAI = [
 ];
 /** @type {import('./recit-peintures.js').Calque[]} */
 export const NATENDAL = [
-  { img: 'natendal-fond', boite: [-15.48, -4.76, 130.95, 106.98], d: -1.1, z: 1.05 },
+  { img: 'natendal-fond', boite: [-3.57, -4.76, 119.05, 120], d: -1.1, z: 1.05 },
   { img: 'natendal-brume', boite: [-15.48, 41.03, 130.95, 95.48], d: -0.5, z: 1.08 },
   { img: 'natendal-famille', boite: [21.49, 23.41, 74.7, 81.19], d: 0, z: 1.14 },
   { img: 'natendal-rayons', boite: [35.83, -9.6, 52.98, 86.83], d: 0.1, z: 1.15 },
@@ -84,7 +84,7 @@ export const RUINES = [
 ];
 /** @type {import('./recit-peintures.js').Calque[]} */
 export const HABITATION = [
-  { img: 'habitation-fond', boite: [-6.63, -11.79, 113.62, 113.6], d: -1.1, z: 1.05 },
+  { img: 'habitation-fond', boite: [-3.06, -8.16, 102.86, 137.08], d: -1.1, z: 1.05 },
   { img: 'habitation-femmes', boite: [32.3, 24.03, 55.97, 82.77], d: 0, z: 1.14 },
   { img: 'habitation-poussiere', boite: [7.76, 16.59, 85.92, 78.24], d: 1.4, z: 1.34 },
   { img: 'habitation-cotonniers', boite: [-4.23, 72.62, 59.03, 66.73], d: 0.9, z: 1.24 },
@@ -93,7 +93,7 @@ export const HABITATION = [
 ];
 /** @type {import('./recit-peintures.js').Calque[]} */
 export const MORNETTE = [
-  { img: 'mornette-fond', boite: [-15.48, -4.76, 130.95, 106.98], d: -1.1, z: 1.05 },
+  { img: 'mornette-fond', boite: [-13.69, -4.76, 120, 120], d: -1.1, z: 1.05 },
   { img: 'mornette-jeanne', boite: [7.86, 26.59, 67.08, 83.65], d: 0, z: 1.15 },
   { img: 'mornette-brume', boite: [-15.48, 51.75, 130.95, 84.76], d: 0.8, z: 1.2 },
   { img: 'mornette-poussiere', boite: [7.08, 15.24, 83.21, 79.92], d: 1.4, z: 1.34 },

@@ -1,7 +1,8 @@
 // Chapitre « 1794 » : huit ans de liberté, puis le retour de l'esclavage, vus dans le registre de La Désirade.
 // Uniquement des faits sourcés. Le lien avec Reine, Fanchon, Julie et Charles est encore une piste.
 import { insecables, nom, sources } from './recit-outils.js';
-import { debutPeint, PISTE, planche, recitatif, scene } from './recit-peintures.js';
+import { debutPeint, PISTE, planche, recitatif } from './recit-peintures.js';
+import * as scenes from './scenes-1794.js';
 
 const REGISTRES = 'https://www.geneanet.org/registres/view';
 const DESIRADE = 'https://famillesdeladesirade.over-blog.com';
@@ -40,6 +41,26 @@ const S = {
   },
   aout: { titre: 'actes du 29 août 1802', url: `${REGISTRES}/361229/10` },
   aoutSuite: { titre: 'page suivante', url: `${REGISTRES}/361229/11` },
+  recensement: {
+    titre: 'recensement de La Désirade de 1796 (D. Quénéhervé)',
+    url: `${DESIRADE}/2016/06/recensement-de-la-desirade-de-1796.html`,
+  },
+  ile: {
+    titre: 'relief, plantes et église de La Désirade',
+    url: 'https://fr.wikipedia.org/wiki/La_D%C3%A9sirade_(%C3%AEle)',
+  },
+  cases: {
+    titre: 'les cases de Guadeloupe (Inrap)',
+    url: 'https://www.inrap.fr/sites/inrap.fr/files/atoms/files/memoire-fouilles-guadeloupe_2015.pdf',
+  },
+  toiles: {
+    titre: 'les vêtements des esclaves (R. S. DuPlessis)',
+    url: 'https://core.ac.uk/download/76221025.pdf',
+  },
+  place: {
+    titre: 'la place de la Victoire (Inventaire)',
+    url: 'https://pop.culture.gouv.fr/notice/merimee/IA97100204',
+  },
   noces: { titre: 'mariages de 1803', url: `${REGISTRES}/361723/8` },
   reine: {
     titre: 'Reine, 1848',
@@ -123,6 +144,10 @@ function lesMots() {
 }
 
 const IMAGES = '1794';
+/** Le recensement de 1796 dit la couleur de chacun : il a des colonnes « blancs », « rouges » et « noirs ». */
+const COULEUR = 'La couleur de peau vient du recensement de 1796.';
+const LIEU =
+  'Le long plateau vert et les plantes sont ceux de La Désirade. Les cases suivent les descriptions de l’Inrap.';
 
 const juin = () =>
   planche(
@@ -130,37 +155,51 @@ const juin = () =>
     [
       {
         taille: 'c3',
-        plans: scene('flotte', 'fond', 'sujet', 'devant'),
-        cadre: '56% 62%',
-        dit: 'Peinture : sous un ciel d’orage, un couple de dos regarde passer des navires de guerre',
-        haut: recitatif(
-          `<p>Avril 1794. Les Anglais prennent la Guadeloupe. Ils emmènent des habitants, dont deux de La Désirade. L’un d’eux, « Salinière Martineau fils », est sans doute parent de ${nom('martineauJP', 'Jean Pierre Martineau')} : on ne sait pas qui c’est.</p>`,
+        calques: scenes.FLOTTE,
+        dit: 'Peinture : deux hommes et une femme guettent, inquiets, des navires de guerre sous un ciel d’orage',
+        vrai: 'Les trois personnes sont imaginées : ce ne sont pas les deux déportés, dont on ne sait presque rien.',
+        bas: recitatif(
+          '<p>Avril 1794. Les Anglais prennent la Guadeloupe. Ils emmènent des habitants, dont deux de La Désirade.</p>',
         ),
       },
       {
-        taille: 'c3 haute',
-        plans: scene('proclame', 'fond', 'sujet', 'devant'),
-        encre: true,
-        cadre: '52% 66%',
-        dit: 'Peinture : une foule de dos écoute un officier, devant une maison au drapeau tricolore',
-        haut: recitatif(
+        taille: 'c3',
+        bas: `<p>L’un des deux, « Salinière Martineau fils », est sans doute parent de ${nom('martineauJP', 'Jean Pierre Martineau')} : on ne sait pas qui c’est.</p>`,
+      },
+      {
+        taille: 'c6 grande',
+        calques: scenes.JOIE,
+        format: 16 / 9,
+        dit: 'Peinture : des femmes, des hommes et un enfant rient et se serrent autour d’une vieille femme, sur une place de Pointe-à-Pitre',
+        vrai: 'La scène et les visages sont imaginés. Les habits de toile écrue et les carreaux bleus sont ceux des esclaves de ce temps. Aucune vue de la ville en 1794 n’a été trouvée : les maisons de bois aux toits d’essentes sont imaginées.',
+        bas: recitatif(
           '<h3>Le 7 juin 1794</h3><p>Des soldats arrivent de France avec Victor Hugues, l’envoyé de la Convention. Le 7, il proclame la fin de l’esclavage.</p>',
         ),
       },
       {
         taille: 'c3',
-        plans: scene('garde', 'fond', 'devant'),
-        cadre: '46% 62%',
-        dit: 'Peinture : un jeune garde de dos, son fusil à l’épaule, face à la mer sous la lune',
-        haut: recitatif(
+        calques: scenes.GARDE,
+        dit: 'Peinture : Julien Robin, 18 ans, et un autre garde national, leur fusil à la main, devant le plateau de La Désirade',
+        vrai: `L’âge de Julien et son rôle de garde viennent du recensement. Son voisin n’est pas nommé. ${COULEUR} Les visages et les habits sont imaginés : on ne sait pas si les gardes de l’île avaient un uniforme. ${LIEU}`,
+        bas: recitatif(
           `<p>En 1796, on recense La Désirade. La veuve Robin, ${nom('gollinME', 'Marie Magdeleine Gollin')}, cultive le coton avec ses enfants. Son fils ${nom('robinJBJ', 'Julien')}, 18 ans, est garde national.</p>`,
         ),
+      },
+      {
+        taille: 'c3',
+        haut: '<p class="num">591 <small>habitants « noirs » sur 930</small></p>',
+        bas: '<p>Le recensement range les gens en trois colonnes : « blancs », « rouges » et « noirs ». Dans la garde nationale, il y a des noirs et des blancs. Un homme noir de 70 ans, Franchipanne, est inscrit comme habitant cotonnier, à la tête de sa propre habitation.</p>',
       },
     ],
     S.anglais,
     S.deportes,
     S.chronologie,
     S.robin,
+    S.recensement,
+    S.place,
+    S.toiles,
+    S.ile,
+    S.cases,
   );
 
 const pasPartir = () =>
@@ -168,26 +207,33 @@ const pasPartir = () =>
     IMAGES,
     [
       {
-        taille: 'c6 grande',
-        plans: scene('barriere', 'fond', 'sujet', 'devant'),
-        cadre: '50% 76%',
-        dit: 'Peinture : une femme de dos devant une barrière fermée, au bord d’un champ de coton',
-        haut: recitatif(
-          '<h3>Libres, mais pas de partir</h3><p>Les anciens esclaves deviennent citoyens. On les appelle « cultivateurs ». Mais ils doivent rester sur leur ancienne habitation, sauf pour entrer à l’armée. Ils ne votent jamais.</p>',
-        ),
+        taille: 'c6 grande adroite',
+        calques: scenes.FILLES,
+        format: 16 / 9,
+        dit: 'Peinture : trois jeunes cultivatrices, de 15, 15 et 11 ans, devant un champ de coton, des cases et la maison de l’habitation',
+        vrai: `Les trois prénoms, les âges et le mot « cultivatrice » viennent du recensement. Elles vivaient sur deux habitations : la scène les réunit. ${COULEUR} Les visages sont imaginés. ${LIEU}`,
         bas: recitatif(
-          '<p>En 1799, un règlement leur promet un salaire : on ne sait pas s’il a été payé à La Désirade.</p>',
+          '<h3>Libres, mais pas de partir</h3><p>Les anciens esclaves deviennent citoyens. On les appelle « cultivateurs ». Mais ils doivent rester sur leur ancienne habitation, sauf pour entrer à l’armée. Ils ne votent jamais.</p>',
         ),
       },
       {
+        taille: 'c4',
         haut: '<p class="voix">Victoire, 15 ans. Luce, 15 ans. Marianne, 11 ans.</p>',
         bas: `<p>Trois cultivatrices, recensées en 1796 : Victoire chez la veuve Robin, Luce et Marianne chez ${nom('robinMM51', 'Marie Madeleine Robin')}, la veuve Favreau. On les retrouve sans doute toutes les trois dans le registre, six ans plus tard : Marianne y est écrite Marie-Anne.</p>`,
+      },
+      {
+        taille: 'c2',
+        bas: '<p>En 1799, un règlement leur promet un salaire : on ne sait pas s’il a été payé à La Désirade.</p>',
       },
     ],
     S.glossaire,
     S.chronologie,
     S.robin,
+    S.recensement,
     S.huit,
+    S.toiles,
+    S.ile,
+    S.cases,
   );
 
 const leMot = () =>
@@ -196,19 +242,19 @@ const leMot = () =>
     [
       {
         taille: 'c3',
-        plans: scene('mot', 'fond', 'sujet'),
-        cadre: '50% 45%',
-        dit: 'Peinture : une page de registre, avec des mots rayés',
+        calques: scenes.REGISTRE,
+        dit: 'Peinture : un homme âgé écrit à la plume dans un registre, à la lumière d’une bougie',
+        vrai: 'Les mots viennent des actes. Celui qui les écrit est imaginé, comme la pièce.',
         bas: recitatif(
           '<p>En février, Luce est une citoyenne. En juin, on écrit déjà que Marie « appartient » à quelqu’un. En août, le mot « citoyenne » a disparu pour les mères. Les propriétaires, eux, le gardent.</p>',
         ),
       },
       {
         taille: 'c3',
-        plans: scene('soldats', 'fond', 'sujet', 'devant'),
-        cadre: '50% 66%',
-        dit: 'Peinture : une rangée de soldats de dos, au crépuscule',
-        haut: recitatif(
+        calques: scenes.SOLDATS,
+        dit: 'Peinture : quatre soldats français de 1802, de face, devant des navires au crépuscule',
+        vrai: 'Les troupes du général Richepance débarquent en Grande-Terre le 6 mai 1802. Le port et les visages sont imaginés.',
+        bas: recitatif(
           '<p>Le salaire promis est supprimé. En Guadeloupe, on recommence à vendre des personnes dès juillet 1802. La loi, elle, n’est publiée qu’en mai 1803.</p>',
         ),
       },
@@ -223,14 +269,13 @@ const parrains = () =>
     IMAGES,
     [
       {
-        taille: 'c4 grande',
-        plans: scene('bapteme', 'fond', 'sujet', 'devant'),
-        cadre: '50% 70%',
-        dit: 'Peinture : une femme porte un bébé vers l’église, entre un homme et une autre femme',
-        haut: recitatif(
-          `<h3>Le parrain et la marraine</h3><p>Février 1802. D’après David Quénéhervé, Lucile a pour parrain ${nom('gedeon', 'Gédéon Saint-Auret')}, 16 ans, et pour marraine ${nom('favreauMM', 'Marie Madeleine Favreau')}, 19 ans, la fille de la veuve.</p>`,
+        taille: 'c4 grande adroite',
+        calques: scenes.BAPTEME,
+        dit: 'Peinture : Luce porte sa fille Lucile, entre Gédéon Saint-Auret et Marie Madeleine Favreau, devant la petite église blanche de l’île',
+        vrai: `Les noms et les âges viennent des registres. ${COULEUR} L’église date de 1754 : son allure sans clocher est supposée, car la tour actuelle est de 1935. Les visages et les habits sont imaginés.`,
+        bas: recitatif(
+          `<h3>Le parrain et la marraine</h3><p>Février 1802. D’après David Quénéhervé, Lucile a pour parrain ${nom('gedeon', 'Gédéon Saint-Auret')}, 16 ans, et pour marraine ${nom('favreauMM', 'Marie Madeleine Favreau')}, 19 ans, la fille de la veuve. Ils se marient l’année suivante. Stéphane descend d’eux.</p>`,
         ),
-        bas: recitatif('<p>Ils se marient l’année suivante. Stéphane descend d’eux.</p>'),
       },
       {
         taille: 'c2',
@@ -245,6 +290,8 @@ const parrains = () =>
     S.aout,
     S.aoutSuite,
     S.noces,
+    S.recensement,
+    S.ile,
   );
 
 const encore = () =>
@@ -253,10 +300,11 @@ const encore = () =>
     [
       {
         taille: 'c6 grande',
-        plans: scene('enfants', 'fond', 'sujet', 'devant'),
-        cadre: '50% 72%',
-        dit: 'Peinture : deux petites filles de dos face à la mer, sous la lune',
-        haut: recitatif(
+        calques: scenes.ENFANTS,
+        format: 16 / 9,
+        dit: 'Peinture : deux petites filles, de 8 et 6 ans, debout la nuit entre des cases et un champ de canne',
+        vrai: 'Les âges sont calculés d’après les actes de 1848 et 1849. Rien ne dit que Reine et Fanchon se connaissaient, ni où elles vivaient en 1802 : la scène les réunit. Les visages sont imaginés. Les cases en rang suivent la fouille d’un village d’esclaves à Port-Louis.',
+        bas: recitatif(
           `<h3>Quarante-six ans de plus</h3><p>Ailleurs en Guadeloupe, d’autres enfants perdent leur liberté. Si les âges écrits en 1848 et 1849 sont justes, ${nom('Reine MENERVILLE', 'Reine')} a environ 8 ans en 1802, et ${nom('fanchon-bellon-1796', 'Fanchon')} 6 ans. Fanchon serait donc née libre.</p>`,
         ),
       },
@@ -269,6 +317,7 @@ const encore = () =>
     S.fanchon,
     S.charles,
     S.julie,
+    S.cases,
   );
 
 const ecrire = () =>
@@ -277,6 +326,7 @@ ${debutPeint(
   '1794',
   'La liberté reprise',
   'En 1794, l’esclavage est aboli en Guadeloupe. En 1802, Bonaparte le rétablit. Dans le registre de La Désirade, on voit la liberté s’en aller, mot après mot.',
+  { calques: scenes.OUV, format: 16 / 9, derriere: 1 },
 )}
 ${juin()}
 ${pasPartir()}

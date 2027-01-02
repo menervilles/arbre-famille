@@ -10,6 +10,14 @@ const ANOM =
   'https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE';
 
 const S = {
+  relief: {
+    titre: 'relief, plantes et église de La Désirade',
+    url: 'https://fr.wikipedia.org/wiki/La_D%C3%A9sirade_(%C3%AEle)',
+  },
+  cases: {
+    titre: 'les cases de Guadeloupe (Inrap)',
+    url: 'https://www.inrap.fr/sites/inrap.fr/files/atoms/files/memoire-fouilles-guadeloupe_2015.pdf',
+  },
   cuzent: { titre: 'G. Cuzent, Épidémie de la Guadeloupe, 1867, page 75', url: `${CUZENT}87` },
   lepreux: { titre: 'Cuzent, page 76', url: `${CUZENT}88` },
   maire: { titre: 'page 77', url: `${CUZENT}89` },
@@ -124,7 +132,10 @@ function calendrier(liste) {
 const IMAGES = '1865';
 /** Ce qu'on sait de la couleur de peau : rien dans les actes, seulement la lignée. */
 const LIGNEE =
-  'Aucun acte lu ne dit la couleur de peau : elle est déduite de la lignée, qui remonte surtout à la France.';
+  'Aucun acte de ce temps ne dit la couleur de peau : elle est déduite de la lignée. Au recensement de 1796, les familles Robin et Poullin sont inscrites « blanches ».';
+
+const LIEU =
+  'Le long plateau vert et les plantes sont ceux de La Désirade. Les cases de planches au toit de paille suivent les descriptions de celles de Guadeloupe.';
 
 const debut = () =>
   planche(
@@ -134,7 +145,7 @@ const debut = () =>
         taille: 'c3',
         calques: scenes.SOUFFLEUR,
         dit: 'Peinture : la nuit, un homme inquiet tient une bougie, devant des cases au bord de la mer. Une seule porte est éclairée',
-        vrai: 'L’acte donne le lieu, l’heure et le nom du voisin. La scène et le visage sont imaginés.',
+        vrai: `L’acte donne le lieu, l’heure et le nom du voisin. La scène et le visage sont imaginés. ${LIEU}`,
         bas: recitatif(
           '<h3>Le Souffleur, 18 novembre</h3><p>À cinq heures du matin, Évariste Robert meurt au Souffleur. Il a 8 ans. Un voisin, Joseph Tuder, signe l’acte de décès.</p>',
         ),
@@ -166,6 +177,8 @@ const debut = () =>
     ],
     S.evariste,
     S.leo,
+    S.relief,
+    S.cases,
   );
 
 const panique = () =>
@@ -176,7 +189,7 @@ const panique = () =>
         taille: 'c3',
         calques: scenes.FUITE,
         dit: 'Peinture : sous un ciel d’orage, des habitants quittent leur hameau à pied, leurs affaires sur la tête ou sur l’épaule',
-        vrai: 'La fuite est racontée par Cuzent. Les personnes sont imaginées.',
+        vrai: 'La fuite est racontée par Cuzent. Les personnes sont imaginées. Les cactus au bonnet rouge, les « têtes à l’Anglais », poussent dans les endroits secs de l’île.',
         bas: recitatif(
           '<p>Gilbert Cuzent, pharmacien de la Marine, raconte la suite. Pris de panique, presque tous les habitants abandonnent les malades.</p>',
         ),
@@ -203,6 +216,8 @@ const panique = () =>
     ],
     S.cuzent,
     S.medailles,
+    S.relief,
+    S.cases,
   );
 
 const decembre = () =>
@@ -247,6 +262,8 @@ const decembre = () =>
     S.ghc,
     S.lepreux,
     S.maire,
+    S.relief,
+    S.cases,
   );
 
 const ceuxQuiRestent = () =>
@@ -284,6 +301,8 @@ const ceuxQuiRestent = () =>
     ],
     S.soulange,
     S.stephanie,
+    S.relief,
+    S.cases,
   );
 
 const bebe = () =>
@@ -312,7 +331,7 @@ const bebe = () =>
         taille: 'c3',
         calques: scenes.WILLEB,
         dit: 'Peinture : Willeb, la barbe grise, regarde sa petite-fille nouveau-née dans ses bras, dans une rue du bourg',
-        vrai: `L’acte dit que Willeb, 55 ans, était là à la naissance. Le bourg et les visages sont imaginés. ${LIGNEE}`,
+        vrai: `L’acte dit que Willeb, 55 ans, était là à la naissance. L’église date de 1754, et son clocher actuel de 1935. Le bourg et les visages sont imaginés. ${LIGNEE}`,
         bas: recitatif(
           `<p>1893. Leur fille ${nom('herveline-robin-1893', 'Hervéline')} naît au bourg, pendant que Michel Archange est absent de l’île. Le grand-père, ${nom('willeb-saint-auret-1837', 'Willeb')}, marin, va la déclarer.</p>`,
         ),
@@ -335,6 +354,8 @@ const bebe = () =>
     S.noces,
     S.herveline,
     S.soulange,
+    S.relief,
+    S.cases,
   );
 
 function ecrire() {

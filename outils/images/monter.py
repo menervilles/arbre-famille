@@ -51,6 +51,25 @@ def ote(a, x0, y0, x1, y1):
     return a
 
 
+def referme(a, x0, y0, x1, y1, taille=41):
+    """Bouche les trous d'un tissu blanc ou du coton dans ce rectangle, sans déborder du contour."""
+    a = a.copy()
+    forme = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (taille, taille))
+    zone = a[y0:y1, x0:x1, 3]
+    a[y0:y1, x0:x1, 3] = np.maximum(zone, cv2.morphologyEx(zone, cv2.MORPH_CLOSE, forme))
+    return a
+
+
+def coupe(a, *polygones):
+    """Retire une ombre ou une tache peinte à côté du sujet."""
+    a, m = a.copy(), np.zeros(a.shape[:2], np.uint8)
+    for p in polygones:
+        cv2.fillPoly(m, [np.array(p, np.int32)], 255)
+    reste = 255 - cv2.GaussianBlur(m, (0, 0), 1)
+    a[..., 3] = np.minimum(a[..., 3], reste)
+    return a
+
+
 def fondu_bas(a, y0, y1):
     """Le bas du calque s'efface, pour un sol peint sous les pieds."""
     a = a.copy()

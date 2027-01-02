@@ -92,7 +92,7 @@ def mai():
 
 def natendal():
     t = Toile()
-    t.pose('fond', etal(brut(43), 1.0), -330, -60, 1.56, d=-1.1, z=1.05)
+    t.pose('fond', etal(brut(202), 1.0), -60, -60, 1.5, d=-1.1, z=1.05)
     t.fumee('brume', 7, (240, 214, 170), 0.3, 0.35, d=-0.5, z=1.08)
     t.pose('famille', etal(ouvre(53), 1.0, (1.02, 0.98, 0.92)), 250, 250, 1.06, d=0, z=1.14)
     t.rayons([(1180, 1290, -800, 0.8), (1430, 1490, -800, 0.6)], 0.24)
@@ -123,7 +123,7 @@ def ruines():
 
 def habitation():
     t = Toile(16 / 9)
-    t.pose('fond', etal(brut(46), 1.02), -130, -130, 1.45, d=-1.1, z=1.05)
+    t.pose('fond', etal(brut(144), 1.0), -60, -90, 1.5, d=-1.1, z=1.05)
     t.pose('femmes', etal(ouvre(33), 0.98, (1.01, 0.98, 0.94)), 560, 190, 0.98, d=0, z=1.14)
     t.poussiere(1835, 110, (255, 250, 235), 0.4)
     t.pose('cotonniers', etal(fondu_bas(ouvre(34), 860, 880), 0.92, (1.02, 0.98, 0.9)), -160, 700, 0.95, d=0.9, z=1.24, flou=1.5)
@@ -134,7 +134,7 @@ def habitation():
 
 def mornette():
     t = Toile()
-    t.pose('fond', etal(brut(44), 1.03), -330, -60, 1.56, d=-1.1, z=1.05)
+    t.pose('fond', etal(brut(143), 1.0), -230, -60, 1.5, d=-1.1, z=1.05)
     t.pose('jeanne', etal(ouvre(27), 1.0, (1.01, 0.98, 0.94)), 30, 260, 1.12, d=0, z=1.15)
     t.fumee('brume', 51, (226, 232, 232), 0.28, 0.45, d=0.8)
     t.poussiere(51, 130, (255, 252, 240), 0.45)
@@ -153,7 +153,7 @@ def monrepos():
 
 def naissance():
     t = Toile(16 / 9)
-    t.pose('fond', etal(brut(52), 1.03), -60, -170, 1.55, d=-1.1, z=1.05)
+    t.pose('fond', etal(brut(188), 1.02), -60, -170, 1.55, d=-1.1, z=1.05)
     t.pose('ambroise', etal(ouvre(29), 1.0, CHAUD), 640, 190, 1.02, d=0, z=1.16)
     t.rayons([(1500, 1620, -800, 0.8), (1750, 1810, -800, 0.6)], 0.3)
     t.poussiere(1858, 190)

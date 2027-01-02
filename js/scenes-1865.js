@@ -19,7 +19,7 @@ export const SOUFFLEUR = [
 ];
 /** @type {import('./recit-peintures.js').Calque[]} */
 export const FAMILLE = [
-  { img: 'famille-fond', boite: [-11.9, -4.76, 120, 120], d: -1.1, z: 1.05 },
+  { img: 'famille-fond', boite: [-14.29, -7.14, 120, 120], d: -1.1, z: 1.05 },
   { img: 'famille-trois', boite: [33.69, 23.65, 40.12, 78.17], d: 0, z: 1.14 },
   { img: 'famille-rayons', boite: [45.83, -9.68, 43.15, 101.03], d: 0.1, z: 1.15 },
   { img: 'famille-poussiere', boite: [7.08, 15.32, 85.18, 79.68], d: 1.4, z: 1.34 },
@@ -27,14 +27,14 @@ export const FAMILLE = [
 ];
 /** @type {import('./recit-peintures.js').Calque[]} */
 export const FUITE = [
-  { img: 'fuite-fond', boite: [-7.14, -4.76, 114.4, 114.37], d: -1.1, z: 1.05 },
+  { img: 'fuite-fond', boite: [-15.48, -12.7, 121.25, 127.22], d: -1.1, z: 1.05 },
   { img: 'fuite-gens', boite: [18.75, 35.24, 65.42, 63.65], d: 0, z: 1.15 },
   { img: 'fuite-brume', boite: [-15.48, 59.76, 130.95, 76.75], d: 0.9, z: 1.2 },
   { img: 'fuite-poussiere', boite: [8.1, 14.84, 84.76, 80.16], d: 1.4, z: 1.34 },
 ];
 /** @type {import('./recit-peintures.js').Calque[]} */
 export const ELISE = [
-  { img: 'elise-fond', boite: [-7.74, -12.7, 123.21, 132.94], d: -1.1, z: 1.05 },
+  { img: 'elise-fond', boite: [-0.6, -12.7, 116.07, 128.81], d: -1.1, z: 1.05 },
   { img: 'elise-fumee', boite: [-15.48, 22.78, 130.95, 113.73], d: -0.5, z: 1.1 },
   { img: 'elise-deux', boite: [20.77, 26.67, 59.64, 75.16], d: 0, z: 1.15 },
   { img: 'elise-poussiere', boite: [8.04, 15.16, 84.76, 80], d: 1.4, z: 1.34 },
@@ -87,7 +87,7 @@ export const MARIN = [
 /** @type {import('./recit-peintures.js').Calque[]} */
 export const WILLEB = [
   { img: 'willeb-fond', boite: [-11.9, -4.76, 120, 120], d: -1.1, z: 1.05 },
-  { img: 'willeb-willeb', boite: [35.71, 24.52, 42.26, 78.1], d: 0, z: 1.16 },
+  { img: 'willeb-willeb', boite: [24.4, 24.52, 42.26, 78.1], d: 0, z: 1.16 },
   { img: 'willeb-rayons', boite: [45.42, -9.37, 45.6, 83.97], d: 0.1, z: 1.15 },
   { img: 'willeb-poussiere', boite: [7.14, 15.32, 85.89, 79.84], d: 1.4, z: 1.34 },
 ];

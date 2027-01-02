@@ -43,6 +43,10 @@ const S = {
     titre: 'Pointe-à-Pitre, reconstruite après 1843',
     url: 'https://villagesfrancais.fr/commune/pointe-a-pitre-97110/visiter/',
   },
+  relief: {
+    titre: 'relief, plantes et église de La Désirade',
+    url: 'https://fr.wikipedia.org/wiki/La_D%C3%A9sirade_(%C3%AEle)',
+  },
   ile: {
     titre: 'les habitations de La Désirade',
     url: 'https://www.guadeloupensites.com/desirade.php',
@@ -378,7 +382,7 @@ const memeMoment = () =>
         calques: scenes.HABITATION,
         format: 16 / 9,
         dit: 'Peinture : une femme et une enfant esclaves dans un champ de coton, devant la maison du propriétaire et le plateau de La Désirade',
-        vrai: 'L’île compte 44 petites habitations cotonnières en 1818. Les visages et la maison sont imaginés.',
+        vrai: 'L’île compte 44 petites habitations cotonnières en 1818. Le plateau et les plantes sont ceux de l’île, et les cases suivent les descriptions de l’Inrap. Les visages et la maison sont imaginés.',
         bas: recitatif(
           '<h3>Au même moment, à La Désirade</h3><p>Dans d’autres branches de l’arbre, des ancêtres de Stéphane possèdent des esclaves. Les documents de l’époque le disent, et donnent des prénoms.</p>',
         ),
@@ -386,6 +390,8 @@ const memeMoment = () =>
     ],
     S.contrat,
     S.ile,
+    S.relief,
+    S.cases,
   );
 
 const mornette = () =>
@@ -396,7 +402,7 @@ const mornette = () =>
         taille: 'c3',
         calques: scenes.MORNETTE,
         dit: 'Peinture : Jeanne Mornette, un châle sur les épaules, regarde la mer, devant le plateau de La Désirade',
-        vrai: 'Son âge et les dates viennent de l’étude citée. Le visage est imaginé.',
+        vrai: 'Son âge et les dates viennent de l’étude citée. Le plateau et les plantes sont ceux de l’île. Le visage est imaginé.',
         bas: recitatif(
           `<h3>Jeanne Mornette</h3><p>Jeanne a environ 50 ans quand elle reçoit son nom, en janvier 1851. Elle avait vécu chez ${nom('michel-archange-tuder-1810', 'Michel Archange Tuder')}. Elle meurt moins de cinq mois plus tard, le 8 juin.</p>`,
         ),
@@ -410,6 +416,7 @@ const mornette = () =>
     S.pioche,
     S.victor,
     S.rosette,
+    S.relief,
   );
 
 const apres = () =>
