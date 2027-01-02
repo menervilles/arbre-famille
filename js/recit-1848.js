@@ -22,6 +22,18 @@ const S = {
     titre: 'n° 857 à 864',
     url: `${GUADELOUPE}/1E36_001/FRAD971_1E36_001_101_088_C.jpg`,
   },
+  zenon: {
+    titre: 'signature de Zénon, 20 septembre 1848',
+    url: `${GUADELOUPE}/1E36_001/FRAD971_1E36_001_101_089_C.jpg`,
+  },
+  noms: {
+    titre: 'La nomination des Guadeloupéens (CM98)',
+    url: 'https://www.anchoukaj.org/nomination_guadeloupeens.php',
+  },
+  longin: {
+    titre: 'F. Longin, Voyage à la Guadeloupe, p. 224 (Wikisource)',
+    url: 'https://fr.wikisource.org/wiki/Voyage_%C3%A0_la_Guadeloupe/24',
+  },
   abolition: {
     titre: 'L’abolition en Guadeloupe (RCI)',
     url: 'https://rci.fm/guadeloupe/infos/Societe/Le-27-mai-1848-lesclavage-est-aboli-en-Guadeloupe',
@@ -225,16 +237,33 @@ const nouvelle = () =>
     S.premiere,
   );
 
+/**
+ * Les dix personnes de l'acte, vues depuis la place de l'officier, flou au premier plan.
+ * C'est Jean Baptiste Zénon, deuxième adjoint, qui a signé : on ne sait rien de son apparence, on ne la montre pas.
+ * @type {import('./recit-peintures.js').Calque[]}
+ */
+const MAIRIE = [
+  { img: 'mairie-fond', boite: [-5.65, -5.63, 111.37, 111.35], d: -1, z: 1.06 },
+  { img: 'mairie-freres', boite: [15.71, 27.7, 47.5, 53.65], d: -0.45, z: 1.1 },
+  { img: 'mairie-ambroise', boite: [61.9, 23.33, 23.57, 61.43], d: -0.14, z: 1.13 },
+  { img: 'mairie-reine', boite: [52.44, 30.16, 25, 59.6], d: 0, z: 1.14 },
+  { img: 'mairie-rayons', boite: [20.6, 22.46, 69.4, 78.1], d: 0.1, z: 1.15 },
+  { img: 'mairie-garcons', boite: [19.88, 48.65, 30.89, 41.75], d: 0.28, z: 1.17 },
+  { img: 'mairie-bureau', boite: [-8.33, 52.3, 107.2, 80.32], d: 0.9, z: 1.24 },
+  { img: 'mairie-poussiere', boite: [12.5, 20.48, 79.64, 69.6], d: 1.4, z: 1.34 },
+  { img: 'mairie-officier', boite: [75.95, 66.11, 38.33, 67.22], d: 2.4, z: 1.45 },
+];
+
 const numeros = () =>
   planche(
     IMAGES,
     [
       {
         taille: 'c4 grande',
-        plans: scene('mairie', 'fond', 'sujet', 'devant'),
-        cadre: '50% 82%',
-        dit: 'Peinture : une famille de dos dans une salle de mairie, devant un employé et son registre ouvert',
-        haut: recitatif(
+        calques: MAIRIE,
+        dit: 'Peinture : Reine et sa famille, de face, debout devant un bureau et un registre ouvert',
+        vrai: 'Les dix personnes et leurs âges viennent de l’acte. Les vêtements suivent la description de Félix Longin, qui a vécu en Guadeloupe vers 1820 : chemise et jupon de guingan, culotte de toile jaune, mouchoir sur la tête. Les visages et la salle sont imaginés. L’officier reste flou, car on ne sait rien de son apparence.',
+        bas: recitatif(
           '<h3>Un prénom et un numéro</h3><p>Le 20 septembre 1848, la mairie des Abymes inscrit Reine, ses cinq enfants et ses quatre petits-enfants au registre des nouveaux libres.</p>',
         ),
       },
@@ -246,6 +275,7 @@ const numeros = () =>
     ],
     S.acte,
     S.acte2,
+    S.longin,
   );
 
 const doyon = () =>
@@ -424,8 +454,9 @@ ${numeros()}
 <section class="large acote">
   <h3>Les dix Ménerville</h3>
   ${registre()}
-  <p>L’acte ne dit pas pourquoi ce nom a été choisi.</p>
-  <details class="srx"><summary>Sources</summary>${sources(S.acte, S.acte2)}</details>
+  <p>L’homme qui leur donne ce nom s’appelle Jean Baptiste Zénon. Il est deuxième adjoint au maire, et il inscrit cinquante personnes ce jour-là. L’acte ne dit pas pourquoi il choisit Ménerville.</p>
+  <p>Le 17 octobre, sur la liste d’une autre habitation, il donne à six personnes les noms de Chétif, Laisséboulé, Sansculotte, Zody, Vapeur et Terrible.</p>
+  <details class="srx"><summary>Sources</summary>${sources(S.acte, S.acte2, S.zenon, S.noms)}</details>
 </section>
 ${doyon()}
 ${julie()}

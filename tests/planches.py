@@ -19,7 +19,8 @@ MESURE = """(annee) => {
   // Entre le texte du haut et celui du bas, il doit rester de quoi voir la peinture
   const cachees = cases.filter((c) => c.querySelector('.vue')).filter((c) => {
     const [haut, bas] = [...c.querySelectorAll('.mots')].map((m) => m.getBoundingClientRect());
-    return bas.top - haut.bottom < 120;
+    const profonde = c.querySelector('.prof');
+    return bas.top - (profonde ? profonde.getBoundingClientRect().top : haut.bottom) < (profonde ? 300 : 120);
   }).map((c) => c.textContent.slice(0, 40));
   return {
     large: document.documentElement.scrollWidth - innerWidth,

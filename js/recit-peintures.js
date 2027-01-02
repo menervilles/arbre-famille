@@ -13,10 +13,19 @@ export const PISTE = '<em class="ptt">Piste, non prouvée</em>';
  */
 
 /**
+ * Un calque découpé d'une scène en profondeur, du plus loin au plus près.
+ * @typedef {{ img: string, boite: number[], d: number, z: number }} Calque
+ * boite : gauche, haut, largeur, hauteur, en % de la toile (sortie de outils/peintures/monter.py)
+ * d : distance à la personne qu'on regarde, négative derrière elle, positive devant ; z : grossissement à la fin
+ */
+
+/**
  * @typedef {object} Case
  * @property {string} [taille] classes de taille : c2, c3, c4, c6 (colonnes sur 6), haute (deux rangées), basse
  * @property {Plan[]} [plans] sans plan, la case est unie
+ * @property {Calque[]} [calques] scène en profondeur : des calques découpés, placés sur une toile au format 4/3
  * @property {string} [dit] ce que montre la peinture, pour les lecteurs d'écran
+ * @property {string} [vrai] ce qui, dans la peinture, vient des documents, et ce qui est imaginé
  * @property {string} [cadre] partie gardée quand la case est recadrée, comme object-position
  * @property {boolean} [encre] bord en tache d'encre, pour les grandes peintures
  * @property {string} [haut] texte en haut de la case, en HTML
@@ -38,6 +47,12 @@ const plan =
   ({ img, p = 0, z = 1, style = '' }) =>
     `<div class="pli ${style}" style="--p:${p}%;--z:${z}"><img src="${adresse(dossier, img)}" alt="" loading="lazy" decoding="async"></div>`;
 
+/** @param {string} dossier @returns {(calque: Calque) => string} */
+const calque =
+  (dossier) =>
+  ({ img, boite: [x, y, l, h], d, z }) =>
+    `<img class="cal" src="${adresse(dossier, img)}" alt="" loading="lazy" decoding="async" style="left:${x}%;top:${y}%;width:${l}%;height:${h}%;--d:${d};--z:${z}">`;
+
 /** Voix du récit, dans un cartouche. @param {string} html */
 export const recitatif = (html) => `<div class="rct">${html}</div>`;
 
@@ -47,19 +62,26 @@ export const bulle = (mots) => `<p class="dit">« ${mots} »</p>`;
 /** @param {string} dossier @param {Case} une */
 function uneCase(
   dossier,
-  { taille = 'c6', plans = [], dit = '', cadre, encre, haut = '', bas = '' },
+  { taille = 'c6', plans = [], calques = [], dit = '', cadre, encre, haut = '', bas = '' },
 ) {
-  const vue = plans.length
-    ? `<div class="vue${encre ? ' encre' : ''}" role="img" aria-label="${dit}"${cadre ? ` style="--cadre:${cadre}"` : ''}>${plans.map(plan(dossier)).join('')}</div>`
+  const peinte = plans.length || calques.length;
+  const classes = `vue${encre ? ' encre' : ''}${calques.length ? ' prof' : ''}`;
+  const toile = calques.length
+    ? `<div class="scp">${calques.map(calque(dossier)).join('')}</div>`
+    : plans.map(plan(dossier)).join('');
+  const vue = peinte
+    ? `<div class="${classes}" role="img" aria-label="${dit}"${cadre ? ` style="--cadre:${cadre}"` : ''}>${toile}</div>`
     : '';
-  return `<div class="cas ${taille}${plans.length ? '' : ' unie'}">${vue}<div class="mots">${haut}</div><div class="mots fin">${bas}</div></div>`;
+  return `<div class="cas ${taille}${peinte ? '' : ' unie'}">${vue}<div class="mots">${haut}</div><div class="mots fin">${bas}</div></div>`;
 }
 
 /** Une planche, avec ses sources repliées. @param {string} dossier @param {Case[]} cases @param {...import('./recit-outils.js').Lien} liens */
 export const planche = (dossier, cases, ...liens) => `
 <section class="large pla">
   <div class="plc">${cases.map((une) => uneCase(dossier, une)).join('')}</div>
-  <details class="srx"><summary>Sources</summary>${sources(...liens)}</details>
+  <details class="srx"><summary>Sources</summary>${cases
+    .map(({ vrai }) => (vrai ? `<p class="so"><b>La peinture.</b> ${vrai}</p>` : ''))
+    .join('')}${sources(...liens)}</details>
 </section>`;
 
 /** Plan de la grande scène d'ouverture, placé en % de la scène. h : hauteur de l'image pour une largeur de 1. */

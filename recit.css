@@ -759,6 +759,30 @@
   object-fit: cover;
   object-position: var(--cadre, 50% 50%);
 }
+/* Scène en profondeur : une toile 4/3 plus grande que la case, des calques découpés */
+.prof {
+  container-type: size;
+}
+.scp {
+  --ls: max(124cqw, 165.4cqh);
+  position: absolute;
+  top: calc((100cqh - 0.75 * var(--ls)) * 0.62);
+  left: calc((100cqw - var(--ls)) * var(--ou, 0.66));
+  width: var(--ls);
+  aspect-ratio: 4 / 3;
+}
+/* Le texte se pose en bas : il ne cache jamais un visage */
+.cas:has(.prof) {
+  background: #24140c;
+}
+.cas:has(.prof) .fin {
+  align-items: flex-start;
+}
+.cal {
+  position: absolute;
+  max-width: none;
+  transform-origin: 50% 40%;
+}
 .mots {
   position: relative;
   display: flex;
@@ -917,7 +941,30 @@
   max-width: 80ch;
   margin: 12px 0 0;
 }
+/* Sur téléphone, la scène garde sa hauteur et le texte vient dessous */
+@container (max-width: 759.98px) {
+  .cas:has(.prof) {
+    gap: 0;
+    min-height: 0;
+  }
+  .prof {
+    position: relative;
+    height: min(118cqw, 62vh);
+    margin: -14px -14px 0;
+  }
+  .cas:has(.prof) .fin {
+    margin-top: -34px;
+  }
+  .cas:has(.prof) .rct {
+    max-width: none;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
 @container (min-width: 760px) {
+  .cas.c4.grande:has(.prof) {
+    min-height: 660px;
+  }
   .plc {
     grid-template-columns: repeat(6, minmax(0, 1fr));
     grid-auto-rows: minmax(400px, auto);
@@ -998,6 +1045,15 @@
       animation: plan linear both;
       animation-timeline: --vue;
     }
+    .cal {
+      animation: camera linear both;
+      animation-timeline: --vue;
+    }
+    .scp {
+      animation: travelling linear both;
+      animation-timeline: --vue;
+      animation-range: cover 18% cover 82%;
+    }
     .encre {
       animation: encre linear both;
       animation-timeline: --vue;
@@ -1011,6 +1067,24 @@
   }
   to {
     transform: translateY(var(--p)) scale(var(--z));
+  }
+}
+/* Plus un calque est près, plus il monte vite ; la caméra avance en même temps */
+@keyframes camera {
+  from {
+    transform: translate3d(calc(var(--d) * 2cqw), calc(var(--d) * 8cqh), 0);
+  }
+  to {
+    transform: translate3d(calc(var(--d) * -2cqw), calc(var(--d) * -8cqh), 0) scale(var(--z));
+  }
+}
+/* Sur un écran étroit, la caméra passe d'une personne à l'autre */
+@keyframes travelling {
+  from {
+    left: calc((100cqw - var(--ls)) * 0.3);
+  }
+  to {
+    left: calc((100cqw - var(--ls)) * 0.9);
   }
 }
 @keyframes tangue {
