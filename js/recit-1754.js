@@ -3,7 +3,8 @@
 import { personnesAffichees } from './donnees.js';
 import { barresCousins, remonter, schemaDoublesCousins } from './recit-cousins.js';
 import { frere, insecables, nom, sources, trouver } from './recit-outils.js';
-import { bulle, debutPeint, planche, recitatif, scene } from './recit-peintures.js';
+import { debutPeint, planche, recitatif } from './recit-peintures.js';
+import * as scenes from './scenes-1754.js';
 
 const REGISTRES = 'https://www.geneanet.org/registres/view';
 const ANOM =
@@ -56,6 +57,35 @@ const S = {
   },
   an10: { titre: 'actes du 29 août 1802', url: `${REGISTRES}/361229/10` },
   an10suite: { titre: 'page suivante', url: `${REGISTRES}/361229/11` },
+  huit: {
+    titre: 'les huit naissances de l’an X (D. Quénéhervé)',
+    url: 'https://famillesdeladesirade.over-blog.com/2017/12/les-huit-naissances-d-enfants-de-cultivatrices-en-l-an-x.html',
+  },
+  arrivee: { titre: 'mariage de 1741, aux Saintes', url: `${REGISTRES}/359291/2` },
+  milice: {
+    titre: 'l’habit des miliciens de Guadeloupe (A. Forestier)',
+    url: 'https://www.erudit.org/fr/livres/hors-collection/les-occupations-anglaises-guadeloupe-978-2-900339-41-1/004485co.pdf',
+  },
+  carmes: {
+    titre: 'les paroisses des carmes en Guadeloupe (C. Fabre)',
+    url: 'https://www.erudit.org/en/revue/bshg/1974/v/n21/1044146ar.pdf',
+  },
+  recensement: {
+    titre: 'recensement de La Désirade de 1796 (D. Quénéhervé)',
+    url: 'https://famillesdeladesirade.over-blog.com/2016/06/recensement-de-la-desirade-de-1796.html',
+  },
+  ile: {
+    titre: 'relief, plantes et église de La Désirade',
+    url: 'https://fr.wikipedia.org/wiki/La_D%C3%A9sirade_(%C3%AEle)',
+  },
+  cases: {
+    titre: 'les cases de Guadeloupe (Inrap)',
+    url: 'https://www.inrap.fr/sites/inrap.fr/files/atoms/files/memoire-fouilles-guadeloupe_2015.pdf',
+  },
+  toiles: {
+    titre: 'les vêtements des esclaves (R. S. DuPlessis)',
+    url: 'https://core.ac.uk/download/76221025.pdf',
+  },
 };
 
 /** Les trois noces de 1834 à 1837. */
@@ -74,44 +104,52 @@ function noces() {
 }
 
 const IMAGES = '1754';
+const LIEU = 'Le long plateau vert et les plantes sont ceux de La Désirade.';
+const COULEUR = 'Le recensement de 1796 inscrit ces familles parmi les « blancs ».';
+const EGLISE =
+  'L’église sans clocher est supposée : la tour actuelle date de 1935, et aucune image plus ancienne n’a été trouvée.';
 
 const robin = () =>
   planche(
     IMAGES,
     [
       {
-        taille: 'c3 haute',
-        plans: scene('chef', 'fond', 'sujet', 'devant'),
-        encre: true,
-        cadre: '50% 62%',
-        dit: 'Peinture : une famille arrive en barque, un homme de dos l’attend sur le rivage',
-        haut: recitatif(
-          `<h3>Les Robin, chefs de l’île</h3><p>${nom('robinL', 'Louis Robin')} vient des Saintes avec ses enfants. En 1750, au mariage de son fils, le curé l’appelle</p>`,
+        taille: 'c6 grande',
+        calques: scenes.CHEF,
+        format: 16 / 9,
+        dit: 'Peinture : un homme de cinquante ans, son fils et ses trois filles débarquent sur une plage de La Désirade, leurs paquets à la main',
+        vrai: `Les Robin arrivent entre 1733 et 1741, on ne sait pas quel jour ni comment : le bateau et les bagages sont imaginés. Louis a au moins six enfants, la scène en montre quatre. ${COULEUR} Les visages et les habits sont imaginés. ${LIEU}`,
+        bas: recitatif(
+          `<h3>Les Robin, chefs de l’île</h3><p>${nom('robinL', 'Louis Robin')} vient des Saintes avec ses enfants. En 1750, au mariage de son fils, le curé l’appelle « chef en l’isle Désirade ».</p>`,
         ),
-        bas: bulle('chef en l’isle Désirade'),
       },
       {
         taille: 'c3',
-        plans: scene('1739/croix', 'fond', 'devant'),
-        cadre: '70% 50%',
+        calques: scenes.CROIX,
         dit: 'Peinture : une croix de bois face à la mer, au couchant',
-        haut: recitatif('<p>Il meurt en mai 1756, deux ans après la création de la paroisse.</p>'),
+        vrai: 'La tombe et sa place sont imaginées : on sait seulement que Louis est enterré à La Désirade.',
+        bas: recitatif('<p>Il meurt en mai 1756, deux ans après la création de la paroisse.</p>'),
       },
       {
         taille: 'c3',
-        plans: scene('commandant', 'fond', 'sujet', 'devant'),
-        cadre: '44% 62%',
-        dit: 'Peinture : un officier de dos, sa canne à la main, entre deux canons face à la mer',
-        haut: recitatif(
+        calques: scenes.COMMANDANT,
+        dit: 'Peinture : Jean Baptiste Robin, 50 ans, en habit de milice, l’épée au côté, devant les cases de Grande-Anse',
+        vrai: `Son âge et son titre viennent des actes. L’habit à revers, le tricorne et l’épée sont ceux des miliciens de Guadeloupe à cette époque ; la couleur de ceux de La Désirade n’est pas connue. ${COULEUR} Le visage est imaginé.`,
+        bas: recitatif(
           `<p>Son fils ${nom('robinJB18', 'Jean Baptiste')} est commandant de l’île en 1769. Son petit-fils ${nom('robinBe', 'Benjamin')} l’est à son tour, à sa mort en 1820.</p>`,
         ),
       },
     ],
     S.paroisse,
+    S.arrivee,
     S.chef,
     S.marguillier,
     S.commandant,
     S.benjamin,
+    S.milice,
+    S.recensement,
+    S.ile,
+    S.cases,
   );
 
 const exiles = () =>
@@ -120,10 +158,11 @@ const exiles = () =>
     [
       {
         taille: 'c6 grande',
-        plans: scene('exile', 'fond', 'sujet', 'devant'),
-        cadre: '48% 74%',
-        dit: 'Peinture : un jeune homme seul, de dos, sur une plage de galets, face à une mer grise',
-        haut: recitatif(
+        calques: scenes.EXILE,
+        format: 16 / 9,
+        dit: 'Peinture : trois jeunes exilés, de face, devant les cases des Galets, sous un ciel gris',
+        vrai: `Les exilés avaient de 17 à 47 ans. Le terrain plat, les cases de bois et les jarres pour l’eau de pluie viennent de l’étude de B. et P. Rossignol ; la forme des cases est supposée. Le roi promettait un habit complet par an. Aucun des trois n’est une personne précise. ${LIEU}`,
+        bas: recitatif(
           '<h3>Les exilés du roi</h3><p>De 1764 à 1767, le roi envoie à La Désirade des « mauvais sujets » : des jeunes gens dont les parents demandent l’exil. On les garde au quartier des Galets.</p>',
         ),
       },
@@ -134,6 +173,7 @@ const exiles = () =>
     ],
     S.exile,
     S.sujets,
+    S.ile,
   );
 
 const tropJeunes = () =>
@@ -142,11 +182,12 @@ const tropJeunes = () =>
     [
       {
         taille: 'c6 grande',
-        plans: scene('chapelle', 'fond', 'sujet', 'devant'),
-        cadre: '50% 62%',
-        dit: 'Peinture : une petite église blanche, seule face à la mer, au lever du jour',
-        haut: recitatif(
-          '<h3>Mariés à douze, treize et seize ans</h3><p>Trois ancêtres de Stéphane se marient très tôt.</p>',
+        calques: scenes.CHAPELLE,
+        format: 16 / 9,
+        dit: 'Peinture : un curé barbu, en robe brune de capucin, son registre ouvert et sa plume à la main, devant la petite église blanche de l’île',
+        vrai: `Les mariages et les âges viennent des registres, tenus par les curés. Celui-ci n’est pas un curé précis : son visage est imaginé. En Guadeloupe, c’étaient des religieux. La robe brune des capucins, présents dans les paroisses voisines, est la plus probable. ${EGLISE} ${LIEU}`,
+        bas: recitatif(
+          '<h3>Mariés à douze, treize et seize ans</h3><p>Le curé écrit les baptêmes et les mariages. Grâce aux registres, on sait que trois ancêtres de Stéphane se marient très tôt.</p>',
         ),
       },
       {
@@ -170,6 +211,8 @@ const tropJeunes = () =>
     S.bapteme12,
     S.noces12,
     S.noces16,
+    S.carmes,
+    S.ile,
   );
 
 const troisSoeurs = () =>
@@ -178,10 +221,11 @@ const troisSoeurs = () =>
     [
       {
         taille: 'c6 grande',
-        plans: scene('soeurs', 'fond', 'sujet', 'devant'),
-        cadre: '50% 72%',
-        dit: 'Peinture : trois couples de dos, sur le chemin d’une église',
-        haut: recitatif(
+        calques: scenes.SOEURS,
+        format: 16 / 9,
+        dit: 'Peinture : trois jeunes couples, de face, bras dessus bras dessous, dans une ruelle de La Désirade',
+        vrai: `Les mariés ont de 19 à 26 ans. Les trois noces n’ont pas lieu le même jour : la scène les réunit. ${COULEUR} Les visages sont imaginés, et les habits suivent la mode française de 1835. ${LIEU}`,
+        bas: recitatif(
           '<h3>Trois sœurs pour trois frères</h3><p>Entre 1834 et 1837, les trois sœurs Robin épousent trois frères Devarieux.</p>',
         ),
       },
@@ -189,6 +233,8 @@ const troisSoeurs = () =>
     S.table1834,
     S.table1836,
     S.table1837,
+    S.recensement,
+    S.ile,
   );
 
 const invisibles = () =>
@@ -197,21 +243,26 @@ const invisibles = () =>
     [
       {
         taille: 'c6 grande',
-        plans: scene('coton', 'fond', 'sujet', 'devant'),
-        cadre: '52% 74%',
-        dit: 'Peinture : des femmes et des hommes de dos dans un champ de coton, et une grande maison au loin',
-        haut: recitatif(
+        calques: scenes.COTON,
+        format: 16 / 9,
+        dit: 'Peinture : trois mères esclaves et leurs quatre enfants, de face, devant un champ de coton et des cases',
+        vrai: `Les prénoms et l’âge des enfants viennent des actes : 2, 7, 8 et 14 mois. L’âge des mères est estimé par David Quénéhervé. Elles vivent sur deux habitations : la scène les réunit. Les actes les disent « négresses ». Les visages sont imaginés, les toiles sont celles des esclaves de ce temps. ${LIEU} Les cases suivent les descriptions de l’Inrap.`,
+        bas: recitatif(
           '<h3>Ceux que l’arbre ne montre pas</h3><p>Ces familles cultivent le coton, et elles possèdent des esclaves.</p>',
         ),
       },
       {
         haut: `<p>Le 29 août 1802, on inscrit au registre les enfants de femmes « appartenant » à ${nom('devPE', 'Étienne Devarieux')} et à ${nom('robinMM51', 'la veuve Favreau')}, fille de Jean Baptiste Robin.</p><p class="voix">Fanchonnette, Jean Pierre, Samson et Valentin.</p>`,
-        bas: '<p>La mère de Samson et de Valentin s’appelle Marie Anne. L’arbre, lui, ne montre que les propriétaires.</p><p><button class="suite" data-chap="1848">Lire la suite en 1848</button></p>',
+        bas: '<p>Leurs mères s’appellent Ressule, Marie Catherine et Marie Anne. L’arbre, lui, ne montre que les propriétaires.</p><p><button class="suite" data-chap="1848">Lire la suite en 1848</button></p>',
       },
     ],
     S.an10,
     S.an10suite,
+    S.huit,
     S.robin,
+    S.toiles,
+    S.ile,
+    S.cases,
   );
 
 function ecrire() {
@@ -225,6 +276,7 @@ ${debutPeint(
   '1754',
   'Une île de cousins',
   `En 1754, La Désirade devient une paroisse et ouvre ses registres. Pendant cent cinquante ans, on y lit les mêmes noms : Robin, Poullin, Devarieux, Saint-Auret. Au moins ${natifs} ancêtres de Stéphane naissent sur cette petite île.`,
+  { calques: scenes.OUV, format: 16 / 9, derriere: 1 },
 )}
 ${robin()}
 ${exiles()}
