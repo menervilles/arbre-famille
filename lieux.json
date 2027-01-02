@@ -14,6 +14,8 @@
   "Avoine": {"nom": "Avoine", "carte": "france", "lon": 0.1872, "lat": 47.224, "commune": "37011"},
   "Beaumont": {"nom": "Beaumont-en-Véron", "carte": "france", "lon": 0.1865, "lat": 47.1942, "commune": "37022"},
   "Cravant": {"nom": "Cravant-les-Côteaux", "carte": "france", "lon": 0.342, "lat": 47.1686, "commune": "37089"},
+  "Panzoult": {"nom": "Panzoult", "carte": "france", "lon": 0.4034, "lat": 47.1694, "commune": "37178"},
+  "Montsoreau": {"nom": "Montsoreau", "carte": "france", "lon": 0.0559, "lat": 47.213, "commune": "49219"},
   "Braye-sous-Faye": {"nom": "Braye-sous-Faye", "carte": "france", "lon": 0.329, "lat": 46.9823, "commune": "37035"},
   "Champigny-sur-Veude": {"nom": "Champigny-sur-Veude", "carte": "france", "lon": 0.3283, "lat": 47.0568, "commune": "37051"},
   "Vallères": {"nom": "Vallères", "carte": "france", "lon": 0.4742, "lat": 47.3068, "commune": "37264"},

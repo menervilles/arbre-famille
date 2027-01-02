@@ -51,8 +51,8 @@ Actes ouverts et écartés (autres parents) : Anne Page 1858, Louis François Pa
 
 - **Méthode** : l’adresse `/visualizer/api?arkName=REGISTRE&start=0&end=49&group=0` donne la liste des vues. Les images sont à `/images/IDENTIFIANT.jpg`. On peut ainsi afficher les marges de six vues côte à côte.
 - **« La Minotière » est bien un hameau** : François Léon y meurt en 1877, Auguste Sourdais en 1915.
-- **Parents nommés dans ces actes, pas encore dans l’arbre** : François Taveau (né à Avoine) : Luc Taveau et Louise Auvray, morts à Beaumont-en-Véron. François Léon : Pierre Léon et Anne Richardin, morts à Savigny. Pierre Mureau (né à Avoine) : Jean Mureau et Anne Lemaître. Marie Moutardier : Urbain Moutardier et Marie Jaquelin, morts à Savigny. Et, déjà donnés par l’arbre de Dominique Mexmain : François Dupuy (Louis Dupuy et Anne Page), Marie Fouquet (Pierre Fouquet et Marie Ménier), Jean Mexmain 1817 (Louis Mexmain et Marie Dupuy), Marie Plouzeau (François Plouzeau et Marie Benoist).
-- **Michel Babouard** : les deux fiches (mari de Louise Duchesne, mari de Marguerite Buisson) sont le même homme. À réunir avec `voir`.
+- **Parents nommés dans ces actes, ajoutés le 02/01/2027** : François Taveau (né à Avoine) : Luc Taveau et Louise Auvray, morts à Beaumont-en-Véron. François Léon : Pierre Léon et Anne Richardin, morts à Savigny. Pierre Mureau (né à Avoine) : Jean Mureau et Anne Lemaître. Marie Moutardier : Urbain Moutardier et Marie Jaquelin, morts à Savigny. Et, déjà donnés par l’arbre de Dominique Mexmain : François Dupuy (Louis Dupuy et Anne Page), Marie Fouquet (Pierre Fouquet et Marie Ménier), Jean Mexmain 1817 (Louis Mexmain et Marie Dupuy), Marie Plouzeau (François Plouzeau et Marie Benoist).
+- **Michel Babouard** : les deux fiches sont réunies. Preuve : mariage du 24 fructidor an II (10/09/1794, `1pnchbfx8r57`, vues 57-58), « veuf de Louise Duchesne ». Troisième mariage le 19 floréal an IX (`r4bgsk8v9723`, vues 310-311) avec Jeanne Benoit, veuve de Jean Gallé. La table des mariages donne par erreur le 13 floréal. Lecture à vérifier : la commune des parents Buisson, écrite « Bomous », sans doute Beaumont.
 - **Erreur d’acte** : le décès de Jean Page (1851) nomme sa mère « Renée Ménier ». Celui de son frère François (18/03/1870, `bs36wq1hnzj7`, vue 77) dit bien Renée Dufresne.
 - **Écartés, homonymes** : Marie Morais (17/01/1878, veuve Loiseau ; 01/02/1858, femme Mahiet), Marie Rouzier (07/03/1879, veuve Barré), Jean Mureau (31/03/1880, veuf Beugnet), Jeanne Dupuy (01/05/1868, veuve Brémard), Marie Babouard (05/01/1906, veuve Clémenceau), François Page (18/01/1888), Désiré Martin (28/08/1937, célibataire), Marie Léon (15/05/1893, 79 ans).
 - **Sans résultat dans les tables de Savigny** : Marie Babouard (après 1903), Marie Louise Mexmain (après 1942), Marie Léon (avant 1928), Marie Morais (après 1866), Jean Mureau (après 1877), Antoine Jacques Moreau (après 1876), Jeanne Dupuy, Simon Plouzeau, Jeanne Rouzier, Marie Rouzier (après 1877).
@@ -63,7 +63,7 @@ Actes ouverts et écartés (autres parents) : Anne Page 1858, Louis François Pa
 
 - Enfants Mureau × Blandin de 1853 à 1861, et Moreau × Dupuy de 1853 à 1856 : table `8dzmnhb6pgq1` vues 5-6. Moreau et Mureau s’y ressemblent, une vingtaine d’actes à ouvrir.
 - Naissances Moreau de 1801 à 1822 (Moreau × Moutardier) et Babouard de 1795 à 1805 (Babouard × Buisson).
-- Michel Babouard, père de Louise (mère Duchesne) et de Michel (mère Buisson) : prouver que c’est le même, par son remariage (1794-1795, registres an II à an III).
+- Mariage de Michel François Babouard et Louise Duchesne, avant novembre 1789 : registres paroissiaux de Savigny ou des environs.
 - Tables de 1913 à 1922 pour Page et Plouzeau ; actes de 1883 à 1892 pour Taveau.
 - Décès d’Auguste Sourdais, 07/05/1915 : acte n° 18 lu (`jp2hzdnrkw6c`, vue 85). Déclarants : son neveu Célestin Sourdais, 38 ans, cultivateur à Savigny, et son cousin François Sigonneau, 66 ans, cultivateur à Cravant. Célestin épouse Marie Fournier à Savigny le 06/06/1905. À chercher : cet acte, pour savoir de quel frère il est le fils.
 - Sourdais × Devant : rien à Anché de 1883 à 1902. Restent 1890-1892 à Champigny et autour.
@@ -94,3 +94,16 @@ Reporté dans `fratries.json` et dans la fiche d’Adrien le 02/01/2027. Recherc
 - Nouveaux parents, pas encore dans l’arbre : Jean Juette × Jeanne Angelliaume (parents de Jeanne Juette) ; Michel Angelliaume, cultivateur, × Marguerite Buisson (parents de Michel Léger ; pas la Marguerite Buisson de Savigny).
 - Tables de décès de Cravant lues de 1843 à 1904 : rien pour René Sourdais père (mort entre 1858 et 1885), Marie Maurice (après 1851), Marie Angelliaume, veuve Sourdais (après 1890). Les Marie Angelliaume mortes en 1892, 1896 (deux) et 1901 ont d’autres maris.
 - Michel Léger Angelliaume meurt « au lieu appelé les Caves de Lhuilerier » (lecture à vérifier).
+
+## Génération suivante, prête à ajouter (relevée le 02/01/2027)
+
+Source : arbre de Dominique Mexmain (Geneanet), qui donne la cote et la page de chaque acte. Les sept actes contrôlés étaient justes, sauf le décès de Pierre Fouquet (17/11/1858, pas le 18).
+
+- Louis Augustin et Marie Dupuy, frère et sœur : Michel Dupuy (1744-1820) × Jeanne Mureau (1751-1830). Leur fils Michel (1779-1860) épouse Anne Louise Joulin en 1813 : voir s’il y a un lien avec Michel Dupuy × Marie Joulin, parents de Jeanne (née à Beaumont en 1808).
+- Anne Page : Pierre Page (vers 1744-1794) × Anne Levert (vers 1752, morte après 1813) ; l’acte de 1843 écrit Jeanne Levert.
+- Pierre Fouquet : Pierre Fouquet (1756-1813) × Anne Dufresne (morte en 1828) ; puis Pierre Fouquet (1724-1767) × Marie Pelgault, et Pierre Dufresne (1724-1782) × Renée Devant.
+- Marie Ménier : Michel Ménier (1754-1806) × Louise Perrault.
+- Louis Mesmin : Louis Mesmin (1760-1821) × Marie Suzeau (1759-1836) ; puis Louis Mesmin (1737-1795) × Marie Besnard, et Charles Suzeau (1728-1801) × Marie Girard.
+- François Plouzeau : François Plouzeau (1749-1801) × Françoise Bouilly (vers 1739-1782).
+- Marie Benoist : Étienne Benoist (1743-1812) × Jeanne Dupuy (1739-1800).
+- D’après les actes de décès : Pierre Léon : Pierre Léon (mort le 07/12/1831, `5wlp6s2zj908`, vue 278) × Marie Ménier. Anne Richardin : Pierre Richardin × Marie Suzeau.

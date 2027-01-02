@@ -2676,6 +2676,32 @@
                                     }
                                   ]
                                 }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Jean Pierre CAVAILLÈS",
+                                  "sexe": "M",
+                                  "note": "Connu par l’acte de décès de sa fille, en 1837.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 547 de Marie Antoinette Cavaillès, 13/11/1837, Castres (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000355/4E06510011/810650007.jpg"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Jeanne Rose BESSIÈRE",
+                                  "sexe": "F",
+                                  "note": "Connue par l’acte de décès de sa fille, en 1837.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 547 de Marie Antoinette Cavaillès, 13/11/1837, Castres (AD81)",
+                                      "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000355/4E06510011/810650007.jpg"
+                                    }
+                                  ]
+                                }
                               ]
                             }
                           ]
@@ -2944,6 +2970,32 @@
                                       "liens": [
                                         {
                                           "titre": "Acte de décès",
+                                          "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000653/4E13901702/811390019.jpg"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Louis VAREILLES",
+                                      "sexe": "M",
+                                      "note": "Connu par l’acte de décès de son fils, en 1825.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 37 de Simon Vareilles, 08/07/1825, Lautrec (AD81)",
+                                          "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000653/4E13901702/811390019.jpg"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Elisabeth MONSARRAT",
+                                      "sexe": "F",
+                                      "note": "Connue par l’acte de décès de son fils, en 1825.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 37 de Simon Vareilles, 08/07/1825, Lautrec (AD81)",
                                           "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000653/4E13901702/811390019.jpg"
                                         }
                                       ]
@@ -3322,6 +3374,32 @@
                                       "liens": [
                                         {
                                           "titre": "Acte de décès",
+                                          "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000174/4E03400510/810340018.jpg"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "David BRENAC",
+                                      "sexe": "M",
+                                      "note": "Connu par l’acte de décès de son fils, en 1807.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 50 de Pierre Brenac, 23/09/1807, Boissezon (AD81)",
+                                          "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000174/4E03400510/810340018.jpg"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Judith GUIRAUD",
+                                      "sexe": "F",
+                                      "note": "Connue par l’acte de décès de son fils, en 1807.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 50 de Pierre Brenac, 23/09/1807, Boissezon (AD81)",
                                           "url": "https://recherche-archives.tarn.fr/viewer/show/full/E_serie/4E/EC000174/4E03400510/810340018.jpg"
                                         }
                                       ]
@@ -5818,6 +5896,32 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Etienne LABORDE",
+                                          "sexe": "M",
+                                          "note": "Connu par l’acte de décès de sa fille, en 1809.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de décès de Jeanne Laborde, 12 septembre 1809, Langon",
+                                              "url": "https://www.geneanet.org/registres/view/2358061/177"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Marie JOURDIAN",
+                                          "sexe": "F",
+                                          "note": "Connue par l’acte de décès de sa fille, en 1809.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de décès de Jeanne Laborde, 12 septembre 1809, Langon",
+                                              "url": "https://www.geneanet.org/registres/view/2358061/177"
+                                            }
+                                          ]
+                                        }
                                       ]
                                     }
                                   ],
@@ -6326,6 +6430,42 @@
                                     }
                                   ]
                                 }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Jean JUETTE",
+                                  "sexe": "M",
+                                  "note": "Mort avant juillet 1828, d’après l’acte de mariage de sa fille.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 7 de René Sourdais et Jeanne Juette, 07/07/1828, Cravant-les-Côteaux, vue 276 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/70r4qstfwbl6/cdc24e46-8dbb-4754-8bbb-7b52c5aebf20"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 14 de Jeanne Juette, 03/08/1858, Cravant-les-Côteaux, vue 102 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/eb4e22b7-d7c2-4978-aee4-9720e6398a40"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Jeanne ANGELLIAUME",
+                                  "sexe": "F",
+                                  "note": "Elle vit à Cravant et s’est remariée avant juillet 1828. Elle est morte avant août 1858.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage n° 7 de René Sourdais et Jeanne Juette, 07/07/1828, Cravant-les-Côteaux, vue 276 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/70r4qstfwbl6/cdc24e46-8dbb-4754-8bbb-7b52c5aebf20"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 14 de Jeanne Juette, 03/08/1858, Cravant-les-Côteaux, vue 102 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/eb4e22b7-d7c2-4978-aee4-9720e6398a40"
+                                    }
+                                  ]
+                                }
                               ]
                             }
                           ]
@@ -6409,6 +6549,33 @@
                                   "liens": [
                                     {
                                       "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/543db44a-6d80-49f4-93ca-88153c43160f"
+                                    }
+                                  ]
+                                }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "Michel ANGELLIAUME",
+                                  "sexe": "M",
+                                  "metier": "cultivateur",
+                                  "note": "Mort avant avril 1840, d’après l’acte de décès de son fils.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 8 de Michel Léger Angelliaume, 09/04/1840, Cravant-les-Côteaux, vue 18 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/543db44a-6d80-49f4-93ca-88153c43160f"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Marguerite BUISSON",
+                                  "sexe": "F",
+                                  "note": "Morte avant avril 1840, d’après l’acte de décès de son fils. Ce n’est pas la Marguerite Buisson de Savigny, morte en 1800.",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 8 de Michel Léger Angelliaume, 09/04/1840, Cravant-les-Côteaux, vue 18 (AD37)",
                                       "url": "https://archives.touraine.fr/ark:/37621/mk60vq9pfdbn/543db44a-6d80-49f4-93ca-88153c43160f"
                                     }
                                   ]
@@ -7108,8 +7275,12 @@
                                 },
                                 {
                                   "titre": "Une famille deux fois dans l’arbre",
-                                  "texte": "Louise est la fille de Michel Babouard et de Louise Duchesne. Sa belle-fille Marie descend d’un Michel Babouard marié à Marguerite Buisson. C’est le même homme, marié deux fois : Jacques Babouard, du hameau de Fougère, est dit frère de Louise en 1858, et frère du père de Marie en 1852. François et Marie ont donc le même grand-père.",
+                                  "texte": "Louise est la fille de Michel François Babouard et de Louise Duchesne. Sa belle-fille Marie descend du même homme et de sa deuxième femme, Marguerite Buisson. François et Marie, mariés en 1853, ont donc le même grand-père.",
                                   "liens": [
+                                    {
+                                      "titre": "Mariage de 1794",
+                                      "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/d43ae53e-e5e0-485d-b25d-93ddc4b17f58"
+                                    },
                                     {
                                       "titre": "Mariage de 1813",
                                       "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/0853a84f-04e7-43a3-9398-94627620ed92"
@@ -7150,15 +7321,153 @@
                               ],
                               "parents": [
                                 {
-                                  "nom": "Michel BABOUARD",
+                                  "id": "michel-francois-babouard-1764",
+                                  "nom": "Michel François BABOUARD",
                                   "sexe": "M",
+                                  "naissance": "29/09/1764",
+                                  "lieuNaissance": "Montsoreau",
+                                  "deces": "01/09/1838",
+                                  "lieuDeces": "Savigny",
                                   "metier": "cultivateur",
-                                  "note": "Il assiste au mariage de sa fille en 1813 ; peut-être le même homme que l’autre Michel Babouard de l’arbre, marié deux fois.",
+                                  "mariages": [
+                                    {
+                                      "date": "10/09/1794",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Marguerite BUISSON"
+                                    },
+                                    {
+                                      "date": "09/05/1801",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Jeanne BENOIT"
+                                    }
+                                  ],
+                                  "note": "Son mariage avec Louise Duchesne, avant novembre 1789, n’a pas encore été trouvé.",
                                   "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 14, 01/09/1838, Savigny-en-Véron, vue 48 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/6f8802d8-d054-40ad-ba47-a7d555d22204"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage de Michel François Babouard et Marguerite Buisson, 24 fructidor an II (10/09/1794), Savigny-en-Véron, vue 57-58 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/d43ae53e-e5e0-485d-b25d-93ddc4b17f58"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage de Michel Babouard et Jeanne Benoit, 19 floréal an IX (09/05/1801), Savigny-en-Véron, vue 310-311 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/a1626296-b0ed-42f9-9f19-eb7336a43c01"
+                                    },
                                     {
                                       "type": "acte",
                                       "titre": "Acte de mariage de Jean Page et Louise Babouard, 24/02/1813, Savigny-en-Véron, vues 275-276 (AD37)",
                                       "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/0853a84f-04e7-43a3-9398-94627620ed92"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage de Michel Babouard et Jeanne Gallé, 18/05/1816, Savigny-en-Véron, vues 71-72 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/6999c4e7-2624-4a68-913a-49d639cd76c9"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Deux fois veuf, trois fois marié",
+                                      "texte": "Louise Duchesne, la première femme de Michel, meurt en mars 1794. Six mois plus tard, il épouse Marguerite Buisson, veuve elle aussi. Elle meurt en mai 1800. Un an après, il épouse Jeanne Benoit, la veuve de Jean Gallé.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de 1794",
+                                          "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/d43ae53e-e5e0-485d-b25d-93ddc4b17f58"
+                                        },
+                                        {
+                                          "titre": "Mariage de 1801",
+                                          "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/a1626296-b0ed-42f9-9f19-eb7336a43c01"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Son fils épouse la fille de sa femme",
+                                      "texte": "Michel a un fils, Michel, né de Marguerite. Jeanne Benoit a une fille, Jeanne Gallé, née de son premier mari. Ils ont 5 et 15 ans quand leurs parents se marient, en 1801. Quinze ans plus tard, ils se marient à leur tour. Tous finissent leur vie au hameau de Fougère.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de 1801",
+                                          "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/a1626296-b0ed-42f9-9f19-eb7336a43c01"
+                                        },
+                                        {
+                                          "titre": "Mariage de 1816",
+                                          "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/6999c4e7-2624-4a68-913a-49d639cd76c9"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Ses deux fils près de lui",
+                                      "texte": "Michel meurt chez lui, à Fougère, le 1er septembre 1838, à sept heures du soir. Il a 73 ans. Ses fils Michel et Jacques, cultivateurs à Fougère, sont témoins de l’acte, une heure plus tard.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/6f8802d8-d054-40ad-ba47-a7d555d22204"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Jacques BABOUARD",
+                                      "sexe": "M",
+                                      "naissance": "vers 1726",
+                                      "lieuNaissance": "Montsoreau",
+                                      "deces": "30/08/1801",
+                                      "lieuDeces": "Savigny",
+                                      "metier": "maçon, puis cultivateur",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès de Jacques Babouard, 12 fructidor an IX (30/08/1801), Savigny-en-Véron, vue 336 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/b988eca5-023d-4204-b4f0-1e41a728c1f1"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Michel François Babouard et Marguerite Buisson, 24 fructidor an II (10/09/1794), Savigny-en-Véron, vue 57-58 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/d43ae53e-e5e0-485d-b25d-93ddc4b17f58"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Michel Babouard et Jeanne Benoit, 19 floréal an IX (09/05/1801), Savigny-en-Véron, vue 310-311 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/a1626296-b0ed-42f9-9f19-eb7336a43c01"
+                                        }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Le maçon de Montsoreau",
+                                          "texte": "Jacques est né à Montsoreau, au bord de la Loire, à six kilomètres de Savigny. En 1794, l’acte de mariage de son fils le dit « ancien maçon ». Il meurt à Savigny le 30 août 1801, à trois heures de l’après-midi, à 75 ans. Son fils Jacques, maréchal à Saint-Germain, et son gendre Jean Pinot le déclarent.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/b988eca5-023d-4204-b4f0-1e41a728c1f1"
+                                            },
+                                            {
+                                              "titre": "Mariage de 1794",
+                                              "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/d43ae53e-e5e0-485d-b25d-93ddc4b17f58"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Louise MUREAU",
+                                      "sexe": "F",
+                                      "note": "Morte avant septembre 1794, d’après l’acte de mariage de son fils.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Michel François Babouard et Marguerite Buisson, 24 fructidor an II (10/09/1794), Savigny-en-Véron, vue 57-58 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/d43ae53e-e5e0-485d-b25d-93ddc4b17f58"
+                                        },
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Michel Babouard et Jeanne Benoit, 19 floréal an IX (09/05/1801), Savigny-en-Véron, vue 310-311 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/a1626296-b0ed-42f9-9f19-eb7336a43c01"
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
@@ -7323,17 +7632,7 @@
                               "fratrie": "michel-babouard-marguerite-buisson",
                               "parents": [
                                 {
-                                  "nom": "Michel BABOUARD",
-                                  "sexe": "M",
-                                  "metier": "cultivateur",
-                                  "note": "Il assiste au mariage de son fils en 1816 ; peut-être le même homme que l’autre Michel Babouard de l’arbre, marié deux fois.",
-                                  "sources": [
-                                    {
-                                      "type": "acte",
-                                      "titre": "Acte de mariage de Michel Babouard et Jeanne Gallé, 18/05/1816, Savigny-en-Véron, vues 71-72 (AD37)",
-                                      "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/6999c4e7-2624-4a68-913a-49d639cd76c9"
-                                    }
-                                  ]
+                                  "voir": "michel-francois-babouard-1764"
                                 },
                                 {
                                   "nom": "Marguerite BUISSON",
@@ -7349,22 +7648,65 @@
                                     },
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de mariage de Michel François Babouard et Marguerite Buisson, 24 fructidor an II (10/09/1794), Savigny-en-Véron, vue 57-58 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/d43ae53e-e5e0-485d-b25d-93ddc4b17f58"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Acte de mariage de Michel Babouard et Jeanne Gallé, 18/05/1816, Savigny-en-Véron, vues 71-72 (AD37)",
                                       "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/6999c4e7-2624-4a68-913a-49d639cd76c9"
                                     }
                                   ],
                                   "histoire": [
                                     {
-                                      "titre": "Le même hameau que Louise",
-                                      "texte": "Marguerite meurt à 35 ans, le 20 mai 1800, à trois heures du soir, chez son mari Michel Babouard, à Fougère. Louise Duchesne, la femme d’un Michel Babouard elle aussi, était morte dans ce hameau six ans plus tôt. C’est sans doute le même homme, marié deux fois.",
+                                      "titre": "Veuve, puis remariée",
+                                      "texte": "Marguerite est veuve d’Etienne Dufresne quand elle épouse Michel, en septembre 1794. Son père et sa mère, René et Marie, viennent de Beaumont pour la noce. Elle meurt moins de six ans plus tard, le 20 mai 1800, à trois heures du soir, au hameau de Fougère. L’acte lui donne 35 ans ; d’après son acte de naissance, cité au mariage, elle en a 39.",
                                       "liens": [
+                                        {
+                                          "titre": "Mariage de 1794",
+                                          "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/d43ae53e-e5e0-485d-b25d-93ddc4b17f58"
+                                        },
                                         {
                                           "titre": "Acte de décès",
                                           "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/995b6c8d-2bd6-449e-b1e4-e0dd597be722"
-                                        },
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "naissance": "03/12/1760",
+                                  "lieuNaissance": "Beaumont",
+                                  "mariages": [
+                                    {
+                                      "date": "10/09/1794",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Michel François BABOUARD"
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "René BUISSON",
+                                      "sexe": "M",
+                                      "naissance": "vers 1732",
+                                      "metier": "cultivateur",
+                                      "note": "Il vit à Beaumont avec sa femme et assiste au mariage de sa fille en 1794.",
+                                      "sources": [
                                         {
-                                          "titre": "Décès de Louise Duchesne",
-                                          "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/db3a4861-13ef-4c84-a56e-f273f7260355"
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Michel François Babouard et Marguerite Buisson, 24 fructidor an II (10/09/1794), Savigny-en-Véron, vue 57-58 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/d43ae53e-e5e0-485d-b25d-93ddc4b17f58"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Marie GALLÉ",
+                                      "sexe": "F",
+                                      "naissance": "vers 1734",
+                                      "note": "Elle vit à Beaumont et assiste au mariage de sa fille en 1794.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Michel François Babouard et Marguerite Buisson, 24 fructidor an II (10/09/1794), Savigny-en-Véron, vue 57-58 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/d43ae53e-e5e0-485d-b25d-93ddc4b17f58"
                                         }
                                       ]
                                     }
@@ -7458,8 +7800,71 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de décès n° 51, 26/10/1831, Savigny-en-Véron, vue 273-274 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/b91e8919-1917-46a7-a24e-3fd1a03755af"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage de Michel Babouard et Jeanne Benoit, 19 floréal an IX (09/05/1801), Savigny-en-Véron, vue 310-311 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/a1626296-b0ed-42f9-9f19-eb7336a43c01"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Acte de mariage de Michel Babouard et Jeanne Gallé, 18/05/1816, Savigny-en-Véron, vues 71-72 (AD37)",
                                       "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/6999c4e7-2624-4a68-913a-49d639cd76c9"
+                                    }
+                                  ],
+                                  "naissance": "vers 1758",
+                                  "lieuNaissance": "Savigny",
+                                  "deces": "26/10/1831",
+                                  "lieuDeces": "Savigny",
+                                  "mariages": [
+                                    {
+                                      "date": "09/05/1801",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Michel François BABOUARD"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Morte chez son gendre",
+                                      "texte": "Jeanne meurt à Fougère le 26 octobre 1831, à sept heures du soir, chez son gendre Michel Babouard. Il est aussi le fils de son mari. L’acte lui donne 77 ans ; d’après son mariage de 1801, elle en a environ 73.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/b91e8919-1917-46a7-a24e-3fd1a03755af"
+                                        },
+                                        {
+                                          "titre": "Mariage de 1801",
+                                          "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/a1626296-b0ed-42f9-9f19-eb7336a43c01"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "parents": [
+                                    {
+                                      "nom": "Jean BENOIST",
+                                      "sexe": "M",
+                                      "note": "Mort avant mai 1801, d’après l’acte de mariage de sa fille.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Michel Babouard et Jeanne Benoit, 19 floréal an IX (09/05/1801), Savigny-en-Véron, vue 310-311 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/a1626296-b0ed-42f9-9f19-eb7336a43c01"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Jeanne PELGAULT",
+                                      "sexe": "F",
+                                      "note": "Morte avant mai 1801, d’après l’acte de mariage de sa fille.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de mariage de Michel Babouard et Jeanne Benoit, 19 floréal an IX (09/05/1801), Savigny-en-Véron, vue 310-311 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/a1626296-b0ed-42f9-9f19-eb7336a43c01"
+                                        }
+                                      ]
                                     }
                                   ]
                                 }
@@ -7658,7 +8063,122 @@
                                   "avec": "Marie PLOUZEAU"
                                 }
                               ],
-                              "fratrie": "louis-mesmin-marie-dupuy"
+                              "fratrie": "louis-mesmin-marie-dupuy",
+                              "parents": [
+                                {
+                                  "nom": "Louis MESMIN",
+                                  "sexe": "M",
+                                  "naissance": "20/08/1788",
+                                  "lieuNaissance": "Savigny",
+                                  "deces": "08/11/1874",
+                                  "lieuDeces": "Savigny",
+                                  "metier": "cultivateur",
+                                  "mariages": [
+                                    {
+                                      "date": "25/05/1816",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Marie DUPUY"
+                                    }
+                                  ],
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 34, 08/11/1874, Savigny-en-Véron, vue 131 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/fb3785db-7119-46ea-89ee-bb54d18ad092"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage de Louis Mesmin et Marie Dupuy, 25/05/1816, Savigny-en-Véron, vue 72-73 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/6c2286df-deb2-4400-9a89-f08ef0925110"
+                                    },
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                      "url": "https://gw.geneanet.org/mexmain?lang=fr&n=mesmin&p=louis"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 11 de Jean Mexmain, 10/05/1892, Savigny-en-Véron (AD37, vue 312)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/96a25b55-1a91-4c9d-b6cf-6d710793d7bb"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Veuf, puis remarié l’année suivante",
+                                      "texte": "Louis épouse d’abord Marie Rouault, en 1813. Elle meurt en 1815, l’année où naît leur fils Louis. Le 25 mai 1816, il épouse Marie Dupuy. Leur fils Jean naît moins de onze mois après.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de 1816",
+                                          "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/6c2286df-deb2-4400-9a89-f08ef0925110"
+                                        },
+                                        {
+                                          "titre": "Sa fiche, avec les deux mariages",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=mesmin&p=louis"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Un tailleur et un sacristain",
+                                      "texte": "Louis meurt au bourg de Savigny le 8 novembre 1874, à six heures du soir, à 86 ans. Son gendre Charles Dupuy, tailleur d’habits, et le sacristain Frédéric Dupuy le déclarent une heure après. L’acte écrit son nom « Mexmain », mais lui signait « Mesmin ».",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/fb3785db-7119-46ea-89ee-bb54d18ad092"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Marie DUPUY",
+                                  "sexe": "F",
+                                  "naissance": "09/10/1788",
+                                  "lieuNaissance": "Savigny",
+                                  "deces": "19/12/1854",
+                                  "lieuDeces": "Savigny",
+                                  "mariages": [
+                                    {
+                                      "date": "25/05/1816",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Louis MESMIN"
+                                    }
+                                  ],
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 30, 19/12/1854, Savigny-en-Véron, vue 221 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/a33af1f6-c5ea-4d4e-8560-5e9cd0c16108"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage de Louis Mesmin et Marie Dupuy, 25/05/1816, Savigny-en-Véron, vue 72-73 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/6c2286df-deb2-4400-9a89-f08ef0925110"
+                                    },
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                      "url": "https://gw.geneanet.org/mexmain?lang=fr&n=dupuy&p=marie"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 11 de Jean Mexmain, 10/05/1892, Savigny-en-Véron (AD37, vue 312)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/96a25b55-1a91-4c9d-b6cf-6d710793d7bb"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Déclarée par son beau-frère",
+                                      "texte": "Marie meurt chez elle, au hameau de Fougère, le 19 décembre 1854, à dix heures du matin. Elle a 66 ans. Son beau-frère Jean Mureau et un voisin la déclarent une heure plus tard. Elle est la sœur de Louis Augustin Dupuy, un autre ancêtre de l’arbre.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/a33af1f6-c5ea-4d4e-8560-5e9cd0c16108"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
                             },
                             {
                               "nom": "Marie PLOUZEAU",
@@ -7718,6 +8238,112 @@
                                   "date": "17/11/1841",
                                   "lieu": "Savigny-en-Véron",
                                   "avec": "Jean MEXMAIN"
+                                }
+                              ],
+                              "parents": [
+                                {
+                                  "nom": "François PLOUZEAU",
+                                  "sexe": "M",
+                                  "naissance": "20/03/1776",
+                                  "lieuNaissance": "Savigny",
+                                  "deces": "07/11/1843",
+                                  "lieuDeces": "Savigny",
+                                  "metier": "cultivateur",
+                                  "mariages": [
+                                    {
+                                      "date": "12/08/1815",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Marie BENOIST"
+                                    }
+                                  ],
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 37, 07/11/1843, Savigny-en-Véron, vue 106-107 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/815a2859-6bd1-4ef7-91ba-043b542a045b"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage de François Plouzeau et Marie Benoist, 12/08/1815, Savigny-en-Véron, vue 47 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/fa2a456d-f1d9-4a77-a95b-4dc706d62dd4"
+                                    },
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                      "url": "https://gw.geneanet.org/mexmain?lang=fr&n=plouzeau&p=francois"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 6 de Marie Plouzeau, 05/03/1890, Savigny-en-Véron (AD37, vue 288)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/94603aca-4351-43ba-beb8-f3a59f0a8dd3"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Marié à 39 ans",
+                                      "texte": "François se marie en août 1815, à 39 ans, avec Marie, 38 ans. Leur fille Marie naît en 1817. On ne leur connaît pas d’autre enfant. Il meurt à midi, le 7 novembre 1843, au Puy-Rigault. Il a 67 ans.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de 1815",
+                                          "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/fa2a456d-f1d9-4a77-a95b-4dc706d62dd4"
+                                        },
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/815a2859-6bd1-4ef7-91ba-043b542a045b"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Marie BENOIST",
+                                  "sexe": "F",
+                                  "naissance": "25/07/1777",
+                                  "lieuNaissance": "Savigny",
+                                  "deces": "03/02/1857",
+                                  "lieuDeces": "Savigny",
+                                  "metier": "journalière",
+                                  "mariages": [
+                                    {
+                                      "date": "12/08/1815",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "François PLOUZEAU"
+                                    }
+                                  ],
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 1, 03/02/1857, Savigny-en-Véron, vue 245 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/226f85d8-aff0-4800-95e8-93884e1c1711"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage de François Plouzeau et Marie Benoist, 12/08/1815, Savigny-en-Véron, vue 47 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/fa2a456d-f1d9-4a77-a95b-4dc706d62dd4"
+                                    },
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                      "url": "https://gw.geneanet.org/mexmain?lang=fr&n=benoist&p=marie"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 6 de Marie Plouzeau, 05/03/1890, Savigny-en-Véron (AD37, vue 288)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/94603aca-4351-43ba-beb8-f3a59f0a8dd3"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Le premier décès de 1857",
+                                      "texte": "Marie meurt au Puy-Rigault le 3 février 1857, à onze heures du matin. C’est le premier acte du registre cette année-là. Son gendre Jean Mexmain la déclare. Il lui donne 82 ans ; elle en a 79.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/226f85d8-aff0-4800-95e8-93884e1c1711"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -7837,7 +8463,123 @@
                                   "avec": "Marie FOUQUET"
                                 }
                               ],
-                              "fratrie": "louis-augustin-dupuy-anne-page"
+                              "fratrie": "louis-augustin-dupuy-anne-page",
+                              "parents": [
+                                {
+                                  "nom": "Louis Augustin DUPUY",
+                                  "sexe": "M",
+                                  "naissance": "27/08/1781",
+                                  "lieuNaissance": "Savigny",
+                                  "deces": "07/12/1865",
+                                  "lieuDeces": "Savigny",
+                                  "metier": "cultivateur",
+                                  "mariages": [
+                                    {
+                                      "date": "19/05/1806",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Anne PAGE"
+                                    }
+                                  ],
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 47, 07/12/1865, Savigny-en-Véron, vue 29-30 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/5b7d0959-118e-4b1a-8c49-18144f8f7cb9"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage de Louis Augustin Dupuy et Anne Page, 19/05/1806, Savigny-en-Véron, vue 218-219 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/a764add9-66b4-4df1-8674-a2be609cc378"
+                                    },
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                      "url": "https://gw.geneanet.org/mexmain?lang=fr&n=dupuy&p=louis+augustin"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 30 de François Dupuy, 30/09/1887, Savigny-en-Véron (AD37, vue 266)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/ea7c15c6-f67a-453e-a079-43867d2ed02a"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Au Petit Chouzé jusqu’au bout",
+                                      "texte": "Louis Augustin est cultivateur, journalier ou manouvrier, selon les actes. De 1807 à sa mort, tous le disent au Petit Chouzé. Il y meurt le 7 décembre 1865, à une heure de l’après-midi, à 84 ans. Ses fils Pierre et Louis le déclarent.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/5b7d0959-118e-4b1a-8c49-18144f8f7cb9"
+                                        },
+                                        {
+                                          "titre": "Sa fiche, avec tous les actes",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=dupuy&p=louis+augustin"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Deux cousins germains",
+                                      "texte": "Louis Augustin est le frère de Marie Dupuy, la femme de Louis Mesmin. Son fils François et le fils de Marie, Jean Mexmain, sont donc cousins germains. En 1870, leurs enfants Marie Louise et Jean se marient. Cette famille Dupuy est deux fois dans l’arbre.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de 1870",
+                                          "url": "https://archives.touraine.fr/ark:/37621/wbflxst381rc/e3d48802-a333-47e9-92ed-03e621f1f2aa"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Anne PAGE",
+                                  "sexe": "F",
+                                  "naissance": "09/04/1785",
+                                  "lieuNaissance": "Savigny",
+                                  "deces": "08/12/1843",
+                                  "lieuDeces": "Savigny",
+                                  "metier": "cultivatrice",
+                                  "mariages": [
+                                    {
+                                      "date": "19/05/1806",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Louis Augustin DUPUY"
+                                    }
+                                  ],
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 44, 09/12/1843, Savigny-en-Véron, vue 108 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/02ad439f-6bf1-4a87-98f5-4a1dc1786599"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage de Louis Augustin Dupuy et Anne Page, 19/05/1806, Savigny-en-Véron, vue 218-219 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/02vxtb4fqk1z/a764add9-66b4-4df1-8674-a2be609cc378"
+                                    },
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                      "url": "https://gw.geneanet.org/mexmain?lang=fr&n=page&p=anne"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 30 de François Dupuy, 30/09/1887, Savigny-en-Véron (AD37, vue 266)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/ea7c15c6-f67a-453e-a079-43867d2ed02a"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Un fils meunier",
+                                      "texte": "Anne meurt chez elle, au Petit Chouzé, le 8 décembre 1843, à dix heures du soir. Elle a 58 ans. Ses fils Pierre, meunier, et Louis, cultivateur, la déclarent le lendemain matin.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/02ad439f-6bf1-4a87-98f5-4a1dc1786599"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
                             },
                             {
                               "id": "marie-fouquet-1824",
@@ -7899,7 +8641,123 @@
                                   "avec": "François DUPUY"
                                 }
                               ],
-                              "fratrie": "pierre-fouquet-marie-menier"
+                              "fratrie": "pierre-fouquet-marie-menier",
+                              "parents": [
+                                {
+                                  "nom": "Pierre FOUQUET",
+                                  "sexe": "M",
+                                  "naissance": "03/03/1787",
+                                  "lieuNaissance": "Avoine",
+                                  "deces": "17/11/1858",
+                                  "lieuDeces": "Savigny",
+                                  "metier": "cultivateur",
+                                  "mariages": [
+                                    {
+                                      "date": "01/03/1813",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Marie MÉNIER"
+                                    }
+                                  ],
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 30, 18/11/1858, Savigny-en-Véron, vue 260 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/2baff08a-7a97-4eb2-93ca-d5465dc06845"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage de Pierre Fouquet et Marie Ménier, 01/03/1813, Savigny-en-Véron, vue 278 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/d7c169e0-2e44-4a16-a876-01dfb4170d54"
+                                    },
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                      "url": "https://gw.geneanet.org/mexmain?lang=fr&n=fouquet&p=pierre"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 24 de Marie Fouquet, 28/08/1894, Savigny-en-Véron (AD37, vue 17)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/chjvq0tzp9g2/8c73f20c-e6d0-44d4-b71a-573104faa497"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Remarié en moins de cinq mois",
+                                      "texte": "Marie Ménier meurt en avril 1826. Pierre reste avec deux jeunes enfants. Le 11 septembre, il épouse Marie Louise Loiseau.",
+                                      "liens": [
+                                        {
+                                          "titre": "Décès de Marie",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/e2037de9-7201-4e7c-956f-5d709d5e9efc"
+                                        },
+                                        {
+                                          "titre": "Sa fiche, avec les deux mariages",
+                                          "url": "https://gw.geneanet.org/mexmain?lang=fr&n=fouquet&p=pierre"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Déclaré par deux mariniers",
+                                      "texte": "Pierre meurt à Bertignolles le 17 novembre 1858, à six heures du soir. Il a 71 ans et il est rentier. Son fils Pierre et son gendre François Dupuy, mariniers tous les deux, le déclarent le lendemain matin.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/2baff08a-7a97-4eb2-93ca-d5465dc06845"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Marie MÉNIER",
+                                  "sexe": "F",
+                                  "naissance": "13/05/1791",
+                                  "lieuNaissance": "Savigny",
+                                  "deces": "20/04/1826",
+                                  "lieuDeces": "Savigny",
+                                  "metier": "cultivatrice",
+                                  "mariages": [
+                                    {
+                                      "date": "01/03/1813",
+                                      "lieu": "Savigny-en-Véron",
+                                      "avec": "Pierre FOUQUET"
+                                    }
+                                  ],
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 34, 21/04/1826, Savigny-en-Véron, vue 105 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/e2037de9-7201-4e7c-956f-5d709d5e9efc"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de mariage de Pierre Fouquet et Marie Ménier, 01/03/1813, Savigny-en-Véron, vue 278 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/3jd60m9fbwk2/d7c169e0-2e44-4a16-a876-01dfb4170d54"
+                                    },
+                                    {
+                                      "type": "arbre",
+                                      "titre": "Arbre de Dominique Mexmain, avec les cotes des actes (Geneanet)",
+                                      "url": "https://gw.geneanet.org/mexmain?lang=fr&n=menier&p=marie"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 24 de Marie Fouquet, 28/08/1894, Savigny-en-Véron (AD37, vue 17)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/chjvq0tzp9g2/8c73f20c-e6d0-44d4-b71a-573104faa497"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Morte à 34 ans",
+                                      "texte": "Marie meurt à Bertignolles le 20 avril 1826, à sept heures du soir. Sa fille Marie vient d’avoir 2 ans. Son mari la déclare, avec Pierre Buisson, un cousin germain de Marie.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/e2037de9-7201-4e7c-956f-5d709d5e9efc"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ],
                           "metier": "cultivatrice"
@@ -8315,7 +9173,75 @@
                               "fratrie": "fratrie-francois-leon-1815",
                               "lieuNaissance": "Savigny",
                               "deces": "30/07/1877",
-                              "lieuDeces": "Savigny"
+                              "lieuDeces": "Savigny",
+                              "parents": [
+                                {
+                                  "nom": "Pierre LÉON",
+                                  "sexe": "M",
+                                  "naissance": "vers 1782",
+                                  "lieuNaissance": "Savigny",
+                                  "deces": "24/08/1865",
+                                  "lieuDeces": "Savigny",
+                                  "metier": "cultivateur",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 26, 24/08/1865, Savigny-en-Véron, vue 25-26 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/983ffdd5-a471-4ed9-b92e-b2ee4f5dbcf2"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 30 de François Léon, 30/07/1877, Savigny-en-Véron (AD37, vue 165)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/c5a81b87-27d2-4668-911a-0e5e87d3c9af"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Onze ans sans Anne",
+                                      "texte": "Pierre meurt le 24 août 1865, à trois heures du matin, dans sa maison du hameau de la Couéterie. Il a 83 ans et il est rentier. Il était veuf depuis onze ans. Ses fils Louis et Joseph, cultivateurs au bourg, le déclarent, comme ils l’avaient fait pour leur mère.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/983ffdd5-a471-4ed9-b92e-b2ee4f5dbcf2"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "nom": "Anne RICHARDIN",
+                                  "sexe": "F",
+                                  "naissance": "vers 1790",
+                                  "lieuNaissance": "Savigny",
+                                  "deces": "17/07/1854",
+                                  "lieuDeces": "Savigny",
+                                  "metier": "cultivatrice",
+                                  "sources": [
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 14, 17/07/1854, Savigny-en-Véron, vue 217 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/9415b8c2-68b2-495a-856b-cb0a2ab4a75f"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Acte de décès n° 30 de François Léon, 30/07/1877, Savigny-en-Véron (AD37, vue 165)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/c5a81b87-27d2-4668-911a-0e5e87d3c9af"
+                                    }
+                                  ],
+                                  "histoire": [
+                                    {
+                                      "titre": "Un fils cabaretier",
+                                      "texte": "Anne meurt le 17 juillet 1854, à onze heures et demie du matin, au hameau de la Couéterie. Elle a 64 ans. Deux de ses fils la déclarent le soir même : Louis, marchand et cabaretier, et Joseph, cultivateur.",
+                                      "liens": [
+                                        {
+                                          "titre": "Acte de décès",
+                                          "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/9415b8c2-68b2-495a-856b-cb0a2ab4a75f"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
                             },
                             {
                               "nom": "Marie ROUZIER",
@@ -8596,7 +9522,35 @@
                                   "metier": "cultivateur",
                                   "lieuNaissance": "Avoine",
                                   "deces": "14/03/1866",
-                                  "lieuDeces": "Savigny"
+                                  "lieuDeces": "Savigny",
+                                  "parents": [
+                                    {
+                                      "nom": "Luc TAVEAU",
+                                      "sexe": "M",
+                                      "lieuDeces": "Beaumont",
+                                      "note": "Mort à Beaumont avant mars 1866, d’après l’acte de décès de son fils.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 14 de François Taveau, 14/03/1866, Savigny-en-Véron (AD37, vue 35)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/3db393ed-6560-40e4-b949-0b0e9b9507fc"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "nom": "Louise AUVRAY",
+                                      "sexe": "F",
+                                      "lieuDeces": "Beaumont",
+                                      "note": "Morte à Beaumont avant mars 1866, d’après l’acte de décès de son fils.",
+                                      "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Acte de décès n° 14 de François Taveau, 14/03/1866, Savigny-en-Véron (AD37, vue 35)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/3db393ed-6560-40e4-b949-0b0e9b9507fc"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 },
                                 {
                                   "nom": "Marie MORAIS",
@@ -9578,6 +10532,32 @@
                                             }
                                           ]
                                         }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Jean MUREAU",
+                                          "sexe": "M",
+                                          "note": "Connu par l’acte de décès de son fils, en 1854.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de décès n° 1 de Pierre Mureau, 03/01/1854, Savigny-en-Véron (AD37, vue 213)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/36b27e02-0561-4e3e-bda6-621521253c8e"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Anne LEMAÎTRE",
+                                          "sexe": "F",
+                                          "note": "Connue par l’acte de décès de son fils, en 1854.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de décès n° 1 de Pierre Mureau, 03/01/1854, Savigny-en-Véron (AD37, vue 213)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/43tprxv96kmq/36b27e02-0561-4e3e-bda6-621521253c8e"
+                                            }
+                                          ]
+                                        }
                                       ]
                                     },
                                     {
@@ -9814,6 +10794,11 @@
                                       "sources": [
                                         {
                                           "type": "acte",
+                                          "titre": "Acte de décès n° 48, 07/07/1833, Savigny-en-Véron, vue 354 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/f68fed51-9cd9-4b7b-941d-9e66dffff038"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Acte de mariage n° 82 d’Antoine Jacques Moreau et Jeanne Dupuy, 01/12/1830, Savigny-en-Véron, vue 242-243 (AD37)",
                                           "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/c1b52ff5-018d-47a6-9ca5-0960235f7e14"
                                         },
@@ -9828,7 +10813,48 @@
                                           "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/634f1677-4903-4d70-bafd-0f06e77f615d"
                                         }
                                       ],
-                                      "metier": "maçon"
+                                      "metier": "maçon",
+                                      "naissance": "vers 1781",
+                                      "deces": "06/07/1833",
+                                      "lieuDeces": "Savigny",
+                                      "histoire": [
+                                        {
+                                          "titre": "Un maçon chez les maçons",
+                                          "texte": "Antoine Jacques meurt chez lui, au Puy-Rigault, le 6 juillet 1833, à onze heures du soir. Il a 52 ans. Son gendre Antoine Roux, marchand de mouchoirs, le déclare à quatre heures du matin. Joseph Tousard, le second mari de sa mère sans doute, est témoin. Il est maçon comme lui.",
+                                          "liens": [
+                                            {
+                                              "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/f68fed51-9cd9-4b7b-941d-9e66dffff038"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Antoine MOREAU",
+                                          "sexe": "M",
+                                          "note": "Connu par l’acte de décès de son fils, en 1833.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de décès n° 48, 07/07/1833, Savigny-en-Véron, vue 354 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/f68fed51-9cd9-4b7b-941d-9e66dffff038"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Marguerite HERSEAU",
+                                          "sexe": "F",
+                                          "note": "Connue par l’acte de décès de son fils. Elle s’est sans doute remariée avec Joseph Tousard, maçon à Savigny.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de décès n° 48, 07/07/1833, Savigny-en-Véron, vue 354 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/f68fed51-9cd9-4b7b-941d-9e66dffff038"
+                                            }
+                                          ]
+                                        }
+                                      ]
                                     },
                                     {
                                       "nom": "Marie MOUTARDIER",
@@ -9870,6 +10896,52 @@
                                           "liens": [
                                             {
                                               "titre": "Acte de décès",
+                                              "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/634f1677-4903-4d70-bafd-0f06e77f615d"
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "parents": [
+                                        {
+                                          "nom": "Urbain MOUTARDIER",
+                                          "sexe": "M",
+                                          "naissance": "vers 1736",
+                                          "deces": "02/10/1799",
+                                          "lieuDeces": "Savigny",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de décès, 10 vendémiaire an VIII (02/10/1799), Savigny-en-Véron, vues 262-263 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/a979bf4a-fcaf-4228-8d81-f2f4560d9eec"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de décès n° 27 de Marie Moutardier, 26/11/1863, Savigny-en-Véron (AD37, vue 8)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/634f1677-4903-4d70-bafd-0f06e77f615d"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Déjà au Puy-Rigault",
+                                              "texte": "Urbain meurt chez lui, au Puy-Rigault, le 2 octobre 1799, à 63 ans. Seize mois plus tard, sa fille Marie se marie. Elle vivra dans le même hameau jusqu’à sa mort, en 1863.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Acte de décès",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/a979bf4a-fcaf-4228-8d81-f2f4560d9eec"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Marie JAQUELIN",
+                                          "sexe": "F",
+                                          "lieuDeces": "Savigny",
+                                          "note": "Morte à Savigny avant novembre 1863, d’après l’acte de décès de sa fille.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de décès n° 27 de Marie Moutardier, 26/11/1863, Savigny-en-Véron (AD37, vue 8)",
                                               "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/634f1677-4903-4d70-bafd-0f06e77f615d"
                                             }
                                           ]
