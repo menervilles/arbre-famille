@@ -122,8 +122,12 @@
                   "lieuNaissance": "Toulouse",
                   "deces": "01/11/1966",
                   "lieuDeces": "Agen",
-                  "note": "La date de décès vient d’un arbre Geneanet.",
                   "sources": [
+                    {
+                      "type": "acte",
+                      "titre": "Acte de naissance n° 1347 de Jean Pierre Castera, 25/06/1898, Toulouse, avec son mariage et son décès en marge, vue 174 (Archives de Toulouse, 1E579)",
+                      "url": "https://archivesmunicipales.toulouse.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/266638_1E579/ILUMP999"
+                    },
                     {
                       "type": "acte",
                       "titre": "Acte de mariage n° 177 de Jean Pierre Castera et Lucie Marc, 25/09/1922, Castres (AD81)",
@@ -175,6 +179,11 @@
                           "type": "acte",
                           "titre": "Acte de naissance n° 112 de François Castéra, 23/06/1868, Castelnaudary (AD11, vue 65)",
                           "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 1347 de son fils Jean Pierre, 25/06/1898, Toulouse, vue 174 (Archives de Toulouse, 1E579)",
+                          "url": "https://archivesmunicipales.toulouse.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/266638_1E579/ILUMP999"
                         },
                         {
                           "type": "acte",
@@ -248,6 +257,20 @@
                             {
                               "titre": "Recensement de 1926",
                               "url": "https://www.archives32.fr/archives_numerisees/fonds/6M/FRAD032_6M_542_0005/FRAD032_6M_542_0005_0004.jpg"
+                            }
+                          ]
+                        },
+                        {
+                          "titre": "Le rail, comme son père",
+                          "texte": "En juin 1898, François travaille lui aussi au chemin de fer. Il vit à Toulouse, 9 rue Arago, avec Gabrielle, tailleuse. Quand il déclare la naissance de Jean Pierre, ses deux témoins sont des employés du chemin de fer. Trois ans plus tard, à Gimont, il a changé de métier : il est représentant de commerce. C’est le début du chemin vers l’épicerie.",
+                          "liens": [
+                            {
+                              "titre": "Naissance de Jean Pierre",
+                              "url": "https://archivesmunicipales.toulouse.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/266638_1E579/ILUMP999"
+                            },
+                            {
+                              "titre": "Naissance de Georgette",
+                              "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Auch/Jeu2/FRAD032_5E_38407/1/FRAD032_5E_38407_0001_0065.jpg"
                             }
                           ]
                         }
@@ -1704,7 +1727,7 @@
                           ]
                         }
                       ],
-                      "metier": "représentant de commerce, puis gérant d’une épicerie",
+                      "metier": "employé au chemin de fer, puis représentant de commerce, puis gérant d’une épicerie",
                       "deces": "12/04/1928",
                       "lieuDeces": "Lectoure"
                     },
@@ -1719,6 +1742,11 @@
                           "type": "acte",
                           "titre": "Acte de naissance n° 10 de Laurence Grateloup, 01/10/1874, Pergain-Taillac, avec son décès en marge, vue 3 (AD32, 5 E 18028)",
                           "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0003.jpg"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de naissance n° 1347 de son fils Jean Pierre, 25/06/1898, Toulouse, vue 174 (Archives de Toulouse, 1E579)",
+                          "url": "https://archivesmunicipales.toulouse.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/266638_1E579/ILUMP999"
                         },
                         {
                           "type": "acte",
@@ -1751,11 +1779,15 @@
                       "histoire": [
                         {
                           "titre": "Laurence, dite Gabrielle",
-                          "texte": "Son acte de naissance ne lui donne qu’un prénom : Laurence. Au quotidien, elle s’appelle Gabrielle : c’est le prénom que donnent la naissance de sa fille, en 1901, et les recensements de Lectoure. Son vrai prénom revient en 1928, dans l’acte de décès de François, « époux de Laurence Grateloup ». Elle meurt à Lectoure en 1954, à 79 ans.",
+                          "texte": "Son acte de naissance ne lui donne qu’un prénom : Laurence. Au quotidien, elle s’appelle Gabrielle : c’est le prénom que donnent les naissances de ses enfants, en 1898 et 1901, et les recensements de Lectoure. Son vrai prénom revient en 1928, dans l’acte de décès de François, « époux de Laurence Grateloup ». Elle meurt à Lectoure en 1954, à 79 ans.",
                           "liens": [
                             {
                               "titre": "Naissance de Laurence",
                               "url": "https://www.archives32.fr/archives_numerisees/fonds/5E/5E_Lectoure/Jeu2/FRAD032_5E_18028/FRAD032_5E_18028_0003.jpg"
+                            },
+                            {
+                              "titre": "Naissance de Jean Pierre",
+                              "url": "https://archivesmunicipales.toulouse.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/266638_1E579/ILUMP999"
                             },
                             {
                               "titre": "Décès de François",
