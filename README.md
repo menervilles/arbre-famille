@@ -39,6 +39,7 @@ Chaque personne contient ses `parents`, le père puis la mère. Seul `nom` est o
 | `mariages` | Liste de mariages : `{ "date": "…", "lieu": "…", "avec": "Prénom NOM" }`. Jamais avec une personne vivante |
 | `note` | Une courte précision qui n’entre pas dans les autres champs |
 | `sources` | Liste de `{ "type", "titre", "url" }`, affichée dans la fiche. Types : `acte`, `arbre`, `fichier`, `releve`, `memoire`, `avis`, `famille`, `registre`, `etude` |
+| `portrait` | `{ "image", "legende", "credit", "url" }`, image dans `images/portraits/`, en 360 × 480. Jamais pour une personne vivante. L’image doit être libre de réutilisation, et `credit` porte la mention demandée par les archives. Une carte du combattant est recadrée sur la photo. Aussi pour un frère ou une sœur |
 | `histoire` | Liste de `{ "titre", "texte", "liens": [{ "titre", "url" }] }`, affichée sous la fiche. Ajouter `"piste": true` si c'est une hypothèse. L'étoile s'affiche toute seule : vide pour une histoire, pleine à partir de deux |
 | `id` et `voir` | Un ancêtre présent dans plusieurs branches est écrit une seule fois, avec un `id`. Ailleurs, `{ "voir": "cet-id" }` suffit |
 | `fratrie` | Clé de ses frères et sœurs dans `fratries.json`. La personne doit avoir un `id` |

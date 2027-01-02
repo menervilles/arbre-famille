@@ -1972,6 +1972,43 @@ main {
   font-stretch: 125%;
   font-size: 22px;
 }
+/* Portraits : dans le rond de la fiche, en grand avec sa source, et dans les cartes */
+#por {
+  position: absolute;
+  inset: 6px;
+  width: calc(100% - 12px);
+  height: calc(100% - 12px);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 12%;
+}
+.por {
+  margin: 6px 0 18px;
+  display: flex;
+  gap: 14px;
+  align-items: end;
+}
+.por img {
+  flex: none;
+  width: min(168px, 45%);
+  height: auto;
+  border-radius: 24px;
+}
+.por figcaption {
+  font-size: 14px;
+  line-height: 1.4;
+}
+.por a {
+  color: inherit;
+}
+.p i img,
+.g i img {
+  width: 44px;
+  height: 44px;
+  border-radius: inherit;
+  object-fit: cover;
+  object-position: 50% 12%;
+}
 #pan > section,
 #lien {
   margin-top: 14px;

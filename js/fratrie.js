@@ -1,5 +1,6 @@
 // Frères et sœurs, dans la fiche d'un ancêtre et dans celles de ses parents.
 // Une fratrie est écrite une seule fois dans fratries.json, même si plusieurs de ses enfants sont des ancêtres.
+import { figurePortrait } from './composants.js';
 import { $, esc, pluriel } from './dom.js';
 import { fratries, personnesAffichees } from './donnees.js';
 import { estATrouver, estFemme, majuscule, separerNom } from './personnes.js';
@@ -71,6 +72,7 @@ function details(enfant, lui) {
   return [
     `<h4>${esc(enfant.nom)}</h4>`,
     lui && !estATrouver(lui) ? parente(enfant, lui) : '',
+    figurePortrait(enfant),
     friseVie(enfant, enfant.sexe === 'F'),
     niveau && etiquettePreuve(niveau),
     ...(enfant.histoire ?? []).map(articleHistoire),
@@ -88,7 +90,7 @@ function rangee({ enfant, rang }, lui) {
   if (aussi) {
     return `<li><button data-id="${aussi.id}">${nom}<small>aussi ancêtre, voir sa fiche</small></button></li>`;
   }
-  return `<li><details data-rang="${rang}"${enfant.hypothese ? ' class="u"' : ''}><summary>${nom}<small>${esc(enBref(enfant))}</small></summary><div>${details(enfant, lui)}</div></details></li>`;
+  return `<li><details data-rang="${rang}"${enfant.hypothese ? ' class="u"' : ''}><summary>${nom}<small>${esc([enBref(enfant), enfant.portrait && 'portrait'].filter(Boolean).join(', '))}</small></summary><div>${details(enfant, lui)}</div></details></li>`;
 }
 
 /** @param {Ligne[]} lignes @param {Personne} [lui] */

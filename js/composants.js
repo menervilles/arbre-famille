@@ -15,12 +15,28 @@ export function etoile(p) {
   return `<svg class="eto${p.histoires > 1 ? ' pl' : ''}" viewBox="-13 -13 26 26" role="img" aria-label="${nom}"><title>${nom}</title><path d="${TRACE_ETOILE}"/></svg>`;
 }
 
+/** Portrait, avec sa légende et la mention exigée par les archives. @param {import('./donnees.js').Fiche} fiche */
+export function figurePortrait({ nom, portrait }) {
+  if (!portrait) return '';
+  const { image, legende, credit, url } = portrait;
+  const source = url
+    ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(credit)}</a>`
+    : esc(credit);
+  return `<figure class="por"><img src="${esc(image)}" width="360" height="480" loading="lazy" alt="Portrait de ${esc(nom)}"><figcaption>${esc(legende)}<br>${source}</figcaption></figure>`;
+}
+
+/** Rond d'une personne : son portrait, ou ses initiales. @param {Personne} p */
+const rond = (p) =>
+  p.fiche.portrait
+    ? `<i><img src="${esc(p.fiche.portrait.image)}" alt="" loading="lazy"></i>`
+    : `<i>${initiales(p)}</i>`;
+
 /** @param {Personne} p */
 export const prenomUsage = (p) => (p.usage ? `Prénom d’usage : ${esc(p.usage)}<br>` : '');
 
 /** Bouton qui ouvre la fiche d'une personne. @param {Personne} p @param {string} [classe] */
 export const cartePersonne = (p, classe = 'p') =>
-  `<button class="${classe}${p.incertaine ? ' u' : ''}" data-id="${p.id}"><i>${initiales(p)}</i><span><b>${esc(p.nom)}</b>${prenomUsage(p)}${p.lignes.map(esc).join('<br>')}</span>${etoile(p)}</button>`;
+  `<button class="${classe}${p.incertaine ? ' u' : ''}" data-id="${p.id}">${rond(p)}<span><b>${esc(p.nom)}</b>${prenomUsage(p)}${p.lignes.map(esc).join('<br>')}</span>${etoile(p)}</button>`;
 
 // Formes arrondies de Material 3 Expressive : nombre de lobes et profondeur, une forme par génération
 const LOBES = [12, 4, 6, 8, 5, 9, 7, 10];

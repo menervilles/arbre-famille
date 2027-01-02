@@ -9356,6 +9356,12 @@
             "avec": "Marie Louise Valentine Ernestine Eugénie BUISSON"
           }
         ],
+        "portrait": {
+          "image": "images/portraits/emile-plouzeau-1929.webp",
+          "legende": "Photo de sa carte du combattant, délivrée le 4 mai 1929",
+          "credit": "Archives départementales d’Indre-et-Loire (3R316)",
+          "url": "https://archives.touraine.fr/ark:/37621/zpm8gfsh27bq/35e9f5b0-eb37-4d32-a600-f14ebd00a62d"
+        },
         "sources": [
           {
             "type": "acte",
@@ -9363,9 +9369,31 @@
             "url": "https://archives.touraine.fr/ark:/37621/qb8sw7c6rlht/67768c61-dde6-4c6e-9555-e37158305bf6"
           },
           {
+            "type": "registre",
+            "titre": "Registre matricule n° 1299, classe 1915 (AD37, 1R802, vue 308)",
+            "url": "https://archives.touraine.fr/ark:/37621/zw174836vmgc/308be12e-cdd8-43f9-ba57-1434ad859ced"
+          },
+          {
+            "type": "fichier",
+            "titre": "Carte du combattant d’Emile Plouzeau, 04/05/1929 (AD37, 3R316, vue 52)",
+            "url": "https://archives.touraine.fr/ark:/37621/zpm8gfsh27bq/35e9f5b0-eb37-4d32-a600-f14ebd00a62d"
+          },
+          {
             "type": "arbre",
             "titre": "Fiche Geneanet, arbre de Valerie M.",
             "url": "https://gw.geneanet.org/valeriemagnin?lang=fr&n=plouzeau&p=emile+rene+louis"
+          }
+        ],
+        "histoire": [
+          {
+            "titre": "Blessé deux fois",
+            "texte": "Emile part aux armées le 11 octobre 1915. Le 1er juin 1916, à Douaumont, près de Verdun, une balle le touche à l’avant-bras droit. Le 23 juillet 1917, à Cerny, un éclat d’obus le blesse à la tête. Il quitte l’armée le 23 août 1919.",
+            "liens": [
+              {
+                "titre": "Fiche militaire d’Emile",
+                "url": "https://archives.touraine.fr/ark:/37621/zw174836vmgc/308be12e-cdd8-43f9-ba57-1434ad859ced"
+              }
+            ]
           }
         ]
       }
@@ -9387,11 +9415,30 @@
         "sexe": "M",
         "naissance": "08/09/1898",
         "lieuNaissance": "Savigny",
+        "deces": "13/07/1917",
+        "lieuDeces": "Parthenay",
         "sources": [
           {
             "type": "acte",
             "titre": "Acte de naissance n° 19, 1898, Savigny-en-Véron (AD37)",
             "url": "https://archives.touraine.fr/ark:/37621/qb8sw7c6rlht/1a368da4-3246-4145-bf0a-c7debfb092be"
+          },
+          {
+            "type": "registre",
+            "titre": "Registre matricule n° 1302, classe 1918 (AD37, 1R823, vue 313)",
+            "url": "https://archives.touraine.fr/ark:/37621/60jzcv1tx7nw/5cf9a449-ae21-4618-ad88-af5424577889"
+          }
+        ],
+        "histoire": [
+          {
+            "titre": "Mort à 18 ans, avant le front",
+            "texte": "Auguste Léon est incorporé début mai 1917 au 114e régiment d’infanterie. Il meurt de maladie le 13 juillet, à l’hôpital mixte de Parthenay. Quinze jours plus tard, son frère Adrien est blessé près de Verdun.",
+            "liens": [
+              {
+                "titre": "Fiche militaire d’Auguste Léon",
+                "url": "https://archives.touraine.fr/ark:/37621/60jzcv1tx7nw/5cf9a449-ae21-4618-ad88-af5424577889"
+              }
+            ]
           }
         ]
       }

@@ -40,6 +40,8 @@ Le site liste lui-même ce qui manque : vue Liste, « Ce qu'il reste à trouver 
 
 Fait : La Désirade de 1754 à 1900 (frères et sœurs) ; Bretagne relue ; Angers ; une grande partie de Beautiran ; Portets (1702, 1715, 1718) ; Saint-François de Guadeloupe de 1697 à 1754 ; les Saintes, Trois-Rivières et Vieux-Fort avant 1758 ; Capesterre-Belle-Eau avant 1792 ; Capesterre de Marie-Galante de 1703 à 1734 ; Goyave de 1767 à 1777 ; Basse-Terre de 1686 à 1716 ; Port-Louis de 1726 à 1739 ; Anse-Bertrand de 1738 à 1771.
 
+Portraits : deux trouvés, d’après des cartes du combattant. Ce qui a été cherché et ce qui reste est dans `recherches/portraits.md`.
+
 ### Actes à chercher
 
 | Acte | Où | Remarque |

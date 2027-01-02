@@ -54,12 +54,12 @@ Actes ouverts et écartés (autres parents) : Anne Page 1858, Louis François Pa
 - Sourdais × Devant : rien à Anché de 1883 à 1902. Restent 1890-1892 à Champigny et autour.
 - Auguste Léon Sourdais : la marge de l'acte de naissance de Berthe Bourguignon (16/03/1895) la dit mariée à Savigny « le 28 avril 1894 » avec « Sourdais Léon Auguste ». L'année est impossible, et ce mariage n'est ni dans la table de 1913-1922, ni parmi les actes n° 1, 2, 3, 5, 7 et 9 de 1924. À chercher après 1924. Ce n’est pas lui : il est mort en 1917 (voir « Fiches militaires »). Un autre Léon Auguste Sourdais est de la classe 1908.
 - Transcription du décès d’Auguste Léon Sourdais : rien dans les décès de Savigny de juin à décembre 1917 (`jp2hzdnrkw6c`, vues 105 à 108). À chercher en 1918, et à Parthenay (Deux-Sèvres).
-- Carte du combattant de Louis Page : pas trouvée à « Page Marcel », essayer « Page Louis ».
+- Carte du combattant de Louis Page : pas trouvée, ni à « Page Marcel » ni à « Page Louis ». Voir `portraits.md`.
 - Registres paroissiaux de Savigny et d’Avoine d’avant 1792 : Boucher × Couriveau, Mureau × Beugnet (naissances de 1788 à 1800 aussi), Mureau × Mesmin, Dupuy × Harreault, Beugnet × Gallé.
 
 ## Fiches militaires (lues le 01/01/2027)
 
-**À reporter dans les fiches et `fratries.json`** : rien n’y a été modifié. Recherche par nom : archives.touraine.fr, « nominative-search ».
+Reporté dans `fratries.json` et dans la fiche d’Adrien le 02/01/2027. Recherche par nom : archives.touraine.fr, « nominative-search ».
 
 - **Auguste Léon Sourdais** (classe 1918, matricule 1302, 1R823, vue 313) : incorporé début mai 1917 au 114e régiment d’infanterie, **mort de maladie le 13/07/1917 à l’hôpital mixte de Parthenay**, à 18 ans. https://archives.touraine.fr/ark:/37621/60jzcv1tx7nw/5cf9a449-ae21-4618-ad88-af5424577889
 - **Émile René Louis Plouzeau** (classe 1915, matricule 1299, 1R802, vue 308) : 5e, puis 224e, puis 205e régiment. Aux armées dès le 11/10/1915. Blessé le 01/06/1916 à Douaumont (balle, avant-bras droit), puis le 23/07/1917 à Cerny (éclat d’obus à la tête). Malade du 02/06 au 04/07/1918. Démobilisé le 23/08/1919. https://archives.touraine.fr/ark:/37621/zw174836vmgc/308be12e-cdd8-43f9-ba57-1434ad859ced — Carte du combattant avec photo, 04/05/1929 (3R316, vue 52) : https://archives.touraine.fr/ark:/37621/zpm8gfsh27bq/35e9f5b0-eb37-4d32-a600-f14ebd00a62d

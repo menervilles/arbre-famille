@@ -22,7 +22,7 @@ vivants = [n for n in gens if n.get('masque')]
 ancetres = [n for n in gens if not n.get('masque') and not n.get('inconnu')]
 annee = lambda x: int((re.search(r'\d{4}', x or '') or [0])[0])
 
-PRIVE = ('naissance', 'deces', 'lieuNaissance', 'lieuDeces', 'metier', 'mariages', 'note', 'histoire')
+PRIVE = ('naissance', 'deces', 'lieuNaissance', 'lieuDeces', 'metier', 'mariages', 'note', 'histoire', 'portrait')
 x = [n['nom'] for n in vivants if any(n.get(k) for k in PRIVE)]
 b(not x, 'personnes vivantes : aucune date, aucun lieu, aucune histoire', x)
 x = [n['nom'] for n in vivants if not re.search(r' [A-ZÉ]\.$', n['nom'])]
@@ -64,6 +64,12 @@ x = [k for k, f in S.items() if 'recherche' in f and not f['recherche'].get('tex
 b(not x, 'fratries : l’état de la recherche est expliqué', x)
 x = [(k, n) for k, f in S.items() for n, t in collections.Counter((e['nom'], e.get('naissance')) for e in f['enfants'] if not e.get('voir')).items() if t > 1]
 b(not x, 'fratries : pas de doublon', x)
+
+portraits = [(n['nom'], n['portrait']) for n in ancetres + freres if n.get('portrait')]
+x = [nom for nom, p in portraits if not (RACINE / p['image']).is_file() or not all(p.get(k) for k in ('legende', 'credit', 'url'))]
+b(not x, 'portraits : une image, une légende et une source', x)
+x = {p.name for p in (RACINE / 'images/portraits').iterdir()} ^ {p['image'].split('/')[-1] for _, p in portraits}
+b(not x, 'portraits : chaque image sert', x)
 
 x = [p.name for p in RACINE.rglob('*') if p.suffix in ('.html', '.json', '.md', '.mjs', '.js', '.css', '.py') and '.git' not in p.parts
      and re.search(r'[\w.+-]+@[\w-]+\.[a-z]{2,}', p.read_text())]

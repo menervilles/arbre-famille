@@ -17,6 +17,7 @@ import { allegerFamille } from './preuve.js';
  * @property {string} [metier]
  * @property {{ date: string, lieu: string, avec: string }[]} [mariages]
  * @property {string} [note]
+ * @property {{ image: string, legende: string, credit: string, url?: string }} [portrait]
  * @property {import('./preuve.js').Source[]} [sources]
  * @property {{ titre: string, texte: string, piste?: boolean, liens?: { titre: string, url: string }[] }[]} [histoire]
  * @property {string} [id]

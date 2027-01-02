@@ -1,5 +1,5 @@
 // Fiche de la personne choisie : vie, parents, histoires et sources.
-import { cartePersonne, etoile, forme, prenomUsage } from './composants.js';
+import { cartePersonne, etoile, figurePortrait, forme, prenomUsage } from './composants.js';
 import { $, esc } from './dom.js';
 import { epoque, histoires, personnesAffichees, racine, recitDe } from './donnees.js';
 import { etat } from './etat.js';
@@ -30,8 +30,10 @@ export function afficherFiche() {
   $('gen').textContent = situer(p);
   $('nom').textContent = p.nom;
   $('ini').textContent = initiales(p);
+  $('por').hidden = !p.fiche.portrait;
+  if (p.fiche.portrait) $('por').src = p.fiche.portrait.image;
   $('blob').setAttribute('d', forme(p.generation));
-  $('info').innerHTML = prenomUsage(p) + resume(p) + sceau(p);
+  $('info').innerHTML = prenomUsage(p) + figurePortrait(p.fiche) + resume(p) + sceau(p);
   $('partager').hidden = Boolean(p.fiche.masque) || estATrouver(p);
   $('dr').innerHTML = dansLeRecit(p);
   $('path').innerHTML = chemin(p);

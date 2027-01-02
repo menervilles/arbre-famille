@@ -5460,6 +5460,12 @@
                   "lieuNaissance": "Savigny",
                   "deces": "09/01/1971",
                   "lieuDeces": "Savigny",
+                  "portrait": {
+                    "image": "images/portraits/adrien-sourdais-1930.webp",
+                    "legende": "Photo de sa carte du combattant, délivrée le 6 février 1930",
+                    "credit": "Archives départementales d’Indre-et-Loire (3R318)",
+                    "url": "https://archives.touraine.fr/ark:/37621/rs05ktw6l9gz/b2d9ce4c-c407-4c0f-9485-f3dab43a037b"
+                  },
                   "sources": [
                     {
                       "type": "acte",
@@ -5490,6 +5496,11 @@
                       "type": "etude",
                       "titre": "Parcours du 408e régiment d’infanterie (chtimiste.com)",
                       "url": "http://www.chtimiste.com/regiments/ligne401-418.htm"
+                    },
+                    {
+                      "type": "fichier",
+                      "titre": "Carte du combattant d’Adrien Sourdais, 06/02/1930 (AD37, 3R318, vue 78)",
+                      "url": "https://archives.touraine.fr/ark:/37621/rs05ktw6l9gz/b2d9ce4c-c407-4c0f-9485-f3dab43a037b"
                     }
                   ],
                   "histoire": [

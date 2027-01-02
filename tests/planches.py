@@ -55,8 +55,8 @@ with site() as (nav, url):
                     b(not any(m in texte for m in ('undefined', 'null', 'NaN', "'")), f'{annee} : texte propre')
             b(not g.erreurs, f'{l} : {famille}, aucune erreur', g.erreurs)
             g.close()
-    # Aucune image oubliée dans le dossier
-    sur_disque = {str(f.relative_to(RACINE / 'images')) for f in pathlib.Path(RACINE / 'images').glob('*/*.webp')}
+    # Aucune peinture oubliée dans le dossier (les portraits sont contrôlés par donnees.py)
+    sur_disque = {str(f.relative_to(RACINE / 'images')) for f in pathlib.Path(RACINE / 'images').glob('[0-9]*/*.webp')}
     b(sur_disque == servies, 'toutes les peintures servent', sorted(sur_disque ^ servies))
     # La fiche s'efface pendant la lecture, et se pose par-dessus quand on touche un prénom
     g = page(nav, f'{url}#stephane-recit', 1400, 900)

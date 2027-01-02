@@ -26,6 +26,18 @@ with site() as (nav, url):
         titre = g.locator('#lien h3').first.text_content()
         b(titre == attendu, f'parents de {qui} : « {attendu} »', titre)
     g.close()
+    g = page(nav, f'{url}#line-liste/adrien-auguste-sourdais', 390, 800)
+    g.wait_for_timeout(2000)
+    charge = '''(s)=>{const i=document.querySelector(s);return Boolean(i&&i.offsetWidth&&i.src)}'''
+    b(g.evaluate(charge, '#por') and g.evaluate(charge, '#info .por img'), 'portrait : dans le rond et en grand')
+    b('3R318' in g.inner_text('#info .por'), 'portrait : source affichée')
+    g.close()
+    g = page(nav, f'{url}#line-liste/emilienne-marie-louise-plouzeau')
+    g.wait_for_timeout(2000)
+    b(not g.evaluate(charge, '#por'), 'portrait : rien quand il n’y en a pas')
+    g.locator('.fra summary').filter(has_text='Emile').first.click()
+    b(g.evaluate(charge, '.fra .por img') and not g.erreurs, 'portrait : dans la fratrie', g.erreurs)
+    g.close()
     for v in ('stephane', 'stephane-liste'):
         g = page(nav, f'{url}#{v}')
         g.wait_for_timeout(1500)
