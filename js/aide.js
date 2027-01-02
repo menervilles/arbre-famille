@@ -70,7 +70,7 @@ const lignee = () => ({
 const conseilZoom = () =>
   matchMedia('(pointer:coarse)').matches
     ? 'Écartez deux doigts pour zoomer, puis déplacez avec deux doigts.'
-    : 'Utilisez les boutons + et −, ou Ctrl et la molette. Cliquez et glissez pour vous déplacer.';
+    : 'Utilisez les boutons + et −, ou Ctrl et la molette. Cliquez et glissez pour vous déplacer. Au clavier, les flèches passent d’une personne à l’autre.';
 
 /** Les grands-parents, chacun avec sa couleur. */
 function couleursDesBranches() {

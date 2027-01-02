@@ -11,6 +11,8 @@ export const etat = {
   choisie: null,
   /** Vue ouverte. @type {Vue} */
   vue: 'fan',
+  /** Chapitre du récit qu'on lit, '' pour le premier. */
+  chapitre: '',
   /** Fiche sur petit écran : '' fermée, 'peek' aperçu, 'plein' ouverte. @type {Feuille} */
   feuille: '',
   /** Personnes dont les parents sont repliés dans la vue arbre. @type {Set<import('./donnees.js').Personne>} */

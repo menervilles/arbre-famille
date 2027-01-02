@@ -2,6 +2,7 @@
 // Ici, on calcule qui est né ou mort où, et les trajets d'un lieu à l'autre.
 import { lignee, personnesAffichees } from './donnees.js';
 import { etat } from './etat.js';
+import { chargerLieux, lieux } from './lieux.js';
 import { anneeDe, estATrouver } from './personnes.js';
 
 /** @typedef {import('./donnees.js').Personne} Personne */
@@ -17,25 +18,22 @@ import { anneeDe, estATrouver } from './personnes.js';
 
 /** @typedef {ReturnType<typeof calculer>} DonneesCarte */
 
-/** Contenu de lieux.json et de carte.json, vide tant qu'ils ne sont pas chargés. */
-export const fonds = {
-  /** @type {Record<string, { nom: string, court?: string, carte: Region, commune: string, lon?: number, lat?: number }> | null} */
-  lieux: null,
-  /** @type {any} */
-  contours: null,
-};
+/** Contenu de carte.json, vide tant qu'il n'est pas chargé. */
+export const fonds = { contours: /** @type {any} */ (null) };
 
 const ATTENTE_AVANT_ESSAI = 1200;
 
 /** Charge les deux fichiers, avec un second essai si la connexion a sauté. @returns {Promise<void>} */
 export async function chargerFonds(essaisRestants = 1) {
-  const charger = async (/** @type {string} */ adresse) => {
-    const reponse = await fetch(adresse, { cache: 'no-cache' });
+  const chargerContours = async () => {
+    const reponse = await fetch('carte.json', { cache: 'no-cache' });
     if (!reponse.ok) throw new Error(`HTTP ${reponse.status}`);
     return reponse.json();
   };
   try {
-    [fonds.lieux, fonds.contours] = await Promise.all(['lieux.json', 'carte.json'].map(charger));
+    // Les lieux d'abord : la carte est prête dès que les contours sont là
+    const [contours] = await Promise.all([chargerContours(), lieux.table ?? chargerLieux()]);
+    fonds.contours = contours;
   } catch (erreur) {
     if (!essaisRestants) throw erreur;
     await new Promise((suite) => setTimeout(suite, ATTENTE_AVANT_ESSAI));
@@ -54,11 +52,11 @@ export const projeter = (longitude, latitude) => ({
 });
 
 /** Nom actuel d'un lieu écrit dans une fiche. @param {string} [lieu] */
-export const nomDuLieu = (lieu) => fonds.lieux[lieu]?.nom || lieu;
+export const nomDuLieu = (lieu) => lieux.table[lieu]?.nom || lieu;
 
 /** Lieu d'une fiche sur la carte, ou null sans coordonnées. @param {Personne} p @param {Champ} champ @returns {Lieu | null} */
 function situer(p, champ) {
-  const lieu = fonds.lieux[p.fiche[champ]];
+  const lieu = lieux.table[p.fiche[champ]];
   if (lieu?.lon == null) return null;
   return {
     nom: lieu.nom,

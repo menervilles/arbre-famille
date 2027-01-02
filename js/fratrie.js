@@ -74,7 +74,7 @@ function details(enfant, lui) {
     lui && !estATrouver(lui) ? parente(enfant, lui) : '',
     figurePortrait(enfant),
     friseVie(enfant, enfant.sexe === 'F'),
-    niveau && etiquettePreuve(niveau),
+    niveau && etiquettePreuve(niveau, enfant),
     ...(enfant.histoire ?? []).map(articleHistoire),
     listeSources(enfant.sources),
   ].join('');

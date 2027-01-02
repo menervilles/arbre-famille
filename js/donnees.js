@@ -30,6 +30,7 @@ import { allegerFamille } from './preuve.js';
  * @property {Fiche[]} [parents]
  * @property {number} [nh] nombre d'histoires (arbre.json seulement)
  * @property {string} [pv] niveau de preuve (arbre.json seulement)
+ * @property {string} [ev] événements dont l'acte a été vu (arbre.json seulement)
  */
 
 /** @typedef {{ arbre: Fiche, notes?: string }} Famille */

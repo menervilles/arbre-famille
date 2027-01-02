@@ -16,7 +16,7 @@ import { afficherLegende, basDeLaCase, dessinerEventail, oublierZoom, viser } fr
 import { afficherFiche, animerFiche } from './fiche.js';
 import { afficherListe, viderListe } from './liste.js';
 import { actualiserPanneau, hauteurApercu, ouvrirFeuille } from './panneau.js';
-import { afficherRecit, allerAuChapitre, oublierRecit } from './recit-acces.js';
+import { afficherRecit, allerAuChapitre, oublierRecit, rejoindreChapitre } from './recit-acces.js';
 import { arreterLecture } from './remonter-temps.js';
 
 /** @typedef {import('./donnees.js').Personne} Personne */
@@ -112,6 +112,7 @@ function ouvrirChapitre({ dataset: { chap, vers } }) {
 function changerFamille(bouton) {
   const famille = bouton.dataset.f;
   if (famille === etat.famille) return;
+  etat.chapitre = '';
   avecTransition(bouton, () => {
     afficherFamille(famille);
     ecrireAdresse();
@@ -158,9 +159,10 @@ export function choisir(id, { montrer: aMontrer = false } = {}) {
   if (petitEcran && (etat.vue === 'fan' || !aMontrer)) degager(p);
 }
 
-/** Affiche ce que dit l'adresse : à l'arrivée, puis avec les boutons Retour et Suivant. @param {import('./adresse.js').Trace | null} trace */
-function suivreAdresse(trace) {
-  const { famille, vue, personne } = lireAdresse(trace);
+/** Affiche ce que dit l'adresse : à l'arrivée, puis avec les boutons Retour et Suivant. @param {import('./adresse.js').Trace | null} trace @param {boolean} [arrivee] */
+function suivreAdresse(trace, arrivee = !trace) {
+  const { famille, vue, personne, chapitre } = lireAdresse(trace);
+  etat.chapitre = chapitre;
   const autreFamille = famille !== etat.famille;
   const autreVue = vue !== etat.vue;
   for (const fenetre of document.querySelectorAll('dialog[open]')) {
@@ -184,6 +186,8 @@ function suivreAdresse(trace) {
   // Sur téléphone, le navigateur remet lui-même la page à sa place
   else if (autrePersonne && pageFixe.matches) rapprocher(personne);
   nommerPage();
+  // Avec Retour, le navigateur remet la lecture à sa place exacte
+  if (vue === 'recit' && chapitre && arrivee) rejoindreChapitre(chapitre);
 }
 
 /** Case d'une personne dans l'arbre ou la liste. @param {Personne} p @returns {HTMLElement | null} */
@@ -244,6 +248,27 @@ export function lireHistoires(rang = 0) {
   $('pan').scrollTo({ top: $('pan').scrollTop + haut - entete - 8, behavior: defilementDoux() });
 }
 
+// ---------- Clavier dans l'éventail
+
+/** Personne à côté, avec une flèche : vers les parents, vers l'enfant, ou le long de l'anneau. @param {Personne} p @param {string} touche */
+function voisineDe(p, touche) {
+  if (touche === 'ArrowUp') return p.parents[0];
+  if (touche === 'ArrowDown') return p.enfant;
+  const anneau = personnesAffichees().filter(({ generation }) => generation === p.generation);
+  return anneau[anneau.indexOf(p) + (touche === 'ArrowRight' ? 1 : -1)];
+}
+
+/** Une seule case de l'éventail s'arrête à la touche Tab : on circule ensuite avec les flèches. @param {Personne} p */
+function allerALaCase(p) {
+  const fan = $('fan');
+  const but = fan.querySelector(`[data-id="${p.id}"]`);
+  if (!but) return;
+  fan.querySelector('[data-id][tabindex="0"]')?.setAttribute('tabindex', '-1');
+  but.setAttribute('tabindex', '0');
+  viser(p);
+  but.focus({ preventScroll: true });
+}
+
 // ---------- Clics et fenêtre
 
 /** Un seul écouteur pour toute la page : les boutons sont sans cesse réécrits. @param {MouseEvent} e */
@@ -302,14 +327,17 @@ export function initialiserNavigation() {
   // Les cases de l'éventail sont des dessins : le clavier doit être géré à la main
   $('fan').addEventListener('keydown', (/** @type {KeyboardEvent} */ e) => {
     const { id } = /** @type {SVGElement} */ (e.target).dataset;
-    if (!id || (e.key !== 'Enter' && e.key !== ' ')) return;
+    if (!id) return;
+    const p = personnesAffichees()[Number(id)];
+    if (e.key === 'Enter' || e.key === ' ') choisir(p.id);
+    const voisine = e.key.startsWith('Arrow') ? voisineDe(p, e.key) : p;
+    if (!voisine || (voisine === p && e.key !== 'Enter' && e.key !== ' ')) return;
     e.preventDefault();
-    choisir(Number(id));
-    $('fan').querySelector(`[data-id="${id}"]`)?.focus();
+    allerALaCase(voisine);
   });
   surveillerTaille();
   addEventListener('popstate', ({ state }) => suivreAdresse(state));
-  suivreAdresse(history.state);
+  suivreAdresse(history.state, true);
   ecrireAdresse({ remplacer: true });
 }
 

@@ -1,11 +1,11 @@
 // Recherche par nom, prénom, prénom d'usage, lieu, année ou métier, puis dans les histoires de la famille affichée.
 // Un bouton signale les résultats de l'autre famille.
-import { chargerFonds, fonds } from './carte-donnees.js';
 import { cartePersonne } from './composants.js';
 import { $, esc, pluriel } from './dom.js';
 import { personnes, racines } from './donnees.js';
 import { etat } from './etat.js';
 import { freres, ouvrirFrere } from './fratrie.js';
+import { chargerLieux, lieux as tousLesLieux } from './lieux.js';
 import { ouvrirFeuille } from './panneau.js';
 import { afficherFamille, choisir, lireHistoires } from './navigation.js';
 import { de, estATrouver, majuscule, prenom, separerNom, simplifier } from './personnes.js';
@@ -38,14 +38,14 @@ function texteDe(histoire) {
 }
 
 /** Nom complet d'un lieu : « Savigny » s'appelle aussi « Savigny-en-Véron ». @param {string} [lieu] */
-const autreNom = (lieu) => fonds.lieux?.[lieu]?.nom;
+const autreNom = (lieu) => tousLesLieux.table?.[lieu]?.nom;
 
 /** Mots des noms et des lieux, pour corriger une faute de frappe. Refaits quand les noms complets des lieux arrivent. */
-const connus = { mots: /** @type {Set<string>} */ (new Set()), lieux: fonds.lieux };
+const connus = { mots: /** @type {Set<string>} */ (new Set()), lieux: tousLesLieux.table };
 
 function motsConnus() {
-  if (connus.mots.size && connus.lieux === fonds.lieux) return connus.mots;
-  connus.lieux = fonds.lieux;
+  if (connus.mots.size && connus.lieux === tousLesLieux.table) return connus.mots;
+  connus.lieux = tousLesLieux.table;
   connus.mots.clear();
   const noter = (/** @type {Fiche} */ fiche) => {
     const { nom, usage = '', lieuNaissance = '', lieuDeces = '' } = fiche;
@@ -228,8 +228,8 @@ export function ouvrir() {
   $('rech').showModal();
   $('q').select();
   afficherResultats();
-  // Les noms complets des lieux arrivent avec la carte. Sans eux, le reste de la recherche marche
-  if (!fonds.lieux) chargerFonds().then(afficherResultats, () => {});
+  // Sans les noms complets des lieux, le reste de la recherche marche
+  if (!tousLesLieux.table) chargerLieux().then(afficherResultats, () => {});
 }
 
 /** @param {MouseEvent} e */

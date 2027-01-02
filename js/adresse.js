@@ -1,4 +1,5 @@
 // Adresse de la page : #famille, puis -vue, puis /personne. Exemples : #line, #stephane-liste, #stephane/reine-menerville.
+// Dans le récit, le chapitre vient avant : #stephane-recit/1848, #stephane-recit/1848/reine-menerville.
 // Chaque fiche, vue ou famille ouverte s'ajoute à l'historique : le bouton Retour repasse par elles.
 import { regrouper } from './dom.js';
 import { personnes, racines } from './donnees.js';
@@ -55,7 +56,8 @@ export function adresseDe(famille, vue, p) {
   const nom = p.generation
     ? [...nomsDe(famille)].find(([, { fiche }]) => fiche === p.fiche)?.[0]
     : '';
-  return `#${famille}${suite}${nom ? `/${nom}` : ''}`;
+  const chapitre = vue === 'recit' && etat.chapitre ? `/${etat.chapitre}` : '';
+  return `#${famille}${suite}${chapitre}${nom ? `/${nom}` : ''}`;
 }
 
 /** Accorde l'adresse avec ce qui est affiché. @param {{ remplacer?: boolean }} [options] remplacer : sans étape de plus dans l'historique */
@@ -79,12 +81,14 @@ export function nommerPage() {
 
 /** Ce que l'adresse demande d'afficher. Une adresse inconnue mène au départ. @param {Trace | null} [trace] */
 export function lireAdresse(trace) {
-  const [debut, nom] = location.hash.slice(1).split('/');
+  const [debut, ...restes] = location.hash.slice(1).split('/');
+  const chapitre = /^\d{4}$/.test(restes[0]) ? restes.shift() : '';
+  const [nom] = restes;
   const [demandee, suite] = debut.split('-');
   const famille = racines[demandee] ? demandee : 'line';
   const vue = racines[demandee] && VUES.includes(/** @type {any} */ (suite)) ? suite : 'fan';
   const nommee = (racines[demandee] && nom && personneNommee(famille, nom)) || racines[famille];
   const retenue = personnes[famille][trace?.id];
   const personne = retenue?.fiche === nommee.fiche ? retenue : nommee;
-  return { famille, vue: /** @type {Vue} */ (vue), personne };
+  return { famille, vue: /** @type {Vue} */ (vue), personne, chapitre };
 }

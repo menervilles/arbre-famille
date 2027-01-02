@@ -1,12 +1,9 @@
 // Ce qui prouve une information : niveau de preuve, histoires et sources, en HTML.
 import { esc } from './dom.js';
+import { actesVus } from './preuve.js';
 
-/** Titre et explication de chaque niveau de preuve. @type {Record<string, [string, string]>} */
+/** Titre et explication de chaque niveau de preuve. Pour un acte, voir detaillerActes(). @type {Record<string, [string, string]>} */
 const PREUVES = {
-  acte: [
-    'Vu dans un acte',
-    'Un acte officiel cite cette personne. Certaines dates peuvent venir d’une autre source.',
-  ],
   releve: [
     'À confirmer',
     'Connu par un relevé, une étude ou un fichier. L’acte lui-même n’a pas encore été vu.',
@@ -32,10 +29,41 @@ const TYPES_SOURCE = {
   etude: 'Étude',
 };
 
-/** @param {string} niveau @param {string} [avertissement] déjà sûr pour du HTML */
-export function etiquettePreuve(niveau, avertissement = '') {
-  const [titre, explication] = PREUVES[niveau];
-  return `<div class="pv ${niveau}"><b>${titre}</b><span>${explication}${avertissement}</span></div>`;
+/** « naissance, mariage et décès ». @param {string[]} mots */
+const enumerer = (mots) => mots.join(', ').replace(/, ([^,]*)$/, ' et $1');
+
+/** Ce que les actes prouvent, événement par événement. @param {import('./donnees.js').Fiche} fiche @returns {[string, string, string]} */
+function detaillerActes(fiche) {
+  const { naissance, deces, mariages } = fiche;
+  const actes = actesVus(fiche);
+  /** @type {[string, string, boolean][]} */
+  const connus = [
+    ['n', 'naissance', Boolean(naissance)],
+    ['m', mariages?.length > 1 ? 'mariages' : 'mariage', Boolean(mariages?.length)],
+    ['d', 'décès', Boolean(deces)],
+  ];
+  const noms = (/** @type {boolean} */ vus) =>
+    connus
+      .filter(([lettre, , connu]) => connu && actes.includes(lettre) === vus)
+      .map(([, nom]) => nom);
+  const vus = noms(true);
+  const manquants = noms(false);
+  if (!vus.length) {
+    const suite = manquants.length ? ` Pas encore d’acte vu pour : ${enumerer(manquants)}.` : '';
+    return ['cite', 'Cité dans un acte', `Un acte officiel cite cette personne.${suite}`];
+  }
+  const debut = `Acte${vus.length > 1 ? 's vus' : ' vu'} : ${enumerer(vus)}.`;
+  if (!manquants.length) {
+    return ['acte', vus.length > 1 ? 'Prouvé par des actes' : 'Prouvé par un acte', debut];
+  }
+  return ['acte', 'Prouvé en partie', `${debut} Pas encore vu : ${enumerer(manquants)}.`];
+}
+
+/** @param {string} niveau @param {import('./donnees.js').Fiche} fiche @param {string} [avertissement] déjà sûr pour du HTML */
+export function etiquettePreuve(niveau, fiche, avertissement = '') {
+  const [classe, titre, explication] =
+    niveau === 'acte' ? detaillerActes(fiche) : [niveau, ...PREUVES[niveau]];
+  return `<div class="pv ${classe}"><b>${titre}</b><span>${explication}${avertissement}</span></div>`;
 }
 
 const estLienWeb = (/** @type {string} */ url = '') => /^https?:/.test(url);

@@ -38,7 +38,7 @@ Chaque personne contient ses `parents`, le père puis la mère. Seul `nom` est o
 | `metier` | Le métier, en minuscules. Plusieurs métiers : « cultivateur, puis maçon » |
 | `mariages` | Liste de mariages : `{ "date": "…", "lieu": "…", "avec": "Prénom NOM" }`. Jamais avec une personne vivante |
 | `note` | Une courte précision qui n’entre pas dans les autres champs |
-| `sources` | Liste de `{ "type", "titre", "url" }`, affichée dans la fiche. Types : `acte`, `arbre`, `fichier`, `releve`, `memoire`, `avis`, `famille`, `registre`, `etude` |
+| `sources` | Liste de `{ "type", "titre", "url" }`, affichée dans la fiche. Types : `acte`, `arbre`, `fichier`, `releve`, `memoire`, `avis`, `famille`, `registre`, `etude`. Le titre d’un acte nomme l’événement et sa date (« Acte de naissance de …, 12/03/1850 ») : la fiche en déduit ce qui est prouvé (`actesVus` dans `js/preuve.js`) |
 | `portrait` | `{ "image", "legende", "credit", "url" }`, image dans `images/portraits/`, en 360 × 480. Jamais pour une personne vivante. L’image doit être libre de réutilisation, et `credit` porte la mention demandée par les archives. Une carte du combattant est recadrée sur la photo. Aussi pour un frère ou une sœur |
 | `histoire` | Liste de `{ "titre", "texte", "liens": [{ "titre", "url" }] }`, affichée sous la fiche. Ajouter `"piste": true` si c'est une hypothèse. L'étoile s'affiche toute seule : vide pour une histoire, pleine à partir de deux |
 | `id` et `voir` | Un ancêtre présent dans plusieurs branches est écrit une seule fois, avec un `id`. Ailleurs, `{ "voir": "cet-id" }` suffit |
@@ -82,7 +82,8 @@ Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie,
 | `donnees.js`, `preuve.js` | Lecture des JSON, niveau de preuve |
 | `personnes.js`, `couleurs.js`, `composants.js`, `dom.js`, `gestes.js` | Outils communs aux vues |
 | `navigation.js` | Passer d'une famille, d'une vue ou d'une personne à l'autre |
-| `adresse.js`, `partager.js` | Adresse de chaque fiche (`#stephane/reine-menerville`), bouton Retour, bouton Partager |
+| `adresse.js`, `partager.js` | Adresse de chaque fiche (`#stephane/reine-menerville`) et de chaque chapitre du récit (`#stephane-recit/1848`), bouton Retour, bouton Partager |
+| `lieux.js` | Nom complet et département des lieux de `lieux.json` |
 | `eventail.js`, `eventail-repere.js`, `eventail-textes.js`, `remonter-temps.js`, `decor.js` | Vue éventail |
 | `arbre.js`, `liste.js` | Vues arbre et liste |
 | `carte-acces.js`, `carte.js`, `carte-donnees.js`, `carte-dessin.js`, `carte-liste.js` | Vue carte |

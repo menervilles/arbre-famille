@@ -16,6 +16,7 @@ import {
 import { etat } from './etat.js';
 import { initialiserEventail } from './eventail.js';
 import { afficherFiche } from './fiche.js';
+import { chargerLieux } from './lieux.js';
 import { initialiserNavigation, reprendreApres } from './navigation.js';
 import { initialiserPanneau } from './panneau.js';
 import { afficherRecit } from './recit-acces.js';
@@ -45,6 +46,16 @@ async function ajouterFratries() {
   rafraichirFiche();
   if (etat.vue === 'arbre') dessinerArbre();
   if (etat.vue === 'recit') afficherRecit();
+}
+
+/** Départements des lieux, dans la frise de la fiche. Sans eux, le reste marche. */
+async function ajouterLieux() {
+  try {
+    await chargerLieux();
+    rafraichirFiche();
+  } catch {
+    // Connexion coupée
+  }
 }
 
 /** Les histoires et les sources arrivent après l'arbre, qui est déjà lisible. */
@@ -91,7 +102,7 @@ async function demarrer() {
   initialiserLecture();
   initialiserNavigation();
   document.addEventListener('recit-pret', rafraichirFiche);
-  await Promise.all([histoires.enAttente && completer(), ajouterFratries()]);
+  await Promise.all([histoires.enAttente && completer(), ajouterFratries(), ajouterLieux()]);
   await new Promise((pret) => apresAffichage(() => pret(undefined)));
   await ajouterEpoque();
   prechargerLeReste();

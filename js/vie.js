@@ -1,6 +1,7 @@
 // Frise de vie : naissance, mariages, enfant dont on descend, décès, et la grande histoire (epoque.js).
 // À n'appeler que pour des personnes décédées ou nées il y a plus de 100 ans.
 import { esc, pluriel } from './dom.js';
+import { situerEnFrance } from './lieux.js';
 import { estFemme, majuscule, prenom } from './personnes.js';
 import { lienWeb } from './sources.js';
 
@@ -72,7 +73,14 @@ function moment({ quoi, date, lieu, age, sources }) {
 /** Métier, frise et remarques, en HTML. @param {Fiche} fiche @param {boolean} femme @param {Personne | null} [enfant] @param {Evenement[]} [histoire] événements historiques */
 export function friseVie(fiche, femme, enfant = null, histoire = []) {
   const { metier, hypothese, note } = fiche;
-  const vie = evenements(fiche, femme, enfant, histoire).map(moment);
+  /** Le département suit la première mention d'un lieu, pas les autres. @type {Set<string>} */
+  const dejaSitues = new Set();
+  const vie = evenements(fiche, femme, enfant, histoire).map((evenement) => {
+    const { lieu, sources } = evenement;
+    if (!lieu || sources || dejaSitues.has(lieu)) return moment(evenement);
+    dejaSitues.add(lieu);
+    return moment({ ...evenement, lieu: situerEnFrance(lieu) });
+  });
   const remarques = [hypothese === true ? 'hypothèse non prouvée' : hypothese, note];
   return [
     metier ? `<p class="me"><small>Métier</small>${esc(metier)}</p>` : '',

@@ -17,6 +17,7 @@
   position: relative;
   background: linear-gradient(var(--sky), var(--sky2));
   overflow: hidden;
+  overflow: clip; /* le clavier ne peut pas faire glisser le décor */
   padding-top: 16px;
 }
 #cap {

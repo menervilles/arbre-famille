@@ -141,7 +141,7 @@ function dessinerCase(p, t0, t1, surLignee) {
   const etoile = histoires
     ? `<path class="et${histoires > 1 ? ' pl' : ''}${allumee ? ' sur' : ''}" data-e="${p.id}" d="${TRACE_ETOILE}"/>`
     : '';
-  return `<g data-g class="${estParent ? 'par' : ''}" style="${style}">${halo}<path data-id="${p.id}" tabindex="0" role="button" aria-label="${nom}${aLire}" class="${allumee ? 'on' : classeIncertaine}" ${remplissage} d="${trace}"><title>${nom}</title></path><text data-t="${p.id}" class="${allumee || incertaine ? 'dk' : ''}"></text>${etoile}</g>`;
+  return `<g data-g class="${estParent ? 'par' : ''}" style="${style}">${halo}<path data-id="${p.id}" tabindex="${p === etat.choisie ? 0 : -1}" role="button" aria-label="${nom}${aLire}" class="${allumee ? 'on' : classeIncertaine}" ${remplissage} d="${trace}"><title>${nom}</title></path><text data-t="${p.id}" class="${allumee || incertaine ? 'dk' : ''}"></text>${etoile}</g>`;
 }
 
 /** Contour d'une case, réduit de tous les côtés pour laisser la place aux coins arrondis. @param {Personne} p @param {number} marge */

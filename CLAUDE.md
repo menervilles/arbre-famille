@@ -7,6 +7,7 @@ Le format des données et le rôle de chaque module sont décrits dans `README.m
 ## Règles
 
 - Répondre en français, simple et court, en tutoyant.
+- Noms des vivants : Stéphane a choisi le 02/01/2027 de garder l’affichage actuel (prénoms et initiale), même si le nom se devine par les parents. Ne plus reposer la question.
 - **Dépôt public.** Personnes vivantes : prénom(s) et initiale du nom, sans date, lieu ni histoire (`masque: true`). Jamais d'adresse e-mail, de téléphone ni de pièce d'identité. Ne rien écrire ici qui soit privé.
 - Une personne par tuile, prénoms officiels complets.
 - Chaque fiche a ses sources, officielles le plus possible. Ce qui n'est pas prouvé est marqué comme piste (`hypothese`, ou `"piste": true` dans une histoire).

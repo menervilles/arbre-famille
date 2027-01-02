@@ -112,6 +112,25 @@
   padding-inline: 4px;
   margin-inline: -4px;
 }
+.chap .envoi {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 14px;
+  margin: 8px 16px 40px;
+}
+.chap .envoi button {
+  padding: 0 22px;
+  border-radius: 24px;
+  background: var(--box2);
+  color: var(--ink);
+  font-weight: 650;
+}
+.chap .envoi button:hover {
+  background: var(--sec);
+  color: var(--onsec);
+}
 .chap .so {
   font-size: 14.5px;
   line-height: 1.5;

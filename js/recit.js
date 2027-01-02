@@ -1,8 +1,10 @@
 // Vue récit : l'histoire d'une famille, en chapitres courts.
+import { ecrireAdresse } from './adresse.js';
 import { $, defilementDoux, esc } from './dom.js';
 import { fratries, personnesAffichees } from './donnees.js';
 import { etat } from './etat.js';
 import { ouvrirFeuille } from './panneau.js';
+import { partagerChapitre } from './partager.js';
 import { chapitre1664 } from './recit-1664.js';
 import { chapitre1739 } from './recit-1739.js';
 import { chapitre1754 } from './recit-1754.js';
@@ -86,6 +88,44 @@ export function allerAuChapitre(annee, p) {
   });
 }
 
+// ---------- Place dans la lecture
+
+/** Chapitre demandé par l'adresse, tant que le lecteur n'a pas bougé : le texte peut encore être réécrit. */
+let attendu = '';
+const DUREE_ARRIVEE = 6000;
+
+/** Arrive à un chapitre sans défilement animé, et y revient si le récit est réécrit entre-temps. @param {string} annee */
+export function rejoindreChapitre(annee) {
+  const chapitre = document.getElementById(`chap-${annee}`);
+  if (!chapitre) return;
+  if (!attendu) setTimeout(() => (attendu = ''), DUREE_ARRIVEE);
+  attendu = annee;
+  chapitre.scrollIntoView({ block: 'start', behavior: 'instant' });
+}
+
+/** Retient dans l'adresse le chapitre qui passe au milieu de l'écran. */
+const lecture = new IntersectionObserver(
+  (passages) => {
+    const passage = passages.find(({ isIntersecting }) => isIntersecting);
+    if (!passage || etat.vue !== 'recit') return;
+    const annee = passage.target.id.replace('chap-', '');
+    if (attendu && annee !== attendu) return;
+    // Le premier chapitre est le début du récit : l'adresse reste courte
+    const chapitre = annee === pages[0]?.chapitre.annee ? '' : annee;
+    if (chapitre === etat.chapitre) return;
+    etat.chapitre = chapitre;
+    ecrireAdresse({ remplacer: true });
+  },
+  { rootMargin: '-45% 0px -54% 0px' },
+);
+
+/** Suit les chapitres qui viennent d'être écrits. */
+function suivreLecture() {
+  lecture.disconnect();
+  for (const chapitre of $('v-recit').querySelectorAll('.chap')) lecture.observe(chapitre);
+  if (attendu) rejoindreChapitre(attendu);
+}
+
 export const oublierRecit = () => {
   ecrit = '';
 };
@@ -97,10 +137,11 @@ export function afficherRecit() {
         pages
           .map(
             ({ chapitre, html }) =>
-              `<article class="chap" id="chap-${chapitre.annee}">${html}</article>`,
+              `<article class="chap" id="chap-${chapitre.annee}">${html}<p class="envoi"><button data-envoi="${chapitre.annee}">Partager ce chapitre</button><span role="status"></span></p></article>`,
           )
           .join('')
       : '<p class="attente">Le récit de cette famille n’est pas encore écrit.</p>';
+    suivreLecture();
   }
   if (Number(frereChoisi?.id) !== etat.choisie.id) frereChoisi = undefined;
   for (const nom of $('v-recit').querySelectorAll('[data-id]')) {
@@ -120,8 +161,18 @@ function ouvrirFrere(rang) {
 }
 
 export function initialiserRecit() {
+  for (const geste of ['pointerdown', 'wheel', 'touchstart', 'keydown']) {
+    addEventListener(geste, () => (attendu = ''), { passive: true });
+  }
   $('v-recit').addEventListener('click', (/** @type {MouseEvent} */ e) => {
-    const nom = /** @type {Element} */ (e.target).closest('.nm');
+    const cible = /** @type {Element} */ (e.target);
+    const envoi = /** @type {HTMLElement | null} */ (cible.closest('[data-envoi]'));
+    if (envoi) {
+      const { chapitre } = pages.find(({ chapitre: { annee } }) => annee === envoi.dataset.envoi);
+      partagerChapitre(chapitre, /** @type {HTMLElement} */ (envoi.nextElementSibling));
+      return;
+    }
+    const nom = cible.closest('.nm');
     if (!(nom instanceof HTMLElement)) return;
     e.preventDefault(); // le lien ouvre la fiche, sans changer l'adresse
     const { id, frere } = nom.dataset;

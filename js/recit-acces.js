@@ -48,5 +48,15 @@ export async function allerAuChapitre(annee, p) {
   if (etat.vue === 'recit') recit.module.allerAuChapitre(annee, p);
 }
 
+/** Arrivée par un lien ou après un rechargement : reprend la lecture à un chapitre. @param {string} annee */
+export async function rejoindreChapitre(annee) {
+  try {
+    await recit.charger();
+  } catch {
+    return; // déjà dit dans la page
+  }
+  if (etat.vue === 'recit') recit.module.rejoindreChapitre(annee);
+}
+
 /** À appeler quand la famille ou les données changent : le récit sera réécrit. */
 export const oublierRecit = () => recit.module?.oublierRecit();

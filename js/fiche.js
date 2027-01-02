@@ -93,7 +93,7 @@ function sceau(p) {
     piste && niveau !== 'piste'
       ? ` Mais plus bas dans la branche, ${esc(prenom(piste))} est une piste : le lien avec la famille reste à prouver.`
       : '';
-  return etiquettePreuve(niveau, avertissement);
+  return etiquettePreuve(niveau, p.fiche, avertissement);
 }
 
 // ---------- Proches
