@@ -6664,6 +6664,11 @@
                           "sources": [
                             {
                               "type": "acte",
+                              "titre": "Acte de mariage de René Devant et Françoise Boiry, n° 2, 01/05/1849, Champigny-sur-Veude, vues 102-103 (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/pkd91vb4slcr/49832d24-baca-4dd6-b041-34b1afd1de3b"
+                            },
+                            {
+                              "type": "acte",
                               "titre": "Acte de mariage, Anché, 12/05/1890 (AD37, 6NUM8/004/007, vue 56)",
                               "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59"
                             },
@@ -6680,6 +6685,16 @@
                           ],
                           "histoire": [
                             {
+                              "titre": "Un meunier de 26 ans",
+                              "texte": "René est né à Chinon. En 1849, il est meunier à Champigny. Il y épouse Françoise le 1er mai. Ses frères Louis, 39 ans, et François, 29 ans, sont ses témoins.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1849",
+                                  "url": "https://archives.touraine.fr/ark:/37621/pkd91vb4slcr/49832d24-baca-4dd6-b041-34b1afd1de3b"
+                                }
+                              ]
+                            },
+                            {
                               "titre": "Journalier à Champigny",
                               "texte": "René loue ses bras à la journée. Veuf depuis 1875, il vient à Anché en 1890 pour le mariage de sa fille Rose. Son fils, prénommé René comme lui, est témoin.",
                               "liens": [
@@ -6690,8 +6705,43 @@
                               ]
                             }
                           ],
-                          "metier": "cultivateur",
-                          "naissance": "vers 1822"
+                          "metier": "meunier, puis cultivateur et journalier",
+                          "naissance": "vers 1823",
+                          "lieuNaissance": "Chinon",
+                          "mariages": [
+                            {
+                              "date": "01/05/1849",
+                              "lieu": "Champigny-sur-Veude",
+                              "avec": "Françoise BOIRY"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Gilles DEVANT",
+                              "sexe": "M",
+                              "metier": "cultivateur",
+                              "note": "Il vit à Huismes en 1849 et assiste au mariage de son fils.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage de René Devant et Françoise Boiry, n° 2, 01/05/1849, Champigny-sur-Veude, vues 102-103 (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/pkd91vb4slcr/49832d24-baca-4dd6-b041-34b1afd1de3b"
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Anne BARDON",
+                              "sexe": "F",
+                              "note": "Elle vit à Huismes en 1849 et assiste au mariage de son fils.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage de René Devant et Françoise Boiry, n° 2, 01/05/1849, Champigny-sur-Veude, vues 102-103 (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/pkd91vb4slcr/49832d24-baca-4dd6-b041-34b1afd1de3b"
+                                }
+                              ]
+                            }
+                          ]
                         },
                         {
                           "nom": "Françoise BOIRY",
@@ -6706,6 +6756,16 @@
                             },
                             {
                               "type": "acte",
+                              "titre": "Acte de naissance n° 54 de Françoise Boiry, 24/10/1828, Champigny-sur-Veude, vue 371 (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/rqkn12vzh9xc/8cc8a810-ad32-4ee1-a70d-b633d5416a5c"
+                            },
+                            {
+                              "type": "acte",
+                              "titre": "Acte de mariage de René Devant et Françoise Boiry, n° 2, 01/05/1849, Champigny-sur-Veude, vues 102-103 (AD37)",
+                              "url": "https://archives.touraine.fr/ark:/37621/pkd91vb4slcr/49832d24-baca-4dd6-b041-34b1afd1de3b"
+                            },
+                            {
+                              "type": "acte",
                               "titre": "Acte de mariage, Anché, 12/05/1890 (AD37, 6NUM8/004/007, vue 56)",
                               "url": "https://archives.touraine.fr/ark:/37621/ftl6p2vk8d59"
                             },
@@ -6721,6 +6781,20 @@
                             }
                           ],
                           "histoire": [
+                            {
+                              "titre": "La couturière et le meunier",
+                              "texte": "Françoise est couturière et René est meunier quand ils se marient à Champigny, le 1er mai 1849, à dix heures du matin. Elle a 20 ans, donc elle est encore mineure. Leurs quatre parents sont là et donnent leur accord.",
+                              "liens": [
+                                {
+                                  "titre": "Mariage de 1849",
+                                  "url": "https://archives.touraine.fr/ark:/37621/pkd91vb4slcr/49832d24-baca-4dd6-b041-34b1afd1de3b"
+                                },
+                                {
+                                  "titre": "Naissance de Françoise",
+                                  "url": "https://archives.touraine.fr/ark:/37621/rqkn12vzh9xc/8cc8a810-ad32-4ee1-a70d-b633d5416a5c"
+                                }
+                              ]
+                            },
                             {
                               "titre": "Partie trop tôt",
                               "texte": "Françoise meurt chez elle, à Champigny-sur-Veude, le 24 juin 1875, à sept heures du soir. Son fils René, 25 ans, est facteur rural à La Tour-Saint-Gelin. Il la déclare une heure plus tard. Sa fille Rose a 9 ans.",
@@ -6736,8 +6810,90 @@
                               ]
                             }
                           ],
-                          "naissance": "vers 1828",
-                          "note": "Fille de Louis Boirry. Née à Pouant, dans la Vienne. L’acte de décès lui donne 45 ans, ceux de ses enfants la font naître vers 1828."
+                          "naissance": "23/10/1828",
+                          "note": "L’acte de décès la dit née à Pouant, dans la Vienne, et lui donne 45 ans. Son acte de naissance prouve qu’elle est née à Champigny et qu’elle a 46 ans.",
+                          "lieuNaissance": "Champigny-sur-Veude",
+                          "metier": "couturière",
+                          "mariages": [
+                            {
+                              "date": "01/05/1849",
+                              "lieu": "Champigny-sur-Veude",
+                              "avec": "René DEVANT"
+                            }
+                          ],
+                          "parents": [
+                            {
+                              "nom": "Louis BOIRY",
+                              "sexe": "M",
+                              "naissance": "vers 1797",
+                              "lieuNaissance": "Champigny-sur-Veude",
+                              "deces": "20/10/1868",
+                              "lieuDeces": "Champigny-sur-Veude",
+                              "metier": "scieur de long, puis cultivateur",
+                              "note": "L’acte de décès ne nomme pas sa femme. L’âge, la commune et le métier sont les bons : c’est très probablement lui.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de décès n° 18, 20/10/1868, Champigny-sur-Veude, vue 214 (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/v5r3j0n4k7p9/b9064fd1-4115-41da-ba88-a576646bbaf7"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 54 de Françoise Boiry, 24/10/1828, Champigny-sur-Veude, vue 371 (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/rqkn12vzh9xc/8cc8a810-ad32-4ee1-a70d-b633d5416a5c"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage de René Devant et Françoise Boiry, n° 2, 01/05/1849, Champigny-sur-Veude, vues 102-103 (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/pkd91vb4slcr/49832d24-baca-4dd6-b041-34b1afd1de3b"
+                                }
+                              ],
+                              "histoire": [
+                                {
+                                  "titre": "Scieur de long",
+                                  "texte": "En 1828, à la naissance de Françoise, Louis est scieur de long. À deux, l’un en haut, l’autre en bas, ces hommes débitaient les troncs en planches, à la main. En 1849, il est cultivateur.",
+                                  "liens": [
+                                    {
+                                      "titre": "Naissance de Françoise",
+                                      "url": "https://archives.touraine.fr/ark:/37621/rqkn12vzh9xc/8cc8a810-ad32-4ee1-a70d-b633d5416a5c"
+                                    },
+                                    {
+                                      "titre": "Mariage de 1849",
+                                      "url": "https://archives.touraine.fr/ark:/37621/pkd91vb4slcr/49832d24-baca-4dd6-b041-34b1afd1de3b"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "titre": "Deux gendres pour le déclarer",
+                                  "texte": "Louis meurt chez lui, à Champigny, le 20 octobre 1868, à cinq heures du matin. Il a 71 ans. Ses deux gendres le déclarent : un marchand de moutons de Champigny et un cultivateur de Chaveignes. On lit Charles Roux et Jean Medet, des noms à vérifier.",
+                                  "liens": [
+                                    {
+                                      "titre": "Acte de décès",
+                                      "url": "https://archives.touraine.fr/ark:/37621/v5r3j0n4k7p9/b9064fd1-4115-41da-ba88-a576646bbaf7"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "nom": "Françoise BION",
+                              "sexe": "F",
+                              "naissance": "vers 1800",
+                              "note": "Elle vit à Champigny en 1849 et assiste au mariage de sa fille. L’acte de 1828 lui donne 28 ans.",
+                              "sources": [
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de naissance n° 54 de Françoise Boiry, 24/10/1828, Champigny-sur-Veude, vue 371 (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/rqkn12vzh9xc/8cc8a810-ad32-4ee1-a70d-b633d5416a5c"
+                                },
+                                {
+                                  "type": "acte",
+                                  "titre": "Acte de mariage de René Devant et Françoise Boiry, n° 2, 01/05/1849, Champigny-sur-Veude, vues 102-103 (AD37)",
+                                  "url": "https://archives.touraine.fr/ark:/37621/pkd91vb4slcr/49832d24-baca-4dd6-b041-34b1afd1de3b"
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     }
@@ -7837,6 +7993,11 @@
                                     },
                                     {
                                       "type": "acte",
+                                      "titre": "Acte de baptême, 21/07/1758, Savigny-en-Véron, vue 12 (AD37)",
+                                      "url": "https://archives.touraine.fr/ark:/37621/fz13nt4sbgvq/ac40988a-6617-4591-8e00-36a32e01a4b1"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Acte de mariage de Michel Babouard et Jeanne Benoit, 19 floréal an IX (09/05/1801), Savigny-en-Véron, vue 310-311 (AD37)",
                                       "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/a1626296-b0ed-42f9-9f19-eb7336a43c01"
                                     },
@@ -7846,7 +8007,7 @@
                                       "url": "https://archives.touraine.fr/ark:/37621/cxhm4ksfqtp0/6999c4e7-2624-4a68-913a-49d639cd76c9"
                                     }
                                   ],
-                                  "naissance": "vers 1758",
+                                  "naissance": "21/07/1758",
                                   "lieuNaissance": "Savigny",
                                   "deces": "26/10/1831",
                                   "lieuDeces": "Savigny",
@@ -7859,16 +8020,26 @@
                                   ],
                                   "histoire": [
                                     {
+                                      "titre": "Une marraine qui est aussi dans l’arbre",
+                                      "texte": "Jeanne est baptisée le 21 juillet 1758. Sa marraine est Marie Pelgault, la femme de Pierre Fouquet, d’Avoine. C’est la sœur de sa mère, et une autre ancêtre de Line.",
+                                      "liens": [
+                                        {
+                                          "titre": "Baptême de 1758",
+                                          "url": "https://archives.touraine.fr/ark:/37621/fz13nt4sbgvq/ac40988a-6617-4591-8e00-36a32e01a4b1"
+                                        }
+                                      ]
+                                    },
+                                    {
                                       "titre": "Morte chez son gendre",
-                                      "texte": "Jeanne meurt à Fougère le 26 octobre 1831, à sept heures du soir, chez son gendre Michel Babouard. Il est aussi le fils de son mari. L’acte lui donne 77 ans ; d’après son mariage de 1801, elle en a environ 73.",
+                                      "texte": "Jeanne meurt à Fougère le 26 octobre 1831, à sept heures du soir, chez son gendre Michel Babouard. Il est aussi le fils de son mari. L’acte lui donne 77 ans ; elle en a 73.",
                                       "liens": [
                                         {
                                           "titre": "Acte de décès",
                                           "url": "https://archives.touraine.fr/ark:/37621/5wlp6s2zj908/b91e8919-1917-46a7-a24e-3fd1a03755af"
                                         },
                                         {
-                                          "titre": "Mariage de 1801",
-                                          "url": "https://archives.touraine.fr/ark:/37621/r4bgsk8v9723/a1626296-b0ed-42f9-9f19-eb7336a43c01"
+                                          "titre": "Baptême de 1758",
+                                          "url": "https://archives.touraine.fr/ark:/37621/fz13nt4sbgvq/ac40988a-6617-4591-8e00-36a32e01a4b1"
                                         }
                                       ]
                                     }
@@ -7929,7 +8100,7 @@
                                         },
                                         {
                                           "titre": "Trois fils derrière le cercueil",
-                                          "texte": "Jean meurt au Puy-Rigault le 17 avril 1763, à 60 ans environ. Ses fils Jean, François et Étienne sont à l’enterrement, avec son beau-frère Pierre Fouquet, un autre ancêtre de Line. Sa fille Jeanne a 5 ans environ. Moins de deux mois plus tard, son fils Jean meurt à son tour.",
+                                          "texte": "Jean meurt au Puy-Rigault le 17 avril 1763, à 60 ans environ. Ses fils Jean, François et Étienne sont à l’enterrement, avec son beau-frère Pierre Fouquet, un autre ancêtre de Line. Sa fille Jeanne a 4 ans. Moins de deux mois plus tard, son fils Jean meurt à son tour.",
                                           "liens": [
                                             {
                                               "titre": "Acte de sépulture",
@@ -10474,7 +10645,7 @@
                                       "histoire": [
                                         {
                                           "titre": "Un veuf et une jeune fille",
-                                          "texte": "Pierre est veuf de Jeanne Mesnier quand il épouse Jeanne Levert, le 2 septembre 1771. Elle a environ 19 ans. Le père de Jeanne, Charles, est là et donne son accord.",
+                                          "texte": "Pierre est veuf de Jeanne Mesnier quand il épouse Jeanne Levert, le 2 septembre 1771. Elle a 19 ans. Le père de Jeanne, Charles, est là et donne son accord.",
                                           "liens": [
                                             {
                                               "titre": "Mariage de 1771",
@@ -10504,7 +10675,7 @@
                                     {
                                       "nom": "Jeanne LEVERT",
                                       "sexe": "F",
-                                      "naissance": "vers 1752",
+                                      "naissance": "19/04/1752",
                                       "deces": "11/02/1831",
                                       "lieuDeces": "Savigny",
                                       "note": "Fille de Charles Levert et de Jeanne Nau. L’arbre de Dominique Mexmain l’appelle Anne. Les actes de 1771, 1794, 1831 et 1843 disent Jeanne.",
@@ -10521,6 +10692,11 @@
                                         },
                                         {
                                           "type": "acte",
+                                          "titre": "Acte de baptême, 19/04/1752, Savigny-en-Véron, vue 4 (AD37)",
+                                          "url": "https://archives.touraine.fr/ark:/37621/c05l2w1dnrpv/51e8062a-c380-4aae-b22b-ec9f472588c3"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Acte de décès, 18 thermidor an II (05/08/1794), de son mari Pierre Page, Savigny-en-Véron, vue 81 (AD37)",
                                           "url": "https://archives.touraine.fr/ark:/37621/1pnchbfx8r57/34604137-7521-471f-87ca-5a237b1e5a5e"
                                         },
@@ -10533,7 +10709,7 @@
                                       "histoire": [
                                         {
                                           "titre": "Trente-six ans de veuvage",
-                                          "texte": "Jeanne est malade quand son mari meurt, en août 1794. Elle lui survit pourtant 36 ans. Elle meurt au Petit Chouzé le 11 février 1831, à sept heures du soir, à 79 ans. Son fils Laurent la déclare.",
+                                          "texte": "Jeanne est malade quand son mari meurt, en août 1794. Elle lui survit pourtant 36 ans. Elle meurt au Petit Chouzé le 11 février 1831, à sept heures du soir. L’acte lui donne 79 ans ; elle en a 78. Son fils Laurent la déclare.",
                                           "liens": [
                                             {
                                               "titre": "Décès de Pierre",
@@ -10551,6 +10727,102 @@
                                           "date": "02/09/1771",
                                           "lieu": "Savigny-en-Véron",
                                           "avec": "Pierre PAGE"
+                                        }
+                                      ],
+                                      "lieuNaissance": "Savigny",
+                                      "parents": [
+                                        {
+                                          "nom": "Charles LEVERT",
+                                          "sexe": "M",
+                                          "mariages": [
+                                            {
+                                              "date": "23/11/1750",
+                                              "lieu": "Savigny-en-Véron",
+                                              "avec": "Jeanne NAU"
+                                            }
+                                          ],
+                                          "note": "Fils de Charles Levert et de Marie Tessier (lecture à vérifier). Encore en vie en septembre 1771, au mariage de sa fille.",
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de mariage de Charles Levert et Jeanne Nau, 23/11/1750, Savigny-en-Véron, vues 12-13 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/cmtxv80lngkr/ef78c274-c6c9-4e2b-89a0-7af4bef8d1bb"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de baptême, 19/04/1752, de sa fille Jeanne, Savigny-en-Véron, vue 4 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/c05l2w1dnrpv/51e8062a-c380-4aae-b22b-ec9f472588c3"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de mariage de Jeanne Levert, sa fille, et Pierre Page, 02/09/1771, Savigny-en-Véron, vue 15 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/xflh143g0c92/537849e0-f9f3-4852-a725-f7119ea71049"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Venu d’Huismes",
+                                              "texte": "Charles est d’Huismes, un village voisin. Son père et la deuxième femme de son père viennent à Savigny pour son mariage, en novembre 1750. Antoine Levert, d’Huismes aussi, est le parrain de sa fille Jeanne.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Mariage de 1750",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/cmtxv80lngkr/ef78c274-c6c9-4e2b-89a0-7af4bef8d1bb"
+                                                },
+                                                {
+                                                  "titre": "Baptême de Jeanne",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/c05l2w1dnrpv/51e8062a-c380-4aae-b22b-ec9f472588c3"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "nom": "Jeanne NAU",
+                                          "sexe": "F",
+                                          "mariages": [
+                                            {
+                                              "date": "23/11/1750",
+                                              "lieu": "Savigny-en-Véron",
+                                              "avec": "Charles LEVERT"
+                                            }
+                                          ],
+                                          "sources": [
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de mariage de Charles Levert et Jeanne Nau, 23/11/1750, Savigny-en-Véron, vues 12-13 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/cmtxv80lngkr/ef78c274-c6c9-4e2b-89a0-7af4bef8d1bb"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de baptême, 19/04/1752, de sa fille Jeanne, Savigny-en-Véron, vue 4 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/c05l2w1dnrpv/51e8062a-c380-4aae-b22b-ec9f472588c3"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de sépulture de Jean Mureau, son premier mari, 02/03/1750, Savigny-en-Véron, vue 3 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/cmtxv80lngkr/6192125b-de19-49fe-93fc-ce0dbc9dbe88"
+                                            }
+                                          ],
+                                          "histoire": [
+                                            {
+                                              "titre": "Veuve et remariée la même année",
+                                              "texte": "Jean Mureau, le premier mari de Jeanne, est enterré le 2 mars 1750, à 58 ans environ. Le 23 novembre, elle épouse Charles Levert. En 1771, au mariage de leur fille Jeanne, un des témoins est Jean Mureau, son frère du côté de la mère.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Sépulture de Jean Mureau",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/cmtxv80lngkr/6192125b-de19-49fe-93fc-ce0dbc9dbe88"
+                                                },
+                                                {
+                                                  "titre": "Mariage de 1750",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/cmtxv80lngkr/ef78c274-c6c9-4e2b-89a0-7af4bef8d1bb"
+                                                },
+                                                {
+                                                  "titre": "Mariage de 1771",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/xflh143g0c92/537849e0-f9f3-4852-a725-f7119ea71049"
+                                                }
+                                              ]
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
@@ -14515,7 +14787,7 @@
                                         {
                                           "nom": "Urbain MOUTARDIER",
                                           "sexe": "M",
-                                          "naissance": "vers 1736",
+                                          "naissance": "03/12/1725",
                                           "deces": "02/10/1799",
                                           "lieuDeces": "Savigny",
                                           "sources": [
@@ -14531,11 +14803,39 @@
                                             },
                                             {
                                               "type": "acte",
+                                              "titre": "Acte de baptême, 03/12/1725, Savigny-en-Véron, vue 6 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/4zxcd6hlfb82/6cc5cecd-7a0f-466c-bc86-df7b92080e3f"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Acte de mariage de Urbain Moutardier et Françoise Joubert, 11/02/1754, Savigny-en-Véron, vues 3-4 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/gz1thcxdm6r7/f6377b8c-22a9-47ee-b714-0bd1b9f37dcf"
+                                            },
+                                            {
+                                              "type": "acte",
                                               "titre": "Acte de décès n° 27 de Marie Moutardier, 26/11/1863, Savigny-en-Véron (AD37, vue 8)",
                                               "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/634f1677-4903-4d70-bafd-0f06e77f615d"
                                             }
                                           ],
                                           "histoire": [
+                                            {
+                                              "titre": "Un parrain fidèle",
+                                              "texte": "Nicolas Clémenceau est le parrain d’Urbain, en décembre 1725. Il est encore son témoin en 1754, à son premier mariage, puis en 1763, au deuxième. Urbain a alors 37 ans.",
+                                              "liens": [
+                                                {
+                                                  "titre": "Baptême de 1725",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/4zxcd6hlfb82/6cc5cecd-7a0f-466c-bc86-df7b92080e3f"
+                                                },
+                                                {
+                                                  "titre": "Mariage de 1754",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/gz1thcxdm6r7/f6377b8c-22a9-47ee-b714-0bd1b9f37dcf"
+                                                },
+                                                {
+                                                  "titre": "Mariage de 1763",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/b18dgs97mnrq/4a0fefa9-5bd8-46d4-b5c5-07b2ec89b1b1"
+                                                }
+                                              ]
+                                            },
                                             {
                                               "titre": "Veuf, et remarié en 1763",
                                               "texte": "Urbain est veuf de Françoise Joubert quand il épouse Marie, le 17 janvier 1763. Son frère Louis l’accompagne. Marie vit chez sa mère et son beau-père, François Ménier.",
@@ -14548,7 +14848,7 @@
                                             },
                                             {
                                               "titre": "Déjà au Puy-Rigault",
-                                              "texte": "Urbain meurt chez lui, au Puy-Rigault, le 2 octobre 1799, à 63 ans. Seize mois plus tard, sa fille Marie se marie. Elle vivra dans le même hameau jusqu’à sa mort, en 1863.",
+                                              "texte": "Urbain meurt chez lui, au Puy-Rigault, le 2 octobre 1799. L’acte lui donne 63 ans ; il en a 73. Seize mois plus tard, sa fille Marie se marie. Elle vivra dans le même hameau jusqu’à sa mort, en 1863.",
                                               "liens": [
                                                 {
                                                   "titre": "Acte de décès",
@@ -14563,7 +14863,9 @@
                                               "lieu": "Savigny-en-Véron",
                                               "avec": "Marie JAQUELIN"
                                             }
-                                          ]
+                                          ],
+                                          "lieuNaissance": "Savigny",
+                                          "note": "Fils d’Urbain Moutardier et de Marie Boinier. La date de naissance est celle du baptême."
                                         },
                                         {
                                           "nom": "Marie JAQUELIN",
@@ -14582,17 +14884,22 @@
                                             },
                                             {
                                               "type": "acte",
+                                              "titre": "Acte de baptême, 28/03/1738, Savigny-en-Véron, vue 4 (AD37)",
+                                              "url": "https://archives.touraine.fr/ark:/37621/q7b1wnthrcm8/4ea203de-b150-4d51-9463-392e6f76d749"
+                                            },
+                                            {
+                                              "type": "acte",
                                               "titre": "Acte de décès n° 27 de Marie Moutardier, 26/11/1863, Savigny-en-Véron (AD37, vue 8)",
                                               "url": "https://archives.touraine.fr/ark:/37621/bs36wq1hnzj7/634f1677-4903-4d70-bafd-0f06e77f615d"
                                             }
                                           ],
-                                          "naissance": "vers 1739",
+                                          "naissance": "27/03/1738",
                                           "lieuNaissance": "Savigny",
                                           "deces": "24/11/1802",
                                           "histoire": [
                                             {
                                               "titre": "Un gendre maçon",
-                                              "texte": "Marie meurt le 24 novembre 1802, à midi, trois ans après son mari. L’acte lui donne 65 ans ; d’après son mariage, elle en a environ 63. Son fils François, cultivateur au Puy-Rigault, et son gendre Antoine Moreau, maçon, la déclarent.",
+                                              "texte": "Marie meurt le 24 novembre 1802, à midi, trois ans après son mari. L’acte lui donne 65 ans ; elle en a 64. Son fils François, cultivateur au Puy-Rigault, et son gendre Antoine Moreau, maçon, la déclarent.",
                                               "liens": [
                                                 {
                                                   "titre": "Acte de décès",
@@ -14608,7 +14915,99 @@
                                               "avec": "Urbain MOUTARDIER"
                                             }
                                           ],
-                                          "note": "Fille de Jean Jaquelin et d’Anne Ménier. Son acte de mariage lui donne 23 à 24 ans, et l’appelle Jaglain."
+                                          "note": "Son nom s’écrit aussi Jacquelin ou Jaglain.",
+                                          "parents": [
+                                            {
+                                              "nom": "Jean JAQUELIN",
+                                              "sexe": "M",
+                                              "mariages": [
+                                                {
+                                                  "date": "25/06/1737",
+                                                  "lieu": "Savigny-en-Véron",
+                                                  "avec": "Anne MÉNIER"
+                                                }
+                                              ],
+                                              "note": "Fils de Jean Jaquelin et de Marie Pitault. Mort avant août 1758 : sa fille est alors dite « fille feu Jean Jaglain ».",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Acte de mariage de Jean Jaquelin et Anne Ménier, 25/06/1737, Savigny-en-Véron, vue 5 (AD37)",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/dg1s3m5lfzk0/a5ad0f7a-6992-4365-9d96-2f48a52cb3c4"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Acte de baptême, 28/03/1738, de sa fille Marie, Savigny-en-Véron, vue 4 (AD37)",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/q7b1wnthrcm8/4ea203de-b150-4d51-9463-392e6f76d749"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Acte de baptême de Jean Suzeau, où sa fille Marie est marraine, 26/08/1758, Savigny-en-Véron, vue 13 (AD37)",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/fz13nt4sbgvq/da57a5c2-bf4c-4842-9722-094b2d3cbc5e"
+                                                }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "Un mariage en voisins",
+                                                  "texte": "Jean et Anne sont de Saint-Louans, une paroisse voisine, aujourd’hui à Chinon. Ils se marient pourtant à Savigny, le 25 juin 1737. Leur fille Marie naît neuf mois plus tard.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Mariage de 1737",
+                                                      "url": "https://archives.touraine.fr/ark:/37621/dg1s3m5lfzk0/a5ad0f7a-6992-4365-9d96-2f48a52cb3c4"
+                                                    },
+                                                    {
+                                                      "titre": "Baptême de Marie",
+                                                      "url": "https://archives.touraine.fr/ark:/37621/q7b1wnthrcm8/4ea203de-b150-4d51-9463-392e6f76d749"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "nom": "Anne MÉNIER",
+                                              "sexe": "F",
+                                              "mariages": [
+                                                {
+                                                  "date": "25/06/1737",
+                                                  "lieu": "Savigny-en-Véron",
+                                                  "avec": "Jean JAQUELIN"
+                                                }
+                                              ],
+                                              "note": "Fille de Vincent Ménier et d’Anne Gallé. Encore en vie, semble-t-il, en janvier 1763.",
+                                              "sources": [
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Acte de mariage de Jean Jaquelin et Anne Ménier, 25/06/1737, Savigny-en-Véron, vue 5 (AD37)",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/dg1s3m5lfzk0/a5ad0f7a-6992-4365-9d96-2f48a52cb3c4"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Acte de mariage de François Ménier et Anne Ménier, veuve de Jean Jaquelin, 13/04/1761, Savigny-en-Véron, vue 8 (AD37)",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/nq5w9d6lvkf0/b3d2c5f6-0442-4fed-a568-084cead42f76"
+                                                },
+                                                {
+                                                  "type": "acte",
+                                                  "titre": "Acte de baptême, 28/03/1738, de sa fille Marie, Savigny-en-Véron, vue 4 (AD37)",
+                                                  "url": "https://archives.touraine.fr/ark:/37621/q7b1wnthrcm8/4ea203de-b150-4d51-9463-392e6f76d749"
+                                                }
+                                              ],
+                                              "histoire": [
+                                                {
+                                                  "titre": "Ménier deux fois",
+                                                  "texte": "Veuve, Anne se remarie le 13 avril 1761 avec François Ménier, veuf lui aussi. Il porte le même nom qu’elle. Ses sœurs Marie et Perrine l’accompagnent. En 1763, c’est François qui donne son accord au mariage de Marie, sa belle-fille.",
+                                                  "liens": [
+                                                    {
+                                                      "titre": "Remariage de 1761",
+                                                      "url": "https://archives.touraine.fr/ark:/37621/nq5w9d6lvkf0/b3d2c5f6-0442-4fed-a568-084cead42f76"
+                                                    },
+                                                    {
+                                                      "titre": "Mariage de Marie, en 1763",
+                                                      "url": "https://archives.touraine.fr/ark:/37621/b18dgs97mnrq/4a0fefa9-5bd8-46d4-b5c5-07b2ec89b1b1"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
                                         }
                                       ]
                                     }

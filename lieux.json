@@ -15,6 +15,7 @@
   "Beaumont": {"nom": "Beaumont-en-Véron", "carte": "france", "lon": 0.1865, "lat": 47.1942, "commune": "37022"},
   "Cravant": {"nom": "Cravant-les-Côteaux", "carte": "france", "lon": 0.342, "lat": 47.1686, "commune": "37089"},
   "Chouzé-sur-Loire": {"nom": "Chouzé-sur-Loire", "carte": "france", "lon": 0.1253, "lat": 47.2361, "commune": "37074"},
+  "Chinon": {"nom": "Chinon", "carte": "france", "lon": 0.2405, "lat": 47.1672, "commune": "37072"},
   "Panzoult": {"nom": "Panzoult", "carte": "france", "lon": 0.4034, "lat": 47.1694, "commune": "37178"},
   "Montsoreau": {"nom": "Montsoreau", "carte": "france", "lon": 0.0559, "lat": 47.213, "commune": "49219"},
   "Braye-sous-Faye": {"nom": "Braye-sous-Faye", "carte": "france", "lon": 0.329, "lat": 46.9823, "commune": "37035"},
