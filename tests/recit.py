@@ -62,7 +62,7 @@ with site() as (nav, url):
     lu = g.evaluate("[...document.querySelectorAll('.cou .val')].map(e=>e.textContent)")
     b(lu == voulu, 'cousins : les comptes sont justes', (lu, voulu))
     b(g.locator('.noc tbody tr').count() == 3 and g.locator('.noc .nm').count() == 6, 'trois noces, six liens')
-    b(g.evaluate("[...document.querySelectorAll('.som button b')].map(e=>e.textContent).join()") == '1739,1754,1794,1848,1865', 'sommaire dans l’ordre')
+    b(g.evaluate("[...document.querySelectorAll('.som button b')].map(e=>e.textContent).join()") == '1664,1739,1754,1794,1848,1865', 'sommaire dans l’ordre')
     # Chapitre « 1865 » : le calendrier doit retrouver le total du texte, et nommer les onze proches
     c = g.evaluate('''()=>({n:[...document.querySelectorAll('.sem .val b')].map(e=>Number(e.textContent)),
       gens:document.querySelectorAll('.sem ul li').length,liens:document.querySelectorAll('.sem ul .nm').length,
@@ -133,6 +133,23 @@ with site() as (nav, url):
         g.wait_for_timeout(600)
         x = g.evaluate("[document.documentElement.scrollWidth-innerWidth,[...document.querySelectorAll('.mor ol > li')].filter(e=>e.scrollWidth>e.clientWidth+1).length]")
         b(x[0] <= 0 and not x[1], f'{l} : Huningue tient dans la page', x)
+        g.close()
+    # Chapitre « 1664 », famille de Stéphane : la case de Léger Millard, nommée en 1664, sans noms en 1671
+    for l in (1400, 390, 320):
+        g = page(nav, f'{url}#stephane-recit', l, 800)
+        g.wait_for_selector('#chap-1664 .rol')
+        g.wait_for_timeout(600)
+        x = g.evaluate("""() => {
+          const n = (s) => document.querySelectorAll('.rol ' + s).length;
+          const c = document.querySelector('.rol').getBoundingClientRect();
+          const larges = [...document.querySelectorAll('.rol li, .rol b')].filter((e) => e.getBoundingClientRect().right > c.right || e.scrollWidth > e.clientWidth + 1 && e.clientWidth).map((e) => e.textContent);
+          return [document.documentElement.scrollWidth - innerWidth, n('.lbr li'), n('.esc li'), n('.paie'), n('.sans i'), larges];
+        }""")
+        # Le registre compte « 8*11 » pour cette case : huit payants, onze autres
+        b(x[0] <= 0 and x[1:5] == [7, 12, 8, 21] and not x[5], f'{l} : sept libres, douze esclaves, huit payants, vingt et un sans nom', x)
+        if l == 1400:
+            t = g.evaluate("document.querySelector('#chap-1664').innerText")
+            b(not any(m in t for m in ('undefined', 'null', "'")) and not g.erreurs, 'texte propre, aucune erreur', g.erreurs)
         g.close()
     # Chapitre « 1739 », famille de Stéphane : les cartes des origines, et une fenêtre par traversée
     for l in (1400, 390, 320):

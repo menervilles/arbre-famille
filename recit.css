@@ -615,6 +615,108 @@
   }
 }
 
+/* La case de Léger Millard : dix-neuf personnes en 1664, puis vingt et une places sans nom en 1671 */
+.rol {
+  margin: 20px 0 16px;
+  max-width: 980px;
+  border-radius: 24px;
+  background: var(--bg);
+  overflow: hidden;
+}
+.rol > div {
+  padding: 20px clamp(16px, 3cqi, 30px) 24px;
+}
+.rol .an {
+  margin: 0;
+  font-size: clamp(25px, 4cqi, 34px);
+  font-weight: 900;
+  font-stretch: 140%;
+  line-height: 1.1;
+}
+.rol h4 {
+  margin: 16px 0 6px;
+}
+.rol ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.rol .lbr {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  font-size: 17px;
+}
+.rol .lbr b {
+  font-weight: 500;
+}
+.rol .lbr b .nm {
+  font-weight: 700;
+}
+.rol .esc {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 16px;
+}
+@container (min-width: 640px) {
+  .rol .esc {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.rol .esc b {
+  display: block;
+  font-size: clamp(19px, 6cqi, 32px);
+  font-weight: 800;
+  font-stretch: 112%;
+  line-height: 1.15;
+}
+.rol .esc li {
+  position: relative;
+  padding-left: 18px;
+}
+.rol .esc .paie {
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+}
+.rol li > span {
+  color: var(--dim);
+  font-size: 16px;
+}
+.paie {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: var(--lib);
+}
+.rol .apres {
+  background: light-dark(#04485c, #0d3a49);
+  color: #fff;
+}
+.rol .apres li {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  padding: 7px 0;
+}
+.rol .apres li > span {
+  color: #fff;
+}
+.rol .sans {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.rol .sans i {
+  width: clamp(40px, 9cqi, 92px);
+  height: 24px;
+  border-radius: 7px;
+  border: 2px dashed #8fc9d2;
+}
+
 /* Les mots du registre, acte après acte ; au milieu, la coupure du 17 juillet 1802 */
 .mts {
   margin: 20px 0 16px;

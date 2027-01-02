@@ -163,7 +163,7 @@ Plan validé le 01/01/2027. Un module `js/recit-ANNEE.js` par chapitre.
 
 Famille de Stéphane :
 
-- [ ] 1664, les premiers inscrits (recensement de 1664, esclaves de Léger Millard). Beaucoup de liens encore en piste
+- [ ] 1664, les premiers inscrits (`recit-1664.js`) : écrit, à valider par Stéphane. Notes dans `recherches/stephane.md`. Population totale de l’île (11 347 habitants, dont 6 323 esclaves) vue seulement dans un extrait de recherche : à ajouter si une source s’ouvre
 - [x] 1739, traverser l'océan (`recit-1739.js`, figures dans `recit-traversees.js`) : validé par Stéphane, publié le 02/01/2027. Aucune traversée n'est prouvée : le chapitre donne la dernière trace avant et la première après. À compléter quand l'étape 2 avancera
 - [x] 1754, une île de cousins (`recit-1754.js`) : ton et longueur validés par Stéphane, publié le 01/01/2027
 - [x] 1794, la liberté reprise (`recit-1794.js`) : validé par Stéphane, publié le 02/01/2027. Sources et reste à faire dans `recherches/desirade.md`, « 1794-1802 »

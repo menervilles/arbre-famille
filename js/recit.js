@@ -3,6 +3,7 @@ import { $, defilementDoux, esc } from './dom.js';
 import { fratries, personnesAffichees } from './donnees.js';
 import { etat } from './etat.js';
 import { ouvrirFeuille } from './panneau.js';
+import { chapitre1664 } from './recit-1664.js';
 import { chapitre1739 } from './recit-1739.js';
 import { chapitre1754 } from './recit-1754.js';
 import { chapitre1794 } from './recit-1794.js';
@@ -21,7 +22,7 @@ import { chapitre1944 } from './recit-1944.js';
 /** Chapitres de chaque famille, dans l'ordre du temps. @type {Record<string, Chapitre[]>} */
 const CHAPITRES = {
   line: [chapitre1806, chapitre1856, chapitre1868, chapitre1898, chapitre1917, chapitre1944],
-  stephane: [chapitre1739, chapitre1754, chapitre1794, chapitre1848, chapitre1865],
+  stephane: [chapitre1664, chapitre1739, chapitre1754, chapitre1794, chapitre1848, chapitre1865],
 };
 
 /** Famille et nombre de fratries au moment de l'écriture : les frères et sœurs arrivent après l'arbre. */
