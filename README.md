@@ -84,6 +84,7 @@ Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie,
 | `navigation.js` | Passer d'une famille, d'une vue ou d'une personne à l'autre |
 | `adresse.js`, `partager.js` | Adresse de chaque fiche (`#stephane/reine-menerville`) et de chaque chapitre du récit (`#stephane-recit/1848`), bouton Retour, bouton Partager |
 | `lien.js` (et `lien.css`), `parente.js`, `parente-mots.js` | Fenêtre « Quel lien entre ces deux personnes ? » : la fenêtre, le calcul des ancêtres communs, et sa mise en mots. Adresse : `#stephane-lien/firmin-saint-auret/louise-saint-auret` |
+| `gedcom.js` | Export de la famille affichée au format GEDCOM 5.5.1, avec les conjoints, les sources et les histoires (bouton de la vue Liste) |
 | `lieux.js` | Nom complet et département des lieux de `lieux.json` |
 | `eventail.js`, `eventail-repere.js`, `eventail-textes.js`, `remonter-temps.js`, `decor.js` | Vue éventail |
 | `arbre.js`, `liste.js` | Vues arbre et liste |

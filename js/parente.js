@@ -30,6 +30,9 @@ const sansFiche = (nom, sexe) => ({
   enfants: [],
 });
 
+/** Même nom et même naissance. @param {Fiche} a @param {Fiche} b */
+const estLeMeme = (a, b) => Boolean(a.naissance) && a.nom === b.nom && a.naissance === b.naissance;
+
 /**
  * Relie les personnes d'une famille entre elles.
  * @param {Personne[]} personnes
@@ -65,14 +68,24 @@ export function relier(personnes, fratries) {
     }
     enfants.forEach((fiche, rang) => {
       if (fiche.voir) return;
-      const piste = Boolean(fiche.hypothese);
-      /** @type {Noeud} */
-      const frere = { fiche, personne, rang, piste, pisteEnfant: false, parents: [], enfants: [] };
+      const siens = noeud.parents.filter(
+        ({ fiche: { sexe } }) => !fiche.demi || fiche.demi.par === (sexe === 'F' ? 'mere' : 'pere'),
+      );
+      // L'enfant d'un premier mariage est écrit deux fois : avec ses frères, puis avec ses demi-frères
+      const deja = siens
+        .flatMap(({ enfants: connus }) => connus)
+        .find((n) => n.rang !== undefined && estLeMeme(n.fiche, fiche));
+      const frere = deja ?? {
+        fiche,
+        personne,
+        rang,
+        piste: Boolean(fiche.hypothese),
+        pisteEnfant: false,
+        parents: [],
+        enfants: [],
+      };
       noeuds.set(fiche, frere);
-      for (const parent of noeud.parents) {
-        const cote = parent.fiche.sexe === 'F' ? 'mere' : 'pere';
-        if (!fiche.demi || fiche.demi.par === cote) attacher(frere, parent);
-      }
+      for (const parent of siens) if (!frere.parents.includes(parent)) attacher(frere, parent);
     });
   }
   return noeuds;
@@ -161,7 +174,7 @@ export function estPiste(a, b) {
 export function couplesCousins(noeuds) {
   /** @type {{ a: Noeud, b: Noeud, cousinage: Cousinage }[]} */
   const couples = [];
-  for (const { parents } of noeuds.values()) {
+  for (const { parents } of new Set(noeuds.values())) {
     const [a, b] = parents;
     if (!b || couples.some((c) => c.a === a && c.b === b)) continue;
     const [cousinage] = cousinages(a, b);

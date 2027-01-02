@@ -26,34 +26,46 @@ const MOTS = {
 const annee = (/** @type {string} */ date = '') => /\d{4}/.exec(date)?.[0];
 
 /**
- * Événements de la fiche dont l'acte a été vu : « n » naissance, « m » mariage, « d » décès.
- * Un acte compte si son titre nomme l'événement et porte son année : celui d'un enfant ou d'un conjoint a une autre date.
- * Une mention en marge de son propre acte de naissance compte aussi.
+ * Actes qui prouvent chaque événement. Un acte compte si son titre nomme l'événement et porte son année :
+ * celui d'un enfant ou d'un conjoint a une autre date. Une mention en marge de son propre acte de naissance compte aussi.
  * @param {import('./donnees.js').Fiche} fiche
- * @returns {string}
+ * @returns {{ n: Source[], m: Source[][], d: Source[] }} `m` : une liste par mariage
  */
-export function actesVus({ nom = '', naissance, deces, mariages = [], sources, ev }) {
-  if (!sources) return ev ?? ''; // arbre.json : déjà calculé par alleger()
-  const titres = sources
-    .filter(({ type }) => type === 'acte' || type === 'registre')
-    .map(({ titre }) => titre);
-  const vu = (/** @type {'n' | 'm' | 'd'} */ quoi, /** @type {string} */ date) =>
-    titres.filter((titre) => MOTS[quoi].test(titre) && titre.includes(annee(date) ?? '?'));
-  const livret = titres.some(
-    (titre) => titre.startsWith('Livret de famille') && titre.includes(nom.split(' ')[0]),
-  );
-  const actesNaissance = vu('n', naissance);
+export function actesDe({ nom = '', naissance, deces, mariages = [], sources = [] }) {
+  const actes = sources.filter(({ type }) => type === 'acte' || type === 'registre');
+  const dates = (/** @type {'n' | 'm' | 'd'} */ quoi, /** @type {string} */ date) =>
+    actes.filter(({ titre }) => MOTS[quoi].test(titre) && titre.includes(annee(date) ?? '?'));
+  const n = dates('n', naissance);
   const enMarge = (/** @type {'m' | 'd'} */ quoi) =>
-    actesNaissance.some((titre) => {
+    n.filter(({ titre }) => {
       const mention = /(?:avec|mention).*$/.exec(titre)?.[0] ?? '';
       return /marge|mention/.test(titre) && MOTS[quoi].test(mention);
     });
-  return [
-    (actesNaissance.length || livret) && 'n',
-    mariages.length && mariages.every(({ date }) => vu('m', date).length || enMarge('m')) && 'm',
-    (vu('d', deces).length || (deces && enMarge('d'))) && 'd',
-  ]
-    .filter(Boolean)
+  const livret = actes.filter(
+    ({ titre }) => titre.startsWith('Livret de famille') && titre.includes(nom.split(' ')[0]),
+  );
+  return {
+    n: [...new Set([...n, ...livret])],
+    m: mariages.map(({ date }) => [...new Set([...dates('m', date), ...enMarge('m')])]),
+    d: deces ? [...new Set([...dates('d', deces), ...enMarge('d')])] : [],
+  };
+}
+
+/**
+ * Événements de la fiche dont l'acte a été vu : « n » naissance, « m » mariage, « d » décès.
+ * @param {import('./donnees.js').Fiche} fiche
+ * @returns {string}
+ */
+export function actesVus(fiche) {
+  if (!fiche.sources) return fiche.ev ?? ''; // arbre.json : déjà calculé par alleger()
+  const { n, m, d } = actesDe(fiche);
+  const vus = {
+    n: n.length > 0,
+    m: m.length > 0 && m.every((actes) => actes.length),
+    d: d.length > 0,
+  };
+  return Object.entries(vus)
+    .map(([lettre, vu]) => (vu ? lettre : ''))
     .join('');
 }
 

@@ -1,7 +1,9 @@
 // Modules inutiles au premier affichage : chargés au premier usage, ou dès que la page est au calme.
 import { prechargerCarte } from './carte-acces.js';
 import { $, differer } from './dom.js';
+import { fratries, personnesAffichees } from './donnees.js';
 import { etat } from './etat.js';
+import { chargerLieux, lieux } from './lieux.js';
 import { chargerStyle, prechargerRecit } from './recit-acces.js';
 
 const recherche = differer(async () => {
@@ -21,6 +23,8 @@ const lien = differer(async () => {
   module.initialiserLien();
   return module;
 });
+
+const gedcom = differer(() => import('./gedcom.js'));
 
 const partage = differer(() => import('./partager.js'));
 
@@ -53,6 +57,12 @@ export function initialiserFenetres() {
   $('quel').addEventListener('click', () => ouvrirLien([etat.choisie]));
   $('cousins').addEventListener('click', () => ouvrirLien([]));
   document.addEventListener('lien', (e) => ouvrirLien(/** @type {CustomEvent} */ (e).detail));
+  $('gedcom').addEventListener('click', async () => {
+    const { telechargerGedcom } = gedcom.module ?? (await gedcom.charger());
+    if (!lieux.table) await chargerLieux().catch(() => {}); // sans eux, les lieux gardent leur nom court
+    const version = $('ver').textContent.split(' ')[0].replace('v', '');
+    telechargerGedcom(etat.famille, personnesAffichees(), fratries, version);
+  });
   $('imprimer').addEventListener('click', async () => {
     const { imprimer } = livret.module ?? (await livret.charger());
     imprimer();
@@ -86,13 +96,16 @@ export function apresAffichage(suite) {
 
 /** Charge le reste du code quand le navigateur n'a rien de mieux à faire. Un échec ici est sans effet. */
 export function prechargerLeReste() {
-  $('imprimer').disabled = false; // les histoires et les sources sont là
+  // Les histoires et les sources sont là
+  $('imprimer').disabled = false;
+  $('gedcom').disabled = false;
   const auCalme = window.requestIdleCallback ?? ((suite) => setTimeout(suite, 200)); // absent de Safari
   const charger = () =>
     Promise.allSettled([
       recherche.charger(),
       aide.charger(),
       partage.charger(),
+      gedcom.charger(),
       lien.charger(),
       livret.charger(),
       prechargerCarte(),

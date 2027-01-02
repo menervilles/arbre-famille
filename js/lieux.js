@@ -32,6 +32,9 @@ const DEPARTEMENTS = {
 /** Villes que tout le monde situe. */
 const GRANDES_VILLES = ['Angers', 'Bordeaux', 'Brest', 'Paris', 'Toulouse', 'Tours'];
 
+/** @param {string} [commune] code Insee */
+export const nomDuDepartement = (commune) => DEPARTEMENTS[commune?.slice(0, 2)] ?? '';
+
 export async function chargerLieux() {
   const reponse = await fetch('lieux.json', { cache: 'no-cache' });
   if (!reponse.ok) throw new Error(`HTTP ${reponse.status}`);
@@ -40,7 +43,7 @@ export async function chargerLieux() {
 
 /** « Cravant (Indre-et-Loire) ». Le lieu seul s'il est connu de tous, hors de métropole ou déjà précisé. @param {string} lieu */
 export function situerEnFrance(lieu) {
-  const departement = DEPARTEMENTS[lieux.table?.[lieu]?.commune?.slice(0, 2)];
+  const departement = nomDuDepartement(lieux.table?.[lieu]?.commune);
   const precis = GRANDES_VILLES.includes(lieu) || /[(,]/.test(lieu);
   return departement && !precis ? `${lieu} (${departement})` : lieu;
 }
