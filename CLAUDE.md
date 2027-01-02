@@ -36,7 +36,7 @@ Pièges connus :
 
 Le site liste lui-même ce qui manque : vue Liste, « Ce qu'il reste à trouver » et « Sans acte pour l'instant ».
 
-Fait : La Désirade de 1754 à 1900 (frères et sœurs) ; Bretagne relue ; Angers ; une grande partie de Beautiran ; Portets (1702, 1715, 1718) ; Saint-François de Guadeloupe de 1697 à 1754 ; les Saintes, Trois-Rivières et Vieux-Fort avant 1758 ; Capesterre-Belle-Eau avant 1792.
+Fait : La Désirade de 1754 à 1900 (frères et sœurs) ; Bretagne relue ; Angers ; une grande partie de Beautiran ; Portets (1702, 1715, 1718) ; Saint-François de Guadeloupe de 1697 à 1754 ; les Saintes, Trois-Rivières et Vieux-Fort avant 1758 ; Capesterre-Belle-Eau avant 1792 ; Capesterre de Marie-Galante de 1703 à 1734 ; Goyave de 1767 à 1777.
 
 ### Actes à chercher
 
@@ -55,8 +55,9 @@ Autres pistes : listes de passagers, pour comprendre les départs vers la Guadel
 
 ### Cas difficiles : prévenir Stéphane
 
-Il veut être prévenu pour passer sur un modèle plus puissant quand un acte reste illisible ou que des indices se contredisent. S'arrêter, décrire le point qui bloque, donner la cote et la vue. Cas connu :
+Il veut être prévenu pour passer sur un modèle plus puissant quand un acte reste illisible ou que des indices se contredisent. S'arrêter, décrire le point qui bloque, donner la cote et la vue. Cas connus :
 
+- **Mariage de Jean Baptiste Robert et de Catherine Desbonnes** (24/09/1725, Capesterre de Marie-Galante, Geneanet 360437, vues 2 et 3) : l’acte dit « François Robert » et oublie le nom de l’épouse. Arguments dans `recherches/marie-galante.md`.
 - **Filiation de Bernard Saint-Auret.** Mieux étayée le 02/01/2027, toujours pas prouvée. Son acte de mariage nomme pour mère « Jeanne Daman ». Marguerite Videau est fille d'Amand Videau et de Jeanne de Puch (baptême du 27/08/1690, 1 Mi EC 211-R2, Geneanet 2287923, vue 119), et « d'Aman » sert de surnom à des Videau (R3, vue 140) : « Jeanne d'Aman » serait sa grand-mère, ou sa tante Jeanne Barreire, femme d'Amand fils (1716). Détail et reste à lire : `recherches/beautiran.md`.
   - **Acte illisible** : mariage d'un Jean « St Orens » à Portets, début 1715 (1 Mi EC 72-R1, Geneanet 2402786, vue 24, page de gauche, premier acte). Le nom de l'épouse est effacé sur l'image : voir l'original aux Archives de la Gironde.
   - Non tranché : Antoine Sentorens, mort le 31/12/1721 (R3, vue 85), a pour mère Marguerite Baillargeau. Aucun autre enfant de ce couple de 1713 à 1731, mais des pages sont tachées.
@@ -64,7 +65,7 @@ Il veut être prévenu pour passer sur un modèle plus puissant quand un acte re
 
 ## Prochaines étapes
 
-1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade est faite (méthode, relevé et sources de presse dans `recherches/desirade.md`). Savigny est bien avancée (registres, relevé et reste à faire dans `recherches/savigny.md`). Côté Line, Bordeaux, Bessens, Verdun-sur-Garonne (Savenès), le Pergain-Taillac et Astaffort sont avancés ; le reste à faire est dans `recherches/line.md` (Bordeaux et Brest : restes ; Castres est faite, Montredon commencé). Avoine est faite (`recherches/savigny.md`). Côté Stéphane, le tronc ancien vient des descendances de l'arbre `bretoncreole` ; le détail et le reste à faire sont dans `recherches/stephane.md`. Les Ménerville aux Abymes, avec les Ignan, Brigit et Bellon, sont avancés (`recherches/abymes.md`). Beautiran est bien avancé (`recherches/beautiran.md`). Saint-François est lu de 1697 à 1754 (`recherches/saint-francois.md`). Les Saintes, Trois-Rivières et Vieux-Fort sont lus (`recherches/saintes.md`). Capesterre-Belle-Eau est lue de 1639 à 1791 (`recherches/capesterre.md`). Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
+1. Frères et sœurs (`fratries.json`, voir `README.md`). L'affichage est fait. Reste à chercher les familles, une zone par conversation : La Désirade est faite (méthode, relevé et sources de presse dans `recherches/desirade.md`). Savigny est bien avancée (registres, relevé et reste à faire dans `recherches/savigny.md`). Côté Line, Bordeaux, Bessens, Verdun-sur-Garonne (Savenès), le Pergain-Taillac et Astaffort sont avancés ; le reste à faire est dans `recherches/line.md` (Bordeaux et Brest : restes ; Castres est faite, Montredon commencé). Avoine est faite (`recherches/savigny.md`). Côté Stéphane, le tronc ancien vient des descendances de l'arbre `bretoncreole` ; le détail et le reste à faire sont dans `recherches/stephane.md`. Les Ménerville aux Abymes, avec les Ignan, Brigit et Bellon, sont avancés (`recherches/abymes.md`). Beautiran est bien avancé (`recherches/beautiran.md`). Saint-François est lu de 1697 à 1754 (`recherches/saint-francois.md`). Les Saintes, Trois-Rivières et Vieux-Fort sont lus (`recherches/saintes.md`). Capesterre-Belle-Eau est lue de 1639 à 1791 (`recherches/capesterre.md`). Marie-Galante et Goyave : `recherches/marie-galante.md`. Relever aussi parrains, marraines et témoins utiles. Les familles faites ont `recherche.complete` à `true`.
 2. Actes de la liste ci-dessus.
 3. Plan « Récit », ci-dessous.
 
@@ -110,7 +111,7 @@ Chercher les dates de traversée, d'abord dans les sources gratuites :
 | 1 | Bernard Saint-Auret | Beautiran | avant février 1757 | aussi Sentourens, Sentorens, St Orens, Cinturau |
 | 2 | Pierre Bernard | Beautiran | avant juin 1757 | a-t-il voyagé avec Bernard Saint-Auret ? |
 | 3 | Pierre Martineau | Bordeaux | avant octobre 1738 | |
-| 4 | Jean Baptiste Robert | Bordeaux | avant juin 1739 | |
+| 4 | Jean Baptiste Robert | Bordeaux | avant mars 1727 | à Marie-Galante ; sans doute dès septembre 1725. Le chapitre 1739 du récit dit encore 1739 |
 | 5 | Louis Poullin | Mesquer | avant 1739 | peut-être par Nantes |
 | 6 | René Joachim Desamis | Grand'Landes | avant juin 1727 | baptême d'un fils à Capesterre |
 | 7 | André François Ricou | Angers | avant 1771 | |

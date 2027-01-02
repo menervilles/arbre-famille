@@ -27,7 +27,7 @@ Le numéro du registre est dans l’adresse des sources de chaque fiche. Liste :
 
 ## Reste à faire
 
-Goyave (Marie Barbe et Marie Siminiaty), Basse-Terre, village précis de Jacques Fortin en Normandie.
+Basse-Terre, village précis de Jacques Fortin en Normandie.
 
 ## Relevé
 

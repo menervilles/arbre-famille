@@ -17425,6 +17425,16 @@
                                   "sources": [
                                     {
                                       "type": "acte",
+                                      "titre": "Mariage Robin et Vérone, 9 février 1792, Grand-Bourg, Marie-Galante",
+                                      "url": "https://www.geneanet.org/registres/view/359564/2"
+                                    },
+                                    {
+                                      "type": "acte",
+                                      "titre": "Divorce Vérone et Robin, 7 octobre 1801, Grand-Bourg, Marie-Galante",
+                                      "url": "https://www.geneanet.org/registres/view/360585/25"
+                                    },
+                                    {
+                                      "type": "acte",
                                       "titre": "Mariage Robin et Bernard, 29 août 1804, La Désirade",
                                       "url": "https://www.geneanet.org/registres/view/363252/15"
                                     },
@@ -17450,6 +17460,24 @@
                                         {
                                           "titre": "Les enfants de Jean Baptiste Robin (GHC n° 139)",
                                           "url": "https://www.ghcaraibe.org/bul/ghc139/p3249.rtf"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "titre": "Marié par dispense, divorcé sous la République",
+                                      "texte": "Benjamin a 20 ans quand il épouse Marie Magdeleine Dieudonnée Vérone à Grand-Bourg, sur Marie-Galante, le 9 février 1792. Ils sont cousins : il leur faut une dispense de l’Église. Neuf ans plus tard, c’est elle qui demande le divorce. Un conseil de famille se réunit, et l’officier de la commune prononce la séparation le 15 vendémiaire an X (7 octobre 1801). Son père est à ses côtés. Benjamin se remarie en 1804.",
+                                      "liens": [
+                                        {
+                                          "titre": "Mariage de 1792",
+                                          "url": "https://www.geneanet.org/registres/view/359564/2"
+                                        },
+                                        {
+                                          "titre": "Divorce de 1801",
+                                          "url": "https://www.geneanet.org/registres/view/360585/25"
+                                        },
+                                        {
+                                          "titre": "Remariage de 1804",
+                                          "url": "https://www.geneanet.org/registres/view/363252/15"
                                         }
                                       ]
                                     }
@@ -20612,6 +20640,16 @@
                                           "sources": [
                                             {
                                               "type": "acte",
+                                              "titre": "Baptême de Marie Catherine Devarieux, 26 juillet 1724, Capesterre de Marie-Galante",
+                                              "url": "https://www.geneanet.org/registres/view/361552/1"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de Catherine Robert, 2 mars 1727, Capesterre de Marie-Galante",
+                                              "url": "https://www.geneanet.org/registres/view/360000/2"
+                                            },
+                                            {
+                                              "type": "acte",
                                               "titre": "Sépulture de Catherine Desbonnes, épouse Robert, 10 juin 1735, Saint-François",
                                               "url": "https://www.geneanet.org/registres/view/359269/6"
                                             },
@@ -20648,15 +20686,19 @@
                                             },
                                             {
                                               "titre": "La femme d’un autre",
-                                              "texte": "Au baptême de Pierre Charles, en janvier 1722, le curé écrit en latin que Catherine est l’épouse de Richard Dailin, et que l’enfant est né d’une « union illégitime » avec Charles François Devarieux. En 1729, on la retrouve mariée à Jean Robert.",
+                                              "texte": "Au baptême de Pierre Charles, en janvier 1722, le curé écrit en latin que Catherine est l’épouse de Richard Dailin, et que l’enfant est né d’une « union illégitime » avec Charles François Devarieux. Ils ont une fille à Marie-Galante en juillet 1724. En mars 1727, toujours à Marie-Galante, Catherine fait baptiser une autre fille : elle est alors mariée à Jean Robert.",
                                               "liens": [
                                                 {
                                                   "titre": "Baptême de 1722",
                                                   "url": "https://www.geneanet.org/registres/view/361209/7"
                                                 },
                                                 {
-                                                  "titre": "Baptême de 1729",
-                                                  "url": "https://www.geneanet.org/registres/view/362132/10"
+                                                  "titre": "Baptême de 1724",
+                                                  "url": "https://www.geneanet.org/registres/view/361552/1"
+                                                },
+                                                {
+                                                  "titre": "Baptême de 1727",
+                                                  "url": "https://www.geneanet.org/registres/view/360000/2"
                                                 }
                                               ]
                                             },
@@ -20990,6 +21032,11 @@
                                       "sources": [
                                         {
                                           "type": "acte",
+                                          "titre": "Baptême de sa fille Catherine, 2 mars 1727, Capesterre de Marie-Galante",
+                                          "url": "https://www.geneanet.org/registres/view/360000/2"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Sépulture de Jean Baptiste Robert, mai 1760, La Désirade",
                                           "url": "https://www.geneanet.org/registres/view/360447/4"
                                         },
@@ -21012,6 +21059,27 @@
                                         }
                                       ],
                                       "fratrie": "francois-robert-mere-inconnue",
+                                      "histoire": [
+                                        {
+                                          "titre": "Un mariage à Marie-Galante ?",
+                                          "texte": "Le 24 septembre 1725, à Capesterre de Marie-Galante, un « François Robert », de la paroisse Saint-André de Bordeaux, épouse la veuve d’un charpentier anglais. Elle vient de Saint-François, mais son nom manque dans la copie du registre. « J Robert » et « Debonne » signent. C’est sans doute le mariage de Jean Baptiste et de Catherine Desbonnes : même ville, même paroisse, même père prénommé François, et une fille née à Capesterre en 1727. Mais le prénom ne va pas, et le premier mari ne s’appelle pas comme en 1722. L’acte nomme la mère du marié Catherine Neuiller, un nom difficile à lire.",
+                                          "piste": true,
+                                          "liens": [
+                                            {
+                                              "titre": "Mariage de 1725",
+                                              "url": "https://www.geneanet.org/registres/view/360437/2"
+                                            },
+                                            {
+                                              "titre": "Baptême de 1727",
+                                              "url": "https://www.geneanet.org/registres/view/360000/2"
+                                            },
+                                            {
+                                              "titre": "Mariage de 1739",
+                                              "url": "https://www.geneanet.org/registres/view/363746/7"
+                                            }
+                                          ]
+                                        }
+                                      ],
                                       "parents": [
                                         {
                                           "id": "robertFr",
