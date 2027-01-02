@@ -4140,12 +4140,22 @@
         "nom": "Marie LÉCHELLE",
         "sexe": "F",
         "naissance": "vers 1656",
-        "note": "8 ans au recensement de 1664, à Vieux-Fort",
+        "note": "8 ans au recensement de 1664, à Vieux-Fort ; mariée avant 1671 à Jacques Feuillet, enterré à Terre-de-Haut en mars 1687",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Sépulture de son mari Jacques Feuillet, 20 mars 1687, Terre-de-Bas",
+            "url": "https://www.geneanet.org/registres/view/363359/2"
+          },
           {
             "type": "registre",
             "titre": "Recensement de 1664",
             "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+          },
+          {
+            "type": "etude",
+            "titre": "La famille Léchelle (GHC n° 70, page 1323)",
+            "url": "https://www.ghcaraibe.org/bul/ghc070/p1323.html"
           }
         ]
       },
@@ -4179,12 +4189,45 @@
         "nom": "Jeanne LÉCHELLE",
         "sexe": "F",
         "naissance": "vers 1661",
-        "note": "3 ans au recensement de 1664, à Vieux-Fort",
+        "note": "3 ans au recensement de 1664, à Vieux-Fort ; mariée à Bernard Vanouvre",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Sépulture de Jeanne Léchelle, veuve Vanouvre, 10 juin 1745, Basse-Terre",
+            "url": "https://www.geneanet.org/registres/view/361406/16"
+          },
           {
             "type": "registre",
             "titre": "Recensement de 1664",
             "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+          },
+          {
+            "type": "acte",
+            "titre": "Baptême de son fils Noël, 9 avril 1693, Basse-Terre",
+            "url": "https://www.geneanet.org/registres/view/363158/5"
+          },
+          {
+            "type": "etude",
+            "titre": "La famille Léchelle (GHC n° 70, page 1323)",
+            "url": "https://www.ghcaraibe.org/bul/ghc070/p1323.html"
+          }
+        ],
+        "deces": "juin 1745",
+        "lieuDeces": "Basse-Terre",
+        "histoire": [
+          {
+            "titre": "Cent ans, ou presque",
+            "texte": "Jeanne est enterrée à Basse-Terre le 10 juin 1745, « âgée d’environ cent ans ». Le recensement de 1664 lui donnait trois ans : elle avait donc 84 ans environ. Pour sa sœur Anne, morte vers 94 ans, le curé de Trois-Rivières écrira « environ cent douze ans ».",
+            "liens": [
+              {
+                "titre": "Sépulture de Jeanne, 1745",
+                "url": "https://www.geneanet.org/registres/view/361406/16"
+              },
+              {
+                "titre": "Recensement de 1664",
+                "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+              }
+            ]
           }
         ]
       },
@@ -4193,19 +4236,153 @@
         "sexe": "F",
         "naissance": "vers 1663",
         "lieuNaissance": "Vieux-Fort",
-        "note": "sœur jumelle d’Anne, 1 an au recensement de 1664",
+        "note": "sœur jumelle d’Anne, 1 an au recensement de 1664 ; veuve d’un premier mari, Jean Melse",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Sépulture de Catherine Léchelle, 26 janvier 1735, Basse-Terre",
+            "url": "https://www.geneanet.org/registres/view/362803/10"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Jérôme Le Voyeur et Catherine Léchelle, 25 avril 1693, Terre-de-Bas",
+            "url": "https://www.geneanet.org/registres/view/363359/4"
+          },
           {
             "type": "registre",
             "titre": "Recensement de 1664",
             "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
+          },
+          {
+            "type": "etude",
+            "titre": "La famille Léchelle (GHC n° 70, page 1323)",
+            "url": "https://www.ghcaraibe.org/bul/ghc070/p1323.html"
+          }
+        ],
+        "deces": "janvier 1735",
+        "lieuDeces": "Basse-Terre",
+        "mariages": [
+          {
+            "date": "25/04/1693",
+            "lieu": "Terre-de-Bas",
+            "avec": "Jérôme LE VOYEUR"
+          }
+        ],
+        "histoire": [
+          {
+            "titre": "Du Flamand au commandant des Saintes",
+            "texte": "Le premier mari de Catherine, Jean Melse « dit le Flamand », vient de Flessingue, aux Pays-Bas. Il meurt aux Saintes en octobre 1692, à 70 ans environ. Elle en a à peine 30. Six mois plus tard, elle épouse Jérôme Le Voyeur, sieur de La Brossardière, un noble né à La Rochelle, connu comme commandant des Saintes. Lui signe l’acte. Elle trace une marque.",
+            "liens": [
+              {
+                "titre": "Mariage de 1693",
+                "url": "https://www.geneanet.org/registres/view/363359/4"
+              },
+              {
+                "titre": "Sépulture de Jean Melse, 1692",
+                "url": "https://www.geneanet.org/registres/view/363359/4"
+              },
+              {
+                "titre": "La famille Léchelle (GHC n° 70, page 1323)",
+                "url": "https://www.ghcaraibe.org/bul/ghc070/p1323.html"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nom": "Geneviève LÉCHELLE",
+        "sexe": "F",
+        "naissance": "vers 1667",
+        "lieuNaissance": "Vieux-Fort",
+        "deces": "29/01/1697",
+        "lieuDeces": "Trois-Rivières",
+        "mariages": [
+          {
+            "date": "21/06/1687",
+            "lieu": "Vieux-Fort",
+            "avec": "François BERNARD"
+          },
+          {
+            "date": "22/07/1691",
+            "lieu": "Vieux-Fort",
+            "avec": "Jean Baptiste DU CHÂTEL"
+          }
+        ],
+        "note": "mariée quatre fois ; absente du recensement de 1664, elle est née après",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Sépulture de Geneviève Léchelle, 30 janvier 1697, Trois-Rivières",
+            "url": "https://www.geneanet.org/registres/view/362153/1"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de François Bernard et Geneviève Léchelle, 21 juin 1687, Basse-Terre",
+            "url": "https://www.geneanet.org/registres/view/360104/5"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage de Jean Baptiste du Châtel et Geneviève Léchelle, 22 juillet 1691, Basse-Terre",
+            "url": "https://www.geneanet.org/registres/view/361684/6"
+          },
+          {
+            "type": "etude",
+            "titre": "La famille Léchelle (GHC n° 70, page 1323)",
+            "url": "https://www.ghcaraibe.org/bul/ghc070/p1323.html"
+          }
+        ],
+        "histoire": [
+          {
+            "titre": "Quatre maris",
+            "texte": "En juin 1687, Geneviève est déjà veuve de Jean Chevaillier quand elle épouse François Bernard, un Nantais. Veuve encore, elle se remarie en 1691 avec Jean Baptiste du Châtel, puis avec Jean Pelletier. En janvier 1697, il l’amène à Trois-Rivières « pour se faire guérir d’une colique ». Elle meurt le 29, vers midi, sans les sacrements : on ne la croyait pas en danger. Elle avait une trentaine d’années.",
+            "liens": [
+              {
+                "titre": "Sépulture de 1697",
+                "url": "https://www.geneanet.org/registres/view/362153/1"
+              },
+              {
+                "titre": "Mariage de 1687",
+                "url": "https://www.geneanet.org/registres/view/360104/5"
+              },
+              {
+                "titre": "Mariage de 1691",
+                "url": "https://www.geneanet.org/registres/view/361684/6"
+              },
+              {
+                "titre": "La famille Léchelle (GHC n° 70, page 1323)",
+                "url": "https://www.ghcaraibe.org/bul/ghc070/p1323.html"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nom": "Magdelaine POCHON",
+        "sexe": "F",
+        "mariages": [
+          {
+            "date": "21/07/1693",
+            "lieu": "Basse-Terre",
+            "avec": "Joachim COURTOIS"
+          }
+        ],
+        "note": "fille du second mariage de Perrine",
+        "demi": {
+          "par": "mere",
+          "avec": "Guillaume POCHON"
+        },
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage de Joachim Courtois et Magdelaine Pochon, 21 juillet 1693, Basse-Terre",
+            "url": "https://www.geneanet.org/registres/view/363158/7"
           }
         ]
       }
     ],
     "recherche": {
       "complete": false,
-      "texte": "Les six enfants inscrits au recensement de 1664. Les registres de Vieux-Fort d’avant 1716 sont perdus : d’autres enfants sont possibles."
+      "texte": "Six enfants au recensement de 1664, et Geneviève, née après. Au recensement de 1671, Perrine et son second mari, Guillaume Pochon, ont deux garçons et trois filles avec eux. Registres de Basse-Terre lus de 1686 à 1698 et de 1704 à 1716. Ceux de Vieux-Fort d’avant 1716 sont perdus."
     }
   },
   "jean-saint-auret-ou-sentourens-marguerite-videau": {
@@ -16882,7 +17059,7 @@
     "mere": "Anne LÉCHELLE",
     "recherche": {
       "complete": false,
-      "texte": "Liste d’un arbre Geneanet (« m658 »), complétée par les registres de Trois-Rivières, lus de 1678 à 1757. Ceux de Basse-Terre restent à lire. Le lien entre Louis et Michel est lui-même une piste."
+      "texte": "Registres lus à Basse-Terre (Mont-Carmel) de 1686 à 1698 et de 1704 à 1716, à Trois-Rivières de 1678 à 1757. Le baptême de Louis n’y est pas : il est sans doute né avant 1686. Son lien avec Michel reste une piste. Un arbre Geneanet (« m658 ») donne les autres."
     },
     "enfants": [
       {
@@ -16891,24 +17068,35 @@
       {
         "nom": "Jean Baptiste ROBIN",
         "sexe": "M",
-        "naissance": "03/09/1692",
+        "naissance": "vers septembre 1692",
         "lieuNaissance": "Basse-Terre",
         "deces": "19/03/1774",
         "lieuDeces": "Trois-Rivières",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême de Jean Baptiste Robin, 3 septembre 1692, Basse-Terre",
+            "url": "https://www.geneanet.org/registres/view/361560/6"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de Michel Robin, arbre de « m658 » (Geneanet)",
             "url": "https://gw.geneanet.org/m658?lang=fr&n=robin&p=michel&oc=3&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
-        ]
+        ],
+        "note": "sa marraine est sa tante Jeanne Léchelle"
       },
       {
         "nom": "Pierre ROBIN",
         "sexe": "M",
-        "naissance": "23/04/1694",
+        "naissance": "19/04/1694",
         "lieuNaissance": "Basse-Terre",
         "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême de Pierre Robin, né la veille, 20 avril 1694, Basse-Terre",
+            "url": "https://www.geneanet.org/registres/view/362702/4"
+          },
           {
             "type": "arbre",
             "titre": "Descendance de Michel Robin, arbre de « m658 » (Geneanet)",
@@ -16923,16 +17111,22 @@
         "lieuNaissance": "Basse-Terre",
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême d’Antoinette Robin, 17 mars 1696, Basse-Terre",
+            "url": "https://www.geneanet.org/registres/view/362425/4"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de Michel Robin, arbre de « m658 » (Geneanet)",
             "url": "https://gw.geneanet.org/m658?lang=fr&n=robin&p=michel&oc=3&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
-        ]
+        ],
+        "note": "son parrain et sa marraine, de Vieux-Fort, ne savent pas signer"
       },
       {
         "nom": "Guillaume ROBIN",
         "sexe": "M",
-        "naissance": "mars 1698",
+        "naissance": "vers mars 1698",
         "lieuNaissance": "Basse-Terre",
         "mariages": [
           {
@@ -16944,6 +17138,11 @@
         "sources": [
           {
             "type": "acte",
+            "titre": "Baptême de Guillaume Robin, 19 mars 1698, Basse-Terre",
+            "url": "https://www.geneanet.org/registres/view/363279/3"
+          },
+          {
+            "type": "acte",
             "titre": "Mariage de Guillaume Robin et Marie Anne Delanay, 30 juin 1733, Vieux-Fort",
             "url": "https://www.geneanet.org/registres/view/360115/3"
           },
@@ -16952,7 +17151,8 @@
             "titre": "Descendance de Michel Robin, arbre de « m658 » (Geneanet)",
             "url": "https://gw.geneanet.org/m658?lang=fr&n=robin&p=michel&oc=3&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
-        ]
+        ],
+        "note": "il porte le prénom de son parrain, Guillaume Pochon"
       },
       {
         "nom": "François ROBIN",

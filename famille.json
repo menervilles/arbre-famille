@@ -14570,6 +14570,11 @@
                                               "url": "https://www.geneanet.org/registres/view/361545/2"
                                             },
                                             {
+                                              "type": "acte",
+                                              "titre": "Baptême de son fils Jean Baptiste, 3 septembre 1692, Basse-Terre",
+                                              "url": "https://www.geneanet.org/registres/view/361560/6"
+                                            },
+                                            {
                                               "type": "etude",
                                               "titre": "La famille Léchelle (GHC n° 70, page 1323)",
                                               "url": "https://www.ghcaraibe.org/bul/ghc070/p1323.html"
@@ -14616,6 +14621,11 @@
                                               "type": "acte",
                                               "titre": "Sépulture d’Anne Léchelle, 16 septembre 1757, Trois-Rivières",
                                               "url": "https://www.geneanet.org/registres/view/360169/4"
+                                            },
+                                            {
+                                              "type": "acte",
+                                              "titre": "Baptême de son fils Jean Baptiste, 3 septembre 1692, Basse-Terre",
+                                              "url": "https://www.geneanet.org/registres/view/361560/6"
                                             },
                                             {
                                               "type": "releve",
@@ -14696,6 +14706,11 @@
                                               "hypothese": "lien avec Louis donné par un arbre, acte à trouver",
                                               "sources": [
                                                 {
+                                                  "type": "acte",
+                                                  "titre": "Mariage de sa fille Magdelaine Pochon, 21 juillet 1693, Basse-Terre",
+                                                  "url": "https://www.geneanet.org/registres/view/363158/7"
+                                                },
+                                                {
                                                   "type": "releve",
                                                   "titre": "Recensement de la Guadeloupe, 1664 (Archives nationales d’outre-mer, transcrit par GHC)",
                                                   "url": "https://www.ghcaraibe.org/docu/guadeloupe/R1664-2015.pdf"
@@ -14704,6 +14719,11 @@
                                                   "type": "etude",
                                                   "titre": "La famille Léchelle (GHC n° 70, page 1323)",
                                                   "url": "https://www.ghcaraibe.org/bul/ghc070/p1323.html"
+                                                },
+                                                {
+                                                  "type": "releve",
+                                                  "titre": "Recensement de la Guadeloupe, 1671 (Archives nationales d’outre-mer, transcrit par GHC)",
+                                                  "url": "http://www.ghcaraibe.org/docu/guadeloupe/RG1671nominatif.html"
                                                 }
                                               ]
                                             }

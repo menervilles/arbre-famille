@@ -31,7 +31,7 @@ Le numéro du registre est dans l’adresse des sources de chaque fiche.
 
 ## Reste à faire
 
-Basse-Terre (Robin × Léchelle, 1692-1698), Capesterre-Belle-Eau (premier mariage de René Desamis). L’étude de GHC sur les Lemire couvre déjà cette famille.
+Basse-Terre et Capesterre-Belle-Eau sont faites : voir leurs fichiers. L’étude de GHC sur les Lemire couvre déjà cette famille.
 
 ## Relevé
 
