@@ -1,24 +1,18 @@
-// Chapitre « 1664 » : les plus anciens ancêtres de Stéphane en Guadeloupe, et les esclaves inscrits avec eux.
-// Uniquement des faits sourcés. Sept des douze ancêtres de la liste sont encore des pistes.
+// Chapitre « 1664 » : deux petites filles du même quartier, Cécile, ancêtre de Stéphane, et Grasse, esclave.
+// Texte validé par Stéphane le 02/01/2027. Uniquement des faits lus dans les recensements et les registres.
 import { frere, insecables, nom, sources } from './recit-outils.js';
-import { bulle, debutPeint, PISTE, planche, recitatif, scene } from './recit-peintures.js';
+import { debutPeint, planche, recitatif } from './recit-peintures.js';
+import * as scenes from './scenes-1664.js';
 
 const GHC = 'https://www.ghcaraibe.org/docu/guadeloupe';
+const IMAGES = '1664';
 
 const S = {
   liste: { titre: 'recensement de 1664 (GHC)', url: `${GHC}/R1664-2015.pdf` },
   cases: { titre: 'recensement de 1671 (GHC)', url: `${GHC}/RG1671nominatif.html` },
   terres: { titre: 'cadastre de 1671 (GHC)', url: `${GHC}/RG1671terrier.html` },
-  lechelle: {
-    titre: 'la famille Léchelle (GHC n° 70)',
-    url: 'https://www.ghcaraibe.org/bul/ghc070/p1323.html',
-  },
-  noces: {
-    titre: 'mariage de 1687',
-    url: 'https://www.geneanet.org/registres/view/360323/1',
-  },
   foy: {
-    titre: 'mariage d’Etienne Foy, 1710',
+    titre: 'mariage d’Etienne, leur fils, 1710',
     url: 'https://www.geneanet.org/registres/view/360738/2',
   },
   saintes: {
@@ -29,248 +23,199 @@ const S = {
     titre: 'mariage de Marie Jeanne Foy, 1757',
     url: 'https://archives.rediffusion.anom.ligeo-archives.com/iiif/pool2/anom-rediffusion/ETAT_CIVIL/ETAT_CIVIL/GUADELOUPE/1DPPC0974/FRANOM49_1DPPC0974_023.jpg/full/1500,/0/default.jpg',
   },
+  logis: {
+    titre: 'cases des habitants, d’après Du Tertre (L’Or des îles)',
+    url: 'https://ordesiles.com/2019/03/batiments-prives-a-usage-dhabitation/',
+  },
+  habits: {
+    titre: 'cases et habits des esclaves, d’après Du Tertre (L. Peytraud)',
+    url: 'https://fr.wikisource.org/wiki/L%27esclavage_aux_Antilles_fran%C3%A7aises_avant_1789/II/IV',
+  },
+  moulins: {
+    titre: 'moulins du XVIIe siècle (Société d’histoire de la Guadeloupe)',
+    url: 'https://www.erudit.org/en/revue/bshg/1967/v/n7/1046340ar.pdf',
+  },
 };
 
-/** Les dix-neuf personnes de la case de Léger, dans l'ordre du registre, puis les vingt et un anonymes de 1671. */
-function laCase() {
-  const compte = '<i class="paie"><span class="lu">Compte pour l’impôt : </span></i>';
-  const ligne = (
-    /** @type {string} */ qui,
-    /** @type {number} */ age,
-    /** @type {boolean} */ paie,
-  ) => `<li>${paie ? compte : ''}<b>${qui}</b> <span>${age} ans</span></li>`;
-  /** Un homme libre compte dès 12 ans, une femme libre jamais. @type {[string, number, boolean][]} */
-  const libres = [
-    [nom('Léger MILLARD', 'Léger Millard'), 58, true],
-    [nom('Marguerite ROMAIN', 'Marguerite Romain'), 34, false],
-    ['Léger', 9, false],
-    ['Louis', 8, false],
-    [nom('jean-millard-1659', 'Jean'), 5, false],
-    ['un autre Jean', 2, false],
-    ['Marguerite', 4, false],
-  ];
-  /** @type {[string, number][]} */
-  const esclaves = [
-    ['Antoine', 50],
-    ['Simon', 26],
-    ['Nicolas', 30],
-    ['Marie', 30],
-    ['Victor', 26],
-    ['Louise', 25],
-    ['Suzanne', 26],
-    ['Nicolas', 11],
-    ['Antoine', 9],
-    ['Geoffroy', 9],
-    ['Thomas', 5],
-    ['Grasse', 5],
-  ];
-  const vides = [
-    [7, 'hommes'],
-    [6, 'femmes'],
-    [4, 'garçons'],
-    [4, 'filles'],
-  ];
-  return `<figure class="rol">
-  <div>
-    <p class="an">1664</p>
-    <h4>La famille</h4>
-    <ul class="lbr">${libres.map((l) => ligne(...l)).join('')}</ul>
-    <h4>Les esclaves</h4>
-    <ul class="esc">${esclaves.map(([qui, age]) => ligne(qui, age, age >= 12)).join('')}</ul>
-  </div>
-  <div class="apres">
-    <p class="an">1671</p>
-    <h4>Les esclaves</h4>
-    <ul>${vides.map(([n, qui]) => `<li><span>${n} ${qui}</span><span class="sans" aria-hidden="true">${'<i></i>'.repeat(Number(n))}</span></li>`).join('')}</ul>
-  </div>
-</figure>`;
-}
+const LIEU = 'Les pentes vertes, la rivière et les plantes sont celles de Trois-Rivières.';
+const COULEUR =
+  'La liste inscrit cette famille parmi les habitants libres : la couleur de peau est déduite.';
 
-const IMAGES = '1664';
-
-const cecile = () =>
-  planche(
-    IMAGES,
-    [
-      {
-        taille: 'c4 grande etroite',
-        plans: scene('case', 'fond', 'sujet', 'devant'),
-        cadre: '52% 70%',
-        dit: 'Peinture : un employé de dos s’avance vers une famille, devant une case couverte de paille',
-        haut: recitatif(
-          `<h3>Cécile a quatre ans</h3><p>Trois-Rivières. L’employé inscrit ${nom('Etienne JOUSSEAUME', 'Etienne Jousseaume')}, 35 ans, sa femme ${nom('Jeanne POULLIN', 'Jeanne Poullin')}, 32 ans, et leurs deux enfants : ${frere('marie-cecile-jousseaume-1660', 'Jean')}, 2 ans, et ${nom('marie-cecile-jousseaume-1660', 'Cécile')}, 4 ans.</p>`,
-        ),
-      },
-      {
-        taille: 'c2',
-        plans: scene('vax', 'fond', 'sujet'),
-        cadre: '55% 40%',
-        dit: 'Peinture : une page couverte d’écriture, une plume et un encrier',
-        haut: recitatif(
-          `<p>À Capesterre, il écrit les noms comme il les entend. ${nom('Etienne DEVARIEUX', 'Etienne Devarieux')}, 45 ans, devient</p>`,
-        ),
-        bas: bulle('des Vaxtieux'),
-      },
-      {
-        taille: 'c6 basse',
-        plans: scene('garcons', 'fond', 'sujet', 'devant'),
-        cadre: '50% 92%',
-        dit: 'Peinture : un homme et trois garçons, de dos, devant leurs cases',
-        haut: recitatif(
-          `<p>Etienne vit avec Guillaume, 3 ans. ${nom('Jacques FORTIN', 'Jacques Fortin')}, 40 ans, a trois garçons. Aucune épouse n’est notée chez eux : à Capesterre, l’employé n’inscrit une femme libre que si elle dirige la case.</p>`,
-        ),
-      },
-    ],
-    S.liste,
-  );
-
-const quiCompte = () =>
+const deuxFilles = () =>
   planche(
     IMAGES,
     [
       {
         taille: 'c3 haute',
-        plans: scene('compagnie', 'fond', 'sujet', 'devant'),
-        encre: true,
-        cadre: '64% 60%',
-        dit: 'Peinture : deux hommes de dos regardent arriver deux navires dans une baie',
-        haut: recitatif(
-          '<h3>Qui compte ?</h3><p>Cette liste sert à l’impôt. La Compagnie des Indes occidentales rachète l’île, et veut savoir qui devra payer.</p>',
+        calques: scenes.PLUME,
+        dit: 'Peinture : une main écrit à la plume dans un grand registre, à la lumière d’une bougie',
+        vrai: 'La liste de 1664 existe toujours. La main, la plume et la bougie sont imaginées : on ne sait pas qui a écrit, ni s’il est passé de case en case.',
+        bas: recitatif(
+          `<h3>La plume</h3><p>Une plume écrit un prénom : ${nom('marie-cecile-jousseaume-1660', 'Cécile')}. Puis un âge : 4 ans.</p>`,
         ),
       },
       {
-        taille: 'c3',
-        haut: '<p class="voix">Chez les personnes libres, seuls les hommes comptent, à partir de 12 ans.</p><p class="voix">Chez les esclaves, les hommes et les femmes comptent, de 12 ans jusqu’à leur mort.</p>',
-      },
-      {
-        taille: 'c3',
-        plans: scene('jeunes', 'fond', 'sujet', 'devant'),
-        cadre: '48% 72%',
-        dit: 'Peinture : deux jeunes gens de dos, devant un champ de canne, au crépuscule',
-        haut: recitatif(
-          '<p>Chez Etienne Devarieux, il y a aussi Mignet et Marie, 16 ans chacun. L’employé ne dit pas qui ils sont. Mais Marie compte pour l’impôt : elle est donc sans doute esclave.</p>',
-        ),
-      },
-    ],
-    S.liste,
-  );
-
-const chezLeger = () =>
-  planche(
-    IMAGES,
-    [
-      {
-        taille: 'c3',
-        haut: '<p class="num">8 <small>personnes à payer</small></p>',
-        bas: '<p>Léger et sept esclaves. Marguerite, sa femme, ne compte pas. Marie, Victor, Louise et Suzanne, si. Nicolas a 11 ans : dans un an, il comptera aussi.</p>',
-      },
-      {
-        taille: 'c3',
-        plans: scene('moulin', 'fond', 'sujet', 'devant'),
-        cadre: '52% 62%',
-        dit: 'Peinture : un moulin et une sucrerie derrière un champ de canne',
-        haut: recitatif(
-          '<p>1671. La terre de Léger a un moulin et une sucrerie. Elle donne environ 2 500 livres de sucre par an. Les esclaves sont maintenant vingt et un, mais la nouvelle liste n’écrit plus que des nombres.</p>',
+        taille: 'c3 haute',
+        calques: scenes.FAMILLE,
+        dit: 'Peinture : Cécile, 4 ans, debout devant son père, sa mère et son petit frère, près de leur case de roseaux',
+        vrai: `Les prénoms et les âges viennent de la liste. Les cases de roseaux couvertes de palmes sont décrites par le père Du Tertre, en 1667. Les visages et les habits sont imaginés. ${COULEUR} ${LIEU}`,
+        bas: recitatif(
+          `<p>Elle vit aux Trois-Rivières, en Guadeloupe, avec son père ${nom('Etienne JOUSSEAUME', 'Etienne')}, sa mère ${nom('Jeanne POULLIN', 'Jeanne')} et ${frere('marie-cecile-jousseaume-1660', 'Jean')}, son petit frère. En cet été 1664, on fait la liste de tous les habitants, pour savoir qui devra payer l’impôt.</p>`,
         ),
       },
       {
         taille: 'c6 grande',
-        plans: scene('grasse', 'fond', 'sujet', 'devant'),
-        cadre: '50% 70%',
-        dit: 'Peinture : une petite fille seule, de dos, sur un chemin entre des cases, au crépuscule',
-        haut: recitatif(
-          '<p>La petite Grasse aurait 12 ans. Est-elle encore là ? On ne peut pas le savoir.</p>',
+        calques: scenes.GRASSE,
+        format: 16 / 9,
+        dit: 'Peinture : Grasse, 5 ans, en robe de toile, nous regarde, devant de très petites cases de paille',
+        vrai: `Son prénom, son âge et le nom de son maître viennent de la liste. La robe de grosse toile, les pieds nus et les très petites cases de roseaux sont décrits par Du Tertre. Son visage est imaginé. ${LIEU}`,
+        bas: recitatif(
+          `<h3>L’autre petite fille</h3><p>Trois pages plus tôt, dans la même liste : Grasse, 5 ans. Elle est esclave chez ${nom('Léger MILLARD', 'Léger Millard')}, avec onze autres personnes. La liste ne dit pas qui est sa mère.</p>`,
         ),
       },
       {
-        taille: 'c3',
-        bas: `<p>Ailleurs, dès 1664, les esclaves n’ont pas de prénom du tout. Chez ${nom('Jacques RENOU', 'Jacques Renou')}, près de la rivière des Habitants, l’employé note seulement deux hommes, deux femmes, un enfant de 18 mois et une petite fille de six jours.</p>`,
-      },
-      {
-        taille: 'c3',
-        bas: `<div>${PISTE}<p>Léger et Jacques sont des ancêtres probables de Stéphane. En 1687, ${nom('jean-millard-1659', 'Jean Millard')} épouse ${nom('gertrude-renou-la-tour', 'Gertrude Renou La Tour')}. Mais le lien entre ce couple et la suite de l’arbre reste à prouver.</p></div>`,
+        haut: '<p class="voix">Une quinzaine de cases séparent les deux enfants. Se sont-elles croisées ? Rien ne le dit.</p>',
       },
     ],
     S.liste,
-    S.cases,
-    S.terres,
-    S.noces,
+    S.logis,
+    S.habits,
   );
 
-const jumelles = () =>
+const douzeAns = () =>
   planche(
     IMAGES,
     [
       {
-        taille: 'c4',
-        plans: scene('jumelles', 'fond', 'sujet'),
-        cadre: '50% 90%',
-        dit: 'Peinture : deux berceaux côte à côte, dans un rayon de soleil',
-        haut: recitatif(
-          `<h3>Deux jumelles à Vieux-Fort</h3><p>${nom('Pierre LÉCHELLE', 'Pierre Léchelle')}, 38 ans, et ${nom('Perrine MOUSUT', 'Perrine Mousut')}, 30 ans, ont six enfants. Les dernières ont un an : ${frere('anne-lechelle-1663', 'Catherine')}, et ${nom('anne-lechelle-1663', 'Anne')}</p>`,
+        taille: 'c4 grande',
+        calques: scenes.DOUZE,
+        dit: 'Peinture : Jean, chaussé, et Grasse, pieds nus, debout côte à côte, de la même taille',
+        vrai: `Les deux enfants ont 5 ans dans la liste. Les souliers de l’un et les pieds nus de l’autre suivent les usages décrits par Du Tertre et la mode française de ces années. Les visages sont imaginés. ${LIEU}`,
+        bas: recitatif(
+          `<h3>Douze ans</h3><p>Dans la case de Grasse vit un garçon de son âge : ${nom('jean-millard-1659', 'Jean')}, le fils de Léger. À 12 ans, Jean comptera pour l’impôt. Grasse aussi.</p>`,
         ),
-        bas: `${bulle('sa sœur aussi besonne')}${recitatif('<p>Besonne veut dire jumelle.</p>')}`,
       },
       {
         taille: 'c2',
-        plans: scene('mousqueton', 'fond', 'sujet'),
-        cadre: '62% 60%',
-        dit: 'Peinture : un mousqueton contre un mur, et un chapeau posé à côté',
-        haut: recitatif(
-          `<p>Anne épouse plus tard ${nom('Michel ROBIN', 'Michel Robin')}. En 1671, il vit déjà à Vieux-Fort, avec un mousqueton pour tout bien déclaré.</p>`,
-        ),
-      },
-      {
-        bas: `<div>${PISTE}<p>Michel et Anne seraient les parents de Louis Robin, le chef de La Désirade. C’est un arbre qui le dit : il manque un acte.</p></div>`,
+        haut: '<p class="voix">Cécile, jamais.</p>',
+        bas: '<p>Une femme libre ne compte pas. Une femme esclave compte jusqu’à sa mort.</p>',
       },
     ],
     S.liste,
-    S.lechelle,
-    S.cases,
+    S.habits,
   );
 
-const etCecile = () =>
+const septAns = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c6 grande',
+        calques: scenes.TERRE,
+        format: 16 / 9,
+        dit: 'Peinture : une petite terre défrichée entre une rivière et la forêt, avec des souches, de jeunes plants et une vache rousse',
+        vrai: `Les mesures, les cultures et la vache viennent du cadastre et du recensement de 1671. Les jeunes plants sont supposés : le cadastre dit seulement « vivres ». La vue est imaginée. ${LIEU}`,
+        bas: recitatif(
+          '<h3>Sept ans passent</h3><p>La terre d’Etienne part de la rivière. Cent pas de large, quatre cents de long. Il a planté de quoi manger, et il a une vache. Les trois quarts restent à défricher.</p>',
+        ),
+      },
+      {
+        taille: 'c4 grande',
+        calques: scenes.FEMME,
+        dit: 'Peinture : Cécile à 11 ans nous regarde. Derrière elle, floue, une femme porte un panier de manioc',
+        vrai: `Le recensement de 1671 compte cette femme, sans rien dire d’elle : c’est pourquoi elle est floue. L’âge de Cécile est calculé d’après 1664. Son visage et les habits sont imaginés. ${COULEUR} ${LIEU}`,
+        bas: recitatif(
+          '<p>En 1671, on refait la liste. Chez Etienne, il y a quelqu’un de plus : une femme esclave. Son prénom n’est pas écrit.</p>',
+        ),
+      },
+      {
+        taille: 'c2',
+        bas: '<p>Cécile a environ 11 ans. Sa famille aussi possède maintenant quelqu’un.</p>',
+      },
+    ],
+    S.terres,
+    S.cases,
+    S.logis,
+  );
+
+const nombres = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c6 grande',
+        calques: scenes.MOULIN,
+        format: 16 / 9,
+        dit: 'Peinture : le soir, un moulin à sucre sous un grand toit de paille, une sucrerie éclairée par le feu et un champ de canne',
+        vrai: `Le cadastre cite un moulin et une sucrerie. Il ne dit pas quel moulin : en Guadeloupe, ils étaient alors à bêtes ou à eau, et Léger avait des bœufs et des chevaux. La forme des bâtiments est imaginée. ${LIEU}`,
+        bas: recitatif(
+          '<h3>Des nombres</h3><p>Cette fois, la liste ne nomme plus les enfants. Chez Etienne, elle dit : une fille. C’est Cécile. Chez Léger, il y a maintenant un moulin et une sucrerie.</p>',
+        ),
+      },
+      {
+        taille: 'c3',
+        haut: '<p>Pour les esclaves, elle dit :</p><p class="voix">sept hommes, six femmes, quatre garçons, quatre filles.</p>',
+      },
+      {
+        taille: 'c3',
+        haut: '<p>Grasse aurait 12 ans. Est-elle l’une des six femmes ? L’une des quatre filles ? Ou n’est-elle plus là ?</p>',
+      },
+    ],
+    S.cases,
+    S.terres,
+    S.moulins,
+  );
+
+const scieur = () =>
   planche(
     IMAGES,
     [
       {
         taille: 'c3 haute',
-        plans: scene('scieurs', 'fond', 'sujet', 'devant'),
-        encre: true,
-        cadre: '52% 90%',
-        dit: 'Peinture : deux scieurs de long, l’un debout sur le tronc, l’autre dessous',
-        haut: recitatif(
-          `<h3>Et Cécile ?</h3><p>1671. Elle vit toujours à Trois-Rivières. Dans le quartier travaille un scieur de long, « Jean Fouet ». C’est très probablement ${nom('Jean FOY', 'Jean Foy')}, que Cécile épouse ensuite.</p>`,
-        ),
-      },
-      {
-        taille: 'c3',
-        plans: scene('saintes', 'fond', 'sujet', 'devant'),
-        cadre: '44% 70%',
-        dit: 'Peinture : un couple dans une barque à voile, entre des îles',
-        haut: recitatif(
-          `<p>Ils partent vivre aux Saintes, où leur fils ${nom('foyE', 'Etienne')} se marie en 1710.</p>`,
-        ),
-      },
-      {
-        taille: 'c3',
-        plans: scene('1739/desirade', 'fond', 'devant'),
-        cadre: '45% 70%',
-        dit: 'Peinture : deux hommes de dos regardent une île longue et plate',
-        haut: recitatif(
-          `<p>1757, à La Désirade. La petite-fille de Cécile, ${nom('foy', 'Marie Jeanne Foy')}, épouse un homme venu de Beautiran, près de Bordeaux : ${nom('bernardSA', 'Bernard Saint-Auret')}.</p>`,
-        ),
+        calques: scenes.SCIEUR,
+        dit: 'Peinture : Jean Foy, un jeune scieur de long, s’essuie le front, la main sur sa grande scie, dans la forêt',
+        vrai: `Son métier vient du recensement de 1671, où il est écrit « Jean Fouet ». Son âge, son visage et son geste sont imaginés. ${LIEU}`,
         bas: recitatif(
-          '<p><button class="suite" data-chap="1739">Lire la suite en 1739</button></p>',
+          `<h3>Le scieur de long</h3><p>Cécile, elle, retrouve son nom. Dans le quartier, un ouvrier scie des troncs. C’est très probablement ${nom('Jean FOY', 'Jean Foy')}, qu’elle épouse plus tard.</p>`,
         ),
       },
       {
-        bas: '<p>En 1671, la famille de Cécile possède une vache, quatre armes, et une femme esclave. Son nom n’est pas écrit.</p>',
+        taille: 'c3 haute',
+        calques: scenes.SAINTES,
+        dit: 'Peinture : Cécile et Jean sourient à leur fille nouveau-née, sur une plage des Saintes, face à la Guadeloupe',
+        vrai: 'L’étude citée donne la naissance de leur fille aux Saintes, le 20 novembre 1684. Cécile a environ 24 ans. Les visages, les habits et la plage sont imaginés.',
+        bas: recitatif(
+          `<p>Ils s’installent aux Saintes, les îles d’en face. En 1684, ils ont une fille. Ils l’appellent ${frere('foyE', 'Cécile')}.</p>`,
+        ),
       },
     ],
     S.cases,
     S.saintes,
     S.foy,
+  );
+
+const reste = () =>
+  planche(
+    IMAGES,
+    [
+      {
+        haut: `<h3>Ce qui reste</h3><p>En 1757, une petite-fille de Cécile, ${nom('foy', 'Marie Jeanne')}, se marie à La Désirade, avec un homme qui ne sait pas écrire son nom. Stéphane descend d’eux.</p>`,
+      },
+      {
+        taille: 'c6 grande',
+        calques: scenes.RESTE,
+        format: 16 / 9,
+        dit: 'Peinture : le visage de Grasse, à la tombée du jour, à demi effacé dans la brume',
+        vrai: 'Le visage de Grasse est imaginé. Elle n’a pas été retrouvée dans les documents lus jusqu’ici.',
+        bas: recitatif(
+          '<p>De Grasse, nous n’avons rien trouvé d’autre.</p><p>Un prénom. Un âge. Cinq ans.</p>',
+        ),
+      },
+      {
+        haut: '<p><button class="suite" data-chap="1739">Lire la suite</button></p>',
+      },
+    ],
+    S.liste,
     S.desirade,
   );
 
@@ -278,21 +223,16 @@ const ecrire = () =>
   insecables(`
 ${debutPeint(
   '1664',
-  'Les premiers inscrits',
-  'En août 1664, on dresse la liste des habitants de la Guadeloupe, case par case. Cinq ancêtres de Stéphane y sont, et peut-être sept autres. Des esclaves aussi, parfois avec leur prénom.',
+  'Cécile et Grasse',
+  'Deux petites filles vivent dans le même quartier. La même année, on écrit leurs prénoms. Que vont-elles devenir ?',
+  { calques: scenes.OUV, format: 16 / 9, derriere: 1 },
 )}
-${cecile()}
-${quiCompte()}
-<section class="large acote">
-  <h3>Dix-neuf personnes dans une case</h3>
-  <p>Trois pages avant Cécile, l’employé inscrit la case de ${nom('Léger MILLARD', 'Léger Millard')}, dit Champagne. Sept ans plus tard, on recense l’île à nouveau.</p>
-  ${laCase()}
-  <p class="cle"><i class="paie"></i> Compte pour l’impôt. Prénoms dans l’orthographe d’aujourd’hui. Victor est une femme : c’est ce qu’écrit le registre.</p>
-  <details class="srx"><summary>Sources</summary>${sources(S.liste, S.cases)}</details>
-</section>
-${chezLeger()}
-${jumelles()}
-${etCecile()}`);
+${deuxFilles()}
+${douzeAns()}
+${septAns()}
+${nombres()}
+${scieur()}
+${reste()}`);
 
 /** @type {import('./recit.js').Chapitre} */
-export const chapitre1664 = { annee: '1664', titre: 'Les premiers inscrits', ecrire };
+export const chapitre1664 = { annee: '1664', titre: 'Cécile et Grasse', ecrire };

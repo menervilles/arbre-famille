@@ -34,6 +34,28 @@ Phrases pour le générateur :
 - Case : `small rectangular Creole cottage, two rooms, steep gabled roof of thick grey-brown straw thatch coming down low, walls of woven branches daubed with ochre clay, set directly on the ground on big stones, one solid plank door and one small wooden shutter, no glass, no chimney, no porch, no stilts`
 - Ne pas nommer ce qu’on ne veut pas voir : le générateur n’entend pas les négations, et « no pole, no saguaro » fait apparaître des poteaux et des cactus. Décrire seulement ce qui doit être là.
 
+## Trois-Rivières et Les Saintes, vers 1664-1690
+
+**Relief.** Trois-Rivières : côte sud de la Basse-Terre, pentes raides et vertes qui descendent du massif de la Soufrière jusqu’à la mer. Rivières claires sur des galets gris foncé. Plage de **sable noir** à Grande-Anse. Au large, le groupe des Saintes : petites îles hautes et découpées. Aux Saintes : mornes secs et verts, anses de sable clair, et à l’horizon les hautes montagnes de la Basse-Terre, souvent dans les nuages.
+
+**Plantes.** Trois-Rivières : forêt humide, fougères arborescentes, balisiers, palmistes, grands arbres à lianes. Aux Saintes : broussailles sèches, raisinier bord de mer, raquettes. Pas encore là, ou pas sûr en 1664 : manguier, arbre à pain, flamboyant, bougainvillier, cocotier en rangées. Ne pas les peindre.
+
+**Cultures.** Manioc, patates, tabac, canne à sucre. Terres en longues bandes, de la rivière vers les bois. Celle d’Etienne Jousseaume en 1671 : 100 pas sur 400, 50 de vivres, 50 de savane, 300 à défricher.
+
+**Cases d’habitants.** Fourches d’arbres plantées en terre, murs de roseaux debout, toit de roseaux, de latanier ou de palmiste qui descend très bas. Cuisine à part. Ni vitre, ni cheminée, ni planches peintes. Les maisons de planches et de tuiles sont pour les officiers et les riches.
+
+**Cases d’esclaves.** Très petites : 10 pieds sur 6, hautes de 10 à 12 (environ 3 m sur 2). Quatre fourches aux coins, deux plus hautes pour le faîte, toit de roseaux presque jusqu’au sol. En groupe, sous le vent de la maison du maître.
+
+**Moulin.** À bêtes ou à eau : **pas de moulin à vent** à cette date. Le cadastre dit « un moulin » sans préciser. Léger Millard a des chevaux et des bœufs : moulin à bêtes supposé. Trois rouleaux de bois debout, long bras tiré par des bœufs, sous un grand toit de paille ouvert. Sucrerie à côté, basse, avec de la fumée.
+
+**Habits des esclaves (Du Tertre, 1667).** Hommes : caleçon de grosse toile et bonnet. Femmes : jupe ou cotte de toile, **rien sur la tête** ; chemise les jours de fête. Enfants nus jusqu’à 4 ou 5 ans, puis robe de grosse toile jusqu’à 9 ou 10 ans. Tous pieds nus. Nous peignons toujours les enfants et les femmes vêtus.
+
+**Habits des habitants (Du Tertre).** Souvent sans pourpoint : belle chemise de toile, longue cravate. Le reste d’après la France de 1660 : culotte large, chapeau à large bord (pas de tricorne avant 1690 environ) ; corps lacé, mouchoir de cou, coiffe de toile. Imaginé pour Trois-Rivières.
+
+Sources : [cadastre de 1671 (GHC)](https://www.ghcaraibe.org/docu/guadeloupe/RG1671terrier.html) ; [cases des habitants, d’après Du Tertre (L’Or des îles)](https://ordesiles.com/2019/03/batiments-prives-a-usage-dhabitation/) ; [cases et habits des esclaves, d’après Du Tertre (L. Peytraud, Wikisource)](https://fr.wikisource.org/wiki/L%27esclavage_aux_Antilles_fran%C3%A7aises_avant_1789/II/IV) ; [premiers esclaves aux Petites Antilles (PUR)](https://books.openedition.org/pur/97652) ; [habits des habitants, d’après Du Tertre](https://touristmartinique.com/costume-creole/) ; [moulins du XVIIe siècle (Société d’histoire de la Guadeloupe, 1967)](https://www.erudit.org/en/revue/bshg/1967/v/n7/1046340ar.pdf). Aucune image ancienne de Trois-Rivières n’a été trouvée.
+
+Pièges du générateur : un cône de volcan pour la montagne, des cases sur pilotis, des rouleaux de moulin couchés, des zébus, des balisiers à fleurs pendantes (Amérique du Sud, ceux de l’île sont dressés). Ce qui marche pour le relief : « broad green mountain range entirely covered with rainforest, rounded tops hidden in low grey clouds ».
+
 ## Pointe-à-Pitre
 
 **Site.** Ville plate, rues droites en damier depuis l’incendie de 1780, place d’Armes ouverte sur la darse (place de la Victoire après 1794). Rivages bas de mangrove ; au loin, la longue chaîne bleue des montagnes de la Basse-Terre. Pas de volcan en cône.

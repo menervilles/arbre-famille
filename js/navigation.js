@@ -11,6 +11,7 @@ import { afficherCarte, changerLieux, oublierCadrage } from './carte-acces.js';
 import { dessinerDecor } from './decor.js';
 import { $, avecTransition, cocher, defilementDoux, grandEcran, pageFixe } from './dom.js';
 import { notes, personnesAffichees, profondeur, racine } from './donnees.js';
+import { remonter } from './entete.js';
 import { etat } from './etat.js';
 import { afficherLegende, basDeLaCase, dessinerEventail, oublierZoom, viser } from './eventail.js';
 import { afficherFiche, animerFiche } from './fiche.js';
@@ -97,8 +98,12 @@ function ouvrirVue(vue) {
 
 /** @param {import('./etat.js').Vue} vue */
 function changerVue(vue) {
+  const revient = vue === 'recit' && etat.vue !== 'recit';
+  etat.vue = vue;
+  ecrireAdresse(); // avant de changer la page : le navigateur retient ici la place où revenir
+  if (!pageFixe.matches) remonter(); // la rangée des vues sert aussi au milieu d'une longue page
   ouvrirVue(vue);
-  ecrireAdresse();
+  if (revient && etat.chapitre && !pageFixe.matches) rejoindreChapitre(etat.chapitre);
 }
 
 /** Ouvre le récit à un chapitre, à l'endroit qui nomme la personne si le lien vient de sa fiche. @param {HTMLElement} bouton */

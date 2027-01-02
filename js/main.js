@@ -13,6 +13,7 @@ import {
   joindreHistoires,
   remplacer,
 } from './donnees.js';
+import { initialiserEntete } from './entete.js';
 import { etat } from './etat.js';
 import { initialiserEventail } from './eventail.js';
 import { afficherFiche } from './fiche.js';
@@ -94,6 +95,7 @@ async function demarrer() {
     afficherPanne();
     return;
   }
+  initialiserEntete();
   initialiserPanneau();
   initialiserFenetres();
   initialiserTheme();

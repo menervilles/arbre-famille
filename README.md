@@ -81,6 +81,7 @@ Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie,
 | `etat.js` | Ce qui est affiché en ce moment : famille, vue, personne choisie |
 | `donnees.js`, `preuve.js` | Lecture des JSON, niveau de preuve |
 | `personnes.js`, `couleurs.js`, `composants.js`, `dom.js`, `gestes.js` | Outils communs aux vues |
+| `entete.js` | En-tête réduit à la rangée des vues, en descendant sur petit écran |
 | `navigation.js` | Passer d'une famille, d'une vue ou d'une personne à l'autre |
 | `adresse.js`, `partager.js` | Adresse de chaque fiche (`#stephane/reine-menerville`) et de chaque chapitre du récit (`#stephane-recit/1848`), bouton Retour, bouton Partager |
 | `../apercus.mjs`, `../404.html` | Pages du dossier `p/`, pour qu’un lien partagé dans WhatsApp montre un nom, un résumé et une image, puis mène au site. Refaites par `node alleger.mjs`, jamais à la main. Rien pour les personnes vivantes. Une ancienne adresse passe par `404.html`. Images dans `images/apercus/`, faites par `python3 outils/apercus.py` |
@@ -91,7 +92,7 @@ Modules JavaScript natifs, chargés tels quels par le navigateur : ni librairie,
 | `eventail.js`, `eventail-repere.js`, `eventail-textes.js`, `remonter-temps.js`, `decor.js` | Vue éventail |
 | `arbre.js`, `liste.js` | Vues arbre et liste |
 | `carte-acces.js`, `carte.js`, `carte-donnees.js`, `carte-dessin.js`, `carte-liste.js` | Vue carte |
-| `recit-acces.js`, `recit.js`, `recit-outils.js`, `recit-vies.js`, `recit-cousins.js`, `recit-signatures.js`, `recit-peintures.js` (planches peintes), puis un module par chapitre (`recit-1664.js`, `recit-1739.js` (ses figures sont dans `recit-traversees.js`), `recit-1754.js`, `recit-1794.js`, `recit-1806.js`, `recit-1848.js`, `recit-1856.js`, `recit-1865.js`, `recit-1868.js`, `recit-1898.js` (sa carte est dans `recit-arrivees.js`), `recit-1917.js` (son graphique est dans `recit-guerre.js`), `recit-1944.js` (sa carte est dans `recit-train.js`)), à ajouter à la liste `CHAPITRES` de `recit.js` | Vue récit, avec son style dans `recit.css`, chargé à la demande. Les peintures sont dans `images/ANNÉE/`, faites par `outils/peintures/` |
+| `recit-acces.js`, `recit.js`, `recit-outils.js`, `recit-vies.js`, `recit-cousins.js`, `recit-signatures.js`, `recit-peintures.js` (planches peintes), puis un module par chapitre (`recit-1664.js` (ses scènes sont dans `scenes-1664.js`), `recit-1739.js` (ses figures sont dans `recit-traversees.js`), `recit-1754.js`, `recit-1794.js`, `recit-1806.js`, `recit-1848.js`, `recit-1856.js`, `recit-1865.js`, `recit-1868.js`, `recit-1898.js` (sa carte est dans `recit-arrivees.js`), `recit-1917.js` (son graphique est dans `recit-guerre.js`), `recit-1944.js` (sa carte est dans `recit-train.js`)), à ajouter à la liste `CHAPITRES` de `recit.js` | Vue récit, avec son style dans `recit.css`, chargé à la demande. Les peintures sont dans `images/ANNÉE/`, faites par `outils/peintures/` |
 | `fiche.js`, `panneau.js` | Fiche d'une personne, et panneau qui la porte |
 | `vie.js`, `sources.js`, `fratrie.js` | Morceaux de la fiche : frise, preuves et sources, frères et sœurs |
 | `epoque.js` | Événements historiques de la frise, chargés après l’arbre |

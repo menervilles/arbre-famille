@@ -63,21 +63,55 @@ export function chapitresDe(p) {
   return pages.filter(({ nommes }) => nommes.has(p.fiche)).map(({ chapitre }) => chapitre);
 }
 
-/** Liste des chapitres, en haut du récit. Inutile s'il n'y en a qu'un. */
+// ---------- Barre des chapitres, toujours à l'écran
+
+const FLECHE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>';
+
+/** Flèche au bord de la barre : elle dit qu'il y a d'autres chapitres de ce côté. Le clavier passe d'un chapitre à l'autre sans elle. @param {'avant' | 'apres'} cote */
+const fleche = (cote) =>
+  `<button class="${cote}" tabindex="-1" aria-hidden="true">${FLECHE}</button>`;
+
+/** Liste des chapitres. Inutile s'il n'y en a qu'un. */
 const sommaire = () =>
   pages.length < 2
     ? ''
-    : `<nav class="som" aria-label="Chapitres">${pages
+    : `<nav class="som" aria-label="Chapitres"><div class="rangee">${pages
         .map(
           ({ chapitre: { annee, titre } }) =>
             `<button data-chap="${annee}"><b>${annee}</b>${esc(titre)}</button>`,
         )
-        .join('')}</nav>`;
+        .join('')}</div>${fleche('avant')}${fleche('apres')}</nav>`;
+
+/** Montre les flèches du côté où il reste des chapitres. */
+function accorderFleches() {
+  const rangee = $('v-recit').querySelector('.rangee');
+  if (!rangee) return;
+  const { scrollLeft, scrollWidth, clientWidth } = rangee;
+  rangee.parentElement.classList.toggle('a-gauche', scrollLeft > 4);
+  rangee.parentElement.classList.toggle('a-droite', scrollLeft < scrollWidth - clientWidth - 4);
+}
+const largeurBarre = new ResizeObserver(accorderFleches);
+
+/** Colore le chapitre en cours de lecture, et l'amène au milieu de la barre. @param {string} annee */
+function marquerChapitre(annee) {
+  const rangee = $('v-recit').querySelector('.rangee');
+  const bouton = rangee?.querySelector(`[data-chap="${annee}"]`);
+  if (!bouton || bouton.hasAttribute('aria-current')) return;
+  for (const autre of rangee.children) autre.removeAttribute('aria-current');
+  bouton.setAttribute('aria-current', 'true');
+  const { offsetLeft, offsetWidth } = bouton;
+  rangee.scrollTo({
+    left: offsetLeft - (rangee.clientWidth - offsetWidth) / 2,
+    behavior: defilementDoux(),
+  });
+}
 
 /** Amène un chapitre à l'écran, ou l'endroit où il nomme une personne. @param {string} annee @param {Personne} [p] */
 export function allerAuChapitre(annee, p) {
   const chapitre = document.getElementById(`chap-${annee}`);
   if (!chapitre) return;
+  attendre(annee); // les chapitres traversés en chemin ne s'allument pas
+  marquerChapitre(annee);
   const memes = p ? personnesAffichees().filter(({ fiche }) => fiche === p.fiche) : [];
   const mention = memes
     .map(({ id }) => chapitre.querySelector(`.nm[data-id="${id}"]:not([data-frere])`))
@@ -93,23 +127,33 @@ export function allerAuChapitre(annee, p) {
 /** Chapitre demandé par l'adresse, tant que le lecteur n'a pas bougé : le texte peut encore être réécrit. */
 let attendu = '';
 const DUREE_ARRIVEE = 6000;
+/** @type {ReturnType<typeof setTimeout> | undefined} */
+let finAttente;
+
+/** @param {string} annee */
+function attendre(annee) {
+  clearTimeout(finAttente);
+  attendu = annee;
+  finAttente = setTimeout(() => (attendu = ''), DUREE_ARRIVEE);
+}
 
 /** Arrive à un chapitre sans défilement animé, et y revient si le récit est réécrit entre-temps. @param {string} annee */
 export function rejoindreChapitre(annee) {
   const chapitre = document.getElementById(`chap-${annee}`);
   if (!chapitre) return;
-  if (!attendu) setTimeout(() => (attendu = ''), DUREE_ARRIVEE);
-  attendu = annee;
+  if (annee !== attendu) attendre(annee);
+  marquerChapitre(annee);
   chapitre.scrollIntoView({ block: 'start', behavior: 'instant' });
 }
 
-/** Retient dans l'adresse le chapitre qui passe au milieu de l'écran. */
+/** Allume dans la barre, et retient dans l'adresse, le chapitre qui passe au milieu de l'écran. */
 const lecture = new IntersectionObserver(
   (passages) => {
     const passage = passages.find(({ isIntersecting }) => isIntersecting);
     if (!passage || etat.vue !== 'recit') return;
     const annee = passage.target.id.replace('chap-', '');
     if (attendu && annee !== attendu) return;
+    marquerChapitre(annee);
     // Le premier chapitre est le début du récit : l'adresse reste courte
     const chapitre = annee === pages[0]?.chapitre.annee ? '' : annee;
     if (chapitre === etat.chapitre) return;
@@ -123,6 +167,13 @@ const lecture = new IntersectionObserver(
 function suivreLecture() {
   lecture.disconnect();
   for (const chapitre of $('v-recit').querySelectorAll('.chap')) lecture.observe(chapitre);
+  const rangee = $('v-recit').querySelector('.rangee');
+  if (rangee) {
+    rangee.addEventListener('scroll', accorderFleches, { passive: true });
+    largeurBarre.disconnect();
+    largeurBarre.observe(rangee);
+    marquerChapitre(attendu || etat.chapitre || pages[0].chapitre.annee);
+  }
   if (attendu) rejoindreChapitre(attendu);
 }
 
@@ -166,6 +217,13 @@ export function initialiserRecit() {
   }
   $('v-recit').addEventListener('click', (/** @type {MouseEvent} */ e) => {
     const cible = /** @type {Element} */ (e.target);
+    const pousse = cible.closest('.avant, .apres');
+    if (pousse) {
+      const rangee = pousse.parentElement.querySelector('.rangee');
+      const pas = rangee.clientWidth * 0.7 * (pousse.matches('.avant') ? -1 : 1);
+      rangee.scrollBy({ left: pas, behavior: defilementDoux() });
+      return;
+    }
     const envoi = /** @type {HTMLElement | null} */ (cible.closest('[data-envoi]'));
     if (envoi) {
       const { chapitre } = pages.find(({ chapitre: { annee } }) => annee === envoi.dataset.envoi);

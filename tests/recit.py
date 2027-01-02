@@ -134,23 +134,42 @@ with site() as (nav, url):
         x = g.evaluate("[document.documentElement.scrollWidth-innerWidth,[...document.querySelectorAll('.mor ol > li')].filter(e=>e.scrollWidth>e.clientWidth+1).length]")
         b(x[0] <= 0 and not x[1], f'{l} : Huningue tient dans la page', x)
         g.close()
-    # Chapitre « 1664 », famille de Stéphane : la case de Léger Millard, nommée en 1664, sans noms en 1671
-    for l in (1400, 390, 320):
-        g = page(nav, f'{url}#stephane-recit', l, 800)
-        g.wait_for_selector('#chap-1664 .rol')
-        g.wait_for_timeout(600)
-        x = g.evaluate("""() => {
-          const n = (s) => document.querySelectorAll('.rol ' + s).length;
-          const c = document.querySelector('.rol').getBoundingClientRect();
-          const larges = [...document.querySelectorAll('.rol li, .rol b')].filter((e) => e.getBoundingClientRect().right > c.right || e.scrollWidth > e.clientWidth + 1 && e.clientWidth).map((e) => e.textContent);
-          return [document.documentElement.scrollWidth - innerWidth, n('.lbr li'), n('.esc li'), n('.paie'), n('.sans i'), larges];
-        }""")
-        # Le registre compte « 8*11 » pour cette case : huit payants, onze autres
-        b(x[0] <= 0 and x[1:5] == [7, 12, 8, 21] and not x[5], f'{l} : sept libres, douze esclaves, huit payants, vingt et un sans nom', x)
-        if l == 1400:
-            t = g.evaluate("document.querySelector('#chap-1664').innerText")
-            b(not any(m in t for m in ('undefined', 'null', "'")) and not g.erreurs, 'texte propre, aucune erreur', g.erreurs)
+    # Barre des chapitres : toujours à l'écran, la puce suit la lecture, les flèches disent qu'il y en a d'autres
+    BARRE = """()=>{const s=document.querySelector('.som').getBoundingClientRect(),v=document.querySelector('#vues').getBoundingClientRect(),q=document.querySelector('.som [aria-current]').getBoundingClientRect();
+      return {choisis:[...document.querySelectorAll('.som [aria-current]')].map(e=>e.dataset.chap).join(), vues:v.top>=0, collee:Math.abs(s.top-v.bottom)<30, puce:q.left>=0&&q.right<=innerWidth, fleches:document.querySelector('.som').className, haut:Math.round(document.querySelector('#chap-1865').getBoundingClientRect().top-s.bottom)}}"""
+    for l, h in ((1400, 900), (390, 844), (320, 568), (820, 1180)):
+        g = page(nav, f'{url}#stephane-recit', l, h)
+        g.wait_for_selector('#chap-1664 .plc')
+        g.wait_for_timeout(700)
+        x = g.evaluate(BARRE)
+        b(x['choisis'] == '1664' and ('a-droite' in x['fleches']) == (l < 1000), f'{l} barre : premier chapitre allumé, flèche s’il en reste à droite', x)
+        g.evaluate("document.querySelector('#chap-1754 .plc').scrollIntoView({block:'start',behavior:'instant'})")
+        g.wait_for_timeout(900)
+        x = g.evaluate(BARRE)
+        b(x['choisis'] == '1754' and x['vues'] and x['collee'] and x['puce'], f'{l} barre : reste à l’écran et suit la lecture', x)
+        g.evaluate("document.querySelector('.som [data-chap=\"1865\"]').click()")
+        g.wait_for_timeout(2500)
+        x = g.evaluate(BARRE)
+        b(x['choisis'] == '1865' and x['puce'] and abs(x['haut']) <= 2, f'{l} barre : un chapitre touché s’ouvre juste dessous', x)
+        if l < 1000:
+            y = g.evaluate('scrollY')
+            g.evaluate("document.querySelector('[data-v=arbre]').click()")
+            g.wait_for_timeout(700)
+            b(g.evaluate("document.querySelector('#vue').getBoundingClientRect().top") > 0, f'{l} : changer de vue au milieu du récit mène en haut de la vue')
+            g.go_back()
+            g.wait_for_timeout(900)
+            b(abs(g.evaluate('scrollY') - y) <= 2, f'{l} : Retour rend sa place dans la lecture', (y, g.evaluate('scrollY')))
+        b(not g.erreurs, f'{l} barre : aucune erreur', g.erreurs)
         g.close()
+    # Chapitre « 1664 », famille de Stéphane : Cécile et Grasse, deux enfants de la même liste
+    g = page(nav, f'{url}#stephane-recit', 1400, 800)
+    g.wait_for_selector('#chap-1664 .plc')
+    t = g.evaluate("document.querySelector('#chap-1664').innerText")
+    b(t.count('Grasse') >= 5 and 'Piste' not in t, 'Grasse tient sa place, sans encadré de piste', t.count('Grasse'))
+    b(not any(m in t for m in ('undefined', 'null', "'")) and not g.erreurs, 'texte propre, aucune erreur', g.erreurs)
+    noms = g.evaluate("[...document.querySelectorAll('#chap-1664 .nm')].map((n) => n.textContent)")
+    b(noms.count('Cécile') == 2 and {'Etienne', 'Jeanne', 'Jean', 'Jean Foy', 'Marie Jeanne'} <= set(noms), 'les prénoms ouvrent les fiches', noms)
+    g.close()
     # Chapitre « 1739 », famille de Stéphane : les cartes des origines, et une fenêtre par traversée
     for l in (1400, 390, 320):
         g = page(nav, f'{url}#stephane-recit', l, 800)

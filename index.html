@@ -460,6 +460,18 @@
           padding-inline: 4px !important;
         }
       }
+      /* Petit écran : le titre s'efface, la rangée des vues reste en haut (mesures dans js/entete.js) */
+      @media (max-width: 1099px) and (min-height: 560px) {
+        html {
+          scroll-padding-top: var(--tete, 0px);
+        }
+        body > header {
+          position: sticky;
+          top: calc(-1 * var(--monte, 999px));
+          z-index: 10;
+          background: var(--bg);
+        }
+      }
       .att #vue > *,
       .att #pan {
         visibility: hidden;
@@ -476,6 +488,7 @@
     <link rel="modulepreload" href="js/differe.js" />
     <link rel="modulepreload" href="js/dom.js" />
     <link rel="modulepreload" href="js/donnees.js" />
+    <link rel="modulepreload" href="js/entete.js" />
     <link rel="modulepreload" href="js/etat.js" />
     <link rel="modulepreload" href="js/eventail-repere.js" />
     <link rel="modulepreload" href="js/eventail-textes.js" />

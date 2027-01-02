@@ -6,27 +6,108 @@
   container-type: inline-size;
   overflow: clip;
 }
-/* Sommaire : défile de côté sur téléphone */
+/* Barre des chapitres : reste en haut pendant la lecture, sous la rangée des vues sur petit écran */
 .som {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  height: 64px;
+  background: var(--box);
+  box-shadow: 0 8px 14px -10px rgb(0 0 0 / 0.45);
+}
+.rangee {
+  position: relative;
   display: flex;
   gap: 6px;
+  height: 100%;
+  align-items: center;
   overflow-x: auto;
-  padding: 12px clamp(14px, 4cqi, 40px);
+  overscroll-behavior-x: contain;
+  padding-inline: clamp(12px, 4cqi, 40px);
   scrollbar-width: none;
 }
-.som button {
+.rangee::-webkit-scrollbar {
+  display: none;
+}
+.som [data-chap] {
   flex: none;
-  padding: 8px 18px;
-  border-radius: 20px;
-  text-align: left;
-  line-height: 1.25;
+  height: 48px;
+  padding: 0 16px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.2;
+  white-space: nowrap;
   background: var(--bg);
+  transition:
+    border-radius 0.5s var(--spring),
+    background 0.25s,
+    color 0.25s;
 }
 .som b {
   display: block;
-  font-size: 19px;
+  font-size: 17px;
   font-weight: 800;
   font-stretch: 125%;
+}
+.som [aria-current] {
+  border-radius: 24px;
+  background: var(--pri);
+  color: var(--onpri);
+}
+/* Flèches aux bords : il reste des chapitres de ce côté */
+.avant,
+.apres {
+  position: absolute;
+  top: 0;
+  width: 72px;
+  height: 100%;
+  display: grid;
+  align-items: center;
+  padding: 0 8px;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.2s,
+    visibility 0.2s;
+}
+.avant {
+  left: 0;
+  justify-items: start;
+  background: linear-gradient(to right, var(--box) 45%, transparent);
+}
+.apres {
+  right: 0;
+  justify-items: end;
+  background: linear-gradient(to left, var(--box) 45%, transparent);
+}
+.a-gauche .avant,
+.a-droite .apres {
+  opacity: 1;
+  visibility: visible;
+}
+.avant svg,
+.apres svg {
+  width: 36px;
+  height: 36px;
+  padding: 7px;
+  border-radius: 50%;
+  background: var(--sec);
+  fill: none;
+  stroke: var(--onsec);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.avant svg {
+  transform: scaleX(-1);
+}
+@media (max-width: 1099px) and (min-height: 560px) {
+  .som {
+    top: var(--tete, 0px);
+  }
+}
+.som ~ .chap {
+  scroll-margin-top: 64px;
 }
 .chap {
   font-size: 18px;
@@ -1148,109 +1229,6 @@
   to {
     mask-size: 100% 100%;
   }
-}
-
-/* La case de Léger Millard : dix-neuf personnes en 1664, puis vingt et une places sans nom en 1671 */
-.rol {
-  margin: 20px 0 16px;
-  max-width: 980px;
-  border-radius: 24px;
-  background: var(--bg);
-  overflow: hidden;
-}
-.rol > div {
-  padding: 20px clamp(16px, 3cqi, 30px) 24px;
-}
-.rol .an {
-  margin: 0;
-  font-size: clamp(25px, 4cqi, 34px);
-  font-weight: 900;
-  font-stretch: 140%;
-  line-height: 1.1;
-}
-.rol h4 {
-  margin: 16px 0 6px;
-}
-.rol ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.rol .lbr {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 22px;
-  font-size: 17px;
-}
-.rol .lbr b {
-  font-weight: 500;
-}
-.rol .lbr b .nm {
-  font-weight: 700;
-}
-.rol .esc {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px 16px;
-}
-@container (min-width: 640px) {
-  .rol .esc {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-}
-.rol .esc b {
-  display: block;
-  font-size: clamp(19px, 6cqi, 32px);
-  font-weight: 800;
-  font-stretch: 112%;
-  line-height: 1.15;
-}
-.rol .esc li {
-  position: relative;
-  padding-left: 18px;
-}
-.rol .esc .paie {
-  position: absolute;
-  left: 0;
-  top: 0.62em;
-}
-.rol li > span {
-  color: var(--dim);
-  font-size: 16px;
-}
-.paie,
-.chap .cle .paie {
-  display: inline-block;
-  width: 10px;
-  height: 10px;
-  margin-right: 6px;
-  border-radius: 50%;
-  background: var(--lib);
-}
-.rol .apres {
-  background: light-dark(#04485c, #0d3a49);
-  color: #fff;
-}
-.rol .apres li {
-  display: grid;
-  grid-template-columns: 96px minmax(0, 1fr);
-  gap: 12px;
-  align-items: center;
-  padding: 7px 0;
-}
-.rol .apres li > span {
-  color: #fff;
-}
-.rol .sans {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.rol .sans i {
-  width: clamp(40px, 9cqi, 92px);
-  height: 24px;
-  border-radius: 7px;
-  border: 2px dashed #8fc9d2;
 }
 
 /* Les mots du registre, acte après acte ; au milieu, la coupure du 17 juillet 1802 */
