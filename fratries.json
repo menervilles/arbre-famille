@@ -16111,7 +16111,7 @@
     "mere": "Marie TENEAU",
     "recherche": {
       "complete": false,
-      "texte": "Registres de Saint-François lus de 1716 à 1754 : trois enfants y naissent, de 1722 à 1726. Le reste vient de l’arbre de David Quénéhervé. Restent à lire Port-Louis et Anse-Bertrand."
+      "texte": "Registres lus : Saint-François de 1716 à 1754, Port-Louis de 1726 à 1739 et Anse-Bertrand de 1738 à 1771. Trois enfants y sont connus par leur mariage, sans baptême : il manque des années, et d’autres enfants sont possibles."
     },
     "enfants": [
       {
@@ -16129,9 +16129,38 @@
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Mariage de Jean Baptiste Prat et Marie Magdelaine Devarieux, 19 janvier 1739, Anse-Bertrand",
+            "url": "https://www.geneanet.org/registres/view/359634/2"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de Charles Devarieux, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=charles&oc=2&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ]
+      },
+      {
+        "nom": "Jean Baptiste DEVARIEUX",
+        "sexe": "M",
+        "mariages": [
+          {
+            "date": "21/05/1743",
+            "lieu": "Anse-Bertrand",
+            "avec": "Marie Anne PITRE"
+          }
+        ],
+        "note": "sa femme est veuve de Nicolas Pitau ; ils ont au moins quatre enfants de 1743 à 1749",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage de Jean Baptiste Devarieux et Marie Anne Pitre, 21 mai 1743, Anse-Bertrand",
+            "url": "https://www.geneanet.org/registres/view/362289/2"
+          },
+          {
+            "type": "acte",
+            "titre": "Baptême de sa fille Marie Magdelaine, 3 avril 1747, Anse-Bertrand",
+            "url": "https://www.geneanet.org/registres/view/363064/2"
           }
         ]
       },
@@ -16145,24 +16174,6 @@
             "type": "acte",
             "titre": "Baptême de Charles François Devarieux, avril 1722, Saint-François",
             "url": "https://www.geneanet.org/registres/view/361209/10"
-          }
-        ]
-      },
-      {
-        "nom": "Elisabeth DEVARIEUX",
-        "sexe": "F",
-        "mariages": [
-          {
-            "date": "10/02/1750",
-            "lieu": "Anse-Bertrand",
-            "avec": "Louis RIVET"
-          }
-        ],
-        "sources": [
-          {
-            "type": "arbre",
-            "titre": "Descendance de Charles Devarieux, arbre de David Quénéhervé (Geneanet)",
-            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=charles&oc=2&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
         ]
       },
@@ -16181,6 +16192,11 @@
         "sources": [
           {
             "type": "acte",
+            "titre": "Mariage de Joseph Auffray et Jeanne Elisabeth Devarieux, 11 juin 1743, Anse-Bertrand",
+            "url": "https://www.geneanet.org/registres/view/362289/2"
+          },
+          {
+            "type": "acte",
             "titre": "Baptême de Jeanne Elisabeth Devarieux, 24 février 1726, Saint-François",
             "url": "https://www.geneanet.org/registres/view/363057/4"
           },
@@ -16189,25 +16205,86 @@
             "titre": "Descendance de Charles Devarieux, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=charles&oc=2&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
           }
-        ]
+        ],
+        "note": "elle se marie trois semaines après son frère Jean Baptiste"
+      },
+      {
+        "nom": "Elisabeth DEVARIEUX",
+        "sexe": "F",
+        "mariages": [
+          {
+            "date": "10/02/1750",
+            "lieu": "Anse-Bertrand",
+            "avec": "Louis RIVET"
+          }
+        ],
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Mariage de Louis Rivet et Elisabeth Devarieux, 10 février 1750, Anse-Bertrand",
+            "url": "https://www.geneanet.org/registres/view/362646/7"
+          },
+          {
+            "type": "arbre",
+            "titre": "Descendance de Charles Devarieux, arbre de David Quénéhervé (Geneanet)",
+            "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=charles&oc=2&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ],
+        "note": "son mari vient de Nantes. Ses quatre témoins sont un armurier, un tonnelier, un maçon et un menuisier"
       },
       {
         "nom": "Antoine DEVARIEUX",
         "sexe": "M",
-        "naissance": "1733",
+        "naissance": "vers mars 1733",
         "lieuNaissance": "Port-Louis",
         "mariages": [
           {
             "date": "20/09/1763",
             "lieu": "Le Moule",
-            "avec": "Victoire BRIANT"
+            "avec": "Catherine Victoire BRIANT"
           }
         ],
         "sources": [
           {
+            "type": "acte",
+            "titre": "Baptême d’Antoine Devarieux, 22 mars 1733, Port-Louis",
+            "url": "https://www.geneanet.org/registres/view/360863/3"
+          },
+          {
+            "type": "acte",
+            "titre": "Mariage d’Antoine Devarieux et Catherine Victoire Briant, 20 septembre 1763, Le Moule",
+            "url": "https://www.geneanet.org/registres/view/359576/12"
+          },
+          {
             "type": "arbre",
             "titre": "Descendance de Charles Devarieux, arbre de David Quénéhervé (Geneanet)",
             "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=charles&oc=2&m=D&t=I&v=1&num=on&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on&gen=1"
+          }
+        ],
+        "note": "la marge du registre l’appelle Charles par erreur",
+        "histoire": [
+          {
+            "titre": "Deux sœurs, deux noces, un seul jour",
+            "texte": "Le 20 septembre 1763, au Moule, le curé marie Marie Elisabeth Briant à Jean Ayma, venu du diocèse de Bordeaux. Aussitôt après, il marie sa sœur Catherine Victoire à Antoine. Antoine déclare ne pas savoir signer, sa femme signe.",
+            "liens": [
+              {
+                "titre": "Les deux mariages, 1763",
+                "url": "https://www.geneanet.org/registres/view/359576/12"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nom": "Anne Françoise DEVARIEUX",
+        "sexe": "F",
+        "naissance": "vers juillet 1735",
+        "lieuNaissance": "Port-Louis",
+        "sources": [
+          {
+            "type": "acte",
+            "titre": "Baptême d’Anne Françoise Devarieux, 22 juillet 1735, Port-Louis",
+            "url": "https://www.geneanet.org/registres/view/362998/4"
           }
         ]
       }

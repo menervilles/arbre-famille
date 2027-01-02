@@ -27,7 +27,7 @@ Année et numéro : 1697:359027 1700:361572 1701:361987 1703:363847 1704:363618 
 ## Reste
 
 - Saint-François après 1754 : enfants de Pierre Fortin et de Catherine Duval (Victoire), parents morts après cette date.
-- Port-Louis et Anse-Bertrand : enfants de Charles Devarieux et de Marie Teneau après 1726.
+- Port-Louis et Anse-Bertrand : fait, voir `recherches/grande-terre.md`.
 - Le Moule : Léanville × Baillancourt (25/02/1743), Revestre × Roussel après 1729.
 - Paris, Saint-Eustache : l'état civil d'avant 1860 a brûlé en 1871. Pour les Baillancourt, chercher dans les actes de notaires (Archives nationales).
 

@@ -14369,6 +14369,11 @@
                                       "sources": [
                                         {
                                           "type": "acte",
+                                          "titre": "Sépulture de Charles Devarieux, 14 janvier 1774, Anse-Bertrand",
+                                          "url": "https://www.geneanet.org/registres/view/363418/4"
+                                        },
+                                        {
+                                          "type": "acte",
                                           "titre": "Baptême de Pierre Devarieux, 26 mars 1724, Saint-François",
                                           "url": "https://www.geneanet.org/registres/view/359791/11"
                                         },
@@ -14377,6 +14382,30 @@
                                           "titre": "Ancêtres de René Devarieux, arbre de David Quénéhervé d’après les registres (Geneanet)",
                                           "url": "https://gw.geneanet.org/bretoncreole?lang=fr&n=devarieux&p=rene&m=A&t=Z&v=7&num=on&birth=on&birth_place=on&marr=on&marr_date=on&death=on&death_place=on&occu=on&gen=1"
                                         }
+                                      ],
+                                      "histoire": [
+                                        {
+                                          "titre": "Toujours plus au nord",
+                                          "texte": "La famille change deux fois de paroisse. Les enfants nés de 1722 à 1726 sont baptisés à Saint-François. En 1733 et 1735, Charles est habitant de Port-Louis. Quatre enfants se marient ensuite à Anse-Bertrand, à la pointe nord de la Grande-Terre. Marie y est enterrée à 80 ans, en 1771. Charles la suit en janvier 1774, à 85 ans. Leur fils Pierre, l’ancêtre de Stéphane, avait choisi La Désirade : il y est mort en 1768.",
+                                          "liens": [
+                                            {
+                                              "titre": "Baptême de 1733",
+                                              "url": "https://www.geneanet.org/registres/view/360863/3"
+                                            },
+                                            {
+                                              "titre": "Mariage de 1739",
+                                              "url": "https://www.geneanet.org/registres/view/359634/2"
+                                            },
+                                            {
+                                              "titre": "Sépulture de Marie, 1771",
+                                              "url": "https://www.geneanet.org/registres/view/361600/13"
+                                            },
+                                            {
+                                              "titre": "Sépulture de Charles, 1774",
+                                              "url": "https://www.geneanet.org/registres/view/363418/4"
+                                            }
+                                          ]
+                                        }
                                       ]
                                     },
                                     {
@@ -14384,9 +14413,14 @@
                                       "nom": "Marie TENEAU",
                                       "sexe": "F",
                                       "naissance": "vers 1691",
-                                      "deces": "20/07/1771",
+                                      "deces": "juillet 1771",
                                       "lieuDeces": "Anse-Bertrand",
                                       "sources": [
+                                        {
+                                          "type": "acte",
+                                          "titre": "Sépulture de Marie Teneau, 22 juillet 1771, Anse-Bertrand",
+                                          "url": "https://www.geneanet.org/registres/view/361600/13"
+                                        },
                                         {
                                           "type": "acte",
                                           "titre": "Baptême de Pierre Devarieux, 16 mars 1724, Saint-François",

@@ -35,7 +35,7 @@ Précisions à reporter dans les fiches :
 
 Ménerville : voir `recherches/abymes.md`. Beautiran : voir `recherches/beautiran.md`. Saint-François avant 1754 : voir `recherches/saint-francois.md`. Les Saintes, Trois-Rivières et Vieux-Fort : voir `recherches/saintes.md`. Capesterre-Belle-Eau : voir `recherches/capesterre.md`.
 
-Basse-Terre est lue de 1686 à 1716 : `recherches/basse-terre.md`. Goyave et Marie-Galante sont lus en partie : `recherches/marie-galante.md`.
+Basse-Terre est lue de 1686 à 1716 : `recherches/basse-terre.md`. Port-Louis et Anse-Bertrand (Devarieux × Teneau) sont lus : `recherches/grande-terre.md`. Goyave et Marie-Galante sont lus en partie : `recherches/marie-galante.md`.
 
 ## Natendal (grand-père paternel, piste)
 
