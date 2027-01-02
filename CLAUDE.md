@@ -193,7 +193,7 @@ Enfants morts jeunes : pas de graphique pour l'instant, trop peu de fratries com
 
 #### Roman graphique (demandé par Stéphane le 02/01/2027)
 
-Le récit prend la forme de planches peintes, pour les douze chapitres. 1739 : validé par Stéphane, publié le 02/01/2027. Les onze autres ont été faits d'un coup, à sa demande (« fais-les toutes »), sans changer les faits ; 1848 raconte en plus Julie Natendal et ses quatre enfants, en piste. Captures et vidéo montrées avant chaque publication.
+Le récit prend la forme de planches peintes, pour les douze chapitres. 1739 : validé par Stéphane, publié le 02/01/2027. Les onze autres ont été faits d'un coup, à sa demande, sans changer les faits : validés et publiés le 02/01/2027 ; 1848 raconte en plus Julie Natendal et ses quatre enfants, en piste. Captures et vidéo montrées avant chaque publication.
 
 - Cases de tailles variées (`planche` dans `js/recit-peintures.js`), une ou deux phrases par cartouche, arrondis et police du site. Un chapitre s'ouvre avec `debutPeint`, sur la scène `ouv`.
 - Quand une peinture montre des personnes, tout le texte va en haut (`haut`) : en bas, il les cacherait sur téléphone. Le reste va dans une case unie. Une figure étroite se met à côté de son texte (`section.large.acote`).
