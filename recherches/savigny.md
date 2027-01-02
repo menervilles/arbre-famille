@@ -51,6 +51,7 @@ Actes ouverts et écartés (autres parents) : Anne Page 1858, Louis François Pa
 - Naissances Moreau de 1801 à 1822 (Moreau × Moutardier) et Babouard de 1795 à 1805 (Babouard × Buisson).
 - Michel Babouard, père de Louise (mère Duchesne) et de Michel (mère Buisson) : prouver que c’est le même, par son remariage (1794-1795, registres an II à an III).
 - Tables de 1913 à 1922 pour Page et Plouzeau ; actes de 1883 à 1892 pour Taveau.
+- Décès d’Auguste Sourdais, 07/05/1915 : acte n° 18 lu (`jp2hzdnrkw6c`, vue 85). Il demeure à « la Minotière » (lecture à confirmer). Déclarants : son neveu Célestin Sourdais, 38 ans, cultivateur à Savigny, et son cousin François Sigonneau, 66 ans, cultivateur à Cravant. À chercher : la naissance de Célestin, vers 1877, pour savoir de quel frère il est le fils.
 - Sourdais × Devant : rien à Anché de 1883 à 1902. Restent 1890-1892 à Champigny et autour.
 - Auguste Léon Sourdais : la marge de l'acte de naissance de Berthe Bourguignon (16/03/1895) la dit mariée à Savigny « le 28 avril 1894 » avec « Sourdais Léon Auguste ». L'année est impossible, et ce mariage n'est ni dans la table de 1913-1922, ni parmi les actes n° 1, 2, 3, 5, 7 et 9 de 1924. À chercher après 1924. Ce n’est pas lui : il est mort en 1917 (voir « Fiches militaires »). Un autre Léon Auguste Sourdais est de la classe 1908.
 - Transcription du décès d’Auguste Léon Sourdais : rien dans les décès de Savigny de juin à décembre 1917 (`jp2hzdnrkw6c`, vues 105 à 108). À chercher en 1918, et à Parthenay (Deux-Sèvres).

@@ -5596,6 +5596,11 @@
                           "type": "acte",
                           "titre": "Acte de naissance n° 3 d’Auguste Sourdais, 27/02/1860, Cravant-les-Côteaux, vue 143 (AD37)",
                           "url": "https://archives.touraine.fr/ark:/37621/qbvj0t9l5fn1/a162a8c3-8545-4fa6-aa32-e598e730a8d2"
+                        },
+                        {
+                          "type": "acte",
+                          "titre": "Acte de décès n° 18, 07/05/1915, Savigny-en-Véron (AD37, 6NUM8/242/018, vue 85)",
+                          "url": "https://archives.touraine.fr/ark:/37621/jp2hzdnrkw6c/ece1bae9-e2fd-4671-86f7-8dd286974d6c"
                         }
                       ],
                       "histoire": [
@@ -5611,11 +5616,11 @@
                         },
                         {
                           "titre": "Mort pendant que son fils est au front",
-                          "texte": "Auguste meurt le 7 mai 1915. Son fils Adrien est parti au front depuis moins de sept semaines.",
+                          "texte": "Auguste meurt chez lui le 7 mai 1915, à 15 heures. Il a 55 ans. Son fils Adrien est parti au front depuis moins de sept semaines. C’est un neveu, Célestin Sourdais, et un cousin, François Sigonneau, tous deux cultivateurs, qui déclarent le décès le lendemain matin. L’acte le dit cultivateur, dans un lieu-dit qui se lit « la Minotière ».",
                           "liens": [
                             {
-                              "titre": "Mariage de 1919",
-                              "url": "https://archives.touraine.fr/ark:/37621/7r40kfpq8v9l/b8f24ca8-766c-4ce0-b2f4-fff780754782"
+                              "titre": "Acte de décès",
+                              "url": "https://archives.touraine.fr/ark:/37621/jp2hzdnrkw6c/ece1bae9-e2fd-4671-86f7-8dd286974d6c"
                             },
                             {
                               "titre": "Fiche militaire d’Adrien",
@@ -5624,7 +5629,7 @@
                           ]
                         }
                       ],
-                      "metier": "employé à gages",
+                      "metier": "employé à gages, puis cultivateur",
                       "fratrie": "rene-leger-sourdais-marie-angelliaume",
                       "parents": [
                         {
