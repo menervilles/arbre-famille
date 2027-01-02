@@ -251,8 +251,9 @@ with site() as (nav, url):
     # Chapitre « 1868 », famille de Line : la ligne des Castera, et le bon François des deux
     g = page(nav, f'{url}#line-recit')
     g.wait_for_selector('#chap-1868 .lig')
-    b(g.evaluate("[...document.querySelectorAll('.lig li')].map(l=>l.className+l.querySelector('b').textContent).join()") == 'terre1840,terre1864,rail1868,inconnu1898,vente1901,vente1911,vente1922', 'sept arrêts, du champ au magasin')
+    b(g.evaluate("[...document.querySelectorAll('.lig li')].map(l=>l.className+l.querySelector('b').textContent).join()") == 'terre1840,terre1864,rail1868,rail1895,rail1898,vente1901,vente1911,vente1922', 'huit arrêts, du champ au magasin')
     t = g.evaluate("document.querySelector('#chap-1868').innerText")
+    b('71 avenue Gambetta' in t and 'avec sursis' in t.replace('\u00a0', ' '), 'les années de Béziers')
     b(not any(x in t for x in ('undefined', 'null', "'")) and not g.erreurs, 'texte propre, aucune erreur', g.erreurs)
     g.click('#chap-1868 section:nth-of-type(2) .nm')
     g.wait_for_timeout(700)

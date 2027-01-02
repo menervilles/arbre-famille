@@ -4,6 +4,7 @@ import { insecables, nom, nomDe, sources, trouver } from './recit-outils.js';
 import { bulle, debutPeint, planche, recitatif, scene } from './recit-peintures.js';
 
 const AD82 = 'https://viewer-recherche.archives82.fr/series/002_etat_civil_ec/6e';
+const AD34 = 'https://archives-pierresvives.herault.fr/ark:/37279';
 const AD32 = 'https://www.archives32.fr/archives_numerisees/fonds';
 
 const S = {
@@ -17,6 +18,24 @@ const S = {
   francois: {
     titre: 'naissance de François, 1868 (vue 65)',
     url: 'https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535927/504933:540589:540597:540598:535927/1080/1920',
+  },
+  militaire: {
+    titre: 'fiche militaire de François',
+    url: 'https://recherche.archives82.fr/matricules/show/FRAD082_01R2%2058_0001648',
+  },
+  gabriel: {
+    titre: 'naissance de Gabriel, 1895',
+    url: `${AD34}/vtabdaa6e5902c92b8d/daogrp/0/90`,
+  },
+  deces1896: { titre: 'sa mort, 1896', url: `${AD34}/vta79ff40b1413b3aaa/daogrp/0/58` },
+  maurice: {
+    titre: 'naissance de Maurice, 1897',
+    url: `${AD34}/vtacb9ea69b4f647f15/daogrp/0/21`,
+  },
+  deces1897: { titre: 'sa mort, 1897', url: `${AD34}/vta9cb4b607a2fca77a/daogrp/0/67` },
+  toulouse: {
+    titre: 'naissance de Jean Pierre, 1898',
+    url: 'https://archivesmunicipales.toulouse.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/266638_1E579/ILUMP999',
   },
   gimont: {
     titre: 'naissance de Georgette, 1901',
@@ -144,6 +163,36 @@ const auxRails = (francois) =>
     S.francois,
   );
 
+/** @param {string} francois */
+const beziers = (francois) =>
+  planche(
+    IMAGES,
+    [
+      {
+        taille: 'c6',
+        bas: `<h3>Béziers, 71 avenue Gambetta</h3><p>En 1893, ${francois} a 25 ans. Il a été sergent, et il entre à son tour au chemin de fer. Il épouse ${nom('laurence-grateloup-1874', 'Gabrielle')}, une fille de sabotier. En 1895, ils vivent à Béziers.</p>`,
+      },
+      {
+        taille: 'c3',
+        bas: '<p>Leur premier fils, Gabriel, naît en juin 1895. Il meurt à onze mois. Le deuxième, Maurice, naît en janvier 1897. Il meurt à quatre mois.</p>',
+      },
+      {
+        taille: 'c3',
+        bas: '<p>Le 17 février 1898, François quitte la compagnie du Midi. Cinq jours plus tard, le tribunal le condamne pour vol, à quinze jours de prison avec sursis. On ne sait pas ce qu’il avait pris.</p>',
+      },
+      {
+        taille: 'c6',
+        bas: `<p>Le 16 mars, il habite Toulouse. ${nom('jean-pierre-castera-1898', 'Jean Pierre')} y naît en juin, et lui vivra. François se dit encore employé au chemin de fer. Trois ans plus tard, il a changé de métier.</p>`,
+      },
+    ],
+    S.militaire,
+    S.gabriel,
+    S.deces1896,
+    S.maurice,
+    S.deces1897,
+    S.toulouse,
+  );
+
 const comptoir = () =>
   planche(
     IMAGES,
@@ -154,7 +203,7 @@ const comptoir = () =>
         cadre: '48% 76%',
         dit: 'Peinture : un homme de dos, sa valise à la main, sur une route de campagne',
         haut: recitatif(
-          `<h3>Sur les routes, puis au comptoir</h3><p>Avril 1901, à Gimont. François a 32 ans, et il est représentant de commerce. Sa femme, ${nom('laurence-grateloup-1874', 'Gabrielle')}, est tailleuse. Leur fille Georgette vient de naître.</p>`,
+          `<h3>Sur les routes, puis au comptoir</h3><p>Avril 1901, à Gimont. François a 32 ans, et il est représentant de commerce. Gabrielle est tailleuse. Leur fille Georgette vient de naître.</p>`,
         ),
       },
       {
@@ -163,7 +212,7 @@ const comptoir = () =>
         cadre: '50% 84%',
         dit: 'Peinture : une épicerie, ses vitrines pleines de bocaux et son store rayé',
         haut: recitatif(
-          '<p>Dix ans plus tard, la famille est rue Nationale, à Lectoure. François est gérant de La Ruche méridionale.</p>',
+          '<p>Auch, Montauban, Revel : la famille déménage encore trois fois. En 1911, elle est rue Nationale, à Lectoure. François est gérant de La Ruche méridionale.</p>',
         ),
       },
       {
@@ -226,7 +275,7 @@ const depart = () =>
       {
         taille: 'c3',
         haut: '<h3>Le prochain départ</h3>',
-        bas: `<p>En 1922, ${nom('jean-pierre-castera-1898', 'Jean Pierre')} épouse ${nom('lucie-gabrielle-marc-1901', 'Lucie Marc')} à Castres. Il est négociant, et vit encore chez ses parents. Leur fils ${nom('Pierre Emile François CASTERA', 'Pierre')} naît à Lectoure en 1927.</p><p>Il porte le prénom de l’employé du chemin de fer.</p>`,
+        bas: `<p>En 1922, ${nom('jean-pierre-castera-1898', 'Jean Pierre')} épouse ${nom('lucie-gabrielle-marc-1901', 'Lucie Marc')} à Castres. Il est négociant, et vit encore chez ses parents. Leur fils ${nom('Pierre Emile François CASTERA', 'Pierre')} naît à Lectoure en 1927.</p><p>Il porte le prénom de son arrière-grand-père, le premier à quitter la terre.</p>`,
       },
       {
         taille: 'c3 grande',
@@ -255,7 +304,7 @@ ${metierNeuf()}
 ${auxRails(francois)}
 <section class="large acote">
   <h3>La ligne des Castera</h3>
-  <p>Trois générations, sept arrêts. À chaque fois, un acte ou un recensement dit où ils vivent, et souvent leur métier.</p>
+  <p>Trois générations, huit arrêts. À chaque fois, un acte ou un recensement dit où ils vivent, et souvent leur métier.</p>
   ${ligne([
     {
       an: '1840',
@@ -271,10 +320,16 @@ ${auxRails(francois)}
       texte: 'Pierre est employé au chemin de fer. François naît.',
     },
     {
+      an: '1895',
+      lieu: 'Béziers',
+      metier: 'rail',
+      texte: 'François travaille au chemin de fer du Midi.',
+    },
+    {
       an: '1898',
       lieu: 'Toulouse',
-      metier: 'inconnu',
-      texte: 'Jean Pierre, fils de François, naît. L’acte reste à lire.',
+      metier: 'rail',
+      texte: 'Jean Pierre naît. François est encore employé au chemin de fer.',
     },
     {
       an: '1901',
@@ -290,8 +345,9 @@ ${auxRails(francois)}
       texte: 'Jean Pierre est négociant, comme son père.',
     },
   ])}
-  <details class="srx"><summary>Sources</summary>${sources(S.pierre, S.bessens, S.francois, S.gimont, S.r1911, S.castres)}</details>
+  <details class="srx"><summary>Sources</summary>${sources(S.pierre, S.bessens, S.francois, S.gabriel, S.toulouse, S.gimont, S.r1911, S.castres)}</details>
 </section>
+${beziers(francois)}
 ${comptoir()}
 ${voisins()}
 ${depart()}`);
